@@ -1,0 +1,129 @@
+.class public final LX/0jw1;
+.super Ljava/lang/Object;
+.source ""
+
+
+# instance fields
+.field public A00:I
+
+.field public A01:Ljava/lang/String;
+
+.field public A02:Ljava/lang/String;
+
+.field public A03:Ljava/lang/String;
+
+.field public A04:Ljava/util/List;
+
+.field public A05:Z
+
+
+# direct methods
+.method public constructor <init>()V
+    .locals 1
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    new-instance v0, Ljava/util/LinkedList;
+
+    invoke-direct {v0}, Ljava/util/LinkedList;-><init>()V
+
+    iput-object v0, p0, LX/0jw1;->A04:Ljava/util/List;
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final A00()LX/0exk;
+    .locals 4
+
+    iget-object v3, p0, LX/0jw1;->A01:Ljava/lang/String;
+
+    const-string v0, "Check failed."
+
+    if-eqz v3, :cond_1
+
+    iget-object v2, p0, LX/0jw1;->A03:Ljava/lang/String;
+
+    if-eqz v2, :cond_0
+
+    new-instance v1, LX/0exk;
+
+    invoke-direct {v1}, Ljava/lang/Object;-><init>()V
+
+    iget v0, p0, LX/0jw1;->A00:I
+
+    iput v0, v1, LX/0exk;->A00:I
+
+    iput-object v3, v1, LX/0exk;->A01:Ljava/lang/String;
+
+    iput-object v2, v1, LX/0exk;->A03:Ljava/lang/String;
+
+    iget-object v0, p0, LX/0jw1;->A02:Ljava/lang/String;
+
+    iput-object v0, v1, LX/0exk;->A02:Ljava/lang/String;
+
+    iget-object v0, p0, LX/0jw1;->A04:Ljava/util/List;
+
+    iput-object v0, v1, LX/0exk;->A04:Ljava/util/List;
+
+    iget-boolean v0, p0, LX/0jw1;->A05:Z
+
+    iput-boolean v0, v1, LX/0exk;->A05:Z
+
+    const/4 v0, 0x0
+
+    sput v0, Lredex/$StoreFenceHelper;->DUMMY_VOLATILE:I
+
+    return-object v1
+
+    :cond_0
+    invoke-static {v0}, LX/0017;->A0s(Ljava/lang/String;)Ljava/lang/IllegalStateException;
+
+    move-result-object v0
+
+    throw v0
+
+    :cond_1
+    invoke-static {v0}, LX/0017;->A0s(Ljava/lang/String;)Ljava/lang/IllegalStateException;
+
+    move-result-object v0
+
+    throw v0
+.end method
+
+.method public final A01(Ljava/lang/String;Ljava/lang/String;)V
+    .locals 3
+
+    iget-object v2, p0, LX/0jw1;->A04:Ljava/util/List;
+
+    sget-object v0, Ljava/util/Locale;->ROOT:Ljava/util/Locale;
+
+    invoke-virtual {p2, v0}, Ljava/lang/String;->toLowerCase(Ljava/util/Locale;)Ljava/lang/String;
+
+    move-result-object v1
+
+    const-string v0, ".pkm"
+
+    invoke-virtual {v1, v0}, Ljava/lang/String;->endsWith(Ljava/lang/String;)Z
+
+    move-result v0
+
+    new-instance v1, Lcom/instagram/model/filterkit/TextureAsset;
+
+    invoke-direct {v1}, Ljava/lang/Object;-><init>()V
+
+    iput-object p1, v1, Lcom/instagram/model/filterkit/TextureAsset;->A00:Ljava/lang/String;
+
+    iput-object p2, v1, Lcom/instagram/model/filterkit/TextureAsset;->A01:Ljava/lang/String;
+
+    iput-boolean v0, v1, Lcom/instagram/model/filterkit/TextureAsset;->A02:Z
+
+    const/4 v0, 0x0
+
+    sput v0, Lredex/$StoreFenceHelper;->DUMMY_VOLATILE:I
+
+    invoke-interface {v2, v1}, Ljava/util/List;->add(Ljava/lang/Object;)Z
+
+    return-void
+.end method

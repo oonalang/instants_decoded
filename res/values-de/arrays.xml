@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="add_comment_for_non_self_hint_variants">
+        <item>Kommentar für %1$s hinzufügen</item>
+        <item>Starte eine Unterhaltung …</item>
+        <item>Was hältst du hiervon?</item>
+    </string-array>
+    <string-array name="add_comment_for_non_self_hint_variants_with_comments">
+        <item>Kommentar für %1$s hinzufügen</item>
+        <item>Tritt der Unterhaltung bei …</item>
+        <item>Was hältst du hiervon?</item>
+    </string-array>
+    <string-array name="comments_sorting_options">
+        <item>Top-Kommentare</item>
+        <item>Neueste zuerst</item>
+    </string-array>
+    <string-array name="exo_controls_playback_speeds">
+        <item>0,25-fach</item>
+        <item>0,5-fach</item>
+        <item>0,75-fach</item>
+        <item>Standard</item>
+        <item>1,25-fach</item>
+        <item>1,5-fach</item>
+        <item>2-fach</item>
+    </string-array>
+    <string-array name="notes_birthday_blocked_words">
+        <item>Ruhe in Frieden</item>
+        <item>rip</item>
+        <item>Ruhe in Frieden</item>
+        <item>verstorben</item>
+        <item>in liebevoller Erinnerung</item>
+        <item>zu früh von uns gegangen</item>
+        <item>Ruhe in Frieden</item>
+        <item>Hass</item>
+        <item>Mist</item>
+        <item>Mist</item>
+        <item>😭</item>
+        <item>🥺</item>
+        <item>😢</item>
+        <item>😥</item>
+        <item>😪</item>
+        <item>😓</item>
+        <item>😔</item>
+        <item>☹️</item>
+        <item>😕</item>
+        <item>🙁</item>
+        <item>😟</item>
+        <item>😞</item>
+        <item>🪦</item>
+        <item>💔</item>
+        <item>🕊</item>
+        <item>🤬</item>
+        <item>😡</item>
+        <item>⚰️</item>
+        <item>⚱</item>
+        <item>❤️‍🩹</item>
+    </string-array>
+    <string-array name="notes_birthday_trigger_words">
+        <item>Alles Gute zum Geburtstag</item>
+        <item>Herzlichen Glückwunsch</item>
+        <item>Alles Gute zum Geburtstag</item>
+        <item>Geburtstags-Vibes</item>
+        <item>Wünsch dir was</item>
+        <item>Geburtstagskind</item>
+        <item>Geburtstagskind</item>
+        <item>mein Geburtstag</item>
+        <item>🎂</item>
+        <item>🎁</item>
+        <item>🎈</item>
+        <item>🥳</item>
+        <item>🎉</item>
+    </string-array>
+</resources>

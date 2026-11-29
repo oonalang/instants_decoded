@@ -1,0 +1,74 @@
+.class public final LX/0pHe;
+.super Ljava/lang/Object;
+.source ""
+
+# interfaces
+.implements LX/12Yf;
+
+
+# instance fields
+.field public A00:LX/06lm;
+
+.field public A01:Lcom/instagram/common/session/UserSession;
+
+
+# virtual methods
+.method public final bridge synthetic AUu(LX/0zmO;LX/0Yb1;)V
+    .locals 0
+
+    check-cast p1, LX/0Mrk;
+
+    check-cast p2, LX/08Rp;
+
+    invoke-static {p1}, LX/0423;->A10(Ljava/lang/Object;)V
+
+    invoke-static {p2}, LX/0423;->A11(Ljava/lang/Object;)V
+
+    invoke-virtual {p1, p2}, LX/0Mrk;->A01(LX/08Rp;)V
+
+    return-void
+.end method
+
+.method public final bridge synthetic B30(Landroid/view/LayoutInflater;Landroid/view/ViewGroup;)LX/0zmO;
+    .locals 4
+
+    invoke-static {p2, p1}, LX/001K;->A1X(Ljava/lang/Object;Ljava/lang/Object;)Z
+
+    move-result v2
+
+    const v0, 0x7f0e0bd7
+
+    invoke-virtual {p1, v0, p2, v2}, Landroid/view/LayoutInflater;->inflate(ILandroid/view/ViewGroup;Z)Landroid/view/View;
+
+    move-result-object v1
+
+    const-string v0, "null cannot be cast to non-null type android.view.ViewStub"
+
+    invoke-static {v1, v0}, LX/0423;->A15(Ljava/lang/Object;Ljava/lang/String;)V
+
+    iget-object v3, p0, LX/0pHe;->A01:Lcom/instagram/common/session/UserSession;
+
+    invoke-static {v1, v2, v2}, LX/0146;->A02(Landroid/view/View;ZZ)LX/18zP;
+
+    move-result-object v2
+
+    iget-object v1, p0, LX/0pHe;->A00:LX/06lm;
+
+    new-instance v0, LX/0Mrk;
+
+    invoke-direct {v0, v1, v3, v2}, LX/0Mrk;-><init>(LX/06lm;Lcom/instagram/common/session/UserSession;LX/18zP;)V
+
+    return-object v0
+.end method
+
+.method public final bridge synthetic GsI(LX/0zmO;)V
+    .locals 0
+
+    check-cast p1, LX/0Mrk;
+
+    invoke-static {p1}, LX/0423;->A10(Ljava/lang/Object;)V
+
+    invoke-virtual {p1}, LX/0Mrk;->A00()V
+
+    return-void
+.end method

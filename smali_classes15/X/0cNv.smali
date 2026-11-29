@@ -1,0 +1,94 @@
+.class public final LX/0cNv;
+.super Ljava/lang/Object;
+.source ""
+
+
+# instance fields
+.field public A00:Landroidx/fragment/app/FragmentActivity;
+
+.field public A01:Lcom/instagram/common/session/UserSession;
+
+.field public A02:LX/0kyN;
+
+.field public A03:LX/043A;
+
+.field public A04:LX/03zQ;
+
+.field public A05:LX/0ljZ;
+
+.field public A06:LX/0ib4;
+
+.field public A07:LX/0pno;
+
+.field public A08:Lkotlin/jvm/functions/Function0;
+
+.field public A09:Lkotlin/jvm/functions/Function0;
+
+.field public A0A:Lkotlin/jvm/functions/Function0;
+
+.field public A0B:Lkotlin/jvm/functions/Function0;
+
+.field public A0C:Lkotlin/jvm/functions/Function0;
+
+.field public A0D:Lkotlin/jvm/functions/Function0;
+
+.field public A0E:Lkotlin/jvm/functions/Function0;
+
+.field public A0F:Lkotlin/jvm/functions/Function0;
+
+.field public A0G:Lkotlin/jvm/functions/Function0;
+
+.field public A0H:Lkotlin/jvm/functions/Function0;
+
+.field public A0I:Lkotlin/jvm/functions/Function0;
+
+.field public A0J:Lkotlin/jvm/functions/Function0;
+
+.field public A0K:Lkotlin/jvm/functions/Function0;
+
+.field public A0L:Lkotlin/jvm/functions/Function0;
+
+.field public A0M:Lkotlin/jvm/functions/Function0;
+
+.field public A0N:Lkotlin/jvm/functions/Function0;
+
+.field public A0O:Lkotlin/jvm/functions/Function0;
+
+.field public A0P:Lkotlin/jvm/functions/Function1;
+
+.field public A0Q:Lkotlin/jvm/functions/Function1;
+
+.field public A0R:Lkotlin/jvm/functions/Function1;
+
+.field public A0S:Lkotlin/jvm/functions/Function1;
+
+
+# virtual methods
+.method public final A00(F)V
+    .locals 1
+
+    iget-object v0, p0, LX/0cNv;->A0Q:Lkotlin/jvm/functions/Function1;
+
+    invoke-static {v0, p1}, LX/0019;->A1U(Lkotlin/jvm/functions/Function1;F)V
+
+    return-void
+.end method
+
+.method public final A01(F)V
+    .locals 2
+
+    iget-object v0, p0, LX/0cNv;->A0N:Lkotlin/jvm/functions/Function0;
+
+    invoke-static {v0}, LX/0017;->A0G(Lkotlin/jvm/functions/Function0;)Landroid/view/View;
+
+    move-result-object v1
+
+    if-eqz v1, :cond_0
+
+    const v0, 0x1d252252
+
+    invoke-static {v1, p1, v0}, LX/0EOE;->A05(Landroid/view/View;FI)V
+
+    :cond_0
+    return-void
+.end method

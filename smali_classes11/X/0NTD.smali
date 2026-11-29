@@ -1,0 +1,29 @@
+.class public final LX/0NTD;
+.super Ljava/lang/Object;
+.source ""
+
+
+# static fields
+.field public static final A03:LX/0QGe;
+
+
+# instance fields
+.field public A00:I
+
+.field public A01:I
+
+.field public A02:Ljava/util/List;
+
+
+# direct methods
+.method public static constructor <clinit>()V
+    .locals 1
+
+    new-instance v0, LX/0QGe;
+
+    invoke-direct {v0}, Ljava/lang/Object;-><init>()V
+
+    sput-object v0, LX/0NTD;->A03:LX/0QGe;
+
+    return-void
+.end method

@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "sdkVersion": 1,
+  "identifier": "aaacb46d-b8ad-4ba0-971c-6e1ec375124f",
+  "displayName": "Light leak gradient B",
+  "description": "[IG Edits] Transition name. A warm yellow light leak flares across the frame and hides the cut to the next clip.",
+  "iglu": {
+    "behavior": {
+      "type": "transition",
+      "durationMs": 733,
+      "curve": "linear"
+    },
+    "customization": [
+      {
+        "name": "duration",
+        "default": 0.7333333333333333,
+        "min": 0.1,
+        "max": 5.0,
+        "displayName": "Duration",
+        "displayMethod": "time"
+      }
+    ]
+  },
+  "assets": [
+    {
+      "name": "overlayVideoB.mp4",
+      "assetHash": "32548b33dc4208b1c002d2dfbaf3184434e7772eb18e4eae6aa6cc1248ce7dcf",
+      "hubAssetId": "1134314085651088"
+    }
+  ],
+  "ios": {
+    "previewAsset": {
+      "handle": "AQAF4-ZT51IK"
+    }
+  },
+  "android": {
+    "previewAsset": {
+      "key": "860bebcd",
+      "handle": "AQAGbuPOOxAk",
+      "md5": "e8bf5337b7d0e3a7197ef04f4cfa6abf"
+    }
+  }
+}

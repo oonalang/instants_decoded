@@ -1,0 +1,254 @@
+.class public final LX/0Rhj;
+.super Ljava/lang/Object;
+.source ""
+
+# interfaces
+.implements LX/0bak;
+
+
+# direct methods
+.method public constructor <init>()V
+    .locals 0
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final B00(Landroid/content/Context;Landroid/opengl/EGLContext;Landroid/opengl/EGLDisplay;Landroid/opengl/EGLSurface;LX/0QKF;LX/0PPE;LX/0POL;LX/0PQK;Lcom/facebook/mediacomposition/shared/transcoder/base/composition/MediaComposition;LX/0PFn;Ljava/lang/Integer;)LX/0ca6;
+    .locals 10
+
+    new-instance v5, LX/0RFD;
+
+    invoke-direct {v5}, Ljava/lang/Object;-><init>()V
+
+    move-object/from16 v0, p10
+
+    iput-object v0, v5, LX/0RFD;->A0D:LX/0PFn;
+
+    const-string v9, "Required value was null."
+
+    move-object/from16 v0, p6
+
+    if-eqz p6, :cond_6
+
+    iput-object v0, v5, LX/0RFD;->A08:LX/0PPE;
+
+    invoke-static {}, LX/0OON;->A00()LX/0NTJ;
+
+    move-result-object v0
+
+    iput-object v0, v5, LX/0RFD;->A06:LX/0NTJ;
+
+    move-object/from16 v0, p11
+
+    iput-object v0, v5, LX/0RFD;->A0E:Ljava/lang/Integer;
+
+    const/16 v0, 0x10
+
+    new-array v4, v0, [F
+
+    iput-object v4, v5, LX/0RFD;->A0K:[F
+
+    new-array v3, v0, [F
+
+    iput-object v3, v5, LX/0RFD;->A0H:[F
+
+    new-array v2, v0, [F
+
+    iput-object v2, v5, LX/0RFD;->A0J:[F
+
+    new-array v1, v0, [F
+
+    iput-object v1, v5, LX/0RFD;->A0I:[F
+
+    const/4 v0, 0x0
+
+    invoke-static {v0}, LX/025N;->A0H(LX/0PZZ;)LX/0PRJ;
+
+    move-result-object v0
+
+    iput-object v0, v5, LX/0RFD;->A0C:LX/0PRJ;
+
+    const/16 v0, -0x3039
+
+    iput v0, v5, LX/0RFD;->A01:I
+
+    move-object/from16 v6, p8
+
+    iput-object v6, v5, LX/0RFD;->A0B:LX/0PQK;
+
+    iput-object p2, v5, LX/0RFD;->A03:Landroid/opengl/EGLContext;
+
+    iput-object p3, v5, LX/0RFD;->A04:Landroid/opengl/EGLDisplay;
+
+    iput-object p4, v5, LX/0RFD;->A05:Landroid/opengl/EGLSurface;
+
+    iget-boolean v0, v6, LX/0PQK;->A0T:Z
+
+    iput-boolean v0, v5, LX/0RFD;->A0G:Z
+
+    if-eqz v0, :cond_1
+
+    iget-object v7, v6, LX/0PQK;->A0O:Ljava/util/List;
+
+    if-nez v7, :cond_0
+
+    invoke-static {}, LX/0005;->A0p()Ljava/util/ArrayList;
+
+    move-result-object v7
+
+    iput-object v7, v6, LX/0PQK;->A0O:Ljava/util/List;
+
+    :cond_0
+    invoke-interface {v7}, Ljava/util/List;->isEmpty()Z
+
+    move-result v0
+
+    if-eqz v0, :cond_1
+
+    invoke-static {v7}, LX/0061;->A12(Ljava/util/Collection;)Ljava/util/ArrayList;
+
+    move-result-object v8
+
+    const/4 v7, 0x0
+
+    new-instance v0, LX/0RZL;
+
+    invoke-direct {v0, v7}, LX/0RZL;-><init>(Z)V
+
+    invoke-virtual {v8, v0}, Ljava/util/AbstractCollection;->add(Ljava/lang/Object;)Z
+
+    iput-object v8, v6, LX/0PQK;->A0O:Ljava/util/List;
+
+    :cond_1
+    iget-object v0, v5, LX/0RFD;->A0B:LX/0PQK;
+
+    iget-object v0, v0, LX/0PQK;->A0O:Ljava/util/List;
+
+    if-nez v0, :cond_2
+
+    sget-object v0, LX/0284;->A00:LX/0284;
+
+    :cond_2
+    iput-object v0, v5, LX/0RFD;->A0F:Ljava/util/List;
+
+    move-object/from16 v0, p7
+
+    iput-object v0, v5, LX/0RFD;->A0A:LX/0POL;
+
+    const/4 v7, 0x0
+
+    if-nez p7, :cond_3
+
+    if-eqz p9, :cond_3
+
+    invoke-static/range {p9 .. p9}, LX/024U;->A0z(Lcom/facebook/mediacomposition/shared/transcoder/base/composition/MediaComposition;)Ljava/util/HashMap;
+
+    move-result-object v0
+
+    if-eqz v0, :cond_5
+
+    invoke-static {v0}, LX/001B;->A0u(Ljava/util/AbstractMap;)Ljava/util/Iterator;
+
+    move-result-object v0
+
+    invoke-static {v0}, LX/0091;->A0k(Ljava/util/Iterator;)Ljava/lang/Object;
+
+    move-result-object v0
+
+    check-cast v0, Ljava/util/Map$Entry;
+
+    invoke-static {v0}, LX/024U;->A0G(Ljava/util/Map$Entry;)LX/0QMN;
+
+    move-result-object v0
+
+    iget-object v0, v0, LX/0QMN;->A04:Ljava/util/List;
+
+    invoke-static {v0, v7}, LX/0258;->A0O(Ljava/util/Collection;I)LX/0KWW;
+
+    move-result-object v0
+
+    iget-object v8, v0, LX/0KWW;->A04:LX/0KT0;
+
+    iget-object v0, v8, LX/0KT0;->A03:Ljava/net/URL;
+
+    if-eqz v0, :cond_4
+
+    invoke-static {v0}, Ljava/lang/String;->valueOf(Ljava/lang/Object;)Ljava/lang/String;
+
+    move-result-object v0
+
+    invoke-static {v0}, LX/0NbO;->A03(Ljava/lang/String;)Landroid/net/Uri;
+
+    move-result-object v0
+
+    invoke-static {p1, v0, v7}, LX/0QLE;->A01(Landroid/content/Context;Landroid/net/Uri;Z)LX/0POL;
+
+    move-result-object v0
+
+    :goto_0
+    iput-object v0, v5, LX/0RFD;->A0A:LX/0POL;
+
+    :cond_3
+    invoke-static {v4, v7}, Landroid/opengl/Matrix;->setIdentityM([FI)V
+
+    invoke-static {v2, v7}, Landroid/opengl/Matrix;->setIdentityM([FI)V
+
+    invoke-static {v6, v3, v1}, LX/0OON;->A01(LX/0PQK;[F[F)V
+
+    sput v7, Lredex/$StoreFenceHelper;->DUMMY_VOLATILE:I
+
+    return-object v5
+
+    :cond_4
+    iget-object v0, v8, LX/0KT0;->A02:Ljava/io/File;
+
+    invoke-static {v0}, LX/0QMK;->A09(Ljava/lang/Object;)V
+
+    invoke-static {v0}, Landroid/net/Uri;->fromFile(Ljava/io/File;)Landroid/net/Uri;
+
+    move-result-object v0
+
+    invoke-virtual {v0}, Ljava/lang/Object;->toString()Ljava/lang/String;
+
+    move-result-object v0
+
+    invoke-static {p1, v0, v7}, LX/0QLE;->A02(Landroid/content/Context;Ljava/lang/String;Z)LX/0POL;
+
+    move-result-object v0
+
+    goto :goto_0
+
+    :cond_5
+    invoke-static {v9}, LX/0017;->A0s(Ljava/lang/String;)Ljava/lang/IllegalStateException;
+
+    move-result-object v0
+
+    throw v0
+
+    :cond_6
+    invoke-static {v9}, LX/0017;->A0s(Ljava/lang/String;)Ljava/lang/IllegalStateException;
+
+    move-result-object v0
+
+    throw v0
+.end method
+
+.method public final synthetic DKf()Landroid/opengl/EGLContext;
+    .locals 1
+
+    const/4 v0, 0x0
+
+    return-object v0
+.end method
+
+.method public final E0L()Z
+    .locals 1
+
+    const/4 v0, 0x0
+
+    return v0
+.end method

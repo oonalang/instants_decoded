@@ -1,0 +1,36 @@
+{
+  "schemaVersion": 1,
+  "sdkVersion": 1,
+  "identifier": "b124f5e6-8b0c-4523-912f-683f4af6aef3",
+  "displayName": "Fall",
+  "description": "[IG Edits] Transition name. With \"Fall\", the next clip drops in from the top and bounces into place.",
+  "iglu": {
+    "behavior": {
+      "type": "transition",
+      "durationMs": 700,
+      "curve": "linear"
+    },
+    "customization": [
+      {
+        "name": "duration",
+        "default": 0.7,
+        "min": 0.1,
+        "max": 5.0,
+        "displayName": "Duration",
+        "displayMethod": "time"
+      }
+    ]
+  },
+  "ios": {
+    "previewAsset": {
+      "handle": "AQAGbZ4s9hXY"
+    }
+  },
+  "android": {
+    "previewAsset": {
+      "key": "5abb8842",
+      "handle": "AQAEHpmX2Vjr",
+      "md5": "87c6e11aa8c2032f3d8756e25ebecc2f"
+    }
+  }
+}

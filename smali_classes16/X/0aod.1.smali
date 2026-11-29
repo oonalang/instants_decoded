@@ -1,0 +1,13 @@
+.class public final LX/0aod;
+.super LX/0DEI;
+.source ""
+
+
+# instance fields
+.field public A00:Lcom/instagram/common/session/UserSession;
+
+.field public A01:LX/03LI;
+
+.field public A02:LX/0dlA;
+
+.field public A03:LX/0gCh;

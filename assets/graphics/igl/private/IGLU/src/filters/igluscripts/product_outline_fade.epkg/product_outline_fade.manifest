@@ -1,0 +1,112 @@
+{
+  "schemaVersion": 1,
+  "sdkVersion": 1,
+  "identifier": "2229e0ee-03cd-4aba-ae24-ffa1af763192",
+  "displayName": "Product Outline Fade",
+  "description": "[IG Visual Discovery] Product highlight effect name. With \"Product Outline Fade\", an outline fades in around the product a viewer selected in a paused reel.",
+  "iglu": {
+    "behavior": {
+      "type": "fixedIntro",
+      "durationMs": 5000,
+      "curve": "linear"
+    },
+    "customization": [
+      {
+        "name": "thickness",
+        "default": 3.9,
+        "min": 0,
+        "max": 25
+      },
+      {
+        "name": "softness",
+        "default": 0.25,
+        "min": 0,
+        "max": 1
+      },
+      {
+        "name": "blurRadius",
+        "default": 3,
+        "min": 0,
+        "max": 8
+      },
+      {
+        "name": "edgeWidth",
+        "default": 0.25,
+        "min": 0.01,
+        "max": 0.5
+      },
+      {
+        "name": "edgeBlurOffset",
+        "default": 0.6,
+        "min": 0,
+        "max": 1
+      },
+      {
+        "name": "falloffLead",
+        "default": 47,
+        "min": 0,
+        "max": 360
+      },
+      {
+        "name": "radialMod",
+        "default": 1,
+        "min": 1,
+        "max": 4
+      },
+      {
+        "name": "speed",
+        "default": 0.5,
+        "min": 0,
+        "max": 3
+      },
+      {
+        "name": "easeIn",
+        "default": 0.336957,
+        "min": 0,
+        "max": 1
+      },
+      {
+        "name": "easeInPower",
+        "default": 3.77174,
+        "min": 1,
+        "max": 6
+      },
+      {
+        "name": "easeOut",
+        "default": 0.4,
+        "min": 0,
+        "max": 1
+      },
+      {
+        "name": "easeOutPower",
+        "default": 4.1,
+        "min": 1,
+        "max": 6
+      },
+      {
+        "name": "baseOpacity",
+        "default": 0,
+        "min": 0,
+        "max": 1
+      },
+      {
+        "name": "opacity",
+        "default": 0.9,
+        "min": 0,
+        "max": 1
+      },
+      {
+        "name": "glowRadius",
+        "default": 5,
+        "min": 0,
+        "max": 60
+      },
+      {
+        "name": "glowStrength",
+        "default": 1,
+        "min": 0,
+        "max": 2
+      }
+    ]
+  }
+}

@@ -1,0 +1,1727 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="add_mentioned_users_success_message">
+        <item quantity="other">언급을 추가했습니다.</item>
+    </plurals>
+    <plurals name="agent_permission_requested_time_days">
+        <item quantity="other">%1$d일 전</item>
+    </plurals>
+    <plurals name="agent_permission_requested_time_hours">
+        <item quantity="other">%1$d시간 전</item>
+    </plurals>
+    <plurals name="agent_permission_requested_time_minutes">
+        <item quantity="other">%1$d분 전</item>
+    </plurals>
+    <plurals name="ai_character_memory_settings_delete_confirmation_body">
+        <item quantity="other">원본 메시지는 채팅에 유지되며, AI가 이를 계속 참조할 수 있습니다.</item>
+    </plurals>
+    <plurals name="ai_chat_messages_count_text">
+        <item quantity="other">메시지 %1$s개</item>
+    </plurals>
+    <plurals name="ai_home_chats_count">
+        <item quantity="other">메시지 %1$s개</item>
+    </plurals>
+    <plurals name="ai_memory_settings_delete_confirmation_body">
+        <item quantity="other">원본 메시지는 채팅에 남아 있게 되며, Meta AI에서 이를 계속 참조할 수 있습니다.</item>
+    </plurals>
+    <plurals name="ai_restyle_preset_usage_count_with_effect_label">
+        <item quantity="other">효과 • 스토리 %1$s개에 사용됨</item>
+    </plurals>
+    <plurals name="ai_restyle_preset_usage_count_without_effect_label">
+        <item quantity="other">%1$s개의 스토리에 사용됨</item>
+    </plurals>
+    <plurals name="ai_subscription_multiple_delete_popup_title">
+        <item quantity="other">업데이트 %1$d개를 삭제하시겠어요?</item>
+    </plurals>
+    <plurals name="alt_text_popup_description">
+        <item quantity="other">시각적으로 사진을 보기 어려운 사람들에게 사진 내용을 설명합니다.</item>
+    </plurals>
+    <plurals name="anonymous_comments_message">
+        <item quantity="other">{original_post}의 댓글 %1$d개를 확인해보세요.</item>
+    </plurals>
+    <plurals name="anonymous_likers_message">
+        <item quantity="other">{original_post}의 좋아요 %1$d개를 확인해보세요.</item>
+    </plurals>
+    <plurals name="approve_x_comments_dialog_body">
+        <item quantity="other">댓글 %1$d개를 선택했습니다. 답글을 승인하면 원래 댓글도 승인됩니다.</item>
+    </plurals>
+    <plurals name="approve_x_comments_dialog_primary_button">
+        <item quantity="other">댓글 승인</item>
+    </plurals>
+    <plurals name="approve_x_comments_dialog_title">
+        <item quantity="other">댓글 %1$d개를 승인하시겠어요?</item>
+    </plurals>
+    <plurals name="approve_x_replies_dialog_title">
+        <item quantity="other">이 답글을 승인하시겠어요?</item>
+    </plurals>
+    <plurals name="attachment_card_hosted_by">
+        <item quantity="other">주최자: %1$s</item>
+    </plurals>
+    <plurals name="attachment_card_hosted_by_x_y_and_n_others">
+        <item quantity="other">주최자: %1$s님, %2$s님 외 %3$d명</item>
+    </plurals>
+    <plurals name="attribution_story_template_plural_label">
+        <item quantity="other">스토리 %1$s개</item>
+    </plurals>
+    <plurals name="audience_picker_members_section_title">
+        <item quantity="other">%1$d명</item>
+    </plurals>
+    <plurals name="audio_mix_attribution_abbreviated">
+        <item quantity="other">%1$s 외 %2$d개</item>
+    </plurals>
+    <plurals name="audio_replace_sheet_headline">
+        <item quantity="other">회원님의 릴스에 있는 오디오 트랙을 더 이상 사용할 수 없습니다.</item>
+    </plurals>
+    <plurals name="average_time_spent_hours">
+        <item quantity="other">%1$d시간</item>
+    </plurals>
+    <plurals name="average_time_spent_minutes">
+        <item quantity="other">%1$d분</item>
+    </plurals>
+    <plurals name="ayt_clips_gallery_max_selection_header">
+        <item quantity="other">%1$d개의 사진 또는 동영상 선택</item>
+    </plurals>
+    <plurals name="barcelona_community_cards_answers_this_week">
+        <item quantity="other">새로운 카드 %1$s개 ·</item>
+    </plurals>
+    <plurals name="barcelona_community_cards_member_count_footer">
+        <item quantity="other">%1$s · 멤버 %2$s명</item>
+    </plurals>
+    <plurals name="barcelona_expand_replies">
+        <item quantity="other">답글 %1$s개</item>
+    </plurals>
+    <plurals name="barcelona_live_chat_card_joined_count">
+        <item quantity="other">%1$d명 참여함</item>
+    </plurals>
+    <plurals name="barcelona_magic_word_recs_reply_label">
+        <item quantity="other">추천 추가됨</item>
+    </plurals>
+    <plurals name="barcelona_magic_word_recs_summary">
+        <item quantity="other">답글의 추천 %1$d개:</item>
+    </plurals>
+    <plurals name="barcelona_poll_vote_row_text">
+        <item quantity="other">%1$d표</item>
+    </plurals>
+    <plurals name="barcelona_post_like_count">
+        <item quantity="other">좋아요 %1$s개</item>
+    </plurals>
+    <plurals name="barcelona_search_topic_recent_post_count_label">
+        <item quantity="other">최근 게시물 %1$s개</item>
+    </plurals>
+    <plurals name="barcelona_serp_topic_members_label">
+        <item quantity="other">멤버 %1$s명</item>
+    </plurals>
+    <plurals name="basel_bottom_sheet_social_context_text_multiple_users">
+        <item quantity="other">&lt;b>%1$s&lt;/b> 님 외 %2$s명이 Edits에서 활동 중입니다</item>
+    </plurals>
+    <plurals name="basel_trimming_screen_time_ruler_second_label">
+        <item quantity="other">%1$d초</item>
+    </plurals>
+    <plurals name="basketball_score_card_points">
+        <item quantity="other">포인트</item>
+    </plurals>
+    <plurals name="batch_follow_request_confirmation">
+        <item quantity="other">%1$s개의 팔로우 요청이 확인되었습니다.</item>
+    </plurals>
+    <plurals name="batch_follow_request_deleted_confirmation">
+        <item quantity="other">%1$s개의 팔로우 요청이 삭제되었습니다.</item>
+    </plurals>
+    <plurals name="batch_fr_confirmation_failed">
+        <item quantity="other">현재 팔로우 요청을 확인할 수 없습니다. 나중에 다시 시도해보세요.</item>
+    </plurals>
+    <plurals name="batch_fr_deletion_completed">
+        <item quantity="other">팔로우 요청 %1$s개를 삭제했습니다.</item>
+    </plurals>
+    <plurals name="batch_fr_deletion_failed">
+        <item quantity="other">현재 팔로우 요청을 삭제할 수 없습니다. 나중에 다시 시도해보세요.</item>
+    </plurals>
+    <plurals name="batch_fr_deletion_in_progress">
+        <item quantity="other">팔로우 요청 %1$s개를 삭제하고 있습니다. 다소 시간이 소요될 수 있습니다.</item>
+    </plurals>
+    <plurals name="batch_non_recip_follow_failed">
+        <item quantity="other">이 사용자에 대한 맞팔로우 요청이 실패했습니다. 나중에 다시 시도해보세요.</item>
+    </plurals>
+    <plurals name="batch_non_recip_remove_failed">
+        <item quantity="other">이 팔로워에 대한 삭제 요청이 실패했습니다. 나중에 다시 시도해보세요.</item>
+    </plurals>
+    <plurals name="batch_non_recip_remove_success">
+        <item quantity="other">팔로워 %1$s명을 삭제했습니다</item>
+    </plurals>
+    <plurals name="blend_midcard_recommended_for_x_and_n_others">
+        <item quantity="other">%1$s님 외 &lt;font face=sans-serif-medium>%2$s명&lt;/font></item>
+    </plurals>
+    <plurals name="blend_participants_x_y_z_and_n_others">
+        <item quantity="other">&lt;b>%1$s, %2$s님, %3$s님&lt;/b> 외 &lt;b>%4$s명&lt;/b>이 이 블렌드에 참여했습니다.</item>
+    </plurals>
+    <plurals name="blend_recommended_for_x_and_n_others">
+        <item quantity="other">%1$s님 외 &lt;font face=sans-serif-medium>%2$s명&lt;/font>을 위한 추천</item>
+    </plurals>
+    <plurals name="blend_recommended_for_x_y_and_n_others">
+        <item quantity="other">%1$s님, %2$s님 외 &lt;font face=sans-serif-medium>%3$s명&lt;/font>을 위한 추천</item>
+    </plurals>
+    <plurals name="blend_recommended_for_x_y_z_and_n_others">
+        <item quantity="other">%1$s, %2$s, %3$s님 외 &lt;font face=sans-serif-medium>%4$s명&lt;/font>을 위한 추천</item>
+    </plurals>
+    <plurals name="block_x_accounts_dialog_body">
+        <item quantity="other">계정 %1$d개를 선택했습니다. 상대방은 Instagram에서 회원님의 프로필, 게시물 및 스토리를 찾을 수 없게 됩니다.</item>
+    </plurals>
+    <plurals name="block_x_accounts_dialog_primary_button">
+        <item quantity="other">계정 차단</item>
+    </plurals>
+    <plurals name="block_x_accounts_dialog_title">
+        <item quantity="other">계정 %1$d개를 차단하시겠어요?</item>
+    </plurals>
+    <plurals name="bloom_saved_reels_count">
+        <item quantity="other">릴스 %1$d개</item>
+    </plurals>
+    <plurals name="bottom_sheet_music_note_save_count">
+        <item quantity="other">%1$d명이 이 노래를 Spotify에 추가했습니다</item>
+    </plurals>
+    <plurals name="bottom_sheet_spotify_note_save_count">
+        <item quantity="other">%1$d명이 회원님 메모의 노래를 Spotify에 추가했습니다</item>
+    </plurals>
+    <plurals name="bugreporter_error_not_enough_characters">
+        <item quantity="other">설명을 %1$d자 이상으로 입력하세요</item>
+    </plurals>
+    <plurals name="bugreporter_error_not_enough_words">
+        <item quantity="other">%1$d개 단어 이상의 설명을 입력하세요</item>
+    </plurals>
+    <plurals name="bulk_block_confirmation_toast">
+        <item quantity="other">계정이 차단됨</item>
+    </plurals>
+    <plurals name="carrera_review_interests_add_topics_button">
+        <item quantity="other">주제 %1$d개 추가</item>
+    </plurals>
+    <plurals name="ccp_feed_comments_feedback_for_consumers">
+        <item quantity="other">Facebook의 댓글 %1$s개</item>
+    </plurals>
+    <plurals name="ccp_feed_comments_feedback_for_producers">
+        <item quantity="other">Facebook의 댓글 %1$s개 보기</item>
+    </plurals>
+    <plurals name="ccp_feed_likes_and_reaction_feedback_for_consumers">
+        <item quantity="other">Facebook에서 받은 공감 %1$s개</item>
+    </plurals>
+    <plurals name="ccp_feed_likes_and_reaction_feedback_for_producers">
+        <item quantity="other">Facebook에서 받은 공감 %1$s개 보기</item>
+    </plurals>
+    <plurals name="channel_label">
+        <item quantity="other">채널</item>
+    </plurals>
+    <plurals name="channel_performance_recommended_actions_weekly_goal_completed_subtitle">
+        <item quantity="other">이번 주의 모든 과제를 완료했습니다. %1$s일 후 다시 방문하여 새로운 추천 과제를 확인해보세요.</item>
+    </plurals>
+    <plurals name="channels_context_line">
+        <item quantity="other">%1$s • 멤버 %2$s명</item>
+    </plurals>
+    <plurals name="channels_context_line_without_type">
+        <item quantity="other">멤버 %1$s명</item>
+    </plurals>
+    <plurals name="chat_badge">
+        <item quantity="other">채팅 %1$d개</item>
+    </plurals>
+    <plurals name="clips_follow_prompt_followed_by_others_you_know">
+        <item quantity="other">회원님이 아는 사람 &lt;font face=sans-serif-medium>%1$s명&lt;/font>이 팔로우합니다</item>
+    </plurals>
+    <plurals name="clips_follow_prompt_mutuals">
+        <item quantity="other">함께 팔로우하는 사람 %1$s명</item>
+    </plurals>
+    <plurals name="clips_hidden_products_attribution_text">
+        <item quantity="other">제품 %1$d개 숨겨짐</item>
+    </plurals>
+    <plurals name="clips_only_preloading_suggested_fix">
+        <item quantity="other">추천 수정 사항 %1$d개</item>
+    </plurals>
+    <plurals name="clips_question_sticker_response_count_text">
+        <item quantity="other">응답 %1$d개</item>
+    </plurals>
+    <plurals name="clips_reshare_series_episode_count">
+        <item quantity="other">에피소드 %1$d개</item>
+    </plurals>
+    <plurals name="clips_snippets_attribution_label">
+        <item quantity="other">{username1}님 외 {count}명의 요소</item>
+    </plurals>
+    <plurals name="clips_timeline_auto_mix_clips_remaining">
+        <item quantity="other">클립 %1$s개 남음</item>
+    </plurals>
+    <plurals name="clips_timeline_auto_mix_completed_toast">
+        <item quantity="other">클립 %1$d개의 오디오가 업데이트되었습니다</item>
+    </plurals>
+    <plurals name="clips_timeline_auto_mix_sheet_adjust_volume">
+        <item quantity="other">클립 %1$d개의 볼륨 조정</item>
+    </plurals>
+    <plurals name="clips_timeline_auto_mix_sheet_remove_noise">
+        <item quantity="other">클립 %1$d개에서 잡음 삭제</item>
+    </plurals>
+    <plurals name="clips_timeline_block_pick_count_msg">
+        <item quantity="other">이 콤보를 사용하려면 항목 %1$d개를 선택하세요</item>
+    </plurals>
+    <plurals name="clips_timeline_bottomsheet_suggested_fix">
+        <item quantity="other">추천 수정 사항 %1$s개</item>
+    </plurals>
+    <plurals name="clips_watch_full_video_view_count">
+        <item quantity="other">조회 %1$s회</item>
+    </plurals>
+    <plurals name="collaborators_and_n_others">
+        <item quantity="other">외 &lt;b>%1$s%2$s명&lt;/b></item>
+    </plurals>
+    <plurals name="collaborators_w_and_n_others">
+        <item quantity="other">%1$s님 외 &lt;b>%2$s%3$s명&lt;/b></item>
+    </plurals>
+    <plurals name="collection_post_count">
+        <item quantity="other">게시물 %1$d개</item>
+    </plurals>
+    <plurals name="comment_badge">
+        <item quantity="other">댓글 %1$d개</item>
+    </plurals>
+    <plurals name="comment_prompt_interactive_cta_reply_count">
+        <item quantity="other">답글 %1$s개</item>
+    </plurals>
+    <plurals name="comment_prompt_reply_count">
+        <item quantity="other">답글 · 답글 %1$s개</item>
+    </plurals>
+    <plurals name="commented_by_x_and_n_others">
+        <item quantity="other">%1$s님 외 &lt;b>%2$s명&lt;/b>이 댓글을 남겼습니다</item>
+    </plurals>
+    <plurals name="commented_by_x_y_z_and_n_others">
+        <item quantity="other">%1$s, %2$s, %3$s님 외 &lt;b>%4$s명&lt;/b>이 댓글을 남겼습니다</item>
+    </plurals>
+    <plurals name="commerce_page_free_returns_within_days">
+        <item quantity="other">%1$d일 이내 &lt;b>무료 반품&lt;/b></item>
+    </plurals>
+    <plurals name="commerce_page_grid_tile_color_count">
+        <item quantity="other">색상 %1$d개</item>
+    </plurals>
+    <plurals name="commerce_page_merchant_follower_count">
+        <item quantity="other">· 팔로워 %1$s명</item>
+    </plurals>
+    <plurals name="commerce_page_promo_ends_in_days">
+        <item quantity="other">%1$d일 후 종료됩니다</item>
+    </plurals>
+    <plurals name="commerce_page_reviews_count">
+        <item quantity="other">리뷰 %1$d개</item>
+    </plurals>
+    <plurals name="commerce_page_reviews_star_count">
+        <item quantity="other">%1$d점</item>
+    </plurals>
+    <plurals name="commerce_page_seller_follower_count">
+        <item quantity="other">팔로워 %1$s명</item>
+    </plurals>
+    <plurals name="countdown_sticker_day">
+        <item quantity="other">일</item>
+    </plurals>
+    <plurals name="countdown_sticker_hour">
+        <item quantity="other">시간</item>
+    </plurals>
+    <plurals name="countdown_sticker_minute">
+        <item quantity="other">분</item>
+    </plurals>
+    <plurals name="countdown_sticker_month">
+        <item quantity="other">개월</item>
+    </plurals>
+    <plurals name="countdown_sticker_second">
+        <item quantity="other">초</item>
+    </plurals>
+    <plurals name="countdown_timer_days_remaining">
+        <item quantity="other">%1$d일 후에 종료</item>
+    </plurals>
+    <plurals name="cutout_anything_sticker_not_saved_due_to_max_saved_limit_description">
+        <item quantity="other">맞춤 스티커는 %1$s개만 저장할 수 있습니다</item>
+    </plurals>
+    <plurals name="cutouts_multi_attribution_sheet_option">
+        <item quantity="other">컷아웃 스티커 보기</item>
+    </plurals>
+    <plurals name="desktop_browser_tasks_count">
+        <item quantity="other">브라우저 작업 %1$d개</item>
+    </plurals>
+    <plurals name="dialog_user_bulk_unblocked_title">
+        <item quantity="other">%1$d개의 계정이 차단 해제되었습니다</item>
+    </plurals>
+    <plurals name="direct_activity_indicator_seen_by_count">
+        <item quantity="other">%1$s명이 읽음</item>
+    </plurals>
+    <plurals name="direct_add_member_dialog_message_without_all">
+        <item quantity="other">이 대화의 이전 메시지를 모두 볼 수 있게 됩니다.</item>
+    </plurals>
+    <plurals name="direct_blocked_users_in_channel_title">
+        <item quantity="other">회원님이 차단한 계정 %1$d개가 이 채널에 참여 중입니다</item>
+    </plurals>
+    <plurals name="direct_blocked_users_in_community_chat_title">
+        <item quantity="other">회원님이 차단한 계정 %1$d개가 이 채팅에 참여 중입니다</item>
+    </plurals>
+    <plurals name="direct_blocked_users_in_group_title">
+        <item quantity="other">회원님이 차단한 계정 %1$d개가 이 채팅에 참여 중입니다</item>
+    </plurals>
+    <plurals name="direct_broadcast_chats_max_collaborators_message">
+        <item quantity="other">채널에는 한 번에 %1$d명의 공동 작업자만 포함할 수 있습니다.</item>
+    </plurals>
+    <plurals name="direct_community_chat_join_requests">
+        <item quantity="other">채팅 참여 요청(%1$s개)</item>
+    </plurals>
+    <plurals name="direct_community_chat_sticker_subtitle">
+        <item quantity="other">커뮤니티 채팅 • 멤버 %1$s명</item>
+    </plurals>
+    <plurals name="direct_community_chat_waitlist">
+        <item quantity="other">대기 명단(%1$s명)</item>
+    </plurals>
+    <plurals name="direct_cutout_stickers_deletion_dialog_message">
+        <item quantity="other">다른 사람이 이 스티커를 사용하여 만든 모든 릴스와 스토리가 삭제됩니다. 회원님이 만든 릴스와 스토리는 삭제되지 않지만 이 스티커에 다시 액세스하거나 사용할 수 없게 됩니다.</item>
+    </plurals>
+    <plurals name="direct_cutout_stickers_deletion_dialog_title">
+        <item quantity="other">스티커 %1$d개를 삭제하시겠어요?</item>
+    </plurals>
+    <plurals name="direct_cutout_stickers_deletion_failed">
+        <item quantity="other">스티커 %1$d개를 삭제할 수 없습니다. 다시 시도해주세요.</item>
+    </plurals>
+    <plurals name="direct_delete_message_toast">
+        <item quantity="other">회원님의 계정에서 메시지 %1$d개가 삭제되었습니다.</item>
+    </plurals>
+    <plurals name="direct_digest_is_active_x_hours_ago">
+        <item quantity="other">최근 활동: %1$d시간 전</item>
+    </plurals>
+    <plurals name="direct_digest_is_active_x_mins_ago">
+        <item quantity="other">최근 활동: %1$d분 전</item>
+    </plurals>
+    <plurals name="direct_faq_import_bottom_button_footer">
+        <item quantity="other">질문을 최대 %1$d개까지 선택하세요</item>
+    </plurals>
+    <plurals name="direct_faq_import_max_limit_reached_message">
+        <item quantity="other">질문을 %1$d개 이상 가져올 수 없습니다</item>
+    </plurals>
+    <plurals name="direct_feature_limits_blocked_composer_title_days">
+        <item quantity="other">%1$s일 동안 메시지를 보낼 수 없습니다</item>
+    </plurals>
+    <plurals name="direct_feature_limits_blocked_composer_title_hours">
+        <item quantity="other">%1$s시간 동안 메시지를 보낼 수 없습니다</item>
+    </plurals>
+    <plurals name="direct_fragment_broadcast_chats_members_subtitle">
+        <item quantity="other">멤버 %1$s명</item>
+    </plurals>
+    <plurals name="direct_frequently_asked_questions_headline_in_feed">
+        <item quantity="other">자주 묻는 질문</item>
+    </plurals>
+    <plurals name="direct_inbox_discovery_channels_custom_snippet_social_context">
+        <item quantity="other">%1$s님 외 멤버 %2$s명이 참여했습니다</item>
+    </plurals>
+    <plurals name="direct_max_recipients_reached_body">
+        <item quantity="other">그룹에는 최대 %1$s명까지 가입할 수 있습니다. 그룹 만들기를 완료하려면 회원님을 포함하여 멤버 수를 %1$s명으로 제한하세요.</item>
+    </plurals>
+    <plurals name="direct_media_composer_send_button_description">
+        <item quantity="other">%1$s 보내기</item>
+    </plurals>
+    <plurals name="direct_message_pending_secondary_title">
+        <item quantity="other">%1$s일 후에 만료됨</item>
+    </plurals>
+    <plurals name="direct_messages">
+        <item quantity="other">메시지 %1$d개</item>
+    </plurals>
+    <plurals name="direct_notification_summary_more_messages">
+        <item quantity="other">외 %1$d개 메시지</item>
+    </plurals>
+    <plurals name="direct_pending_group_messages_banner_expired">
+        <item quantity="other">%1$s님은 추가된 후 7일 이내에 회원님을 팔로우하지 않았으므로 삭제되었습니다.</item>
+    </plurals>
+    <plurals name="direct_pending_group_messages_banner_pending">
+        <item quantity="other">%1$s님이 대기 중입니다. 회원님을 팔로우하지 않으면 7일 후에 삭제됩니다. 상대방을 팔로우해보세요.</item>
+    </plurals>
+    <plurals name="direct_pending_requests_action_bar">
+        <item quantity="other">요청 %1$d개</item>
+    </plurals>
+    <plurals name="direct_permissions_choice_delete_revamp_bottom_sheet_body">
+        <item quantity="other">숨겨진 요청 폴더로 자동 전송되도록 설정하여 이 채팅의 새로운 메시지를 숨길 수도 있습니다.</item>
+    </plurals>
+    <plurals name="direct_permissions_choice_delete_revamp_bottom_sheet_body_spam">
+        <item quantity="other">스팸 폴더로 자동 전송되도록 설정하여 이 채팅의 새로운 메시지를 숨길 수도 있습니다.</item>
+    </plurals>
+    <plurals name="direct_permissions_choice_delete_revamp_bottom_sheet_title">
+        <item quantity="other">메시지 요청을 삭제하시겠어요?</item>
+    </plurals>
+    <plurals name="direct_permissions_choice_delete_x_chats">
+        <item quantity="other">채팅 %1$d개를 영구적으로 삭제하시겠어요?</item>
+    </plurals>
+    <plurals name="direct_permissions_inviter_follower_count_with_string_parameter">
+        <item quantity="other">팔로워 %1$s명</item>
+    </plurals>
+    <plurals name="direct_poll_message_total_votes_text">
+        <item quantity="other">%1$s표</item>
+    </plurals>
+    <plurals name="direct_scheduled_message_bar_header">
+        <item quantity="other">예약된 메시지 %1$d개</item>
+    </plurals>
+    <plurals name="direct_search_see_all_threads">
+        <item quantity="other">%1$d개 모두 보기</item>
+    </plurals>
+    <plurals name="direct_thread_agents_requests_title">
+        <item quantity="other">Muse 참여 요청(%1$d개)</item>
+    </plurals>
+    <plurals name="direct_thread_agents_section_title">
+        <item quantity="other">Muse 에이전트(%1$d개)</item>
+    </plurals>
+    <plurals name="direct_thread_n_new_messages">
+        <item quantity="other">새 메시지 %1$d개</item>
+    </plurals>
+    <plurals name="direct_thread_n_unwatched_reels">
+        <item quantity="other">시청하지 않은 릴스 %1$d개</item>
+    </plurals>
+    <plurals name="direct_threads">
+        <item quantity="other">채팅 %1$d개</item>
+    </plurals>
+    <plurals name="direct_welcome_message_edit_character_limit_reached_error">
+        <item quantity="other">환영 메시지는 %1$d자로 제한됩니다.</item>
+    </plurals>
+    <plurals name="distribution_chart_views_text">
+        <item quantity="other">조회 %1$s회</item>
+    </plurals>
+    <plurals name="dmm_after_viewed_action_log_turn_on_message_expiration_duration_days_for_after_send_messages">
+        <item quantity="other">새로운 메시지는 전송 후 %1$d일이 지나면 사라집니다.</item>
+    </plurals>
+    <plurals name="dmm_after_viewed_action_log_turn_on_message_expiration_duration_days_for_after_viewed_messages">
+        <item quantity="other">새로운 메시지와 공감은 모든 사람이 확인하고 %1$d일 후에 사라집니다.</item>
+    </plurals>
+    <plurals name="dmm_after_viewed_action_log_turn_on_message_expiration_duration_hours_for_after_send_messages">
+        <item quantity="other">새 메시지는 전송되고 %1$d시간 후에 사라집니다.</item>
+    </plurals>
+    <plurals name="dmm_after_viewed_action_log_turn_on_message_expiration_duration_hours_for_after_viewed_messages">
+        <item quantity="other">새로운 메시지와 공감은 모든 사람이 확인하고 %1$d시간 후에 사라집니다.</item>
+    </plurals>
+    <plurals name="dmm_after_viewed_action_log_turn_on_message_expiration_duration_minutes_for_after_send_messages">
+        <item quantity="other">새 메시지는 전송되고 %1$d분 후에 사라집니다.</item>
+    </plurals>
+    <plurals name="dmm_after_viewed_action_log_turn_on_message_expiration_duration_minutes_for_after_viewed_messages">
+        <item quantity="other">새로운 메시지 및 공감은 모든 사람이 확인하고 %1$d분 후에 사라집니다.</item>
+    </plurals>
+    <plurals name="dmm_after_viewed_action_log_turn_on_message_expiration_duration_seconds_for_after_send_messages">
+        <item quantity="other">새 메시지는 전송되고 %1$d초 후에 사라집니다.</item>
+    </plurals>
+    <plurals name="dmm_after_viewed_action_log_turn_on_message_expiration_duration_seconds_for_after_viewed_messages">
+        <item quantity="other">새로운 메시지와 공감은 모든 사람이 확인하고 %1$d초 후에 사라집니다.</item>
+    </plurals>
+    <plurals name="ends_in">
+        <item quantity="other">%1$s 후 종료</item>
+    </plurals>
+    <plurals name="ends_on">
+        <item quantity="other">%1$s에 종료</item>
+    </plurals>
+    <plurals name="event_join_requests_banner_body">
+        <item quantity="other">이 그룹 채팅에 대한 참여 요청이 %1$d건 있습니다</item>
+    </plurals>
+    <plurals name="exo_controls_fastforward_by_amount_description">
+        <item quantity="one">%d초 빨리 감기</item>
+        <item quantity="other">%d초 빨리 감기</item>
+    </plurals>
+    <plurals name="exo_controls_rewind_by_amount_description">
+        <item quantity="one">%d초 되감기</item>
+        <item quantity="other">%d초 되감기</item>
+    </plurals>
+    <plurals name="feed_products_hidden_row">
+        <item quantity="other">이 게시물에서 제품 %1$d개 숨겨짐</item>
+    </plurals>
+    <plurals name="feed_shopping_pill_shop_products">
+        <item quantity="other">Shop 제품</item>
+    </plurals>
+    <plurals name="find_similar_detected_products">
+        <item quantity="other">제품 %1$d개 감지됨</item>
+    </plurals>
+    <plurals name="follow_badge">
+        <item quantity="other">팔로워 %1$d명</item>
+    </plurals>
+    <plurals name="follow_count">
+        <item quantity="other">팔로워 %1$d명</item>
+    </plurals>
+    <plurals name="followed_by_x_and_n_others">
+        <item quantity="other">%1$s님 외 &lt;font face=sans-serif-medium>%2$s명&lt;/font>이 팔로우합니다</item>
+    </plurals>
+    <plurals name="followed_by_x_plus_n">
+        <item quantity="other">%1$s님 외 %2$s명이 팔로우합니다</item>
+    </plurals>
+    <plurals name="followed_by_x_plus_n_others">
+        <item quantity="other">%1$s님&lt;font face=sans-serif-medium> 외 +%2$s명&lt;/font>이 팔로우합니다</item>
+    </plurals>
+    <plurals name="followed_by_x_y_and_n_others">
+        <item quantity="other">%1$s님, %2$s님 외 &lt;font face=sans-serif-medium>%3$s명&lt;/font>이 팔로우합니다</item>
+    </plurals>
+    <plurals name="followed_by_x_y_z_and_n_others">
+        <item quantity="other">%1$s, %2$s, %3$s님 외 &lt;font face=sans-serif-medium>%4$s명&lt;/font>이 팔로우합니다</item>
+    </plurals>
+    <plurals name="followers_with_count">
+        <item quantity="other">팔로워 %1$s명</item>
+    </plurals>
+    <plurals name="following_tab_limited_list_footer_text">
+        <item quantity="other">님 외 &lt;b>%1$s명&lt;/b></item>
+    </plurals>
+    <plurals name="friend_apps_instants_new_count">
+        <item quantity="other">새로운 항목 %1$d개</item>
+    </plurals>
+    <plurals name="friend_apps_notes_new_count">
+        <item quantity="other">새로운 항목 %1$d개</item>
+    </plurals>
+    <plurals name="friend_map_event_liked_by_formatted_count">
+        <item quantity="other">%1$s명이 좋아합니다</item>
+    </plurals>
+    <plurals name="friend_map_event_liked_by_username_and_others">
+        <item quantity="other">%1$s님 외 %2$s명이 좋아합니다</item>
+    </plurals>
+    <plurals name="full_screen_reel_reshare_attribution_others_label">
+        <item quantity="other">%1$s님 외 %2$d명</item>
+    </plurals>
+    <plurals name="gallery_formats_picker_edit_selection_n_photos">
+        <item quantity="other">사진 %1$d장</item>
+    </plurals>
+    <plurals name="gallery_formats_picker_edit_selection_n_photos_one_video">
+        <item quantity="other">사진 %1$d장과 동영상 1개</item>
+    </plurals>
+    <plurals name="gallery_formats_picker_edit_selection_n_videos">
+        <item quantity="other">동영상 %1$d개</item>
+    </plurals>
+    <plurals name="gallery_formats_picker_edit_selection_one_photo_n_videos">
+        <item quantity="other">사진 1장과 동영상 %1$d개</item>
+    </plurals>
+    <plurals name="gallery_reframe_replace_x_clips">
+        <item quantity="other">클립 %1$d개 바꾸기</item>
+    </plurals>
+    <plurals name="gallery_unplayable_media_some_left_message">
+        <item quantity="other">동영상 %1$d개는 이 기기에서 수정할 수 없으며 삭제되었습니다. 다른 항목은 계속 추가됩니다.</item>
+    </plurals>
+    <plurals name="game_hub_catalog_play_count">
+        <item quantity="other">%1$s회 플레이</item>
+    </plurals>
+    <plurals name="game_hub_high_score">
+        <item quantity="other">최고 점수: %1$s점</item>
+    </plurals>
+    <plurals name="granted_extension_time_hours">
+        <item quantity="other">%1$d시간 추가</item>
+    </plurals>
+    <plurals name="granted_extension_time_minutes">
+        <item quantity="other">%1$d분 추가</item>
+    </plurals>
+    <plurals name="grid_carousel_n_photos_one_video">
+        <item quantity="other">%2$s님의 사진 %1$d장 및 동영상 1개(%3$d행, %4$d열)</item>
+    </plurals>
+    <plurals name="grid_carousel_one_photo_n_videos">
+        <item quantity="other">%2$s님의 사진 1장 및 동영상 %1$d개(%3$d행, %4$d열)</item>
+    </plurals>
+    <plurals name="group_follower_heading">
+        <item quantity="other">팔로워 %1$s명</item>
+    </plurals>
+    <plurals name="group_link_preview_subscribers">
+        <item quantity="other">구독자 %1$d명</item>
+    </plurals>
+    <plurals name="hall_pass_followers_count">
+        <item quantity="other">팔로워 %1$d명</item>
+    </plurals>
+    <plurals name="hatch_agent_permission_checkout_expires_in_hours">
+        <item quantity="other">%1$d시간 후에 만료됩니다</item>
+    </plurals>
+    <plurals name="hatch_agent_permission_checkout_expires_in_minutes">
+        <item quantity="other">%1$d분 후에 만료됩니다</item>
+    </plurals>
+    <plurals name="hatch_agent_permission_composer_review">
+        <item quantity="other">검토가 필요한 작업 %1$d개가 있습니다</item>
+    </plurals>
+    <plurals name="hatch_agent_permission_flight_passenger_count">
+        <item quantity="other">승객 %1$d명</item>
+    </plurals>
+    <plurals name="hatch_agent_permission_pending_card_text">
+        <item quantity="other">검토가 필요한 작업 %1$d개가 있습니다</item>
+    </plurals>
+    <plurals name="hatch_agent_permission_shopify_item_count">
+        <item quantity="other">제품 %1$d개</item>
+    </plurals>
+    <plurals name="hatch_chat_inbox_unread">
+        <item quantity="other">읽지 않은 메시지 %1$d개</item>
+    </plurals>
+    <plurals name="hatch_connector_catalog_custom_count">
+        <item quantity="other">커넥터 %1$d개</item>
+    </plurals>
+    <plurals name="hatch_facepile_one_friend_and_others">
+        <item quantity="other">%1$s님 외 %2$d명이 Muse를 사용 중입니다.</item>
+    </plurals>
+    <plurals name="hatch_facepile_three_friends_and_others">
+        <item quantity="other">%1$s, %2$s, %3$s님 외 %4$d명이 Muse를 사용 중입니다.</item>
+    </plurals>
+    <plurals name="hatch_facepile_two_friends_and_others">
+        <item quantity="other">%1$s님, %2$s님 외 %3$d명이 Muse를 사용 중입니다.</item>
+    </plurals>
+    <plurals name="hatch_flight_details_carry_on_bags">
+        <item quantity="other">기내용 가방 %1$d개</item>
+    </plurals>
+    <plurals name="hatch_flight_details_checked_bags">
+        <item quantity="other">수하물 %1$d개</item>
+    </plurals>
+    <plurals name="hatch_flight_stops">
+        <item quantity="other">%1$d회 경유</item>
+    </plurals>
+    <plurals name="hatch_generic_list_flight_stops">
+        <item quantity="other">경유 %1$d회</item>
+    </plurals>
+    <plurals name="hatch_image_options_multi_selection_message">
+        <item quantity="other">옵션 %1$s</item>
+    </plurals>
+    <plurals name="hatch_image_options_use_images">
+        <item quantity="other">이미지 %1$d개 사용</item>
+    </plurals>
+    <plurals name="hatch_pdp_returns_free_for_days">
+        <item quantity="other">%1$d일 무료 반품</item>
+    </plurals>
+    <plurals name="hatch_pdp_returns_window">
+        <item quantity="other">%1$d일 이내 반품</item>
+    </plurals>
+    <plurals name="hatch_permission_expiry_hours">
+        <item quantity="other">임시 카드가 %1$d시간 후에 만료됩니다</item>
+    </plurals>
+    <plurals name="hatch_product_items_count">
+        <item quantity="other">%1$d개 항목</item>
+    </plurals>
+    <plurals name="hatch_shopping_cart_item_count">
+        <item quantity="other">제품 %1$d개</item>
+    </plurals>
+    <plurals name="highlight_unseen_count">
+        <item quantity="other">새로운 하이라이트 %1$d개</item>
+    </plurals>
+    <plurals name="highlight_update_text">
+        <item quantity="other">하이라이트에 추가됨</item>
+    </plurals>
+    <plurals name="horizontal_notification_text">
+        <item quantity="other">알림 %1$d개</item>
+    </plurals>
+    <plurals name="igd_inbox_thread_batch_deletion_snack_bar_message">
+        <item quantity="other">채팅이 삭제되었습니다.</item>
+    </plurals>
+    <plurals name="igds_carousel_dot_position">
+        <item quantity="other">페이지 %2$d개 중 %1$d번째</item>
+    </plurals>
+    <plurals name="iglive_audience_mode_close_friends_edit_option_close_friends_added">
+        <item quantity="other">%1$d명</item>
+    </plurals>
+    <plurals name="iglive_chain_preview_main_text_with_guest">
+        <item quantity="other">%1$s님 외 %2$d명이 방송 중입니다</item>
+    </plurals>
+    <plurals name="iglive_chain_preview_whos_watching_text">
+        <item quantity="other">%1$d명이 시청 중입니다</item>
+    </plurals>
+    <plurals name="iglive_gift_goal_gift_price">
+        <item quantity="other">스타 %1$d개</item>
+    </plurals>
+    <plurals name="iglive_leaderboard_facepile_description">
+        <item quantity="other">%1$s명이 시청 중입니다</item>
+    </plurals>
+    <plurals name="iglive_presence_text">
+        <item quantity="other">활동 중인 팔로워 %1$d명</item>
+    </plurals>
+    <plurals name="impression_count">
+        <item quantity="other">노출 %1$d회</item>
+    </plurals>
+    <plurals name="inbox_folder_request_thread_move_dialog_title">
+        <item quantity="other">그룹 메시지를 이동할 폴더:</item>
+    </plurals>
+    <plurals name="insights_hidden_products_body">
+        <item quantity="other">이 제품은 회원님의 콘텐츠에 표시되지 않아 숨겨졌습니다. 다음번에는 사람들이 눌러서 구매할 수 있도록 표시된 제품만 추가하세요. %1$s</item>
+    </plurals>
+    <plurals name="insights_hidden_products_title">
+        <item quantity="other">숨겨진 제품을 검토하세요</item>
+    </plurals>
+    <plurals name="lead_ad_otp_screen_code_resend_countdown">
+        <item quantity="other">%1$d초 후에 새 코드를 전송할 수 있습니다.</item>
+    </plurals>
+    <plurals name="lead_ad_post_submission_otp_screen_code_resend_countdown">
+        <item quantity="other">코드를 받지 못하셨나요? %1$d초 후에 코드를 다시 전송할 수 있습니다.</item>
+    </plurals>
+    <plurals name="lead_ad_whatsapp_otp_screen_code_resend_countdown">
+        <item quantity="other">코드를 받지 못하셨나요? %1$d초 후에 코드를 재전송하거나 다른 인증 방법을 선택할 수 있습니다.</item>
+    </plurals>
+    <plurals name="lead_ads_multi_submit_continue_with_businesses_button">
+        <item quantity="other">비즈니스 %1$d개로 계속하기</item>
+    </plurals>
+    <plurals name="lead_gen_consumer_form_discard_confirmation_steps_left">
+        <item quantity="other">%1$d단계 남음</item>
+    </plurals>
+    <plurals name="like_badge">
+        <item quantity="other">좋아요 %1$d개</item>
+    </plurals>
+    <plurals name="like_count">
+        <item quantity="other">좋아요 %1$d개</item>
+    </plurals>
+    <plurals name="liked_by_x_and_n_others">
+        <item quantity="other">%1$s님 외 &lt;font face=sans-serif-medium>%2$s명&lt;/font>이 좋아합니다</item>
+    </plurals>
+    <plurals name="liked_by_x_plus_n">
+        <item quantity="other">%1$s님 외 %2$s명이 좋아합니다</item>
+    </plurals>
+    <plurals name="liked_by_x_y_and_n_others">
+        <item quantity="other">%1$s님, %2$s님 외 &lt;font face=sans-serif-medium>%3$s명&lt;/font>이 좋아합니다</item>
+    </plurals>
+    <plurals name="liked_by_x_y_z_and_n_others">
+        <item quantity="other">%1$s님, %2$s님, %3$s님 외 &lt;font face=sans-serif-medium>%4$s명&lt;/font>이 좋아합니다</item>
+    </plurals>
+    <plurals name="limits_plus_reminder_day_unit">
+        <item quantity="other">일</item>
+    </plurals>
+    <plurals name="limits_plus_reminder_week_unit">
+        <item quantity="other">주</item>
+    </plurals>
+    <plurals name="limits_plus_when_row_subtext_day">
+        <item quantity="other">%1$d일 후</item>
+    </plurals>
+    <plurals name="limits_plus_when_row_subtext_week">
+        <item quantity="other">%1$d주 후</item>
+    </plurals>
+    <plurals name="live_in_reels_watching_now_social_context">
+        <item quantity="other">%1$s명 시청 중</item>
+    </plurals>
+    <plurals name="live_preview_in_reels_viewer_count_social_context">
+        <item quantity="other">%1$s명이 시청 중입니다</item>
+    </plurals>
+    <plurals name="live_question_like_count">
+        <item quantity="other">좋아요 %1$d개</item>
+    </plurals>
+    <plurals name="live_serp_tile_viewer_description">
+        <item quantity="other">%1$s, 조회한 사람 %2$d명</item>
+    </plurals>
+    <plurals name="location_list_title">
+        <item quantity="other">장소 %1$d개</item>
+    </plurals>
+    <plurals name="longform_upload_action_share_without_clips">
+        <item quantity="other">클립 없이 공유하기</item>
+    </plurals>
+    <plurals name="longform_upload_failed_clips_mismatch">
+        <item quantity="other">클립 %1$d개에 이 동영상에 없는 영상이 포함되어 있습니다. %2$s</item>
+    </plurals>
+    <plurals name="longform_upload_failed_reels_unavailable">
+        <item quantity="other">릴스 %1$d개를 추가할 수 없습니다</item>
+    </plurals>
+    <plurals name="longform_upload_posted_reels_linked">
+        <item quantity="other">릴스 %1$d개 공유됨</item>
+    </plurals>
+    <plurals name="longform_upload_uploading_video_with_reels">
+        <item quantity="other">동영상과 릴스 %1$d개 업로드 중</item>
+    </plurals>
+    <plurals name="loot_canvas_item_detail_added_by_friends">
+        <item quantity="other">친구 %1$d명이 추가함</item>
+    </plurals>
+    <plurals name="loot_inventory_added_by_count">
+        <item quantity="other">%1$d명이 추가함</item>
+    </plurals>
+    <plurals name="madrid_connections_follow_all">
+        <item quantity="other">모두 팔로우(%1$d명)</item>
+    </plurals>
+    <plurals name="madrid_connections_follow_selected">
+        <item quantity="other">팔로우(%1$d명)</item>
+    </plurals>
+    <plurals name="madrid_ig_request_mutual_connections_count">
+        <item quantity="other">함께 팔로우하는 사람 %1$d명</item>
+    </plurals>
+    <plurals name="madrid_ig_request_mutual_followers_count">
+        <item quantity="other">공통 팔로워 %1$d명</item>
+    </plurals>
+    <plurals name="madrid_ig_request_mutual_followers_with_name">
+        <item quantity="other">%1$s님 외 %2$d명</item>
+    </plurals>
+    <plurals name="media_event_sheet_liked_by_count">
+        <item quantity="other">%1$s명</item>
+    </plurals>
+    <plurals name="media_event_sheet_liked_by_username_and_others">
+        <item quantity="other">%1$s님 외 %2$s명</item>
+    </plurals>
+    <plurals name="meta_one_edit_link_time_remaining">
+        <item quantity="other">Meta One · %1$d분 후 수정할 수 없음</item>
+    </plurals>
+    <plurals name="meta_one_upgrade_dialog_current_links">
+        <item quantity="other">링크 %1$d개</item>
+    </plurals>
+    <plurals name="meta_one_upgrade_dialog_more_links">
+        <item quantity="other">링크 %1$d개 더 보기</item>
+    </plurals>
+    <plurals name="meta_verified_edit_link_time_remaining">
+        <item quantity="other">%1$d분 후 수정할 수 없음</item>
+    </plurals>
+    <plurals name="moonshot_camera_new_instants_count">
+        <item quantity="other">새로운 항목 %1$d개</item>
+    </plurals>
+    <plurals name="msys_add_friend_banner_subtitle">
+        <item quantity="other">함께 아는 친구 %1$d명</item>
+    </plurals>
+    <plurals name="msys_ds_4xu0wn">
+        <item quantity="other">사진 %1$d장을 보냈습니다</item>
+    </plurals>
+    <plurals name="msys_ds_FqxrU">
+        <item quantity="other">새로운 친구 %1$d명</item>
+    </plurals>
+    <plurals name="msys_ds_Tey2G">
+        <item quantity="other">%1$s님이 사진 %2$d장을 보냈습니다</item>
+    </plurals>
+    <plurals name="msys_ds_l81ip">
+        <item quantity="other">사진 %1$d장을 보냈습니다</item>
+    </plurals>
+    <plurals name="msys_ds_lceem">
+        <item quantity="other">%1$s님이 사진 %2$d장을 보냈습니다.</item>
+    </plurals>
+    <plurals name="msys_frx_report_confirmation_title_multiple_participants">
+        <item quantity="other">%1$s님, %2$s님 외 %3$d명과의 채팅을 신고하시겠어요?</item>
+    </plurals>
+    <plurals name="msys_gcu_countdown_banner_duration_in_days">
+        <item quantity="other">%1$d일 후</item>
+    </plurals>
+    <plurals name="msys_gcu_countdown_banner_duration_in_hours">
+        <item quantity="other">%1$d시간 후</item>
+    </plurals>
+    <plurals name="msys_group_invite_unconnected_members_context_line">
+        <item quantity="other">멤버 %1$d명과 연결되지 않았습니다</item>
+    </plurals>
+    <plurals name="msys_homebase_authorize_newly_enabled_admin_message">
+        <item quantity="other">%1$s님이 이 채팅의 홈베이스를 만들었습니다. 앞으로 수신되는 메시지 %2$d개가 이벤트와 작업을 만들기 위해 AI에 공유됩니다.</item>
+    </plurals>
+    <plurals name="msys_homebase_authorize_reauthorized_admin_message">
+        <item quantity="other">%1$s님이 이 채팅에서 향후 메시지 %2$d개에 대해 홈베이스 AI 메시지 공유를 재개했습니다.</item>
+    </plurals>
+    <plurals name="msys_homebase_daily_summary_n_months">
+        <item quantity="other">%1$d개월</item>
+    </plurals>
+    <plurals name="msys_homebase_daily_summary_n_weeks">
+        <item quantity="other">%1$d주</item>
+    </plurals>
+    <plurals name="msys_homebase_local_authorize_newly_enabled_admin_message">
+        <item quantity="other">이 채팅의 Homebase를 만들었습니다. 앞으로 수신되는 메시지 %1$d개가 이벤트와 작업을 만들기 위해 AI에 공유됩니다.</item>
+    </plurals>
+    <plurals name="msys_homebase_local_authorize_reauthorized_admin_message">
+        <item quantity="other">이 채팅에서 향후 메시지 %1$d개에 대해 홈베이스 AI 메시지 공유를 재개했습니다.</item>
+    </plurals>
+    <plurals name="msys_jewel_aggregate_message_request_body">
+        <item quantity="other">새 메시지 요청이 %1$d개 있습니다</item>
+    </plurals>
+    <plurals name="msys_local_user_added_many_participants_to_group">
+        <item quantity="other">%1$s님 외 %2$d명을 그룹에 추가했습니다.</item>
+    </plurals>
+    <plurals name="msys_local_user_removed_many_patricipants_from_group">
+        <item quantity="other">%1$s님 외 %2$d명을 그룹에서 삭제했습니다.</item>
+    </plurals>
+    <plurals name="msys_lsrtc__call__unnamed_raised_hands">
+        <item quantity="other">%1$d명이 손을 들었습니다</item>
+    </plurals>
+    <plurals name="msys_lsrtc__rooms__pending_join_requests">
+        <item quantity="other">%1$d명이 참여 대기 중입니다</item>
+    </plurals>
+    <plurals name="msys_magic_word_changed_by_theme_multiple">
+        <item quantity="other">%2$s의 단어 효과 %1$d개가 추가되었습니다 %3$s</item>
+    </plurals>
+    <plurals name="msys_magic_word_changed_with_adding_and_removing_by_local_user">
+        <item quantity="other">단어 효과 %1$d개를 변경했습니다.</item>
+    </plurals>
+    <plurals name="msys_magic_word_changed_with_adding_and_removing_by_other_user">
+        <item quantity="other">%1$s님이 단어 효과 %2$d개를 변경했습니다.</item>
+    </plurals>
+    <plurals name="msys_magic_word_changed_with_multiple_adding_by_local_user">
+        <item quantity="other">단어 효과 %1$d개를 설정했습니다 %2$s</item>
+    </plurals>
+    <plurals name="msys_magic_word_changed_with_multiple_adding_by_other_user">
+        <item quantity="other">%1$s님이 단어 효과 %2$d개를 설정했습니다 %3$s</item>
+    </plurals>
+    <plurals name="msys_magic_word_changed_with_multiple_removing_by_local_user">
+        <item quantity="other">단어 효과 %1$d개를 삭제했습니다.</item>
+    </plurals>
+    <plurals name="msys_magic_word_changed_with_multiple_removing_by_other_user">
+        <item quantity="other">%1$s님이 단어 효과 %2$d개를 삭제했습니다.</item>
+    </plurals>
+    <plurals name="msys_n_days">
+        <item quantity="other">%1$d일</item>
+    </plurals>
+    <plurals name="msys_n_hours">
+        <item quantity="other">%1$d시간</item>
+    </plurals>
+    <plurals name="msys_n_minutes">
+        <item quantity="other">%1$d분</item>
+    </plurals>
+    <plurals name="msys_n_seconds">
+        <item quantity="other">%1$d초</item>
+    </plurals>
+    <plurals name="msys_notification_n_days_ago">
+        <item quantity="other">%1$d일 전</item>
+    </plurals>
+    <plurals name="msys_notification_n_hours_ago">
+        <item quantity="other">%1$d시간 전</item>
+    </plurals>
+    <plurals name="msys_notification_n_minutes_ago">
+        <item quantity="other">%1$d분 전</item>
+    </plurals>
+    <plurals name="msys_notification_n_seconds_ago">
+        <item quantity="other">%1$d초 전</item>
+    </plurals>
+    <plurals name="msys_participant_added_local_user_and_many_participants_to_group">
+        <item quantity="other">%1$s님이 회원님 외 %2$d명을 그룹에 추가했습니다.</item>
+    </plurals>
+    <plurals name="msys_participant_added_many_other_participants_to_group">
+        <item quantity="other">%1$s님이 %2$s님 외 %3$d명을 그룹에 추가했습니다.</item>
+    </plurals>
+    <plurals name="msys_participant_removed_local_user_and_many_users_from_group">
+        <item quantity="other">%1$s님이 회원님 외 %2$d명을 그룹에서 삭제했습니다.</item>
+    </plurals>
+    <plurals name="msys_participant_removed_many_other_participants_from_group">
+        <item quantity="other">%1$s님이 %2$s님 외 %3$d명을 그룹에서 삭제했습니다.</item>
+    </plurals>
+    <plurals name="msys_people_will_see_chat_history">
+        <item quantity="other">이 사람들은 채팅 기록을 볼 수 있습니다</item>
+    </plurals>
+    <plurals name="msys_pinned_banner_storytelling_prompt_count">
+        <item quantity="other">프롬프트 %1$d개</item>
+    </plurals>
+    <plurals name="msys_pinned_banner_storytelling_response_count">
+        <item quantity="other">응답 %1$d개</item>
+    </plurals>
+    <plurals name="msys_shared_album_local_user_added_to_album">
+        <item quantity="other">%2$s에 항목 %1$d개를 추가했습니다.</item>
+    </plurals>
+    <plurals name="msys_shared_album_local_user_removed_album_content">
+        <item quantity="other">%2$s에서 항목 %1$d개를 삭제했습니다.</item>
+    </plurals>
+    <plurals name="msys_shared_album_participant_added_to_album">
+        <item quantity="other">%1$s님이 %3$s에 항목 %2$d개를 추가했습니다.</item>
+    </plurals>
+    <plurals name="msys_shared_album_participant_removed_album_content">
+        <item quantity="other">%1$s님이 %3$s에서 항목 %2$d개를 삭제했습니다.</item>
+    </plurals>
+    <plurals name="msys_unknown_user_add_local_user_and_many_participants_to_group">
+        <item quantity="other">회원님 외 %1$d명이 그룹에 추가되었습니다.</item>
+    </plurals>
+    <plurals name="msys_unknown_user_added_many_participants_to_group">
+        <item quantity="other">%1$s님 외 %2$d명이 그룹에 추가되었습니다.</item>
+    </plurals>
+    <plurals name="msys_unknown_user_removed_local_user_and_many_participants_from_group">
+        <item quantity="other">회원님 외 %1$d명이 그룹에서 삭제되었습니다.</item>
+    </plurals>
+    <plurals name="msys_unknown_user_removed_many_participants_from_group">
+        <item quantity="other">%1$s님 외 %2$d명이 그룹에서 삭제되었습니다.</item>
+    </plurals>
+    <plurals name="msys_you_added_people">
+        <item quantity="other">%1$d명을 추가했습니다</item>
+    </plurals>
+    <plurals name="msys_you_added_people_with_names">
+        <item quantity="other">%1$s님, %2$s님 외 %3$d명을 추가했습니다</item>
+    </plurals>
+    <plurals name="msys_you_sent_photos">
+        <item quantity="other">사진 %1$d장을 보냈습니다.</item>
+    </plurals>
+    <plurals name="multi_author_story_view_count_nux_photo_title_plural">
+        <item quantity="other">%1$s 외 %2$s개의 스토리에 회원님의 사진이 포함되어 있습니다.</item>
+    </plurals>
+    <plurals name="multi_author_story_view_count_nux_video_title_plural">
+        <item quantity="other">%1$s 외 %2$s개의 스토리에 회원님의 동영상이 포함되어 있습니다.</item>
+    </plurals>
+    <plurals name="multi_effects_with_title_styled">
+        <item quantity="other">&lt;b>%1$s&lt;/b> 외 효과 %3$s개</item>
+    </plurals>
+    <plurals name="multi_select_count">
+        <item quantity="other">%1$d개 선택됨</item>
+    </plurals>
+    <plurals name="multi_select_dialog_delete_channel_title">
+        <item quantity="other">채널 %1$d개를 삭제하시겠어요?</item>
+    </plurals>
+    <plurals name="multi_select_dialog_delete_chat_title">
+        <item quantity="other">채팅 %1$d개를 삭제하시겠어요?</item>
+    </plurals>
+    <plurals name="multi_select_footer_button_accept">
+        <item quantity="other">수락(%1$d개)</item>
+    </plurals>
+    <plurals name="multi_select_footer_button_delete">
+        <item quantity="other">삭제(%1$d개)</item>
+    </plurals>
+    <plurals name="multi_select_footer_button_folder_general">
+        <item quantity="other">일반(%1$d개)</item>
+    </plurals>
+    <plurals name="multi_select_footer_button_folder_primary">
+        <item quantity="other">주요(%1$d개)</item>
+    </plurals>
+    <plurals name="n_people_follow_p_feedback_row">
+        <item quantity="other">&lt;font face=sans-serif-medium>%1$s명&lt;/font>이 %2$s님을 팔로우합니다</item>
+    </plurals>
+    <plurals name="name_with_count">
+        <item quantity="other">%1$s님 외 %2$d명</item>
+    </plurals>
+    <plurals name="new_leads_count">
+        <item quantity="other">새로운 잠재 고객이 %1$d명 있습니다.</item>
+    </plurals>
+    <plurals name="new_post_badge">
+        <item quantity="other">새로운 게시물</item>
+    </plurals>
+    <plurals name="note_tray_friend_map_entrypoint_nearby_label">
+        <item quantity="other">근처에 %1$s님 외 %2$d명이 있음</item>
+    </plurals>
+    <plurals name="note_tray_friend_map_entrypoint_sharing_label">
+        <item quantity="other">%1$s님 외 %2$d명</item>
+    </plurals>
+    <plurals name="notes_comments_count_label">
+        <item quantity="other">댓글 %1$d개</item>
+    </plurals>
+    <plurals name="notes_dsp_self_note_save_count_text">
+        <item quantity="other">친구 %1$d명이 음악 앱에 추가했습니다</item>
+    </plurals>
+    <plurals name="notes_poll_response_count_label">
+        <item quantity="other">응답 %1$d개</item>
+    </plurals>
+    <plurals name="notes_view_comments_count_label">
+        <item quantity="other">댓글 %1$d개 보기</item>
+    </plurals>
+    <plurals name="notification_badge">
+        <item quantity="other">알림 %1$d개</item>
+    </plurals>
+    <plurals name="num_collections_formatted">
+        <item quantity="other">제품 컬렉션 %1$d개</item>
+    </plurals>
+    <plurals name="num_products_formatted">
+        <item quantity="other">제품 %1$d개</item>
+    </plurals>
+    <plurals name="number_of_comments">
+        <item quantity="other">댓글 %1$s개</item>
+    </plurals>
+    <plurals name="number_of_likes">
+        <item quantity="other">좋아요 %1$s개</item>
+    </plurals>
+    <plurals name="number_of_plays">
+        <item quantity="other">%1$s회 재생</item>
+    </plurals>
+    <plurals name="number_of_posts">
+        <item quantity="other">게시물 %1$s개</item>
+    </plurals>
+    <plurals name="number_of_public_posts">
+        <item quantity="other">전체 공개 게시물 %1$s개</item>
+    </plurals>
+    <plurals name="number_of_reactions">
+        <item quantity="other">좋아요 및 공감 %1$s개</item>
+    </plurals>
+    <plurals name="number_of_shares">
+        <item quantity="other">공유 %1$s회</item>
+    </plurals>
+    <plurals name="number_of_views">
+        <item quantity="other">조회 %1$s회</item>
+    </plurals>
+    <plurals name="on_this_day_subtitle">
+        <item quantity="other">%1$d년 전 오늘입니다.</item>
+    </plurals>
+    <plurals name="on_x_countries">
+        <item quantity="other">설정(%1$d개 국가)</item>
+    </plurals>
+    <plurals name="our_story_people_count">
+        <item quantity="other">%1$d명</item>
+    </plurals>
+    <plurals name="partnered_with_x_and_n_others">
+        <item quantity="other">%1$s님 외 &lt;font face=sans-serif-medium>%2$s명&lt;/font>과 파트너입니다</item>
+    </plurals>
+    <plurals name="pending_group_adds_others_not_added_plurals_toast">
+        <item quantity="other">%1$s님 외 %2$d명이 추가되지 않았습니다.</item>
+    </plurals>
+    <plurals name="pending_promoted_posts">
+        <item quantity="other">대기 중인 광고가 %1$d개 있습니다.</item>
+    </plurals>
+    <plurals name="personal_dictionary_description_too_long_error">
+        <item quantity="other">설명은 최대 %1$d자까지 입력할 수 있습니다.</item>
+    </plurals>
+    <plurals name="personal_dictionary_keyword_limit_error">
+        <item quantity="other">최대 %1$d개의 키워드를 추가할 수 있습니다.</item>
+    </plurals>
+    <plurals name="personal_dictionary_keyword_too_long_error">
+        <item quantity="other">키워드는 최대 %1$d자까지 입력할 수 있습니다.</item>
+    </plurals>
+    <plurals name="personal_dictionary_keyword_too_short_error">
+        <item quantity="other">키워드는 %1$d자 이상이어야 합니다.</item>
+    </plurals>
+    <plurals name="plus_n_followers">
+        <item quantity="other">팔로워 %1$s명+</item>
+    </plurals>
+    <plurals name="pocket_install_sheet_social_context_multiple">
+        <item quantity="other">%1$s님 외 %2$d명이 Pocket을 사용 중입니다</item>
+    </plurals>
+    <plurals name="post_live_broadcaster_user_pay_summary_info">
+        <item quantity="other">배지 %2$s개가 판매되어 약 %1$s의 수익을 얻었습니다.</item>
+    </plurals>
+    <plurals name="post_live_viewer_count">
+        <item quantity="other">%1$s님, %2$s님 외 사용자 %3$d명이 회원님의 라이브 방송을 시청했습니다.</item>
+    </plurals>
+    <plurals name="post_live_viewer_user_pay_summary_info">
+        <item quantity="other">배지 %2$d개를 구매하셨습니다. %1$s님이 배지를 구매한 모든 사람의 리스트를 볼 수 있습니다.</item>
+    </plurals>
+    <plurals name="preferred_languages_add_sheet_add_button">
+        <item quantity="other">언어 추가</item>
+    </plurals>
+    <plurals name="preloads_montage_threads_badge_headline">
+        <item quantity="other">Threads에 읽지 않은 알림이 %1$d개 있습니다</item>
+    </plurals>
+    <plurals name="premium_reactions_likes_sheet_header">
+        <item quantity="other">프리미엄 공감 %1$s개를 포함합니다.</item>
+    </plurals>
+    <plurals name="premium_reactions_likes_sheet_header_crossposted">
+        <item quantity="other">Instagram의 프리미엄 공감 %1$s개, Facebook의 공감 %2$s개 및 두 앱의 조회수 %3$s회가 포함됩니다.</item>
+    </plurals>
+    <plurals name="premium_reactions_likes_sheet_header_crossposted_no_fb_reactions">
+        <item quantity="other">프리미엄 공감 %1$s개와 Facebook 조회 %2$s회가 포함됩니다.</item>
+    </plurals>
+    <plurals name="product_tag_relevance_tip_composer_alert">
+        <item quantity="other">이 제품이 릴스에 표시되지 않을 수 있습니다. %1$s</item>
+    </plurals>
+    <plurals name="product_tag_relevance_tip_composer_alert_enforced">
+        <item quantity="other">이 제품은 릴스에 표시되지 않습니다. %1$s</item>
+    </plurals>
+    <plurals name="product_tag_relevance_tip_composer_upsell">
+        <item quantity="other">이 릴스에서 제품 링크를 잠금 해제하세요. %1$s</item>
+    </plurals>
+    <plurals name="product_tag_relevance_tip_details_footer">
+        <item quantity="other">계속 공유할 수 있지만 이러한 제품이 표시되지 않을 수 있습니다. 변경 사항을 적용하면 다시 확인하겠습니다.</item>
+    </plurals>
+    <plurals name="product_tag_relevance_tip_details_footer_enforced">
+        <item quantity="other">계속 공유할 수 있지만 이러한 제품은 표시되지 않습니다. 변경 사항을 적용하면 다시 확인하겠습니다.</item>
+    </plurals>
+    <plurals name="product_tag_relevance_tip_details_link_subtitle">
+        <item quantity="other">제품이 동영상에 명확하게 나타나는 경우에만 제품 링크가 표시됩니다.</item>
+    </plurals>
+    <plurals name="product_tag_relevance_tip_details_link_title">
+        <item quantity="other">제품 링크가 이 릴스에 표시되지 않을 수 있습니다</item>
+    </plurals>
+    <plurals name="product_tag_relevance_tip_details_link_title_enforced">
+        <item quantity="other">제품 링크가 이 릴스에 표시되지 않습니다</item>
+    </plurals>
+    <plurals name="product_tagging_post_product_limit_reached">
+        <item quantity="other">제품을 최대 %1$d개까지만 추가할 수 있습니다. 새로운 제품을 추가하려면 기존 제품을 삭제하세요.</item>
+    </plurals>
+    <plurals name="product_tagging_suggested_products">
+        <item quantity="other">추천 사용 가능</item>
+    </plurals>
+    <plurals name="profile_header_followers_lc">
+        <item quantity="other">팔로워</item>
+    </plurals>
+    <plurals name="profile_picture_update_text">
+        <item quantity="other">새 프로필 사진</item>
+    </plurals>
+    <plurals name="profile_user_list_follower_with_count">
+        <item quantity="other">팔로워 %1$s명</item>
+    </plurals>
+    <plurals name="profile_user_list_group_profile_admins_with_count">
+        <item quantity="other">관리자 %1$s명</item>
+    </plurals>
+    <plurals name="profile_user_list_group_profile_blocked_with_count">
+        <item quantity="other">%1$s개 차단됨</item>
+    </plurals>
+    <plurals name="profile_user_list_group_profile_members_with_count">
+        <item quantity="other">멤버 %1$s명</item>
+    </plurals>
+    <plurals name="promote_ad_tools_n_ads_overlay">
+        <item quantity="other">광고 %1$d개</item>
+    </plurals>
+    <plurals name="prompt_used_by_people">
+        <item quantity="other">&lt;b>%1$s&lt;/b>님 외 &lt;b>%2$s명&lt;/b>이 이 콜라보 게시물에 추가했습니다</item>
+    </plurals>
+    <plurals name="quick_snap_archive_delete_confirmation_title">
+        <item quantity="other">인스턴트 %1$d개를 삭제하시겠어요?</item>
+    </plurals>
+    <plurals name="quick_snap_archive_shared_with_people_count">
+        <item quantity="other">%1$d명</item>
+    </plurals>
+    <plurals name="quick_snap_archive_video_duration_seconds">
+        <item quantity="other">%1$d초</item>
+    </plurals>
+    <plurals name="quick_snap_camera_mention_chip_count">
+        <item quantity="other">%1$d명</item>
+    </plurals>
+    <plurals name="quick_snap_camera_mention_limit_toast">
+        <item quantity="other">최대 %1$d명까지 언급할 수 있습니다</item>
+    </plurals>
+    <plurals name="quick_snap_corner_stack_arc_text_instants">
+        <item quantity="other">인스턴트 %1$s개</item>
+    </plurals>
+    <plurals name="quick_snap_corner_stack_arc_text_new">
+        <item quantity="other">새로운 콘텐츠 %1$s개</item>
+    </plurals>
+    <plurals name="quick_snap_moods_v2_other_participant_content_description">
+        <item quantity="other">%1$d명이 사용함</item>
+    </plurals>
+    <plurals name="quick_snap_viewer_mention_chip_count">
+        <item quantity="other">%1$d명</item>
+    </plurals>
+    <plurals name="quiz_voter_count_on_surfaces">
+        <item quantity="other">응답 %1$s개 · 답변</item>
+    </plurals>
+    <plurals name="quiz_voter_count_on_surfaces_voted_viewer">
+        <item quantity="other">응답 %1$s개 · 보기</item>
+    </plurals>
+    <plurals name="recipient_picker_close_friends_count">
+        <item quantity="other">%1$s명</item>
+    </plurals>
+    <plurals name="reel_dashboard_poll_result_option_tally_label">
+        <item quantity="other">%1$s 득표</item>
+    </plurals>
+    <plurals name="reel_dashboard_slider_results_summary">
+        <item quantity="other">%1$d명이 답변을 남겼으며, 평균 답변값은 위와 같습니다.</item>
+    </plurals>
+    <plurals name="reel_netego_threads_in_stories_likes">
+        <item quantity="other">좋아요 %1$s개</item>
+    </plurals>
+    <plurals name="reel_netego_threads_in_stories_replies">
+        <item quantity="other">답글 %1$s개</item>
+    </plurals>
+    <plurals name="reel_products_hidden_snackbar_message">
+        <item quantity="other">제품 %1$d개가 릴스에 표시되지 않아 숨겨졌습니다.</item>
+    </plurals>
+    <plurals name="reel_story_digest_header_button_accessibility_label">
+        <item quantity="other">스토리 %1$d개 더 보기</item>
+    </plurals>
+    <plurals name="reel_story_digest_header_button_label">
+        <item quantity="other">%1$d개 더 보기</item>
+    </plurals>
+    <plurals name="reel_story_friend_digest_attribution_label_with_count">
+        <item quantity="other">스토리 %1$d개 더 보기</item>
+    </plurals>
+    <plurals name="remove_spam_followers_title_plu">
+        <item quantity="other">팔로워 %1$s명을 삭제하시겠어요?</item>
+    </plurals>
+    <plurals name="remove_x_non_recip_followers_confirmation">
+        <item quantity="other">팔로우 %1$s명을 삭제하시겠어요?</item>
+    </plurals>
+    <plurals name="removed_spam_followers_async_title">
+        <item quantity="other">팔로워 %1$s명을 삭제하는 중입니다</item>
+    </plurals>
+    <plurals name="removed_spam_followers_sync_title">
+        <item quantity="other">팔로워 %1$s명을 삭제했습니다.</item>
+    </plurals>
+    <plurals name="reposted_by_x_and_n_others">
+        <item quantity="other">%1$s님 외 &lt;font face=sans-serif-medium>%2$s명&lt;/font>이 리포스트함</item>
+    </plurals>
+    <plurals name="reshare_metadata_text">
+        <item quantity="other">재공유 %1$s회</item>
+    </plurals>
+    <plurals name="restrict_group_chat_warning_message_user_overflow">
+        <item quantity="other">회원님이 제한한 %1$s님, %2$s님 외 %3$d명이 이 그룹에 있습니다</item>
+    </plurals>
+    <plurals name="rff_message_sender_footer_text">
+        <item quantity="other">추천 %1$d개를 보냈습니다.</item>
+    </plurals>
+    <plurals name="rff_message_sent_confirmation">
+        <item quantity="other">추천 %1$d개를 보냈습니다.</item>
+    </plurals>
+    <plurals name="riff_error_not_saved_due_to_max_saved_limit_description">
+        <item quantity="other">맞춤 스티커는 %1$s개만 저장할 수 있습니다</item>
+    </plurals>
+    <plurals name="row_comment_combined_crosspost_threads_only">
+        <item quantity="other">Threads의 답글 %1$s개 보기</item>
+    </plurals>
+    <plurals name="saved_collection_add_collaborator_dialog_title_more_than_two_users_username_text">
+        <item quantity="other">%1$s님, %2$s님 외 %3$d명</item>
+    </plurals>
+    <plurals name="search_social_context_new_post">
+        <item quantity="other">새로운 게시물</item>
+    </plurals>
+    <plurals name="search_social_context_x_new_post">
+        <item quantity="other">새 게시물 %1$s개</item>
+    </plurals>
+    <plurals name="segmented_video_block_blacklist_subtitle">
+        <item quantity="other">동영상 %1$d개가 일부 국가에서 차단되었습니다.</item>
+    </plurals>
+    <plurals name="segmented_video_block_global_subtitle">
+        <item quantity="other">동영상 %1$d개가 차단되었습니다</item>
+    </plurals>
+    <plurals name="segmented_video_block_whitelist_subtitle">
+        <item quantity="other">동영상 %1$d개는 일부 국가에서만 볼 수 있습니다.</item>
+    </plurals>
+    <plurals name="selection_max_reached">
+        <item quantity="other">댓글은 한 번에 %1$d개까지만 선택할 수 있습니다.</item>
+    </plurals>
+    <plurals name="series_insights_episode_likes_content_description">
+        <item quantity="other">에피소드 %1$d, 좋아요 %2$s개</item>
+    </plurals>
+    <plurals name="series_insights_episode_views_content_description">
+        <item quantity="other">에피소드 %1$d, 조회 %2$s회</item>
+    </plurals>
+    <plurals name="settings_panavision_public_bottom_sheet_follow_request_label">
+        <item quantity="other">지금 삭제하지 않는 경우 대기 중인 팔로우 요청이 모두 자동으로 승인됩니다. 대기 중인 팔로우 요청 %1$s개를 검토하세요.</item>
+    </plurals>
+    <plurals name="sfd_comment_sheet_more_comments">
+        <item quantity="other">댓글 %1$s개 더 보기</item>
+    </plurals>
+    <plurals name="share_count_text">
+        <item quantity="other">공유 %1$s회</item>
+    </plurals>
+    <plurals name="sharesheet_creator_guidance_bottomsheet_subtitle">
+        <item quantity="other">Instagram에서 공유하기 전에 릴스를 개선할 수 있는 추천 수정 사항 %1$d개가 발견되었습니다.</item>
+    </plurals>
+    <plurals name="sharesheet_creator_guidance_bottomsheet_title">
+        <item quantity="other">추천 수정 사항</item>
+    </plurals>
+    <plurals name="shop_selector_product_count_label">
+        <item quantity="other">제품 %1$s개</item>
+    </plurals>
+    <plurals name="shopping_cart_count_content_description">
+        <item quantity="other">장바구니에 추가된 제품 %1$d개</item>
+    </plurals>
+    <plurals name="short_drama_episode_count">
+        <item quantity="other">에피소드 %1$d개</item>
+    </plurals>
+    <plurals name="short_drama_feed_series_attribution_from_others">
+        <item quantity="other">%1$s님 외 %2$d명</item>
+    </plurals>
+    <plurals name="short_drama_select_reels_added_episodes">
+        <item quantity="other">시리즈에 에피소드 %1$d개를 추가했습니다.</item>
+    </plurals>
+    <plurals name="short_drama_select_reels_remaining_capacity_reached">
+        <item quantity="other">이 시리즈에는 최대 %1$d개의 에피소드만 추가할 수 있습니다.</item>
+    </plurals>
+    <plurals name="sidechat_summarize_message">
+        <item quantity="other">내 읽지 않은 메시지 %1$d개를 요약해줘</item>
+    </plurals>
+    <plurals name="spam_follow_requests_subtitle">
+        <item quantity="other">팔로우 요청 %1$s개</item>
+    </plurals>
+    <plurals name="standalone_fundraiser_sticker_social_context">
+        <item quantity="other">%1$s명 기부 · %2$s 모금</item>
+    </plurals>
+    <plurals name="standalone_fundraiser_with_cohost_label">
+        <item quantity="other">&lt;b>%1$s&lt;/b>님 외 &lt;b>%2$s others&lt;/b>명</item>
+    </plurals>
+    <plurals name="starts">
+        <item quantity="other">%1$s부터 시작합니다</item>
+    </plurals>
+    <plurals name="starts_in">
+        <item quantity="other">%1$s 후 시작</item>
+    </plurals>
+    <plurals name="starts_on">
+        <item quantity="other">%1$s에 시작합니다</item>
+    </plurals>
+    <plurals name="status_task_schedule_interval_hours">
+        <item quantity="other">%1$d시간마다</item>
+    </plurals>
+    <plurals name="status_task_schedule_interval_minutes">
+        <item quantity="other">%1$d분마다</item>
+    </plurals>
+    <plurals name="status_task_schedule_interval_seconds">
+        <item quantity="other">%1$d초마다</item>
+    </plurals>
+    <plurals name="sticker_category_card_previews_description">
+        <item quantity="other">%1$s, 미리 보기 %2$d개 표시 중</item>
+    </plurals>
+    <plurals name="sticker_count_limit">
+        <item quantity="other">스토리당 이 스티커를 추가할 수 있는 최대 횟수는 %1$d회입니다</item>
+    </plurals>
+    <plurals name="stories_inapp_notification_title_and_others">
+        <item quantity="other">%1$s 외 %2$d개</item>
+    </plurals>
+    <plurals name="story_chaining_midcard_more_authors">
+        <item quantity="other">외 %1$d명</item>
+    </plurals>
+    <plurals name="story_count_label">
+        <item quantity="other">스토리 %1$d개</item>
+    </plurals>
+    <plurals name="story_drafts_confirmation_title">
+        <item quantity="other">임시 저장본을 삭제하시겠어요?</item>
+    </plurals>
+    <plurals name="story_superlike_viewer_text_for_heart_count">
+        <item quantity="other">슈퍼 좋아요 %1$d개</item>
+    </plurals>
+    <plurals name="suggested_product_pill_subtitle_suggestions">
+        <item quantity="other">추천 %1$d개</item>
+    </plurals>
+    <plurals name="support_unread_messages_count">
+        <item quantity="other">읽지 않은 메시지 %1$d개</item>
+    </plurals>
+    <plurals name="switcher_unpacked_notifs_birthday_reminder_string">
+        <item quantity="other">생일 알림 %1$d개</item>
+    </plurals>
+    <plurals name="switcher_unpacked_notifs_birthday_reminder_string_with_extras">
+        <item quantity="other">생일 알림 %1$d개 외 %2$d개</item>
+    </plurals>
+    <plurals name="switcher_unpacked_notifs_chat_string">
+        <item quantity="other">채팅 %1$d개</item>
+    </plurals>
+    <plurals name="switcher_unpacked_notifs_chat_string_with_extras">
+        <item quantity="other">채팅 %1$d개 외 %2$d개</item>
+    </plurals>
+    <plurals name="switcher_unpacked_notifs_comment_string">
+        <item quantity="other">댓글 %1$d개</item>
+    </plurals>
+    <plurals name="switcher_unpacked_notifs_comment_string_with_extras">
+        <item quantity="other">댓글 %1$d개 외 %2$d개</item>
+    </plurals>
+    <plurals name="switcher_unpacked_notifs_follow_string">
+        <item quantity="other">팔로우 %1$d명</item>
+    </plurals>
+    <plurals name="switcher_unpacked_notifs_follow_string_with_extras">
+        <item quantity="other">팔로우 %1$d명 외 %2$d개</item>
+    </plurals>
+    <plurals name="switcher_unpacked_notifs_friend_request_string">
+        <item quantity="other">친구 요청 %1$d개</item>
+    </plurals>
+    <plurals name="switcher_unpacked_notifs_friend_request_string_with_extras">
+        <item quantity="other">친구 요청 %1$d개 외 %2$d개</item>
+    </plurals>
+    <plurals name="switcher_unpacked_notifs_friend_update_string">
+        <item quantity="other">친구의 새로운 소식 %1$d개</item>
+    </plurals>
+    <plurals name="switcher_unpacked_notifs_friend_update_string_with_extras">
+        <item quantity="other">친구의 새로운 소식 %1$d개 외 %2$d개</item>
+    </plurals>
+    <plurals name="switcher_unpacked_notifs_group_update_string">
+        <item quantity="other">그룹 업데이트 %1$d개</item>
+    </plurals>
+    <plurals name="switcher_unpacked_notifs_group_update_string_with_extras">
+        <item quantity="other">그룹 업데이트 %1$d개 외 %2$d개</item>
+    </plurals>
+    <plurals name="switcher_unpacked_notifs_like_string">
+        <item quantity="other">좋아요 %1$d개</item>
+    </plurals>
+    <plurals name="switcher_unpacked_notifs_like_string_with_extras">
+        <item quantity="other">좋아요 %1$d개 외 %2$d개</item>
+    </plurals>
+    <plurals name="switcher_unpacked_notifs_reaction_string">
+        <item quantity="other">공감 %1$d개</item>
+    </plurals>
+    <plurals name="switcher_unpacked_notifs_reaction_string_with_extras">
+        <item quantity="other">공감 %1$d개 외 %2$d개</item>
+    </plurals>
+    <plurals name="tagged_accounts_plural">
+        <item quantity="other">태그된 계정:</item>
+    </plurals>
+    <plurals name="template_eligibility_blocked_many">
+        <item quantity="other">이 릴스의 일부 도구는 템플릿에서 지원되지 않습니다. %1$s, %2$s 외 %3$d개 도구를 삭제하고 다시 시도해보세요.</item>
+    </plurals>
+    <plurals name="template_eligibility_unsupported_many">
+        <item quantity="other">이 릴스의 일부 도구는 템플릿에서 지원되지 않습니다. %1$s, %2$s 외 %3$d개 도구가 해당합니다.</item>
+    </plurals>
+    <plurals name="text_format_language_filter_number_of_fonts">
+        <item quantity="other">글꼴 %1$d개</item>
+    </plurals>
+    <plurals name="thread_title_suffix_n_others">
+        <item quantity="other">... 외 %1$d명</item>
+    </plurals>
+    <plurals name="thread_title_x_and_n_others">
+        <item quantity="other">%1$s님 외 %2$d명</item>
+    </plurals>
+    <plurals name="thread_title_x_y_and_n_others">
+        <item quantity="other">%1$s님, %2$s님 외 %3$s명</item>
+    </plurals>
+    <plurals name="thread_title_x_y_z_and_n_others">
+        <item quantity="other">%1$s, %2$s, %3$s님 외 %4$s명</item>
+    </plurals>
+    <plurals name="timestamp_date_at_time">
+        <item quantity="other">%1$s %2$s</item>
+    </plurals>
+    <plurals name="timestamp_today_at">
+        <item quantity="other">오늘 %1$s</item>
+    </plurals>
+    <plurals name="timestamp_tomorrow_at">
+        <item quantity="other">내일 %1$s</item>
+    </plurals>
+    <plurals name="trending_midcard_participant_count">
+        <item quantity="other">+스토리 %1$s개</item>
+    </plurals>
+    <plurals name="trending_sheet_story_count">
+        <item quantity="other">스토리 %1$s개</item>
+    </plurals>
+    <plurals name="tt_daily_limit_near_body_blocking">
+        <item quantity="other">오늘 %2$s 앱을 이용할 수 있는 시간이 %1$d분 남았습니다.</item>
+    </plurals>
+    <plurals name="tt_daily_limit_request_more_time_minutes">
+        <item quantity="other">%1$d분 추가 요청</item>
+    </plurals>
+    <plurals name="tt_duration_hours">
+        <item quantity="other">%1$d시간</item>
+    </plurals>
+    <plurals name="tt_duration_minutes">
+        <item quantity="other">%1$d분</item>
+    </plurals>
+    <plurals name="tt_night_mode_near_body">
+        <item quantity="other">%1$d분 후에 추가 야간 제한이 시작됩니다.</item>
+    </plurals>
+    <plurals name="twinbox_accept_request_dialog_title">
+        <item quantity="other">메시지를 허용하시겠어요?</item>
+    </plurals>
+    <plurals name="unfollow_flagged_accounts_async_title">
+        <item quantity="other">계정 %1$s개 팔로우 취소 중</item>
+    </plurals>
+    <plurals name="unfollow_flagged_accounts_sync_title">
+        <item quantity="other">계정 %1$s개를 팔로우 취소했습니다.</item>
+    </plurals>
+    <plurals name="unfollow_flagged_accounts_title_plu">
+        <item quantity="other">플래그가 지정된 계정 %1$s개를 팔로우 취소하시겠어요?</item>
+    </plurals>
+    <plurals name="unfollow_x_following_failed">
+        <item quantity="other">이 사용자에 대한 팔로우 취소 요청이 실패했습니다. 나중에 다시 시도해보세요.</item>
+    </plurals>
+    <plurals name="unfollow_x_following_success">
+        <item quantity="other">계정 %1$s개 팔로우 취소함</item>
+    </plurals>
+    <plurals name="unified_feedback_comments_from_fb">
+        <item quantity="other">댓글 %1$s개</item>
+    </plurals>
+    <plurals name="unified_feedback_plays_from_fb">
+        <item quantity="other">재생 %1$s회</item>
+    </plurals>
+    <plurals name="unified_feedback_reactions_from_fb">
+        <item quantity="other">공감 %1$s개</item>
+    </plurals>
+    <plurals name="unified_feedback_views_from_fb">
+        <item quantity="other">조회 %1$s회</item>
+    </plurals>
+    <plurals name="unseen_like_notification">
+        <item quantity="other">새로운 좋아요가 %1$d개 있습니다</item>
+    </plurals>
+    <plurals name="updated_days_ago_label">
+        <item quantity="other">%1$d일 전에 업데이트됨</item>
+    </plurals>
+    <plurals name="updated_hours_ago_label">
+        <item quantity="other">%1$d시간 전에 업데이트됨</item>
+    </plurals>
+    <plurals name="updated_mins_ago_label">
+        <item quantity="other">%1$d분 전에 업데이트됨</item>
+    </plurals>
+    <plurals name="user_pay_badges_thanks_sticker_list_supporters_title">
+        <item quantity="other">서포터 %1$d명</item>
+    </plurals>
+    <plurals name="user_pay_badges_thanks_sticker_notified_supporters_number">
+        <item quantity="other">이 스토리를 공유하면 회원님의 최근 라이브 방송을 시청한 배지 서포터 %1$d명에게 알림이 전송됩니다. 보기</item>
+    </plurals>
+    <plurals name="videocall_join_multiple_blocked_user_message">
+        <item quantity="other">이 통화에는 회원님이 차단한 %1$s님, %2$s님 외 %3$d명이 참여 중입니다.</item>
+    </plurals>
+    <plurals name="view_count">
+        <item quantity="other">조회 %1$d회</item>
+    </plurals>
+    <plurals name="view_x_more_replies">
+        <item quantity="other">답글 %1$d개 더 보기</item>
+    </plurals>
+    <plurals name="view_x_previous_replies">
+        <item quantity="other">이전 답글 %1$d개 보기</item>
+    </plurals>
+    <plurals name="voter_count_on_surfaces">
+        <item quantity="other">응답 %1$s개 · 투표하기</item>
+    </plurals>
+    <plurals name="voter_count_on_surfaces_voted_viewer">
+        <item quantity="other">응답 %1$s개 · 보기</item>
+    </plurals>
+    <plurals name="voters_count">
+        <item quantity="other">응답 %1$s개</item>
+    </plurals>
+    <plurals name="x_and_n_others_follow_p">
+        <item quantity="other">%1$s님 외 &lt;font face=sans-serif-medium>%2$s명&lt;/font>이 %3$s님을 팔로우합니다</item>
+    </plurals>
+    <plurals name="x_and_n_others_replied">
+        <item quantity="other">%1$s님 외 &lt;b>%2$s명&lt;/b>이 답장을 보냈습니다</item>
+    </plurals>
+    <plurals name="x_and_n_others_replied_with_action">
+        <item quantity="other">%1$s님 외 &lt;b>%2$s명&lt;/b>이 답장을 보냈습니다 · &lt;b>답장&lt;/b></item>
+    </plurals>
+    <plurals name="x_and_n_others_voted">
+        <item quantity="other">%1$s님 외 &lt;b>%2$s명&lt;/b>이 투표했습니다</item>
+    </plurals>
+    <plurals name="x_and_n_others_voted_on_surfaces">
+        <item quantity="other">%1$s님 외 &lt;b>%2$s명&lt;/b>이 투표했습니다 · &lt;b>투표하기&lt;/b></item>
+    </plurals>
+    <plurals name="x_and_n_others_voted_on_surfaces_voted_viewer">
+        <item quantity="other">%1$s님 외 &lt;b>%2$s명&lt;/b>이 투표했습니다 · &lt;b>보기&lt;/b></item>
+    </plurals>
+    <plurals name="x_brand_partners">
+        <item quantity="other">브랜드 파트너 %1$d명</item>
+    </plurals>
+    <plurals name="x_chats_started">
+        <item quantity="other">채팅 %1$s개 시작됨</item>
+    </plurals>
+    <plurals name="x_comments_deleted">
+        <item quantity="other">댓글 %1$d개가 삭제되었습니다.</item>
+    </plurals>
+    <plurals name="x_days">
+        <item quantity="other">%1$s일</item>
+    </plurals>
+    <plurals name="x_days_ago">
+        <item quantity="other">%1$s일 전</item>
+    </plurals>
+    <plurals name="x_days_left">
+        <item quantity="other">%1$s일 남음</item>
+    </plurals>
+    <plurals name="x_hours">
+        <item quantity="other">%1$s시간</item>
+    </plurals>
+    <plurals name="x_hours_ago">
+        <item quantity="other">%1$s시간 전</item>
+    </plurals>
+    <plurals name="x_hours_left">
+        <item quantity="other">%1$s시간 남음</item>
+    </plurals>
+    <plurals name="x_locations">
+        <item quantity="other">위치 %1$d개</item>
+    </plurals>
+    <plurals name="x_minutes">
+        <item quantity="other">%1$s분</item>
+    </plurals>
+    <plurals name="x_minutes_ago">
+        <item quantity="other">%1$s분 전</item>
+    </plurals>
+    <plurals name="x_minutes_left">
+        <item quantity="other">%1$s분 남음</item>
+    </plurals>
+    <plurals name="x_new_post">
+        <item quantity="other">새로운 게시물 %1$d개</item>
+    </plurals>
+    <plurals name="x_people">
+        <item quantity="other">%1$d명</item>
+    </plurals>
+    <plurals name="x_replies_deleted">
+        <item quantity="other">답글 %1$d개가 삭제되었습니다.</item>
+    </plurals>
+    <plurals name="x_seconds">
+        <item quantity="other">%1$s초</item>
+    </plurals>
+    <plurals name="x_seconds_ago">
+        <item quantity="other">%1$s초 전</item>
+    </plurals>
+    <plurals name="x_seconds_left">
+        <item quantity="other">%1$s초 남음</item>
+    </plurals>
+    <plurals name="x_selected">
+        <item quantity="other">%1$d개 선택됨</item>
+    </plurals>
+    <plurals name="x_weeks">
+        <item quantity="other">%1$s주</item>
+    </plurals>
+    <plurals name="x_weeks_ago">
+        <item quantity="other">%1$s주 전</item>
+    </plurals>
+    <plurals name="x_weeks_left">
+        <item quantity="other">%1$s주 남음</item>
+    </plurals>
+    <plurals name="x_y_and_n_others_replied">
+        <item quantity="other">%1$s님, %2$s님 외 &lt;b>%3$s명&lt;/b>이 답장을 보냈습니다</item>
+    </plurals>
+    <plurals name="x_y_and_n_others_replied_with_action">
+        <item quantity="other">%1$s님, %2$s님 외 &lt;b>%3$s명&lt;/b>이 답장을 보냈습니다 · &lt;b>답장&lt;/b></item>
+    </plurals>
+    <plurals name="x_y_and_n_others_voted">
+        <item quantity="other">%1$s님, %2$s님 외 &lt;b>%3$s명&lt;/b>이 투표했습니다</item>
+    </plurals>
+    <plurals name="x_y_and_n_others_voted_on_surfaces">
+        <item quantity="other">%1$s님, %2$s님 외 &lt;b>%3$s명&lt;/b>이 투표했습니다 · &lt;b>투표하기&lt;/b></item>
+    </plurals>
+    <plurals name="x_y_and_n_others_voted_on_surfaces_voted_viewer">
+        <item quantity="other">%1$s님, %2$s님 외 &lt;b>%3$s명&lt;/b>이 투표했습니다 · &lt;b>보기&lt;/b></item>
+    </plurals>
+    <plurals name="x_y_z_and_n_others_follow_p">
+        <item quantity="other">%1$s, %2$s, %3$s님 외 &lt;font face=sans-serif-medium>%4$s명 &lt;/font>이 %5$s님을 팔로우합니다</item>
+    </plurals>
+    <plurals name="xmds_bottom_section_f3_header_text">
+        <item quantity="other">다른 프로필</item>
+    </plurals>
+    <plurals name="xpost_continuity_post_reply_count_subtitle">
+        <item quantity="other">이 게시물은 Threads에서 답글 %1$s개를 받았습니다</item>
+    </plurals>
+    <plurals name="xpost_continuity_reel_reply_count_subtitle">
+        <item quantity="other">이 릴스는 Threads에서 답글 %1$s개를 받았습니다</item>
+    </plurals>
+    <plurals name="xpost_continuity_reply_count_title">
+        <item quantity="other">Threads의 답글 %1$s개 보기</item>
+    </plurals>
+    <plurals name="xpost_continuity_social_proof_others">
+        <item quantity="other">%1$s님 외 %2$d명이 Threads에서 답글을 남겼습니다</item>
+    </plurals>
+    <plurals name="zar_confirm_birthday_label_with_age">
+        <item quantity="other">생일(%1$d세)</item>
+    </plurals>
+    <plurals name="zar_facepile_count_only">
+        <item quantity="other">회원님이 팔로우하는 %1$d명이 이미 Facebook을 사용 중입니다.</item>
+    </plurals>
+    <plurals name="zar_facepile_names_and_others">
+        <item quantity="other">%1$s님 외 회원님이 팔로우하는 %2$d명이 이미 Facebook을 사용 중입니다.</item>
+    </plurals>
+    <plurals name="zari_a11y_post_preview">
+        <item quantity="other">%1$s님의 게시물, %2$s, 공감 %3$d개</item>
+    </plurals>
+</resources>

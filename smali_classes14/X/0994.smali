@@ -1,0 +1,240 @@
+.class public final LX/0994;
+.super Ljava/lang/Object;
+.source ""
+
+# interfaces
+.implements Landroid/content/ComponentCallbacks2;
+.implements Landroid/content/ComponentCallbacks;
+
+
+# instance fields
+.field public final $t:I
+
+.field public final A00:Ljava/lang/Object;
+
+
+# direct methods
+.method public constructor <init>(Ljava/lang/Object;I)V
+    .locals 0
+
+    iput p2, p0, LX/0994;->$t:I
+
+    iput-object p1, p0, LX/0994;->A00:Ljava/lang/Object;
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final onConfigurationChanged(Landroid/content/res/Configuration;)V
+    .locals 2
+
+    iget v1, p0, LX/0994;->$t:I
+
+    const/4 v0, 0x1
+
+    if-ne v1, v0, :cond_0
+
+    iget-object v1, p0, LX/0994;->A00:Ljava/lang/Object;
+
+    check-cast v1, LX/0Q9b;
+
+    monitor-enter v1
+
+    :try_start_0
+    iget-object v0, v1, LX/0Q9b;->A00:LX/00Ay;
+
+    invoke-virtual {v0}, LX/00Ay;->A08()V
+    :try_end_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+
+    monitor-exit v1
+
+    return-void
+
+    :catchall_0
+    move-exception v0
+
+    monitor-exit v1
+
+    throw v0
+
+    :cond_0
+    return-void
+.end method
+
+.method public final onLowMemory()V
+    .locals 2
+    .annotation runtime Lkotlin/Deprecated;
+    .end annotation
+
+    iget v1, p0, LX/0994;->$t:I
+
+    if-eqz v1, :cond_0
+
+    const/4 v0, 0x1
+
+    if-eq v1, v0, :cond_1
+
+    const/16 v0, 0x50
+
+    invoke-virtual {p0, v0}, LX/0994;->onTrimMemory(I)V
+
+    :cond_0
+    return-void
+
+    :cond_1
+    iget-object v1, p0, LX/0994;->A00:Ljava/lang/Object;
+
+    check-cast v1, LX/0Q9b;
+
+    monitor-enter v1
+
+    :try_start_0
+    iget-object v0, v1, LX/0Q9b;->A00:LX/00Ay;
+
+    invoke-virtual {v0}, LX/00Ay;->A08()V
+    :try_end_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+
+    monitor-exit v1
+
+    return-void
+
+    :catchall_0
+    move-exception v0
+
+    monitor-exit v1
+
+    throw v0
+.end method
+
+.method public final onTrimMemory(I)V
+    .locals 5
+
+    iget v1, p0, LX/0994;->$t:I
+
+    if-eqz v1, :cond_2
+
+    const/4 v0, 0x1
+
+    if-eq v1, v0, :cond_3
+
+    const/16 v2, 0xa
+
+    if-lt p1, v2, :cond_0
+
+    iget-object v1, p0, LX/0994;->A00:Ljava/lang/Object;
+
+    check-cast v1, LX/0K9Q;
+
+    iget-object v0, v1, LX/0K9Q;->A05:LX/14ze;
+
+    invoke-interface {v0}, LX/14ze;->getValue()Ljava/lang/Object;
+
+    move-result-object v0
+
+    check-cast v0, LX/0C5r;
+
+    iget-object v0, v0, LX/0C5r;->A05:LX/0XnS;
+
+    invoke-virtual {v0}, LX/0XnS;->A00()V
+
+    iget-object v1, v1, LX/0K9Q;->A00:LX/0ZLO;
+
+    if-eqz v1, :cond_0
+
+    iget-object v0, v1, LX/0ZLO;->A06:LX/0XnS;
+
+    invoke-virtual {v0}, LX/0XnS;->A00()V
+
+    iget-object v0, v1, LX/0ZLO;->A02:LX/0Xwo;
+
+    invoke-virtual {v0}, LX/0Xwo;->A01()V
+
+    :cond_0
+    iget-object v1, p0, LX/0994;->A00:Ljava/lang/Object;
+
+    check-cast v1, LX/0K9Q;
+
+    iget-object v0, v1, LX/0K9Q;->A00:LX/0ZLO;
+
+    if-eqz v0, :cond_1
+
+    iget-object v0, v1, LX/0K9Q;->A03:LX/14ze;
+
+    invoke-interface {v0}, LX/14ze;->getValue()Ljava/lang/Object;
+
+    move-result-object v0
+
+    check-cast v0, LX/0dok;
+
+    iget-object v4, v0, LX/0dok;->A03:LX/0TU0;
+
+    if-lt p1, v2, :cond_1
+
+    iget-object v0, v4, LX/0TU0;->A02:Lkotlin/jvm/functions/Function0;
+
+    invoke-interface {v0}, Lkotlin/jvm/functions/Function0;->invoke()Ljava/lang/Object;
+
+    move-result-object v0
+
+    check-cast v0, Ljava/lang/Number;
+
+    invoke-virtual {v0}, Ljava/lang/Number;->longValue()J
+
+    move-result-wide v2
+
+    const-wide/16 v0, 0x3a98
+
+    add-long/2addr v2, v0
+
+    invoke-static {v2, v3}, Ljava/lang/Long;->valueOf(J)Ljava/lang/Long;
+
+    move-result-object v0
+
+    iput-object v0, v4, LX/0TU0;->A00:Ljava/lang/Long;
+
+    :cond_1
+    return-void
+
+    :cond_2
+    const/16 v0, 0x28
+
+    if-lt p1, v0, :cond_1
+
+    iget-object v0, p0, LX/0994;->A00:Ljava/lang/Object;
+
+    check-cast v0, LX/0DOG;
+
+    invoke-static {v0}, LX/0DOG;->A01(LX/0DOG;)V
+
+    return-void
+
+    :cond_3
+    iget-object v1, p0, LX/0994;->A00:Ljava/lang/Object;
+
+    check-cast v1, LX/0Q9b;
+
+    monitor-enter v1
+
+    :try_start_0
+    iget-object v0, v1, LX/0Q9b;->A00:LX/00Ay;
+
+    invoke-virtual {v0}, LX/00Ay;->A08()V
+    :try_end_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+
+    monitor-exit v1
+
+    return-void
+
+    :catchall_0
+    move-exception v0
+
+    monitor-exit v1
+
+    throw v0
+.end method

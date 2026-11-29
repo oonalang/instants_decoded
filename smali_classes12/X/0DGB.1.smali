@@ -1,0 +1,78 @@
+.class public final LX/0DGB;
+.super Ljava/lang/Object;
+.source ""
+
+# interfaces
+.implements LX/0D9o;
+
+
+# static fields
+.field public static final A00:LX/0DGB;
+
+
+# direct methods
+.method public static constructor <clinit>()V
+    .locals 1
+
+    new-instance v0, LX/0DGB;
+
+    invoke-direct {v0}, Ljava/lang/Object;-><init>()V
+
+    sput-object v0, LX/0DGB;->A00:LX/0DGB;
+
+    return-void
+.end method
+
+.method public constructor <init>()V
+    .locals 0
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final GqG(Landroidx/compose/ui/graphics/layer/GraphicsLayer;)Landroid/graphics/Bitmap;
+    .locals 5
+
+    iget-wide v3, p1, Landroidx/compose/ui/graphics/layer/GraphicsLayer;->A05:J
+
+    const/16 v0, 0x20
+
+    shr-long v0, v3, v0
+
+    long-to-int v2, v0
+
+    const-wide v0, 0xffffffffL
+
+    and-long/2addr v3, v0
+
+    long-to-int v1, v3
+
+    sget-object v0, Landroid/graphics/Bitmap$Config;->ARGB_8888:Landroid/graphics/Bitmap$Config;
+
+    invoke-static {v2, v1, v0}, Landroid/graphics/Bitmap;->createBitmap(IILandroid/graphics/Bitmap$Config;)Landroid/graphics/Bitmap;
+
+    move-result-object v3
+
+    new-instance v2, Landroid/graphics/Canvas;
+
+    invoke-direct {v2, v3}, Landroid/graphics/Canvas;-><init>(Landroid/graphics/Bitmap;)V
+
+    sget-object v0, LX/0Epg;->A00:Landroid/graphics/Canvas;
+
+    new-instance v1, LX/0EZJ;
+
+    invoke-direct {v1}, Ljava/lang/Object;-><init>()V
+
+    iput-object v0, v1, LX/0EZJ;->A00:Landroid/graphics/Canvas;
+
+    iput-object v2, v1, LX/0EZJ;->A00:Landroid/graphics/Canvas;
+
+    const/4 v0, 0x0
+
+    invoke-virtual {p1, v1, v0}, Landroidx/compose/ui/graphics/layer/GraphicsLayer;->A08(LX/0DGG;Landroidx/compose/ui/graphics/layer/GraphicsLayer;)V
+
+    return-object v3
+.end method

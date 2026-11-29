@@ -1,0 +1,36 @@
+{
+  "schemaVersion": 1,
+  "sdkVersion": 1,
+  "identifier": "537806cb-a86a-48b4-a816-d65233c19aa7",
+  "displayName": "Spray reveal",
+  "description": "[IG Edits] Transition name. With \"Spray reveal\", the next clip sprays in from the top while the current one blurs out.",
+  "iglu": {
+    "behavior": {
+      "type": "transition",
+      "durationMs": 700,
+      "curve": "linear"
+    },
+    "customization": [
+      {
+        "name": "duration",
+        "default": 0.7,
+        "min": 0.1,
+        "max": 5.0,
+        "displayName": "Duration",
+        "displayMethod": "time"
+      }
+    ]
+  },
+  "ios": {
+    "previewAsset": {
+      "handle": "AQAF2_UBjrBF"
+    }
+  },
+  "android": {
+    "previewAsset": {
+      "key": "1d3d1923",
+      "handle": "AQAFsU_eXtR7",
+      "md5": "6c0b4d0fb1070545c78b4ade193bffe0"
+    }
+  }
+}

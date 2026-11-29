@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "sdkVersion": 1,
+  "identifier": "AE41EB90-2383-4A4E-B570-F41059A24E7E",
+  "displayName": "VIBES",
+  "description": "[IG Edits] Video effect name. With \"VIBES\", the creator gets dalmatian puppy ears and muzzle, rosy cheeks and lips, and face glitter tracked to the face, with a warm skin grade.",
+  "iglu": {
+    "legacyId": 3275
+  },
+  "assets": [
+    {
+      "name": "dog_pretty_face_texture.png",
+      "assetHash": "bea3ef50583028ab49c9b9f7224e900ed4b3db93942fc54537411a2c2c8c2aee",
+      "hubAssetId": "1090823186912160"
+    },
+    {
+      "name": "dog_pretty_ears.png",
+      "assetHash": "47b5cf0957f8f241832f3eab3db11007f09baaad8bc1009cb7c8fa0c4f50d026",
+      "hubAssetId": "1781138136490838"
+    },
+    {
+      "name": "dog_pretty_lut.png",
+      "assetHash": "61471a4b95dea2166107e53692dbe7b96298e3a4f6781520074a5e3241fa4598",
+      "hubAssetId": "1653589329704634"
+    },
+    {
+      "name": "dog_pretty_glitter.png",
+      "assetHash": "b14705caa2517a5c53ef9979cc7d263440799040a22badb9fc905de5b680082c",
+      "hubAssetId": "2574978196354578"
+    },
+    {
+      "name": "dog_pretty_nose.png",
+      "assetHash": "def496134fc4043c4a91e0094289c4d39be7b3cb1c27255cc583485bd9c1f80d",
+      "hubAssetId": "1818127579525042"
+    }
+  ],
+  "ios": {
+    "previewAsset": {
+      "handle": "AQAFoUeiZYMC"
+    }
+  },
+  "android": {
+    "previewAsset": {
+      "key": "8bccf4c8",
+      "handle": "AQAFRTYKGqtB",
+      "md5": "acc650222dee9427ecc0dff6a8a12c49"
+    }
+  },
+  "desktop": {
+    "previewAsset": {
+      "handle": "GEomWTR5I6dyWQoEADmGEZNAmkk8bhQoAABZ"
+    }
+  }
+}

@@ -1,0 +1,163 @@
+.class public final LX/0gEp;
+.super Ljava/lang/Object;
+.source ""
+
+
+# instance fields
+.field public A00:I
+
+.field public A01:LX/1AWl;
+
+.field public A02:LX/1Awm;
+
+.field public A03:LX/0F5q;
+
+
+# virtual methods
+.method public final A00(LX/0bdd;LX/0ndJ;Ljava/lang/String;I)LX/0olP;
+    .locals 7
+
+    if-lez p4, :cond_4
+
+    iget-object v0, p0, LX/0gEp;->A03:LX/0F5q;
+
+    iget v6, p0, LX/0gEp;->A00:I
+
+    invoke-static {v0}, LX/0423;->A10(Ljava/lang/Object;)V
+
+    const/4 v5, 0x1
+
+    new-instance v3, LX/0F61;
+
+    invoke-direct {v3}, Ljava/lang/Object;-><init>()V
+
+    iput-object v0, v3, LX/0F61;->A01:LX/0mdI;
+
+    iput-object v0, v3, LX/0F61;->A05:LX/0F5q;
+
+    new-instance v1, LX/0gCQ;
+
+    invoke-direct {v1}, Ljava/lang/Object;-><init>()V
+
+    iput p4, v1, LX/0gCQ;->A00:I
+
+    const/4 v0, 0x0
+
+    sput v0, Lredex/$StoreFenceHelper;->DUMMY_VOLATILE:I
+
+    iput-object v1, v3, LX/0F61;->A02:LX/0gCQ;
+
+    iput-object p3, v3, LX/0F61;->A06:Ljava/lang/String;
+
+    new-instance v4, LX/0gCS;
+
+    invoke-direct {v4}, Ljava/lang/Object;-><init>()V
+
+    const v2, 0x7fffffff
+
+    if-ge p4, v2, :cond_2
+
+    sget-object v1, LX/10ZE;->A01:Ljava/util/Comparator;
+
+    new-instance v0, Ljava/util/PriorityQueue;
+
+    invoke-direct {v0, p4, v1}, Ljava/util/PriorityQueue;-><init>(ILjava/util/Comparator;)V
+
+    :goto_0
+    iput-object v0, v4, LX/0gCS;->A01:Ljava/util/PriorityQueue;
+
+    const/4 v0, 0x0
+
+    sput v0, Lredex/$StoreFenceHelper;->DUMMY_VOLATILE:I
+
+    iput-object v4, v3, LX/0F61;->A03:LX/0gCS;
+
+    iput v6, v3, LX/0F61;->A00:I
+
+    iput-boolean v5, v3, LX/0F61;->A08:Z
+
+    sget-object v0, LX/0bIa;->A02:LX/0bIa;
+
+    iput-object v0, v3, LX/0F61;->A0B:LX/0bIa;
+
+    if-eqz v6, :cond_0
+
+    if-ne p4, v2, :cond_1
+
+    :cond_0
+    iput-boolean v5, v3, LX/0F61;->A0A:Z
+
+    :cond_1
+    const/4 v0, 0x0
+
+    sput v0, Lredex/$StoreFenceHelper;->DUMMY_VOLATILE:I
+
+    iget-object v2, p0, LX/0gEp;->A02:LX/1Awm;
+
+    iget-object v0, p0, LX/0gEp;->A01:LX/1AWl;
+
+    invoke-static {v2, v5}, LX/0423;->A14(Ljava/lang/Object;I)V
+
+    if-ne p4, v5, :cond_3
+
+    invoke-static {v0}, LX/0423;->A0s(Ljava/lang/Object;)V
+
+    new-instance v1, LX/0F5h;
+
+    invoke-direct {v1}, Ljava/lang/Object;-><init>()V
+
+    iput-object p0, v1, LX/0olP;->A03:LX/0gEp;
+
+    iput-object v2, v1, LX/0olP;->A02:LX/1Awm;
+
+    iput-object v0, v1, LX/0olP;->A01:LX/1AWl;
+
+    iput-object v3, v1, LX/0olP;->A04:LX/0F61;
+
+    iput-object p1, v1, LX/0olP;->A00:LX/0bdd;
+
+    iput-object p2, v1, LX/0olP;->A05:LX/0ndJ;
+
+    const/4 v0, 0x0
+
+    sput v0, Lredex/$StoreFenceHelper;->DUMMY_VOLATILE:I
+
+    return-object v1
+
+    :cond_2
+    const/4 v0, 0x0
+
+    goto :goto_0
+
+    :cond_3
+    invoke-static {v0}, LX/0423;->A0s(Ljava/lang/Object;)V
+
+    new-instance v1, LX/0olP;
+
+    invoke-direct {v1}, Ljava/lang/Object;-><init>()V
+
+    iput-object p0, v1, LX/0olP;->A03:LX/0gEp;
+
+    iput-object v2, v1, LX/0olP;->A02:LX/1Awm;
+
+    iput-object v0, v1, LX/0olP;->A01:LX/1AWl;
+
+    iput-object v3, v1, LX/0olP;->A04:LX/0F61;
+
+    iput-object p1, v1, LX/0olP;->A00:LX/0bdd;
+
+    iput-object p2, v1, LX/0olP;->A05:LX/0ndJ;
+
+    const/4 v0, 0x0
+
+    sput v0, Lredex/$StoreFenceHelper;->DUMMY_VOLATILE:I
+
+    return-object v1
+
+    :cond_4
+    invoke-static {}, LX/0119;->A0i()Ljava/lang/IllegalArgumentException;
+
+    move-result-object v0
+
+    throw v0
+.end method

@@ -1,0 +1,2069 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="add_mentioned_users_success_message">
+        <item quantity="other">Dodali ste spominjanja.</item>
+    </plurals>
+    <plurals name="agent_permission_requested_time_days">
+        <item quantity="other">Prije %1$d dana</item>
+    </plurals>
+    <plurals name="agent_permission_requested_time_hours">
+        <item quantity="other">Prije %1$d h</item>
+    </plurals>
+    <plurals name="agent_permission_requested_time_minutes">
+        <item quantity="other">Prije %1$d min</item>
+    </plurals>
+    <plurals name="ai_character_memory_settings_delete_confirmation_body">
+        <item quantity="other">Vaše izvorne poruke ostat će u razgovoru, koji AI i dalje može spomenuti.</item>
+    </plurals>
+    <plurals name="ai_chat_messages_count_text">
+        <item quantity="few">%1$s poruke</item>
+        <item quantity="other">%1$s poruka</item>
+    </plurals>
+    <plurals name="ai_home_chats_count">
+        <item quantity="few">%1$s poruke</item>
+        <item quantity="other">%1$s poruka</item>
+    </plurals>
+    <plurals name="ai_memory_settings_delete_confirmation_body">
+        <item quantity="other">Izvorne poruke ostat će u razgovoru, koji Meta AI i dalje može zapamtiti.</item>
+    </plurals>
+    <plurals name="ai_restyle_preset_usage_count_with_effect_label">
+        <item quantity="other">Efekt • Upotrijebljen u %1$s priča</item>
+    </plurals>
+    <plurals name="ai_restyle_preset_usage_count_without_effect_label">
+        <item quantity="other">Upotrijebljeno u %1$s priča</item>
+    </plurals>
+    <plurals name="ai_subscription_multiple_delete_popup_title">
+        <item quantity="other">Izbrisati ažuriranja (njih %1$d)?</item>
+    </plurals>
+    <plurals name="alt_text_popup_description">
+        <item quantity="other">Opišite svoje fotografije slabovidnim osobama.</item>
+    </plurals>
+    <plurals name="anonymous_comments_message">
+        <item quantity="other">Pogledajte %1$d komentara na {original_post}.</item>
+    </plurals>
+    <plurals name="anonymous_likers_message">
+        <item quantity="one">Pogledajte %1$d oznaku \"sviđa mi se\" za {original_post}.</item>
+        <item quantity="few">Pogledajte %1$d oznake \"sviđa mi se\" za {original_post}.</item>
+        <item quantity="other">Pogledajte %1$d oznaka \"sviđa mi se\" za {original_post}.</item>
+    </plurals>
+    <plurals name="approve_x_comments_dialog_body">
+        <item quantity="other">Odabrali ste %1$d komentara. Ako odobrite odgovor, odobrit će se i izvorni komentar.</item>
+    </plurals>
+    <plurals name="approve_x_comments_dialog_primary_button">
+        <item quantity="other">Odobri komentare</item>
+    </plurals>
+    <plurals name="approve_x_comments_dialog_title">
+        <item quantity="other">Odobriti %1$d komentara?</item>
+    </plurals>
+    <plurals name="approve_x_replies_dialog_title">
+        <item quantity="other">Želite li odobriti ove odgovore?</item>
+    </plurals>
+    <plurals name="attachment_card_hosted_by">
+        <item quantity="other">Organiziraju: %1$s</item>
+    </plurals>
+    <plurals name="attachment_card_hosted_by_x_y_and_n_others">
+        <item quantity="other">Organiziraju %1$s, %2$s i njih još %3$d</item>
+    </plurals>
+    <plurals name="attribution_story_template_plural_label">
+        <item quantity="few">%1$s priče</item>
+        <item quantity="other">%1$s priča</item>
+    </plurals>
+    <plurals name="audience_picker_members_section_title">
+        <item quantity="few">%1$d osobe</item>
+        <item quantity="other">%1$d osoba</item>
+    </plurals>
+    <plurals name="audio_mix_attribution_abbreviated">
+        <item quantity="other">%1$s i još %2$d</item>
+    </plurals>
+    <plurals name="audio_replace_sheet_headline">
+        <item quantity="other">Zvučni zapisi u vašem videouratku više nisu dostupni.</item>
+    </plurals>
+    <plurals name="average_time_spent_hours">
+        <item quantity="other">%1$d h</item>
+    </plurals>
+    <plurals name="average_time_spent_minutes">
+        <item quantity="other">%1$d min</item>
+    </plurals>
+    <plurals name="ayt_clips_gallery_max_selection_header">
+        <item quantity="one">Odaberite %1$d fotografiju ili videozapis</item>
+        <item quantity="few">Odaberite %1$d fotografije ili videozapisa</item>
+        <item quantity="other">Odaberite %1$d fotografija ili videozapisa</item>
+    </plurals>
+    <plurals name="barcelona_community_cards_answers_this_week">
+        <item quantity="one">%1$s nova čestitka ·</item>
+        <item quantity="few">%1$s nove čestitke ·</item>
+        <item quantity="other">%1$s novih čestitaka ·</item>
+    </plurals>
+    <plurals name="barcelona_community_cards_member_count_footer">
+        <item quantity="other">%1$s · %2$s član(ov)a</item>
+    </plurals>
+    <plurals name="barcelona_expand_replies">
+        <item quantity="other">%1$s odgovora</item>
+    </plurals>
+    <plurals name="barcelona_live_chat_card_joined_count">
+        <item quantity="one">Pridružuje se %1$d korisnik</item>
+        <item quantity="few">Pridružuju se %1$d korisnika</item>
+        <item quantity="other">Pridružuje se %1$d korisnika</item>
+    </plurals>
+    <plurals name="barcelona_magic_word_recs_reply_label">
+        <item quantity="other">Preporuke su dodane</item>
+    </plurals>
+    <plurals name="barcelona_magic_word_recs_summary">
+        <item quantity="few">%1$d preporuke u odgovorima:</item>
+        <item quantity="other">%1$d preporuka u odgovorima:</item>
+    </plurals>
+    <plurals name="barcelona_poll_vote_row_text">
+        <item quantity="one">%1$d glas</item>
+        <item quantity="few">%1$d glasa</item>
+        <item quantity="other">%1$d glasova</item>
+    </plurals>
+    <plurals name="barcelona_post_like_count">
+        <item quantity="other">Sviđa mi se: %1$s</item>
+    </plurals>
+    <plurals name="barcelona_search_topic_recent_post_count_label">
+        <item quantity="one">%1$s nedavna objava</item>
+        <item quantity="few">%1$s nedavne objave</item>
+        <item quantity="other">%1$s nedavnih objava</item>
+    </plurals>
+    <plurals name="barcelona_serp_topic_members_label">
+        <item quantity="one">%1$s član</item>
+        <item quantity="few">%1$s člana</item>
+        <item quantity="other">%1$s članova</item>
+    </plurals>
+    <plurals name="basel_bottom_sheet_social_context_text_multiple_users">
+        <item quantity="other">&lt;b>%1$s&lt;/b> i njih još %2$s upotrebljavaju Edits</item>
+    </plurals>
+    <plurals name="basel_trimming_screen_time_ruler_second_label">
+        <item quantity="other">%1$d s</item>
+    </plurals>
+    <plurals name="basketball_score_card_points">
+        <item quantity="other">Bodovi</item>
+    </plurals>
+    <plurals name="batch_follow_request_confirmation">
+        <item quantity="other">Potvrđena su %1$s zahtjeva za praćenje.</item>
+    </plurals>
+    <plurals name="batch_follow_request_deleted_confirmation">
+        <item quantity="other">Izbrisana su %1$s zahtjeva za praćenje.</item>
+    </plurals>
+    <plurals name="batch_fr_confirmation_failed">
+        <item quantity="other">U ovom trenutku ne možemo potvrditi vaše zahtjeve za praćenje. Pokušajte ponovno kasnije.</item>
+    </plurals>
+    <plurals name="batch_fr_deletion_completed">
+        <item quantity="other">Izbrisani zahtjevi za praćenje (njih %1$s).</item>
+    </plurals>
+    <plurals name="batch_fr_deletion_failed">
+        <item quantity="other">U ovom trenutku ne možemo izbrisati vaše zahtjeve za praćenje. Pokušajte ponovno kasnije.</item>
+    </plurals>
+    <plurals name="batch_fr_deletion_in_progress">
+        <item quantity="one">%1$s zahtjev za praćenje upravo se briše. To može potrajati.</item>
+        <item quantity="few">%1$s zahtjeva za praćenje upravo se brišu. To može potrajati.</item>
+        <item quantity="other">%1$s zahtjeva za praćenje upravo se briše. To može potrajati.</item>
+    </plurals>
+    <plurals name="batch_non_recip_follow_failed">
+        <item quantity="other">Zahtjev za uzvraćanje praćenja ovih korisnika nije uspio. Pokušajte ponovo poslije.</item>
+    </plurals>
+    <plurals name="batch_non_recip_remove_failed">
+        <item quantity="other">Zahtjev za uklanjanje ovih pratitelja nije uspio. Pokušajte ponovo poslije.</item>
+    </plurals>
+    <plurals name="batch_non_recip_remove_success">
+        <item quantity="one">Uklonjen je %1$s pratitelj</item>
+        <item quantity="few">Uklonjena su %1$s pratitelja</item>
+        <item quantity="other">Uklonjeno je %1$s pratitelja</item>
+    </plurals>
+    <plurals name="blend_midcard_recommended_for_x_and_n_others">
+        <item quantity="other">za korisnika %1$s i &lt;font face=sans-serif-medium>njih još %2$s&lt;/font></item>
+    </plurals>
+    <plurals name="blend_participants_x_y_z_and_n_others">
+        <item quantity="other">&lt;b>%1$s, %2$s, %3$s&lt;/b> i &lt;b>njih još %4$s&lt;/b> pridružuju se ovom Blendu.</item>
+    </plurals>
+    <plurals name="blend_recommended_for_x_and_n_others">
+        <item quantity="other">Predloženo za %1$s i &lt;font face=sans-serif-medium>njih još %2$s&lt;/font></item>
+    </plurals>
+    <plurals name="blend_recommended_for_x_y_and_n_others">
+        <item quantity="other">Predloženo za %1$s, %2$s i &lt;font face=sans-serif-medium>njih još %3$s&lt;/font></item>
+    </plurals>
+    <plurals name="blend_recommended_for_x_y_z_and_n_others">
+        <item quantity="other">Predloženo za %1$s, %2$s, %3$s i &lt;font face=sans-serif-medium>njih još %4$s&lt;/font></item>
+    </plurals>
+    <plurals name="block_x_accounts_dialog_body">
+        <item quantity="one">Odabrali ste %1$d korisnički račun. Taj korisnik neće moći pronaći vaš profil, objave ni priču na Instagramu.</item>
+        <item quantity="few">Odabrali ste %1$d korisnička računa. Ti korisnici neće moći pronaći vaš profil, objave ni priču na Instagramu.</item>
+        <item quantity="other">Odabrali ste %1$d korisničkih računa. Ti korisnici neće moći pronaći vaš profil, objave ni priču na Instagramu.</item>
+    </plurals>
+    <plurals name="block_x_accounts_dialog_primary_button">
+        <item quantity="other">Blokiraj korisničke račune</item>
+    </plurals>
+    <plurals name="block_x_accounts_dialog_title">
+        <item quantity="one">Blokirati %1$d korisnički račun?</item>
+        <item quantity="few">Blokirati %1$d korisnička računa?</item>
+        <item quantity="other">Blokirati %1$d korisničkih računa?</item>
+    </plurals>
+    <plurals name="bloom_saved_reels_count">
+        <item quantity="one">%1$d videouradak</item>
+        <item quantity="few">%1$d videouratka</item>
+        <item quantity="other">%1$d videouradaka</item>
+    </plurals>
+    <plurals name="bottom_sheet_music_note_save_count">
+        <item quantity="one">%1$d korisnik dodaje ovu pjesmu na Spotify</item>
+        <item quantity="few">%1$d korisnika dodaju ovu pjesmu na Spotify</item>
+        <item quantity="other">%1$d korisnika dodaje ovu pjesmu na Spotify</item>
+    </plurals>
+    <plurals name="bottom_sheet_spotify_note_save_count">
+        <item quantity="one">%1$d korisnik dodaje pjesme iz vaše bilješke na Spotify</item>
+        <item quantity="few">%1$d korisnika dodaju pjesme iz vaše bilješke na Spotify</item>
+        <item quantity="other">%1$d korisnika dodaje pjesme iz vaše bilješke na Spotify</item>
+    </plurals>
+    <plurals name="bugreporter_error_not_enough_characters">
+        <item quantity="other">Unesite opis s najmanje %1$d znakova.</item>
+    </plurals>
+    <plurals name="bugreporter_error_not_enough_words">
+        <item quantity="one">Unesite opis koji ima najmanje %1$d riječ</item>
+        <item quantity="other">Unesite opis koji ima najmanje %1$d riječi</item>
+    </plurals>
+    <plurals name="bulk_block_confirmation_toast">
+        <item quantity="other">Korisnički računi su blokirani</item>
+    </plurals>
+    <plurals name="carrera_review_interests_add_topics_button">
+        <item quantity="one">Dodaj %1$d temu</item>
+        <item quantity="few">Dodaj %1$d teme</item>
+        <item quantity="other">Dodaj %1$d tema</item>
+    </plurals>
+    <plurals name="ccp_feed_comments_feedback_for_consumers">
+        <item quantity="one">%1$s komentar s Facebooka</item>
+        <item quantity="other">%1$s komentara s Facebooka</item>
+    </plurals>
+    <plurals name="ccp_feed_comments_feedback_for_producers">
+        <item quantity="one">Pogledajte %1$s komentar s Facebooka</item>
+        <item quantity="other">Pogledajte %1$s komentara s Facebooka</item>
+    </plurals>
+    <plurals name="ccp_feed_likes_and_reaction_feedback_for_consumers">
+        <item quantity="few">%1$s reakcije s Facebooka</item>
+        <item quantity="other">%1$s reakcija s Facebooka</item>
+    </plurals>
+    <plurals name="ccp_feed_likes_and_reaction_feedback_for_producers">
+        <item quantity="one">Pogledajte %1$s reakciju s Facebooka</item>
+        <item quantity="few">Pogledajte %1$s reakcije s Facebooka</item>
+        <item quantity="other">Pogledajte %1$s reakcija s Facebooka</item>
+    </plurals>
+    <plurals name="channel_label">
+        <item quantity="other">Kanali</item>
+    </plurals>
+    <plurals name="channel_performance_recommended_actions_weekly_goal_completed_subtitle">
+        <item quantity="other">Dovršili ste sve za ovaj tjedan. Navratite za %1$s dana po nove preporučene radnje.</item>
+    </plurals>
+    <plurals name="channels_context_line">
+        <item quantity="one">%1$s • %2$s član</item>
+        <item quantity="few">%1$s • %2$s člana</item>
+        <item quantity="other">%1$s • %2$s članova</item>
+    </plurals>
+    <plurals name="channels_context_line_without_type">
+        <item quantity="one">%1$s član</item>
+        <item quantity="few">%1$s člana</item>
+        <item quantity="other">%1$s članova</item>
+    </plurals>
+    <plurals name="chat_badge">
+        <item quantity="one">%1$d razgovor</item>
+        <item quantity="other">%1$d razgovora</item>
+    </plurals>
+    <plurals name="clips_follow_prompt_followed_by_others_you_know">
+        <item quantity="other">Prate &lt;font face=sans-serif-medium>njih još %1$s&lt;/font> koje poznajete</item>
+    </plurals>
+    <plurals name="clips_follow_prompt_mutuals">
+        <item quantity="few">%1$s zajednička prijatelja</item>
+        <item quantity="other">%1$s zajedničkih prijatelja</item>
+    </plurals>
+    <plurals name="clips_hidden_products_attribution_text">
+        <item quantity="one">%1$d artikl skriven</item>
+        <item quantity="few">%1$d artikla skrivena</item>
+        <item quantity="other">%1$d artikala skriveno</item>
+    </plurals>
+    <plurals name="clips_only_preloading_suggested_fix">
+        <item quantity="other">Predložena rješenja: %1$d</item>
+    </plurals>
+    <plurals name="clips_question_sticker_response_count_text">
+        <item quantity="other">%1$d odgovora</item>
+    </plurals>
+    <plurals name="clips_reshare_series_episode_count">
+        <item quantity="few">%1$d epizode</item>
+        <item quantity="other">%1$d epizoda</item>
+    </plurals>
+    <plurals name="clips_snippets_attribution_label">
+        <item quantity="other">Elementi korisnika {username1} i njih još {count}</item>
+    </plurals>
+    <plurals name="clips_timeline_auto_mix_clips_remaining">
+        <item quantity="one">%1$s preostali isječak</item>
+        <item quantity="few">%1$s preostala isječka</item>
+        <item quantity="other">%1$s preostalih isječaka</item>
+    </plurals>
+    <plurals name="clips_timeline_auto_mix_completed_toast">
+        <item quantity="one">Zvuk je ažuriran na %1$d isječku</item>
+        <item quantity="few">Zvuk je ažuriran na %1$d isječka</item>
+        <item quantity="other">Zvuk je ažuriran na %1$d isječaka</item>
+    </plurals>
+    <plurals name="clips_timeline_auto_mix_sheet_adjust_volume">
+        <item quantity="one">Prilagodite glasnoću u %1$d isječku</item>
+        <item quantity="few">Prilagodite glasnoću u %1$d isječka</item>
+        <item quantity="other">Prilagodite glasnoću u %1$d isječaka</item>
+    </plurals>
+    <plurals name="clips_timeline_auto_mix_sheet_remove_noise">
+        <item quantity="one">Ukloni šum iz %1$d isječka</item>
+        <item quantity="few">Ukloni šum iz %1$d isječka</item>
+        <item quantity="other">Ukloni šum iz %1$d isječaka</item>
+    </plurals>
+    <plurals name="clips_timeline_block_pick_count_msg">
+        <item quantity="one">Odaberite %1$d stavku za upotrebu ove kombinacije</item>
+        <item quantity="few">Odaberite %1$d stavke za upotrebu ove kombinacije</item>
+        <item quantity="other">Odaberite %1$d stavki za upotrebu ove kombinacije</item>
+    </plurals>
+    <plurals name="clips_timeline_bottomsheet_suggested_fix">
+        <item quantity="other">Predloženih rješenja: %1$s</item>
+    </plurals>
+    <plurals name="clips_watch_full_video_view_count">
+        <item quantity="one">%1$s pregled</item>
+        <item quantity="other">%1$s pregleda</item>
+    </plurals>
+    <plurals name="collaborators_and_n_others">
+        <item quantity="other">i &lt;b>%2$snjih još %1$s&lt;/b></item>
+    </plurals>
+    <plurals name="collaborators_w_and_n_others">
+        <item quantity="other">%1$s i &lt;b>%2$s %3$sdruge&lt;/b></item>
+    </plurals>
+    <plurals name="collection_post_count">
+        <item quantity="few">%1$d objave</item>
+        <item quantity="other">%1$d objava</item>
+    </plurals>
+    <plurals name="comment_badge">
+        <item quantity="other">%1$d komentara</item>
+    </plurals>
+    <plurals name="comment_prompt_interactive_cta_reply_count">
+        <item quantity="one">%1$s odgovor</item>
+        <item quantity="other">%1$s odgovora</item>
+    </plurals>
+    <plurals name="comment_prompt_reply_count">
+        <item quantity="one">Odgovor · %1$s odgovor</item>
+        <item quantity="other">Odgovor · %1$s odgovora</item>
+    </plurals>
+    <plurals name="commented_by_x_and_n_others">
+        <item quantity="other">Komentiraju %1$s i &lt;b>njih još %2$s&lt;/b></item>
+    </plurals>
+    <plurals name="commented_by_x_y_z_and_n_others">
+        <item quantity="other">Komentiraju %1$s, %2$s, %3$s i &lt;b>njih još %4$s&lt;/b></item>
+    </plurals>
+    <plurals name="commerce_page_free_returns_within_days">
+        <item quantity="one">&lt;b>Besplatni povrati&lt;/b> u roku od %1$d dan</item>
+        <item quantity="other">&lt;b>Besplatni povrati&lt;/b> u roku od %1$d dana</item>
+    </plurals>
+    <plurals name="commerce_page_merchant_follower_count">
+        <item quantity="one">· %1$s pratitelj</item>
+        <item quantity="other">· %1$s pratitelja</item>
+    </plurals>
+    <plurals name="commerce_page_promo_ends_in_days">
+        <item quantity="one">Završava za %1$d dan</item>
+        <item quantity="other">Završava za %1$d dana</item>
+    </plurals>
+    <plurals name="commerce_page_reviews_count">
+        <item quantity="one">%1$d osvrt</item>
+        <item quantity="other">%1$d osvrta</item>
+    </plurals>
+    <plurals name="commerce_page_reviews_star_count">
+        <item quantity="few">%1$d zvjezdice</item>
+        <item quantity="other">%1$d zvjezdica</item>
+    </plurals>
+    <plurals name="countdown_sticker_day">
+        <item quantity="other">dani</item>
+    </plurals>
+    <plurals name="countdown_sticker_hour">
+        <item quantity="other">h</item>
+    </plurals>
+    <plurals name="countdown_sticker_minute">
+        <item quantity="other">min</item>
+    </plurals>
+    <plurals name="countdown_sticker_month">
+        <item quantity="other">mj.</item>
+    </plurals>
+    <plurals name="countdown_sticker_second">
+        <item quantity="other">s</item>
+    </plurals>
+    <plurals name="countdown_timer_days_remaining">
+        <item quantity="one">Završava za %1$d dan</item>
+        <item quantity="other">Završava za %1$d dana</item>
+    </plurals>
+    <plurals name="cutout_anything_sticker_not_saved_due_to_max_saved_limit_description">
+        <item quantity="other">Možete spremiti određeni broj prilagođenih naljepnica (njih %1$s)</item>
+    </plurals>
+    <plurals name="cutouts_multi_attribution_sheet_option">
+        <item quantity="other">Prikaži izrezane naljepnice</item>
+    </plurals>
+    <plurals name="desktop_browser_tasks_count">
+        <item quantity="other">Broj zadataka preglednika: %1$d</item>
+    </plurals>
+    <plurals name="dialog_user_bulk_unblocked_title">
+        <item quantity="one">Deblokiran je %1$d korisnički račun</item>
+        <item quantity="few">Deblokirana su %1$d korisnička računa</item>
+        <item quantity="other">Deblokirano je %1$d korisničkih računa</item>
+    </plurals>
+    <plurals name="direct_activity_indicator_seen_by_count">
+        <item quantity="other">Vidjeli: %1$s</item>
+    </plurals>
+    <plurals name="direct_add_member_dialog_message_without_all">
+        <item quantity="other">Vidjet će prethodne poruke iz ovog razgovora.</item>
+    </plurals>
+    <plurals name="direct_blocked_users_in_channel_title">
+        <item quantity="one">U kanalu je %1$d korisnički račun koji ste blokirali</item>
+        <item quantity="few">U kanalu su %1$d korisnička računa koja ste blokirali</item>
+        <item quantity="other">U kanalu je %1$d korisničkih računa koje ste blokirali</item>
+    </plurals>
+    <plurals name="direct_blocked_users_in_community_chat_title">
+        <item quantity="one">U razgovoru sudjeluje %1$d korisnički račun koji ste blokirali</item>
+        <item quantity="few">U razgovoru sudjeluju %1$d korisnička računa koja ste blokirali</item>
+        <item quantity="other">U razgovoru sudjeluje %1$d korisničkih računa koje ste blokirali</item>
+    </plurals>
+    <plurals name="direct_blocked_users_in_group_title">
+        <item quantity="one">U razgovoru je %1$d korisnički račun koji ste blokirali</item>
+        <item quantity="few">U razgovoru su %1$d korisnička računa koje ste blokirali</item>
+        <item quantity="other">U razgovoru je %1$d korisničkih računa koje ste blokirali</item>
+    </plurals>
+    <plurals name="direct_broadcast_chats_max_collaborators_message">
+        <item quantity="other">U kanalu odjednom možete imati samo %1$d suradnika.</item>
+    </plurals>
+    <plurals name="direct_community_chat_join_requests">
+        <item quantity="other">Zahtjevi za pridruživanje razgovoru (%1$s)</item>
+    </plurals>
+    <plurals name="direct_community_chat_sticker_subtitle">
+        <item quantity="one">Razgovor u zajednici • %1$s član</item>
+        <item quantity="few">Razgovor u zajednici • %1$s člana</item>
+        <item quantity="other">Razgovor u zajednici • %1$s članova</item>
+    </plurals>
+    <plurals name="direct_community_chat_waitlist">
+        <item quantity="other">Lista čekanja (%1$s)</item>
+    </plurals>
+    <plurals name="direct_cutout_stickers_deletion_dialog_message">
+        <item quantity="other">Izbrisat će se svi videouradci i priče koje su drugi korisnici kreirali s ovim naljepnicama. Videouradci i priče koje ste kreirali neće se izbrisati, ali više nećete moći pristupiti tim naljepnicama niti ih ponovno upotrijebiti.</item>
+    </plurals>
+    <plurals name="direct_cutout_stickers_deletion_dialog_title">
+        <item quantity="one">Izbrisati %1$d naljepnicu?</item>
+        <item quantity="few">Izbrisati %1$d naljepnice?</item>
+        <item quantity="other">Izbrisati %1$d naljepnica?</item>
+    </plurals>
+    <plurals name="direct_cutout_stickers_deletion_failed">
+        <item quantity="one">Brisanje %1$d naljepnice nije uspjelo. Pokušajte ponovno.</item>
+        <item quantity="few">Brisanje %1$d naljepnice nije uspjelo. Pokušajte ponovno.</item>
+        <item quantity="other">Brisanje %1$d naljepnica nije uspjelo. Pokušajte ponovno.</item>
+    </plurals>
+    <plurals name="direct_delete_message_toast">
+        <item quantity="one">%1$d poruka izbrisana je za vas.</item>
+        <item quantity="few">%1$d poruke izbrisane su za vas.</item>
+        <item quantity="other">%1$d poruka izbrisano je za vas.</item>
+    </plurals>
+    <plurals name="direct_digest_is_active_x_hours_ago">
+        <item quantity="other">Posljednja aktivnost prije %1$d h</item>
+    </plurals>
+    <plurals name="direct_digest_is_active_x_mins_ago">
+        <item quantity="other">Posljednja aktivnost prije %1$d min</item>
+    </plurals>
+    <plurals name="direct_faq_import_bottom_button_footer">
+        <item quantity="one">Odaberite najviše %1$d pitanje</item>
+        <item quantity="other">Odaberite najviše %1$d pitanja</item>
+    </plurals>
+    <plurals name="direct_faq_import_max_limit_reached_message">
+        <item quantity="other">Ne možete uvesti više od %1$d pitanja</item>
+    </plurals>
+    <plurals name="direct_feature_limits_blocked_composer_title_days">
+        <item quantity="other">Ne možete slati poruke tijekom %1$s dana</item>
+    </plurals>
+    <plurals name="direct_feature_limits_blocked_composer_title_hours">
+        <item quantity="other">Ne možete slati poruke tijekom %1$s h</item>
+    </plurals>
+    <plurals name="direct_fragment_broadcast_chats_members_subtitle">
+        <item quantity="one">%1$s član</item>
+        <item quantity="few">%1$s člana</item>
+        <item quantity="other">%1$s članova</item>
+    </plurals>
+    <plurals name="direct_frequently_asked_questions_headline_in_feed">
+        <item quantity="other">Najčešća pitanja</item>
+    </plurals>
+    <plurals name="direct_inbox_discovery_channels_custom_snippet_social_context">
+        <item quantity="one">Pridružuje se %1$s i još %2$s član</item>
+        <item quantity="few">Pridružuje se %1$s i još %2$s člana</item>
+        <item quantity="other">Pridružuje se %1$s i još %2$s članova</item>
+    </plurals>
+    <plurals name="direct_max_recipients_reached_body">
+        <item quantity="few">U grupi može biti najviše %1$s osobe. Ograničite broj osoba na %1$s (uključujući sebe) da biste uspješno stvorili ovu grupu.</item>
+        <item quantity="other">U grupi može biti najviše %1$s osoba. Ograničite broj osoba na %1$s (uključujući sebe) da biste uspješno stvorili ovu grupu.</item>
+    </plurals>
+    <plurals name="direct_media_composer_send_button_description">
+        <item quantity="other">Pošalji %1$s</item>
+    </plurals>
+    <plurals name="direct_message_pending_secondary_title">
+        <item quantity="one">Istječe za %1$s dan</item>
+        <item quantity="other">Istječe za %1$s dana</item>
+    </plurals>
+    <plurals name="direct_messages">
+        <item quantity="few">%1$d poruke</item>
+        <item quantity="other">%1$d poruka</item>
+    </plurals>
+    <plurals name="direct_notification_summary_more_messages">
+        <item quantity="other">Broj preostalih poruka: %1$d</item>
+    </plurals>
+    <plurals name="direct_pending_group_messages_banner_expired">
+        <item quantity="other">Korisnici %1$s uklonjeni su jer vas nisu počeli pratiti u roku od sedam dana od dodavanja.</item>
+    </plurals>
+    <plurals name="direct_pending_group_messages_banner_pending">
+        <item quantity="other">Korisnik %1$s je na čekanju. Uklonit ćemo ga za sedam dana ako vas ne počne pratiti. Možete ga početi pratiti.</item>
+    </plurals>
+    <plurals name="direct_pending_requests_action_bar">
+        <item quantity="other">%1$d zahtjeva</item>
+    </plurals>
+    <plurals name="direct_permissions_choice_delete_revamp_bottom_sheet_body">
+        <item quantity="other">Možete i sakriti nove poruke u tim razgovorima tako da ih automatski pošaljete u mapu skrivenih zahtjeva.</item>
+    </plurals>
+    <plurals name="direct_permissions_choice_delete_revamp_bottom_sheet_body_spam">
+        <item quantity="other">Možete i sakriti nove poruke u tim razgovorima tako da ih automatski pošaljete u mapu neželjenog sadržaja.</item>
+    </plurals>
+    <plurals name="direct_permissions_choice_delete_revamp_bottom_sheet_title">
+        <item quantity="other">Izbrisati zahtjeve za poruku?</item>
+    </plurals>
+    <plurals name="direct_permissions_choice_delete_x_chats">
+        <item quantity="other">Trajno izbrisati %1$d razgovora?</item>
+    </plurals>
+    <plurals name="direct_permissions_inviter_follower_count_with_string_parameter">
+        <item quantity="other">%1$s pratitelja</item>
+    </plurals>
+    <plurals name="direct_poll_message_total_votes_text">
+        <item quantity="other">%1$s glasova</item>
+    </plurals>
+    <plurals name="direct_scheduled_message_bar_header">
+        <item quantity="one">%1$d zakazana poruka</item>
+        <item quantity="few">%1$d zakazane poruke</item>
+        <item quantity="other">%1$d zakazanih poruka</item>
+    </plurals>
+    <plurals name="direct_search_see_all_threads">
+        <item quantity="other">Prikaži sve (%1$d)</item>
+    </plurals>
+    <plurals name="direct_thread_agents_requests_title">
+        <item quantity="other">Zahtjevi za pridruživanje muza (%1$d)</item>
+    </plurals>
+    <plurals name="direct_thread_agents_section_title">
+        <item quantity="other">Agenti za Muse (%1$d)</item>
+    </plurals>
+    <plurals name="direct_thread_n_new_messages">
+        <item quantity="one">%1$d nova poruka</item>
+        <item quantity="few">%1$d nove poruke</item>
+        <item quantity="other">%1$d novih poruka</item>
+    </plurals>
+    <plurals name="direct_thread_n_unwatched_reels">
+        <item quantity="one">%1$d videouradak koji niste pogledali</item>
+        <item quantity="few">%1$d videouratka koja niste pogledali</item>
+        <item quantity="other">%1$d videouradaka koje niste pogledali</item>
+    </plurals>
+    <plurals name="direct_threads">
+        <item quantity="one">%1$d razgovor</item>
+        <item quantity="other">%1$d razgovora</item>
+    </plurals>
+    <plurals name="direct_welcome_message_edit_character_limit_reached_error">
+        <item quantity="one">Poruka dobrodošlice ograničena je na %1$d znak.</item>
+        <item quantity="few">Poruka dobrodošlice ograničena je na %1$d znaka.</item>
+        <item quantity="other">Poruka dobrodošlice ograničena je na %1$d znakova.</item>
+    </plurals>
+    <plurals name="distribution_chart_views_text">
+        <item quantity="one">%1$s pregled</item>
+        <item quantity="other">%1$s pregleda</item>
+    </plurals>
+    <plurals name="dmm_after_viewed_action_log_turn_on_message_expiration_duration_days_for_after_send_messages">
+        <item quantity="one">Nove poruke nestat će %1$d dan nakon slanja.</item>
+        <item quantity="other">Nove poruke nestat će %1$d dana nakon slanja.</item>
+    </plurals>
+    <plurals name="dmm_after_viewed_action_log_turn_on_message_expiration_duration_days_for_after_viewed_messages">
+        <item quantity="other">Nove poruke i reakcije nestat će %1$d dana nakon što ih svi vide.</item>
+    </plurals>
+    <plurals name="dmm_after_viewed_action_log_turn_on_message_expiration_duration_hours_for_after_send_messages">
+        <item quantity="other">Nove poruke nestat će %1$d h nakon slanja.</item>
+    </plurals>
+    <plurals name="dmm_after_viewed_action_log_turn_on_message_expiration_duration_hours_for_after_viewed_messages">
+        <item quantity="other">Nove poruke i reakcije nestat će %1$d h nakon što ih svi vide.</item>
+    </plurals>
+    <plurals name="dmm_after_viewed_action_log_turn_on_message_expiration_duration_minutes_for_after_send_messages">
+        <item quantity="other">Nove poruke nestat će %1$d min nakon slanja.</item>
+    </plurals>
+    <plurals name="dmm_after_viewed_action_log_turn_on_message_expiration_duration_minutes_for_after_viewed_messages">
+        <item quantity="other">Nove poruke i reakcije nestat će %1$d min nakon što ih svi vide.</item>
+    </plurals>
+    <plurals name="dmm_after_viewed_action_log_turn_on_message_expiration_duration_seconds_for_after_send_messages">
+        <item quantity="other">Nove poruke nestat će %1$d s nakon slanja.</item>
+    </plurals>
+    <plurals name="dmm_after_viewed_action_log_turn_on_message_expiration_duration_seconds_for_after_viewed_messages">
+        <item quantity="other">Nove poruke i reakcije nestat će %1$d s nakon što ih svi vide.</item>
+    </plurals>
+    <plurals name="ends_in">
+        <item quantity="other">Završava u %1$s</item>
+    </plurals>
+    <plurals name="ends_on">
+        <item quantity="other">Završava %1$s</item>
+    </plurals>
+    <plurals name="event_join_requests_banner_body">
+        <item quantity="one">%1$d zahtjev za pridruživanje ovom grupnom razgovoru.</item>
+        <item quantity="other">%1$d zahtjeva za pridruživanje ovom grupnom razgovoru.</item>
+    </plurals>
+    <plurals name="exo_controls_fastforward_by_amount_description">
+        <item quantity="one">Premotavanje unaprijed za %d sekundu</item>
+        <item quantity="few">Premotavanje unaprijed za %d sekunde</item>
+        <item quantity="other">Premotavanje unaprijed za %d sekundi</item>
+    </plurals>
+    <plurals name="exo_controls_rewind_by_amount_description">
+        <item quantity="one">Premotavanje unatrag za %d sekundu</item>
+        <item quantity="few">Premotavanje unatrag za %d sekunde</item>
+        <item quantity="other">Premotavanje unatrag za %d sekundi</item>
+    </plurals>
+    <plurals name="feed_products_hidden_row">
+        <item quantity="one">%1$d artikl skriven je iz ove objave</item>
+        <item quantity="few">%1$d artikla skrivena su iz ove objave</item>
+        <item quantity="other">%1$d artikala skriveno je iz ove objave</item>
+    </plurals>
+    <plurals name="feed_shopping_pill_shop_products">
+        <item quantity="other">Kupi artikle</item>
+    </plurals>
+    <plurals name="find_similar_detected_products">
+        <item quantity="one">Prepoznat je %1$d artikl</item>
+        <item quantity="few">Prepoznata su %1$d artikla</item>
+        <item quantity="other">Prepoznato je %1$d artikala</item>
+    </plurals>
+    <plurals name="follow_badge">
+        <item quantity="one">%1$d pratitelj</item>
+        <item quantity="other">%1$d pratitelja</item>
+    </plurals>
+    <plurals name="follow_count">
+        <item quantity="other">%1$d pratitelja</item>
+    </plurals>
+    <plurals name="followed_by_x_and_n_others">
+        <item quantity="other">Prate %1$s i &lt;font face=sans-serif-medium>njih još %2$s&lt;/font></item>
+    </plurals>
+    <plurals name="followed_by_x_plus_n">
+        <item quantity="other">Prate %1$s i njih još %2$s</item>
+    </plurals>
+    <plurals name="followed_by_x_plus_n_others">
+        <item quantity="other">Prate %1$s&lt;font face=sans-serif-medium>njih još +%2$s&lt;/font></item>
+    </plurals>
+    <plurals name="followed_by_x_y_and_n_others">
+        <item quantity="other">Prate %1$s, %2$s i &lt;font face=sans-serif-medium>njih još %3$s&lt;/font></item>
+    </plurals>
+    <plurals name="followed_by_x_y_z_and_n_others">
+        <item quantity="other">Prate %1$s, %2$s, %3$s i &lt;font face=sans-serif-medium>njih još %4$s&lt;/font></item>
+    </plurals>
+    <plurals name="followers_with_count">
+        <item quantity="other">Pratitelja: %1$s</item>
+    </plurals>
+    <plurals name="following_tab_limited_list_footer_text">
+        <item quantity="other">I &lt;b>njih još %1$s&lt;/b></item>
+    </plurals>
+    <plurals name="friend_apps_instants_new_count">
+        <item quantity="one">%1$d nova</item>
+        <item quantity="few">%1$d nove</item>
+        <item quantity="other">%1$d novih</item>
+    </plurals>
+    <plurals name="friend_apps_notes_new_count">
+        <item quantity="one">%1$d nova</item>
+        <item quantity="few">%1$d nove</item>
+        <item quantity="other">%1$d novih</item>
+    </plurals>
+    <plurals name="friend_map_event_liked_by_formatted_count">
+        <item quantity="other">%1$s označuje sa \"sviđa mi se\"</item>
+    </plurals>
+    <plurals name="friend_map_event_liked_by_username_and_others">
+        <item quantity="one">%1$s i još %2$s drugi označuju sa \"sviđa mi se\"</item>
+        <item quantity="few">%1$s i još %2$s druga označuju sa \"sviđa mi se\"</item>
+        <item quantity="other">%1$s i još %2$s drugih označuju sa \"sviđa mi se\"</item>
+    </plurals>
+    <plurals name="full_screen_reel_reshare_attribution_others_label">
+        <item quantity="other">%1$s i njih još %2$d</item>
+    </plurals>
+    <plurals name="gallery_formats_picker_edit_selection_n_photos">
+        <item quantity="few">%1$d fotografije</item>
+        <item quantity="other">%1$d fotografija</item>
+    </plurals>
+    <plurals name="gallery_formats_picker_edit_selection_n_photos_one_video">
+        <item quantity="few">%1$d fotografije i 1 videozapis</item>
+        <item quantity="other">%1$d fotografija i 1 videozapis</item>
+    </plurals>
+    <plurals name="gallery_formats_picker_edit_selection_n_videos">
+        <item quantity="other">%1$d videozapisa</item>
+    </plurals>
+    <plurals name="gallery_formats_picker_edit_selection_one_photo_n_videos">
+        <item quantity="other">1 fotografija i %1$d videozapisa</item>
+    </plurals>
+    <plurals name="gallery_reframe_replace_x_clips">
+        <item quantity="other">Zamijenite isječke (njih %1$d)</item>
+    </plurals>
+    <plurals name="gallery_unplayable_media_some_left_message">
+        <item quantity="one">%1$d videozapis ne može se urediti na ovom uređaju i uklonjen je. Ostale stavke i dalje će se dodati.</item>
+        <item quantity="few">%1$d videozapisa ne mogu se urediti na ovom uređaju i uklonjena su. Ostale stavke i dalje će se dodati.</item>
+        <item quantity="other">%1$d videozapisa ne može se urediti na ovom uređaju i uklonjeno je. Ostale stavke i dalje će se dodati.</item>
+    </plurals>
+    <plurals name="game_hub_catalog_play_count">
+        <item quantity="one">%1$s igra</item>
+        <item quantity="few">%1$s igre</item>
+        <item quantity="other">%1$s igrara</item>
+    </plurals>
+    <plurals name="game_hub_high_score">
+        <item quantity="one">Najbolji rezultat: %1$s bod</item>
+        <item quantity="few">Najbolji rezultat: %1$s boda</item>
+        <item quantity="other">Najbolji rezultat: %1$s bodova</item>
+    </plurals>
+    <plurals name="granted_extension_time_hours">
+        <item quantity="other">Još %1$d h</item>
+    </plurals>
+    <plurals name="granted_extension_time_minutes">
+        <item quantity="other">Još %1$d min</item>
+    </plurals>
+    <plurals name="grid_carousel_n_photos_one_video">
+        <item quantity="few">%1$d fotografije i 1 videozapis korisnika %2$s u retku %3$d, stupac %4$d</item>
+        <item quantity="other">%1$d fotografija i 1 videozapis korisnika %2$s u retku %3$d, stupac %4$d</item>
+    </plurals>
+    <plurals name="grid_carousel_one_photo_n_videos">
+        <item quantity="other">1 fotografija i %1$d videozapisa korisnika %2$s u retku %3$d, stupac %4$d</item>
+    </plurals>
+    <plurals name="group_follower_heading">
+        <item quantity="one">%1$s pratitelj</item>
+        <item quantity="other">%1$s pratitelja</item>
+    </plurals>
+    <plurals name="group_link_preview_subscribers">
+        <item quantity="other">%1$d pretplatnika</item>
+    </plurals>
+    <plurals name="hall_pass_followers_count">
+        <item quantity="one">%1$d pratitelj</item>
+        <item quantity="other">%1$d pratitelja</item>
+    </plurals>
+    <plurals name="hatch_agent_permission_checkout_expires_in_hours">
+        <item quantity="other">Istječe za %1$d h</item>
+    </plurals>
+    <plurals name="hatch_agent_permission_checkout_expires_in_minutes">
+        <item quantity="other">Istječe za %1$d min</item>
+    </plurals>
+    <plurals name="hatch_agent_permission_composer_review">
+        <item quantity="one">%1$d zadatak treba pregledati</item>
+        <item quantity="few">%1$d zadatka treba pregledati</item>
+        <item quantity="other">%1$d zadataka treba pregledati</item>
+    </plurals>
+    <plurals name="hatch_agent_permission_flight_passenger_count">
+        <item quantity="one">%1$d putnik</item>
+        <item quantity="other">%1$d putnika</item>
+    </plurals>
+    <plurals name="hatch_agent_permission_pending_card_text">
+        <item quantity="one">%1$d zadatak treba pregledati</item>
+        <item quantity="few">%1$d zadatka treba pregledati</item>
+        <item quantity="other">%1$d zadataka treba pregledati</item>
+    </plurals>
+    <plurals name="hatch_agent_permission_shopify_item_count">
+        <item quantity="one">%1$d artikl</item>
+        <item quantity="few">%1$d artikla</item>
+        <item quantity="other">%1$d artikala</item>
+    </plurals>
+    <plurals name="hatch_chat_inbox_unread">
+        <item quantity="other">Broj nepročitanih poruka: %1$d</item>
+    </plurals>
+    <plurals name="hatch_connector_catalog_custom_count">
+        <item quantity="other">%1$d osoba za povezivanje</item>
+    </plurals>
+    <plurals name="hatch_facepile_one_friend_and_others">
+        <item quantity="other">%1$s i njih još %2$d upotrebljavaju Muse.</item>
+    </plurals>
+    <plurals name="hatch_facepile_three_friends_and_others">
+        <item quantity="other">%1$s, %2$s, %3$s i njih još %4$d upotrebljavaju Muse.</item>
+    </plurals>
+    <plurals name="hatch_facepile_two_friends_and_others">
+        <item quantity="other">%1$s, %2$s i njih još %3$d upotrebljavaju Muse.</item>
+    </plurals>
+    <plurals name="hatch_flight_details_carry_on_bags">
+        <item quantity="one">%1$d komad ručne prtljage</item>
+        <item quantity="other">%1$d komada ručne prtljage</item>
+    </plurals>
+    <plurals name="hatch_flight_details_checked_bags">
+        <item quantity="one">%1$d predana torba</item>
+        <item quantity="few">%1$d predane torbe</item>
+        <item quantity="other">%1$d predanih torbi</item>
+    </plurals>
+    <plurals name="hatch_flight_stops">
+        <item quantity="other">%1$d zaustavljanja</item>
+    </plurals>
+    <plurals name="hatch_generic_list_flight_stops">
+        <item quantity="one">%1$d zaustavljanje</item>
+        <item quantity="other">%1$d zaustavljanja</item>
+    </plurals>
+    <plurals name="hatch_image_options_multi_selection_message">
+        <item quantity="other">Mogućnosti %1$s</item>
+    </plurals>
+    <plurals name="hatch_image_options_use_images">
+        <item quantity="one">Upotrijebi %1$d sliku</item>
+        <item quantity="few">Upotrijebi %1$d slike</item>
+        <item quantity="other">Upotrijebi %1$d slika</item>
+    </plurals>
+    <plurals name="hatch_pdp_returns_free_for_days">
+        <item quantity="other">Besplatni povrati u roku od %1$d dana</item>
+    </plurals>
+    <plurals name="hatch_pdp_returns_window">
+        <item quantity="other">%1$d-dnevni povrati</item>
+    </plurals>
+    <plurals name="hatch_permission_expiry_hours">
+        <item quantity="other">Privremena kartica istječe za %1$d h</item>
+    </plurals>
+    <plurals name="hatch_product_items_count">
+        <item quantity="other">Broj stavki: %1$d</item>
+    </plurals>
+    <plurals name="hatch_shopping_cart_item_count">
+        <item quantity="one">%1$d artikl</item>
+        <item quantity="few">%1$d artikla</item>
+        <item quantity="other">%1$d artikala</item>
+    </plurals>
+    <plurals name="highlight_unseen_count">
+        <item quantity="other">%1$d novih naglasaka</item>
+    </plurals>
+    <plurals name="highlight_update_text">
+        <item quantity="other">Dodano u naglaske</item>
+    </plurals>
+    <plurals name="horizontal_notification_text">
+        <item quantity="other">%1$d obavijesti</item>
+    </plurals>
+    <plurals name="igd_inbox_thread_batch_deletion_snack_bar_message">
+        <item quantity="other">Razgovori su izbrisani.</item>
+    </plurals>
+    <plurals name="igds_carousel_dot_position">
+        <item quantity="other">Stranica %1$d od %2$d</item>
+    </plurals>
+    <plurals name="iglive_audience_mode_close_friends_edit_option_close_friends_added">
+        <item quantity="few">%1$d osobe</item>
+        <item quantity="other">%1$d osoba</item>
+    </plurals>
+    <plurals name="iglive_chain_preview_main_text_with_guest">
+        <item quantity="other">%1$s i %2$d emitiraju uživo</item>
+    </plurals>
+    <plurals name="iglive_chain_preview_whos_watching_text">
+        <item quantity="one">%1$d korisnik gleda</item>
+        <item quantity="few">%1$d korisnika gledaju</item>
+        <item quantity="other">%1$d korisnika gleda</item>
+    </plurals>
+    <plurals name="iglive_gift_goal_gift_price">
+        <item quantity="few">%1$d zvjezdice</item>
+        <item quantity="other">%1$d zvjezdica</item>
+    </plurals>
+    <plurals name="iglive_leaderboard_facepile_description">
+        <item quantity="few">Gledaju %1$s osobe</item>
+        <item quantity="other">Gleda %1$s osoba</item>
+    </plurals>
+    <plurals name="iglive_presence_text">
+        <item quantity="one">%1$d pratitelj upravo je aktivan</item>
+        <item quantity="few">%1$d pratitelja upravo su aktivna</item>
+        <item quantity="other">%1$d pratitelja upravo je aktivno</item>
+    </plurals>
+    <plurals name="impression_count">
+        <item quantity="one">%1$d prikaz</item>
+        <item quantity="other">%1$d prikaza</item>
+    </plurals>
+    <plurals name="inbox_folder_request_thread_move_dialog_title">
+        <item quantity="other">Premjestite poruke iz grupe u:</item>
+    </plurals>
+    <plurals name="insights_hidden_products_body">
+        <item quantity="other">Ovi su artikli skriveni jer se ne prikazuju u vašem sadržaju. Sljedeći put dodajte samo ono što je istaknuto kako bi ljudi mogli dodirnuti i kupiti. %1$s</item>
+    </plurals>
+    <plurals name="insights_hidden_products_title">
+        <item quantity="other">Pregledajte artikle koji su bili skriveni</item>
+    </plurals>
+    <plurals name="lead_ad_otp_screen_code_resend_countdown">
+        <item quantity="other">%1$d s do slanja nove šifre.</item>
+    </plurals>
+    <plurals name="lead_ad_post_submission_otp_screen_code_resend_countdown">
+        <item quantity="one">Niste primili kôd? Možete ga ponovno poslati nakon %1$d sekunde.</item>
+        <item quantity="few">Niste primili kôd? Možete ga ponovno poslati nakon %1$d sekunde.</item>
+        <item quantity="other">Niste primili kôd? Možete ga ponovno poslati nakon %1$d sekundi.</item>
+    </plurals>
+    <plurals name="lead_ad_whatsapp_otp_screen_code_resend_countdown">
+        <item quantity="other">Niste primili kôd? Možete ga ponovno poslati nakon %1$d s ili odaberite drugi način provjere.</item>
+    </plurals>
+    <plurals name="lead_ads_multi_submit_continue_with_businesses_button">
+        <item quantity="other">Nastavi s %1$d poduzeća</item>
+    </plurals>
+    <plurals name="lead_gen_consumer_form_discard_confirmation_steps_left">
+        <item quantity="one">Još %1$d korak do završetka</item>
+        <item quantity="other">Još %1$d koraka do završetka</item>
+    </plurals>
+    <plurals name="like_badge">
+        <item quantity="other">Sviđa mi se: %1$d</item>
+    </plurals>
+    <plurals name="like_count">
+        <item quantity="other">Sviđa mi se: %1$d</item>
+    </plurals>
+    <plurals name="liked_by_x_and_n_others">
+        <item quantity="other">%1$s i &lt;font face=sans-serif-medium>njih još %2$s&lt;/font> označuju sa \"sviđa mi se\"</item>
+    </plurals>
+    <plurals name="liked_by_x_plus_n">
+        <item quantity="other">%1$s i njih još %2$s označuju sa \"sviđa mi se\"</item>
+    </plurals>
+    <plurals name="liked_by_x_y_and_n_others">
+        <item quantity="other">%1$s, %2$s i &lt;font face=sans-serif-medium>njih još %3$s&lt;/font> označuju sa \"sviđa mi se\"</item>
+    </plurals>
+    <plurals name="liked_by_x_y_z_and_n_others">
+        <item quantity="other">%1$s, %2$s, %3$s i &lt;font face=sans-serif-medium>njih još %4$s&lt;/font> označuju sa \"sviđa mi se\"</item>
+    </plurals>
+    <plurals name="limits_plus_reminder_day_unit">
+        <item quantity="other">dani</item>
+    </plurals>
+    <plurals name="limits_plus_reminder_week_unit">
+        <item quantity="other">tjedni</item>
+    </plurals>
+    <plurals name="limits_plus_when_row_subtext_day">
+        <item quantity="one">Za %1$d dan</item>
+        <item quantity="other">Za %1$d dana</item>
+    </plurals>
+    <plurals name="limits_plus_when_row_subtext_week">
+        <item quantity="other">Za %1$d tj.</item>
+    </plurals>
+    <plurals name="live_in_reels_watching_now_social_context">
+        <item quantity="few">%1$s upravo gledaju</item>
+        <item quantity="other">%1$s upravo gleda</item>
+    </plurals>
+    <plurals name="live_preview_in_reels_viewer_count_social_context">
+        <item quantity="few">%1$s osobe upravo gledaju</item>
+        <item quantity="other">%1$s osoba upravo gleda</item>
+    </plurals>
+    <plurals name="live_question_like_count">
+        <item quantity="other">Sviđa mi se: %1$d</item>
+    </plurals>
+    <plurals name="location_list_title">
+        <item quantity="other">%1$d mjesta</item>
+    </plurals>
+    <plurals name="longform_upload_failed_reels_unavailable">
+        <item quantity="other">Dodavanje videouradaka (njih %1$d) nije uspjelo</item>
+    </plurals>
+    <plurals name="longform_upload_posted_reels_linked">
+        <item quantity="one">Podijeljen je %1$d videouradak</item>
+        <item quantity="few">Podijeljena su %1$d videouratka</item>
+        <item quantity="other">Podijeljeno je %1$d videouradaka</item>
+    </plurals>
+    <plurals name="longform_upload_uploading_video_with_reels">
+        <item quantity="other">Prijenos videozapisa i videouradaka (njih %1$d)</item>
+    </plurals>
+    <plurals name="loot_canvas_item_detail_added_by_friends">
+        <item quantity="other">Dodalo %1$d prijatelja</item>
+    </plurals>
+    <plurals name="loot_inventory_added_by_count">
+        <item quantity="one">Dodala %1$d osoba</item>
+        <item quantity="few">Dodale %1$d osobe</item>
+        <item quantity="other">Dodalo %1$d osoba</item>
+    </plurals>
+    <plurals name="madrid_connections_follow_all">
+        <item quantity="other">Prati sve (%1$d)</item>
+    </plurals>
+    <plurals name="madrid_connections_follow_selected">
+        <item quantity="other">Prati (%1$d)</item>
+    </plurals>
+    <plurals name="madrid_ig_request_mutual_connections_count">
+        <item quantity="one">%1$d zajednička veza</item>
+        <item quantity="few">%1$d zajedničke veze</item>
+        <item quantity="other">%1$d zajedničkih veza</item>
+    </plurals>
+    <plurals name="madrid_ig_request_mutual_followers_count">
+        <item quantity="one">%1$d zajednički pratitelj</item>
+        <item quantity="few">%1$d zajednička pratitelja</item>
+        <item quantity="other">%1$d zajedničkih pratitelja</item>
+    </plurals>
+    <plurals name="madrid_ig_request_mutual_followers_with_name">
+        <item quantity="other">%1$s i njih još %2$d</item>
+    </plurals>
+    <plurals name="media_event_sheet_liked_by_count">
+        <item quantity="few">%1$s osobe</item>
+        <item quantity="other">%1$s osoba</item>
+    </plurals>
+    <plurals name="media_event_sheet_liked_by_username_and_others">
+        <item quantity="other">%1$s i njih još %2$s</item>
+    </plurals>
+    <plurals name="meta_one_edit_link_time_remaining">
+        <item quantity="few">Meta One · Preostaju %1$d min za uređivanje</item>
+        <item quantity="other">Meta One · Preostaje %1$d min za uređivanje</item>
+    </plurals>
+    <plurals name="meta_one_upgrade_dialog_current_links">
+        <item quantity="one">%1$d poveznica</item>
+        <item quantity="other">%1$d poveznice</item>
+    </plurals>
+    <plurals name="meta_one_upgrade_dialog_more_links">
+        <item quantity="few">Još %1$d poveznice</item>
+        <item quantity="other">Još %1$d poveznica</item>
+    </plurals>
+    <plurals name="meta_verified_edit_link_time_remaining">
+        <item quantity="few">Preostaju %1$d min za uređivanje</item>
+        <item quantity="other">Preostaje %1$d min za uređivanje</item>
+    </plurals>
+    <plurals name="moonshot_camera_new_instants_count">
+        <item quantity="one">%1$d novi</item>
+        <item quantity="few">%1$d nova</item>
+        <item quantity="other">%1$d novih</item>
+    </plurals>
+    <plurals name="msys_add_friend_banner_subtitle">
+        <item quantity="one">%1$d zajednički prijatelj</item>
+        <item quantity="few">%1$d zajednička prijatelja</item>
+        <item quantity="other">%1$d zajedničkih prijatelja</item>
+    </plurals>
+    <plurals name="msys_ds_4xu0wn">
+        <item quantity="one">Šalje %1$d fotografiju</item>
+        <item quantity="few">Šalje %1$d fotografije</item>
+        <item quantity="other">Šalje %1$d fotografija</item>
+    </plurals>
+    <plurals name="msys_ds_FqxrU">
+        <item quantity="one">%1$d novi prijatelj</item>
+        <item quantity="few">%1$d nova prijatelja</item>
+        <item quantity="other">%1$d novih prijatelja</item>
+    </plurals>
+    <plurals name="msys_ds_Tey2G">
+        <item quantity="one">%1$s šalje %2$d fotografiju</item>
+        <item quantity="few">%1$s šalje %2$d fotografije</item>
+        <item quantity="other">%1$s šalje %2$d fotografija</item>
+    </plurals>
+    <plurals name="msys_ds_l81ip">
+        <item quantity="one">Poslali ste %1$d fotografiju</item>
+        <item quantity="few">Poslali ste %1$d fotografije</item>
+        <item quantity="other">Poslali ste %1$d fotografija</item>
+    </plurals>
+    <plurals name="msys_ds_lceem">
+        <item quantity="one">%1$s šalje %2$d fotografiju.</item>
+        <item quantity="few">%1$s šalje %2$d fotografije.</item>
+        <item quantity="other">%1$s šalje %2$d fotografija.</item>
+    </plurals>
+    <plurals name="msys_frx_report_confirmation_title_multiple_participants">
+        <item quantity="other">Prijaviti razgovor sa %1$s, %2$s i njih još %3$d?</item>
+    </plurals>
+    <plurals name="msys_gcu_countdown_banner_duration_in_days">
+        <item quantity="one">za %1$d dan</item>
+        <item quantity="other">za %1$d dana</item>
+    </plurals>
+    <plurals name="msys_gcu_countdown_banner_duration_in_hours">
+        <item quantity="other">za %1$d h</item>
+    </plurals>
+    <plurals name="msys_group_invite_unconnected_members_context_line">
+        <item quantity="one">Niste povezani s %1$d članom</item>
+        <item quantity="few">Niste povezani s %1$d člana</item>
+        <item quantity="other">Niste povezani s %1$d članova</item>
+    </plurals>
+    <plurals name="msys_homebase_authorize_newly_enabled_admin_message">
+        <item quantity="other">%1$s kreira Homebase za ovaj razgovor. Sljedećih %2$d poruka podijelit će se s AI-jem kako bi se kreirali događaji i zadaci.</item>
+    </plurals>
+    <plurals name="msys_homebase_authorize_reauthorized_admin_message">
+        <item quantity="other">%1$s nastavlja s dijeljenjem poruka Homebase AI-ja za sljedećih %2$d poruka u ovom razgovoru.</item>
+    </plurals>
+    <plurals name="msys_homebase_local_authorize_newly_enabled_admin_message">
+        <item quantity="other">Kreirali ste Homebase za ovaj razgovor. Sljedećih %1$d poruka podijelit će se s AI-jem za kreiranje događaja i zadataka.</item>
+    </plurals>
+    <plurals name="msys_homebase_local_authorize_reauthorized_admin_message">
+        <item quantity="other">Nastavili ste dijeljenje poruka Homebase AI-ja za sljedećih %1$d poruka u ovom razgovoru.</item>
+    </plurals>
+    <plurals name="msys_jewel_aggregate_message_request_body">
+        <item quantity="one">Imate %1$d novi zahtjev za poruku</item>
+        <item quantity="few">Imate %1$d nova zahtjeva za poruku</item>
+        <item quantity="other">Imate %1$d novih zahtjeva za poruku</item>
+    </plurals>
+    <plurals name="msys_local_user_added_many_participants_to_group">
+        <item quantity="other">Dodali ste korisnika %1$s i njih još %2$d u grupu.</item>
+    </plurals>
+    <plurals name="msys_local_user_removed_many_patricipants_from_group">
+        <item quantity="other">Uklonili ste korisnika %1$s i njih još %2$d iz grupe.</item>
+    </plurals>
+    <plurals name="msys_lsrtc__call__unnamed_raised_hands">
+        <item quantity="other">Podignutih ruku: %1$d</item>
+    </plurals>
+    <plurals name="msys_lsrtc__rooms__pending_join_requests">
+        <item quantity="one">%1$d korisnik čeka pridruživanje</item>
+        <item quantity="other">%1$d korisnika čeka pridruživanje</item>
+    </plurals>
+    <plurals name="msys_magic_word_changed_by_theme_multiple">
+        <item quantity="one">Dodan je %1$d tekstni efekt iz teme %2$s: %3$s</item>
+        <item quantity="few">Dodana su %1$d tekstna efekta iz teme %2$s: %3$s</item>
+        <item quantity="other">Dodano je %1$d tekstnih efekata iz teme %2$s: %3$s</item>
+    </plurals>
+    <plurals name="msys_magic_word_changed_with_adding_and_removing_by_local_user">
+        <item quantity="one">Promijenili ste %1$d tekstni efekt.</item>
+        <item quantity="few">Promijenili ste %1$d tekstna efekta.</item>
+        <item quantity="other">Promijenili ste %1$d tekstnih efekata.</item>
+    </plurals>
+    <plurals name="msys_magic_word_changed_with_adding_and_removing_by_other_user">
+        <item quantity="one">%1$s mijenja %2$d tekstni efekt.</item>
+        <item quantity="few">%1$s mijenja %2$d tekstna efekta.</item>
+        <item quantity="other">%1$s mijenja %2$d tekstnih efekata.</item>
+    </plurals>
+    <plurals name="msys_magic_word_changed_with_multiple_adding_by_local_user">
+        <item quantity="one">Postavili ste %1$d tekstni efekt %2$s</item>
+        <item quantity="few">Postavili ste %1$d tekstna efekta %2$s</item>
+        <item quantity="other">Postavili ste %1$d tekstnih efekata %2$s</item>
+    </plurals>
+    <plurals name="msys_magic_word_changed_with_multiple_adding_by_other_user">
+        <item quantity="one">%1$s postavlja %2$d tekstni efekt %3$s</item>
+        <item quantity="few">%1$s postavlja %2$d tekstna efekta %3$s</item>
+        <item quantity="other">%1$s postavlja %2$d tekstnih efekata %3$s</item>
+    </plurals>
+    <plurals name="msys_magic_word_changed_with_multiple_removing_by_local_user">
+        <item quantity="one">Uklonili ste %1$d tekstni efekt.</item>
+        <item quantity="few">Uklonili ste %1$d tekstna efekta.</item>
+        <item quantity="other">Uklonili ste %1$d tekstnih efekata.</item>
+    </plurals>
+    <plurals name="msys_magic_word_changed_with_multiple_removing_by_other_user">
+        <item quantity="one">%1$s uklanja %2$d tekstni efekt.</item>
+        <item quantity="few">%1$s uklanja %2$d tekstna efekta.</item>
+        <item quantity="other">%1$s uklanja %2$d tekstnih efekata.</item>
+    </plurals>
+    <plurals name="msys_n_days">
+        <item quantity="other">Broj dana: %1$d</item>
+    </plurals>
+    <plurals name="msys_n_hours">
+        <item quantity="other">%1$d h</item>
+    </plurals>
+    <plurals name="msys_n_minutes">
+        <item quantity="other">%1$d min</item>
+    </plurals>
+    <plurals name="msys_n_seconds">
+        <item quantity="other">%1$d s</item>
+    </plurals>
+    <plurals name="msys_notification_n_days_ago">
+        <item quantity="one">Prije %1$d dan</item>
+        <item quantity="other">Prije %1$d dana</item>
+    </plurals>
+    <plurals name="msys_notification_n_hours_ago">
+        <item quantity="other">Prije %1$d h</item>
+    </plurals>
+    <plurals name="msys_notification_n_minutes_ago">
+        <item quantity="other">Prije %1$d min</item>
+    </plurals>
+    <plurals name="msys_notification_n_seconds_ago">
+        <item quantity="other">prije %1$d s</item>
+    </plurals>
+    <plurals name="msys_participant_added_local_user_and_many_participants_to_group">
+        <item quantity="other">%1$s dodaje vas i njih još %2$d u grupu.</item>
+    </plurals>
+    <plurals name="msys_participant_added_many_other_participants_to_group">
+        <item quantity="other">%1$s dodaje %2$s i njih još %3$d u grupu.</item>
+    </plurals>
+    <plurals name="msys_participant_removed_local_user_and_many_users_from_group">
+        <item quantity="other">%1$s uklanja vas i njih još %2$d iz grupe.</item>
+    </plurals>
+    <plurals name="msys_participant_removed_many_other_participants_from_group">
+        <item quantity="other">%1$s uklanja %2$s i njih još %3$d iz grupe.</item>
+    </plurals>
+    <plurals name="msys_people_will_see_chat_history">
+        <item quantity="other">Ove će osobe moći vidjeti povijest razgovora</item>
+    </plurals>
+    <plurals name="msys_pinned_banner_storytelling_prompt_count">
+        <item quantity="other">%1$d upita</item>
+    </plurals>
+    <plurals name="msys_pinned_banner_storytelling_response_count">
+        <item quantity="other">%1$d odgovora</item>
+    </plurals>
+    <plurals name="msys_shared_album_local_user_added_to_album">
+        <item quantity="one">Dodali ste %1$d stavku u album %2$s.</item>
+        <item quantity="few">Dodali ste %1$d stavke u album %2$s.</item>
+        <item quantity="other">Dodali ste %1$d stavki u album %2$s.</item>
+    </plurals>
+    <plurals name="msys_shared_album_local_user_removed_album_content">
+        <item quantity="one">Uklonili ste %1$d stavku iz albuma %2$s.</item>
+        <item quantity="few">Uklonili ste %1$d stavke iz albuma %2$s.</item>
+        <item quantity="other">Uklonili ste %1$d stavki iz albuma %2$s.</item>
+    </plurals>
+    <plurals name="msys_shared_album_participant_added_to_album">
+        <item quantity="one">%1$s dodaje %2$d stavku u album %3$s.</item>
+        <item quantity="few">%1$s dodaje %2$d stavke u album %3$s.</item>
+        <item quantity="other">%1$s dodaje %2$d stavki u album %3$s.</item>
+    </plurals>
+    <plurals name="msys_shared_album_participant_removed_album_content">
+        <item quantity="one">%1$s uklanja %2$d stavku iz albuma %3$s.</item>
+        <item quantity="few">%1$s uklanja %2$d stavke iz albuma %3$s.</item>
+        <item quantity="other">%1$s uklanja %2$d stavki iz albuma %3$s.</item>
+    </plurals>
+    <plurals name="msys_unknown_user_add_local_user_and_many_participants_to_group">
+        <item quantity="other">Vi i njih još %1$d dodani ste u grupu.</item>
+    </plurals>
+    <plurals name="msys_unknown_user_added_many_participants_to_group">
+        <item quantity="other">%1$s i njih još %2$d dodani su u grupu.</item>
+    </plurals>
+    <plurals name="msys_unknown_user_removed_local_user_and_many_participants_from_group">
+        <item quantity="other">Vi i njih još %1$d uklonjeni ste iz grupe.</item>
+    </plurals>
+    <plurals name="msys_unknown_user_removed_many_participants_from_group">
+        <item quantity="other">%1$s i njih još %2$d uklonjeni su iz grupe.</item>
+    </plurals>
+    <plurals name="msys_you_added_people">
+        <item quantity="one">Dodali ste %1$d osobu</item>
+        <item quantity="few">Dodali ste %1$d osobe</item>
+        <item quantity="other">Dodali ste %1$d osoba</item>
+    </plurals>
+    <plurals name="msys_you_added_people_with_names">
+        <item quantity="other">Dodali ste korisnike %1$s, %2$s i njih još %3$d</item>
+    </plurals>
+    <plurals name="msys_you_sent_photos">
+        <item quantity="one">Poslali ste %1$d fotografiju.</item>
+        <item quantity="few">Poslali ste %1$d fotografije.</item>
+        <item quantity="other">Poslali ste %1$d fotografija.</item>
+    </plurals>
+    <plurals name="multi_author_story_view_count_nux_photo_title_plural">
+        <item quantity="other">Vaša fotografija nalazi se u priči %1$s i još %2$s drugih.</item>
+    </plurals>
+    <plurals name="multi_author_story_view_count_nux_video_title_plural">
+        <item quantity="other">Vaš videozapis nalazi se u priči %1$s i još %2$s drugih.</item>
+    </plurals>
+    <plurals name="multi_effects_with_title_styled">
+        <item quantity="one">&lt;b>%1$s&lt;/b> i još %3$s efekt</item>
+        <item quantity="few">&lt;b>%1$s&lt;/b> i još %3$s efekta</item>
+        <item quantity="other">&lt;b>%1$s&lt;/b> i još %3$s efekata</item>
+    </plurals>
+    <plurals name="multi_select_count">
+        <item quantity="other">Odabrano (%1$d)</item>
+    </plurals>
+    <plurals name="multi_select_dialog_delete_channel_title">
+        <item quantity="one">Izbrisati %1$d kanal?</item>
+        <item quantity="other">Izbrisati %1$d kanala?</item>
+    </plurals>
+    <plurals name="multi_select_dialog_delete_chat_title">
+        <item quantity="one">Želite li izbrisati %1$d razgovor?</item>
+        <item quantity="other">Želite li izbrisati %1$d razgovora?</item>
+    </plurals>
+    <plurals name="multi_select_footer_button_accept">
+        <item quantity="other">Prihvati (%1$d)</item>
+    </plurals>
+    <plurals name="multi_select_footer_button_delete">
+        <item quantity="other">Izbriši (%1$d)</item>
+    </plurals>
+    <plurals name="multi_select_footer_button_folder_general">
+        <item quantity="other">Općenito (%1$d)</item>
+    </plurals>
+    <plurals name="multi_select_footer_button_folder_primary">
+        <item quantity="other">Primarno (%1$d)</item>
+    </plurals>
+    <plurals name="n_people_follow_p_feedback_row">
+        <item quantity="other">&lt;font face=sans-serif-medium>%1$s ljudi&lt;/font> prati korisnika %2$s</item>
+    </plurals>
+    <plurals name="new_leads_count">
+        <item quantity="one">Dobili ste %1$d novog potencijalnog klijenta.</item>
+        <item quantity="few">Dobili ste %1$d nova potencijalna klijenta.</item>
+        <item quantity="other">Dobili ste %1$d novih potencijalnih klijenata.</item>
+    </plurals>
+    <plurals name="new_post_badge">
+        <item quantity="other">Nove objave</item>
+    </plurals>
+    <plurals name="note_tray_friend_map_entrypoint_nearby_label">
+        <item quantity="other">U blizini: %1$s i njih još %2$d</item>
+    </plurals>
+    <plurals name="note_tray_friend_map_entrypoint_sharing_label">
+        <item quantity="other">%1$s i njih još %2$d</item>
+    </plurals>
+    <plurals name="notes_comments_count_label">
+        <item quantity="one">%1$d komentar</item>
+        <item quantity="other">%1$d komentara</item>
+    </plurals>
+    <plurals name="notes_dsp_self_note_save_count_text">
+        <item quantity="one">%1$d prijatelj je dodao u aplikacije za glazbu</item>
+        <item quantity="few">%1$d prijatelja dodaju u aplikacije za glazbu</item>
+        <item quantity="other">%1$d prijatelja dodaje u aplikacije za glazbu</item>
+    </plurals>
+    <plurals name="notes_poll_response_count_label">
+        <item quantity="other">%1$d odgovora</item>
+    </plurals>
+    <plurals name="notes_view_comments_count_label">
+        <item quantity="one">Prikaži %1$d komentar</item>
+        <item quantity="other">Prikaži %1$d komentara</item>
+    </plurals>
+    <plurals name="notification_badge">
+        <item quantity="one">%1$d obavijest</item>
+        <item quantity="other">%1$d obavijesti</item>
+    </plurals>
+    <plurals name="num_collections_formatted">
+        <item quantity="one">%1$d zbirka artikala</item>
+        <item quantity="few">%1$d zbirke artikala</item>
+        <item quantity="other">%1$d zbirki artikala</item>
+    </plurals>
+    <plurals name="num_products_formatted">
+        <item quantity="one">%1$d artikl</item>
+        <item quantity="few">%1$d artikla</item>
+        <item quantity="other">%1$d artikala</item>
+    </plurals>
+    <plurals name="number_of_comments">
+        <item quantity="one">%1$s komentar</item>
+        <item quantity="other">%1$s komentara</item>
+    </plurals>
+    <plurals name="number_of_likes">
+        <item quantity="other">Sviđa mi se: %1$s</item>
+    </plurals>
+    <plurals name="number_of_plays">
+        <item quantity="other">Pregleda: %1$s</item>
+    </plurals>
+    <plurals name="number_of_posts">
+        <item quantity="few">%1$s objave</item>
+        <item quantity="other">%1$s objava</item>
+    </plurals>
+    <plurals name="number_of_public_posts">
+        <item quantity="one">%1$s javna objava</item>
+        <item quantity="few">%1$s javne objave</item>
+        <item quantity="other">%1$s javnih objava</item>
+    </plurals>
+    <plurals name="number_of_reactions">
+        <item quantity="other">Oznake \"sviđa mi se\" i reakcije: %1$s</item>
+    </plurals>
+    <plurals name="number_of_shares">
+        <item quantity="other">Podijeljeno %1$s puta</item>
+    </plurals>
+    <plurals name="number_of_views">
+        <item quantity="one">Pregledano %1$s put</item>
+        <item quantity="other">Pregledano %1$s puta</item>
+    </plurals>
+    <plurals name="on_this_day_subtitle">
+        <item quantity="other">Na današnji dan prije %1$d g.</item>
+    </plurals>
+    <plurals name="on_x_countries">
+        <item quantity="few">Uključeno (%1$d države)</item>
+        <item quantity="other">Uključeno (%1$d država)</item>
+    </plurals>
+    <plurals name="our_story_people_count">
+        <item quantity="one">%1$d osoba</item>
+        <item quantity="few">%1$d osobe</item>
+        <item quantity="other">%1$d ljudi</item>
+    </plurals>
+    <plurals name="partnered_with_x_and_n_others">
+        <item quantity="other">U partnerstvu sa %1$s i &lt;font face=sans-serif-medium>njih još %2$s&lt;/font></item>
+    </plurals>
+    <plurals name="pending_group_adds_others_not_added_plurals_toast">
+        <item quantity="other">%1$s njih još %2$d nisu dodani.</item>
+    </plurals>
+    <plurals name="pending_promoted_posts">
+        <item quantity="one">Imate %1$d oglas na čekanju.</item>
+        <item quantity="other">Imate %1$d oglasa na čekanju.</item>
+    </plurals>
+    <plurals name="personal_dictionary_description_too_long_error">
+        <item quantity="one">Opisi mogu sadržavati najviše %1$d lik.</item>
+        <item quantity="few">Opisi mogu sadržavati najviše %1$d lika.</item>
+        <item quantity="other">Opisi mogu sadržavati najviše %1$d likova.</item>
+    </plurals>
+    <plurals name="personal_dictionary_keyword_limit_error">
+        <item quantity="one">Možete dodati najviše %1$d ključnu riječ.</item>
+        <item quantity="few">Možete dodati najviše %1$d ključne riječi.</item>
+        <item quantity="other">Možete dodati najviše %1$d ključnih riječi.</item>
+    </plurals>
+    <plurals name="personal_dictionary_keyword_too_long_error">
+        <item quantity="one">Ključne riječi mogu sadržavati najviše %1$d lik.</item>
+        <item quantity="few">Ključne riječi mogu sadržavati najviše %1$d lika.</item>
+        <item quantity="other">Ključne riječi mogu sadržavati najviše %1$d likova.</item>
+    </plurals>
+    <plurals name="personal_dictionary_keyword_too_short_error">
+        <item quantity="one">Ključne riječi moraju sadržavati najmanje %1$d znak.</item>
+        <item quantity="few">Ključne riječi moraju sadržavati najmanje %1$d znaka.</item>
+        <item quantity="other">Ključne riječi moraju sadržavati najmanje %1$d znakova.</item>
+    </plurals>
+    <plurals name="plus_n_followers">
+        <item quantity="one">Još %1$s pratitelj</item>
+        <item quantity="other">Još %1$s pratitelja</item>
+    </plurals>
+    <plurals name="pocket_install_sheet_social_context_multiple">
+        <item quantity="few">%1$s i još %2$d osobe upotrebljavaju Pocket</item>
+        <item quantity="other">%1$s i još %2$d osoba upotrebljava Pocket</item>
+    </plurals>
+    <plurals name="post_live_broadcaster_user_pay_summary_info">
+        <item quantity="one">Zaradili ste otprilike %1$s od %2$s značke.</item>
+        <item quantity="other">Zaradili ste otprilike %1$s od %2$s znački.</item>
+    </plurals>
+    <plurals name="post_live_viewer_count">
+        <item quantity="other">%1$s, %2$s i njih još %3$d pogledali su vaš videoprijenos uživo.</item>
+    </plurals>
+    <plurals name="post_live_viewer_user_pay_summary_info">
+        <item quantity="one">Kupili ste %2$d značku. %1$s vidjet će popis svih kupaca znački.</item>
+        <item quantity="few">Kupili ste %2$d značke. %1$s vidjet će popis svih kupaca znački.</item>
+        <item quantity="other">Kupili ste %2$d znački. %1$s vidjet će popis svih kupaca znački.</item>
+    </plurals>
+    <plurals name="preferred_languages_add_sheet_add_button">
+        <item quantity="other">Dodajte jezike</item>
+    </plurals>
+    <plurals name="preloads_montage_threads_badge_headline">
+        <item quantity="one">Imate (%1$d) nepročitanu obavijest na Threadsu.</item>
+        <item quantity="few">Imate (%1$d) nepročitane obavijesti na Threadsu.</item>
+        <item quantity="other">Imate (%1$d) nepročitanih obavijesti na Threadsu.</item>
+    </plurals>
+    <plurals name="premium_reactions_likes_sheet_header">
+        <item quantity="one">Uključuje %1$s premium reakciju.</item>
+        <item quantity="few">Uključuje %1$s premium reakcije.</item>
+        <item quantity="other">Uključuje %1$s premium reakcija.</item>
+    </plurals>
+    <plurals name="premium_reactions_likes_sheet_header_crossposted">
+        <item quantity="one">Uključuje premium reakcije s Instagrama (%1$s), reakcije s Facebooka (%2$s) i %3$s pregled iz obje aplikacije.</item>
+        <item quantity="other">Uključuje premium reakcije s Instagrama (%1$s), reakcije s Facebooka (%2$s) i %3$s pregleda iz obje aplikacije.</item>
+    </plurals>
+    <plurals name="premium_reactions_likes_sheet_header_crossposted_no_fb_reactions">
+        <item quantity="one">Uključuje premium reakcije (njih %1$s) i %2$s pregled s Facebooka.</item>
+        <item quantity="other">Uključuje premium reakcije (njih %1$s) i %2$s pregleda s Facebooka.</item>
+    </plurals>
+    <plurals name="product_tag_relevance_tip_composer_alert">
+        <item quantity="other">Ovi se artikli možda neće prikazati u vašem videouratku. %1$s</item>
+    </plurals>
+    <plurals name="product_tag_relevance_tip_composer_alert_enforced">
+        <item quantity="other">Ovi se artikli neće prikazati u vašem videouratku. %1$s</item>
+    </plurals>
+    <plurals name="product_tag_relevance_tip_composer_upsell">
+        <item quantity="other">Otključajte poveznice na artikle u ovom videouratku. %1$s</item>
+    </plurals>
+    <plurals name="product_tag_relevance_tip_details_footer">
+        <item quantity="other">I dalje možete dijeliti, ali se ovi artikli možda neće prikazati. Ponovno ćemo provjeriti kada izvršite promjene.</item>
+    </plurals>
+    <plurals name="product_tag_relevance_tip_details_footer_enforced">
+        <item quantity="other">I dalje možete dijeliti, ali artikli se neće prikazati. Ponovo ćemo provjeriti nakon što unesete izmjene.</item>
+    </plurals>
+    <plurals name="product_tag_relevance_tip_details_link_subtitle">
+        <item quantity="other">Poveznice na artikle prikazuju se samo kada se artikli jasno prikazuju u vašem videozapisu.</item>
+    </plurals>
+    <plurals name="product_tag_relevance_tip_details_link_title">
+        <item quantity="other">Poveznice na artikle možda se neće prikazivati ​​u ovom videouratku</item>
+    </plurals>
+    <plurals name="product_tag_relevance_tip_details_link_title_enforced">
+        <item quantity="other">Veze na artikle neće se prikazati u ovom videouratku</item>
+    </plurals>
+    <plurals name="product_tagging_post_product_limit_reached">
+        <item quantity="one">Možete dodati najviše %1$d artikl. Uklonite artikl da biste dodali novi.</item>
+        <item quantity="few">Možete dodati najviše %1$d artikla. Uklonite artikl da biste dodali novi.</item>
+        <item quantity="other">Možete dodati najviše %1$d artikala. Uklonite artikl da biste dodali novi.</item>
+    </plurals>
+    <plurals name="product_tagging_suggested_products">
+        <item quantity="other">Dostupni su prijedlozi</item>
+    </plurals>
+    <plurals name="profile_header_followers_lc">
+        <item quantity="other">pratitelji</item>
+    </plurals>
+    <plurals name="profile_picture_update_text">
+        <item quantity="other">Nova slika profila</item>
+    </plurals>
+    <plurals name="profile_user_list_follower_with_count">
+        <item quantity="other">Pratitelja: %1$s</item>
+    </plurals>
+    <plurals name="profile_user_list_group_profile_admins_with_count">
+        <item quantity="one">%1$s administrator</item>
+        <item quantity="other">%1$s administratora</item>
+    </plurals>
+    <plurals name="profile_user_list_group_profile_blocked_with_count">
+        <item quantity="other">Blokirano: %1$s</item>
+    </plurals>
+    <plurals name="profile_user_list_group_profile_members_with_count">
+        <item quantity="one">%1$s član</item>
+        <item quantity="few">%1$s člana</item>
+        <item quantity="other">%1$s članova</item>
+    </plurals>
+    <plurals name="promote_ad_tools_n_ads_overlay">
+        <item quantity="other">%1$d oglasa</item>
+    </plurals>
+    <plurals name="prompt_used_by_people">
+        <item quantity="other">&lt;b>%1$s&lt;/b> i &lt;b>njih još %2$s&lt;/b> dodaju sadržaj</item>
+    </plurals>
+    <plurals name="quick_snap_archive_delete_confirmation_title">
+        <item quantity="other">Izbrisati brze snimke (njih %1$d)?</item>
+    </plurals>
+    <plurals name="quick_snap_archive_shared_with_people_count">
+        <item quantity="other">%1$d korisnika</item>
+    </plurals>
+    <plurals name="quick_snap_archive_video_duration_seconds">
+        <item quantity="other">%1$d s</item>
+    </plurals>
+    <plurals name="quick_snap_camera_mention_chip_count">
+        <item quantity="few">%1$d osobe</item>
+        <item quantity="other">%1$d osoba</item>
+    </plurals>
+    <plurals name="quick_snap_camera_mention_limit_toast">
+        <item quantity="one">Možete spomenuti najviše %1$d osobu</item>
+        <item quantity="few">Možete spomenuti najviše %1$d osobe</item>
+        <item quantity="other">Možete spomenuti najviše %1$d osoba</item>
+    </plurals>
+    <plurals name="quick_snap_corner_stack_arc_text_instants">
+        <item quantity="other">BRZIH SNIMKI: %1$s</item>
+    </plurals>
+    <plurals name="quick_snap_corner_stack_arc_text_new">
+        <item quantity="one">%1$s NOVA</item>
+        <item quantity="few">%1$s NOVE</item>
+        <item quantity="other">%1$s NOVIH</item>
+    </plurals>
+    <plurals name="quick_snap_moods_v2_other_participant_content_description">
+        <item quantity="one">Upotrebljava još %1$d korisnik</item>
+        <item quantity="few">Upotrebljavaju još %1$d korisnika</item>
+        <item quantity="other">Upotrebljava još %1$d korisnika</item>
+    </plurals>
+    <plurals name="quick_snap_viewer_mention_chip_count">
+        <item quantity="few">%1$d osobe</item>
+        <item quantity="other">%1$d osoba</item>
+    </plurals>
+    <plurals name="quiz_voter_count_on_surfaces">
+        <item quantity="other">%1$s odgovora · Odgovori</item>
+    </plurals>
+    <plurals name="quiz_voter_count_on_surfaces_voted_viewer">
+        <item quantity="one">%1$s odgovor · Prikaži</item>
+        <item quantity="other">%1$s odgovora · Prikaži</item>
+    </plurals>
+    <plurals name="recipient_picker_close_friends_count">
+        <item quantity="few">%1$s osobe</item>
+        <item quantity="other">%1$s osoba</item>
+    </plurals>
+    <plurals name="reel_dashboard_poll_result_option_tally_label">
+        <item quantity="other">glasovi za %1$s</item>
+    </plurals>
+    <plurals name="reel_dashboard_slider_results_summary">
+        <item quantity="other">%1$d ljudi odgovara. Ovo je prosječni odgovor.</item>
+    </plurals>
+    <plurals name="reel_netego_threads_in_stories_likes">
+        <item quantity="few">%1$s oznake \"sviđa mi se\"</item>
+        <item quantity="other">%1$s oznaka \"sviđa mi se\"</item>
+    </plurals>
+    <plurals name="reel_netego_threads_in_stories_replies">
+        <item quantity="other">%1$s odgovora</item>
+    </plurals>
+    <plurals name="reel_products_hidden_snackbar_message">
+        <item quantity="one">%1$d je artikl skriven jer se ne prikazuje u vašem videouratku.</item>
+        <item quantity="few">%1$d su artikla skrivena jer se ne prikazuju u vašem videouratku.</item>
+        <item quantity="other">%1$d je artikala skriveno jer se ne prikazuju u vašem videouratku.</item>
+    </plurals>
+    <plurals name="reel_story_digest_header_button_accessibility_label">
+        <item quantity="few">Još %1$d priče</item>
+        <item quantity="other">Još %1$d priča</item>
+    </plurals>
+    <plurals name="reel_story_digest_header_button_label">
+        <item quantity="other">Još %1$d</item>
+    </plurals>
+    <plurals name="reel_story_friend_digest_attribution_label_with_count">
+        <item quantity="other">Još %1$d priča</item>
+    </plurals>
+    <plurals name="remove_spam_followers_title_plu">
+        <item quantity="other">Ukloniti %1$s pratitelja?</item>
+    </plurals>
+    <plurals name="remove_x_non_recip_followers_confirmation">
+        <item quantity="other">Ukloniti %1$s pratitelja?</item>
+    </plurals>
+    <plurals name="removed_spam_followers_async_title">
+        <item quantity="other">Uklanja se %1$s pratitelja</item>
+    </plurals>
+    <plurals name="removed_spam_followers_sync_title">
+        <item quantity="one">Uklonjen je %1$s pratitelj.</item>
+        <item quantity="few">Uklonjena su %1$s pratitelja.</item>
+        <item quantity="other">Uklonjeno je %1$s pratitelja.</item>
+    </plurals>
+    <plurals name="reposted_by_x_and_n_others">
+        <item quantity="other">Ponovno objavljuju %1$s i &lt;font face=sans-serif-medium>njih još %2$s&lt;/font></item>
+    </plurals>
+    <plurals name="reshare_metadata_text">
+        <item quantity="other">Ponovno podijeljeno: %1$s</item>
+    </plurals>
+    <plurals name="restrict_group_chat_warning_message_user_overflow">
+        <item quantity="one">%1$s, %2$s i još %3$d korisnički račun koji ste ograničili</item>
+        <item quantity="few">%1$s, %2$s i još %3$d korisnička računa koje ste ograničili</item>
+        <item quantity="other">%1$s, %2$s i još %3$d korisničkih računa koje ste ograničili</item>
+    </plurals>
+    <plurals name="rff_message_sender_footer_text">
+        <item quantity="one">Poslali ste %1$d preporuku.</item>
+        <item quantity="few">Poslali ste %1$d preporuke.</item>
+        <item quantity="other">Poslali ste %1$d preporuka.</item>
+    </plurals>
+    <plurals name="rff_message_sent_confirmation">
+        <item quantity="one">Poslana je %1$d preporuka.</item>
+        <item quantity="few">Poslane su %1$d preporuke.</item>
+        <item quantity="other">Poslano je %1$d preporuka.</item>
+    </plurals>
+    <plurals name="riff_error_not_saved_due_to_max_saved_limit_description">
+        <item quantity="other">Možete spremiti određeni broj prilagođenih naljepnica (njih %1$s)</item>
+    </plurals>
+    <plurals name="row_comment_combined_crosspost_threads_only">
+        <item quantity="one">Pogledajte %1$s odgovor na Threadsu</item>
+        <item quantity="other">Pogledajte %1$s odgovora na Threadsu</item>
+    </plurals>
+    <plurals name="saved_collection_add_collaborator_dialog_title_more_than_two_users_username_text">
+        <item quantity="other">%1$s, %2$s i njih još %3$d</item>
+    </plurals>
+    <plurals name="search_social_context_new_post">
+        <item quantity="other">Nove objave</item>
+    </plurals>
+    <plurals name="search_social_context_x_new_post">
+        <item quantity="one">%1$s nova objava</item>
+        <item quantity="few">%1$s nove objave</item>
+        <item quantity="other">%1$s novih objava</item>
+    </plurals>
+    <plurals name="segmented_video_block_blacklist_subtitle">
+        <item quantity="one">%1$d je videozapis blokiran u nekim državama.</item>
+        <item quantity="few">%1$d su videozapisa blokirana u nekim državama.</item>
+        <item quantity="other">%1$d je videozapisa blokirano u nekim državama.</item>
+    </plurals>
+    <plurals name="segmented_video_block_global_subtitle">
+        <item quantity="one">%1$d je videozapis blokiran.</item>
+        <item quantity="few">%1$d su videozapisa blokirana.</item>
+        <item quantity="other">%1$d je videozapisa blokirano.</item>
+    </plurals>
+    <plurals name="segmented_video_block_whitelist_subtitle">
+        <item quantity="one">%1$d je videozapis dostupan samo u nekim državama.</item>
+        <item quantity="few">%1$d su videozapisa dostupna samo u nekim državama.</item>
+        <item quantity="other">%1$d je videozapisa dostupno samo u nekim državama.</item>
+    </plurals>
+    <plurals name="selection_max_reached">
+        <item quantity="other">Ne možete odabrati više od %1$d komentara odjednom.</item>
+    </plurals>
+    <plurals name="series_insights_episode_likes_content_description">
+        <item quantity="other">%1$d. epizoda, oznaka \"sviđa mi se\": %2$s</item>
+    </plurals>
+    <plurals name="series_insights_episode_views_content_description">
+        <item quantity="other">%1$d. epizoda, %2$s pregleda</item>
+    </plurals>
+    <plurals name="settings_panavision_public_bottom_sheet_follow_request_label">
+        <item quantity="one">Svi će se zahtjevi za praćenje na čekanju automatski odobriti ako ih odmah ne izbrišete. Pregledajte %1$s zahtjev za praćenje na čekanju.</item>
+        <item quantity="other">Svi će se zahtjevi za praćenje na čekanju automatski odobriti ako ih odmah ne izbrišete. Pregledajte %1$s zahtjeva za praćenje na čekanju.</item>
+    </plurals>
+    <plurals name="sfd_comment_sheet_more_comments">
+        <item quantity="one">Još %1$s komentar</item>
+        <item quantity="other">Još %1$s komentara</item>
+    </plurals>
+    <plurals name="share_count_text">
+        <item quantity="other">%1$s dijeljenja</item>
+    </plurals>
+    <plurals name="sharesheet_creator_guidance_bottomsheet_subtitle">
+        <item quantity="other">Pronašli smo prilike (njih %1$d) za poboljšanje vašeg videouratka prije nego što ga podijelite na Instagramu.</item>
+    </plurals>
+    <plurals name="sharesheet_creator_guidance_bottomsheet_title">
+        <item quantity="other">Predložena rješenja</item>
+    </plurals>
+    <plurals name="shop_selector_product_count_label">
+        <item quantity="one">%1$s artikl</item>
+        <item quantity="few">%1$s artikla</item>
+        <item quantity="other">%1$s artikala</item>
+    </plurals>
+    <plurals name="shopping_cart_count_content_description">
+        <item quantity="one">U košarici imate %1$d artikl</item>
+        <item quantity="few">U košarici imate %1$d artikla</item>
+        <item quantity="other">U košarici imate %1$d artikala</item>
+    </plurals>
+    <plurals name="short_drama_episode_count">
+        <item quantity="other">Epizoda: %1$d</item>
+    </plurals>
+    <plurals name="short_drama_feed_series_attribution_from_others">
+        <item quantity="other">Od %1$s i njih još %2$d</item>
+    </plurals>
+    <plurals name="short_drama_select_reels_added_episodes">
+        <item quantity="one">Dodana je %1$d epizoda u seriju.</item>
+        <item quantity="few">Dodane su %1$d epizode u seriju.</item>
+        <item quantity="other">Dodano je %1$d epizoda u seriju.</item>
+    </plurals>
+    <plurals name="short_drama_select_reels_remaining_capacity_reached">
+        <item quantity="one">Možete dodati još samo %1$d epizodu u seriju.</item>
+        <item quantity="few">Možete dodati još samo %1$d epizode u seriju.</item>
+        <item quantity="other">Možete dodati još samo %1$d epizoda u seriju.</item>
+    </plurals>
+    <plurals name="sidechat_summarize_message">
+        <item quantity="other">Sažmi moje nepročitane poruke (njih %1$d)</item>
+    </plurals>
+    <plurals name="spam_follow_requests_subtitle">
+        <item quantity="one">%1$s zahtjev za praćenje</item>
+        <item quantity="other">%1$s zahtjeva za praćenje</item>
+    </plurals>
+    <plurals name="standalone_fundraiser_sticker_social_context">
+        <item quantity="one">%1$s donator · Prikupljeno %2$s</item>
+        <item quantity="other">%1$s donatora · Prikupljeno %2$s</item>
+    </plurals>
+    <plurals name="standalone_fundraiser_with_cohost_label">
+        <item quantity="other">&lt;b>%1$s&lt;/b> i &lt;b>%2$s others&lt;/b></item>
+    </plurals>
+    <plurals name="starts">
+        <item quantity="other">Započinje u %1$s</item>
+    </plurals>
+    <plurals name="starts_in">
+        <item quantity="other">Počinje za %1$s</item>
+    </plurals>
+    <plurals name="starts_on">
+        <item quantity="other">Započinje %1$s</item>
+    </plurals>
+    <plurals name="status_task_schedule_interval_hours">
+        <item quantity="other">Svakih %1$d h</item>
+    </plurals>
+    <plurals name="status_task_schedule_interval_minutes">
+        <item quantity="one">Svaku %1$d minutu</item>
+        <item quantity="few">Svake %1$d minute</item>
+        <item quantity="other">Svakih %1$d minuta</item>
+    </plurals>
+    <plurals name="status_task_schedule_interval_seconds">
+        <item quantity="one">Svaku %1$d sekundu</item>
+        <item quantity="few">Svake %1$d sekunde</item>
+        <item quantity="other">Svakih %1$d sekunda</item>
+    </plurals>
+    <plurals name="sticker_category_card_previews_description">
+        <item quantity="one">%1$s, prikazuje se %2$d pregled</item>
+        <item quantity="few">%1$s, prikazuju se %2$d pregleda</item>
+        <item quantity="other">%1$s, prikazuje se %2$d pregleda</item>
+    </plurals>
+    <plurals name="sticker_count_limit">
+        <item quantity="one">Tu naljepnicu možete dodati najviše %1$d put po priči</item>
+        <item quantity="other">Tu naljepnicu možete dodati najviše %1$d puta po priči</item>
+    </plurals>
+    <plurals name="stories_inapp_notification_title_and_others">
+        <item quantity="other">%1$s i njih još %2$d</item>
+    </plurals>
+    <plurals name="story_chaining_midcard_more_authors">
+        <item quantity="other">%1$d drugi</item>
+    </plurals>
+    <plurals name="story_count_label">
+        <item quantity="other">Priče: %1$d</item>
+    </plurals>
+    <plurals name="story_drafts_confirmation_title">
+        <item quantity="other">Izbrisati skice?</item>
+    </plurals>
+    <plurals name="story_superlike_viewer_text_for_heart_count">
+        <item quantity="other">%1$d super srca</item>
+    </plurals>
+    <plurals name="support_unread_messages_count">
+        <item quantity="other">Nepročitano: %1$d</item>
+    </plurals>
+    <plurals name="switcher_unpacked_notifs_birthday_reminder_string">
+        <item quantity="one">%1$d podsjetnik na rođendan</item>
+        <item quantity="other">%1$d podsjetnika na rođendan</item>
+    </plurals>
+    <plurals name="switcher_unpacked_notifs_birthday_reminder_string_with_extras">
+        <item quantity="one">%1$d podsjetnik na rođendan i njih još %2$d</item>
+        <item quantity="other">%1$d podsjetnika na rođendan i njih još %2$d</item>
+    </plurals>
+    <plurals name="switcher_unpacked_notifs_chat_string">
+        <item quantity="one">%1$d razgovor</item>
+        <item quantity="other">%1$d razgovora</item>
+    </plurals>
+    <plurals name="switcher_unpacked_notifs_chat_string_with_extras">
+        <item quantity="one">%1$d razgovor i njih još %2$d</item>
+        <item quantity="other">%1$d razgovora i njih još %2$d</item>
+    </plurals>
+    <plurals name="switcher_unpacked_notifs_comment_string">
+        <item quantity="other">Komentara: %1$d</item>
+    </plurals>
+    <plurals name="switcher_unpacked_notifs_comment_string_with_extras">
+        <item quantity="other">%1$d komentara i njih još %2$d</item>
+    </plurals>
+    <plurals name="switcher_unpacked_notifs_follow_string">
+        <item quantity="other">Prati njih %1$d</item>
+    </plurals>
+    <plurals name="switcher_unpacked_notifs_follow_string_with_extras">
+        <item quantity="other">Prati njih %1$d i još %2$d</item>
+    </plurals>
+    <plurals name="switcher_unpacked_notifs_friend_request_string">
+        <item quantity="one">%1$d zahtjev za prijateljstvo</item>
+        <item quantity="other">%1$d zahtjeva za prijateljstvo</item>
+    </plurals>
+    <plurals name="switcher_unpacked_notifs_friend_request_string_with_extras">
+        <item quantity="one">%1$d zahtjev za prijateljstvo i njih još %2$d</item>
+        <item quantity="other">%1$d zahtjeva za prijateljstvo i njih još %2$d</item>
+    </plurals>
+    <plurals name="switcher_unpacked_notifs_friend_update_string">
+        <item quantity="one">%1$d novost prijatelja</item>
+        <item quantity="other">%1$d novosti prijatelja</item>
+    </plurals>
+    <plurals name="switcher_unpacked_notifs_friend_update_string_with_extras">
+        <item quantity="one">%1$d novost prijatelja i njih još %2$d</item>
+        <item quantity="other">%1$d novosti prijatelja i njih još %2$d</item>
+    </plurals>
+    <plurals name="switcher_unpacked_notifs_group_update_string">
+        <item quantity="one">%1$d novost u grupi</item>
+        <item quantity="other">%1$d novosti u grupi</item>
+    </plurals>
+    <plurals name="switcher_unpacked_notifs_group_update_string_with_extras">
+        <item quantity="one">%1$d novost u grupi i njih još %2$d</item>
+        <item quantity="other">%1$d novosti u grupi i njih još %2$d</item>
+    </plurals>
+    <plurals name="switcher_unpacked_notifs_like_string">
+        <item quantity="other">Oznaka \"sviđa mi se\": %1$d</item>
+    </plurals>
+    <plurals name="switcher_unpacked_notifs_like_string_with_extras">
+        <item quantity="other">Oznaka \"sviđa mi se\": %1$d i njih još %2$d</item>
+    </plurals>
+    <plurals name="switcher_unpacked_notifs_reaction_string">
+        <item quantity="few">%1$d reakcije</item>
+        <item quantity="other">%1$d reakcija</item>
+    </plurals>
+    <plurals name="switcher_unpacked_notifs_reaction_string_with_extras">
+        <item quantity="few">%1$d reakcije i njih još %2$d</item>
+        <item quantity="other">%1$d reakcija i njih još %2$d</item>
+    </plurals>
+    <plurals name="tagged_accounts_plural">
+        <item quantity="other">označeni korisnički računi:</item>
+    </plurals>
+    <plurals name="template_eligibility_blocked_many">
+        <item quantity="one">Neki alati u ovom videouratku nisu podržani u predlošcima: %1$s, %2$s i još %3$d. Uklonite ih i pokušajte ponovno.</item>
+        <item quantity="other">Neki alati u ovom videouratku nisu podržani u predlošcima: %1$s, %2$s i njih još %3$d. Uklonite ih i pokušajte ponovno.</item>
+    </plurals>
+    <plurals name="template_eligibility_unsupported_many">
+        <item quantity="one">Neki alati u ovom videouratku nisu podržani u predlošcima: %1$s, %2$s i još %3$d.</item>
+        <item quantity="other">Neki alati u ovom videouratku nisu podržani u predlošcima: %1$s, %2$s i njih još %3$d.</item>
+    </plurals>
+    <plurals name="text_format_language_filter_number_of_fonts">
+        <item quantity="one">%1$d font</item>
+        <item quantity="few">%1$d fonta</item>
+        <item quantity="other">%1$d fontova</item>
+    </plurals>
+    <plurals name="thread_title_suffix_n_others">
+        <item quantity="other">…i njih još %1$d</item>
+    </plurals>
+    <plurals name="thread_title_x_and_n_others">
+        <item quantity="other">%1$s i njih još %2$d</item>
+    </plurals>
+    <plurals name="thread_title_x_y_and_n_others">
+        <item quantity="other">%1$s, %2$s i %3$s drugih</item>
+    </plurals>
+    <plurals name="thread_title_x_y_z_and_n_others">
+        <item quantity="other">%1$s, %2$s, %3$s i njih još %4$s</item>
+    </plurals>
+    <plurals name="timestamp_date_at_time">
+        <item quantity="other">%1$s u %2$s</item>
+    </plurals>
+    <plurals name="timestamp_today_at">
+        <item quantity="other">danas u %1$s</item>
+    </plurals>
+    <plurals name="timestamp_tomorrow_at">
+        <item quantity="other">sutra u %1$s</item>
+    </plurals>
+    <plurals name="trending_midcard_participant_count">
+        <item quantity="other">+ %1$s priča</item>
+    </plurals>
+    <plurals name="trending_sheet_story_count">
+        <item quantity="few">%1$s priče</item>
+        <item quantity="other">%1$s priča</item>
+    </plurals>
+    <plurals name="tt_daily_limit_near_body_blocking">
+        <item quantity="other">Danas imate još %1$d min za upotrebu aplikacije %2$s.</item>
+    </plurals>
+    <plurals name="tt_daily_limit_request_more_time_minutes">
+        <item quantity="other">Zamolite još %1$d minuta</item>
+    </plurals>
+    <plurals name="tt_duration_hours">
+        <item quantity="other">%1$d h</item>
+    </plurals>
+    <plurals name="tt_duration_minutes">
+        <item quantity="other">%1$d min</item>
+    </plurals>
+    <plurals name="tt_night_mode_near_body">
+        <item quantity="one">Dodatna noćna ograničenja započet će za %1$d minutu.</item>
+        <item quantity="few">Dodatna noćna ograničenja započet će za %1$d minute.</item>
+        <item quantity="other">Dodatna noćna ograničenja započet će za %1$d minuta.</item>
+    </plurals>
+    <plurals name="twinbox_accept_request_dialog_title">
+        <item quantity="other">Dopustiti poruke?</item>
+    </plurals>
+    <plurals name="unfollow_flagged_accounts_async_title">
+        <item quantity="one">Prestanak praćenja %1$s korisničkog računa</item>
+        <item quantity="few">Prestanak praćenja %1$s korisnička računa</item>
+        <item quantity="other">Prestanak praćenja %1$s korisničkih računa</item>
+    </plurals>
+    <plurals name="unfollow_flagged_accounts_sync_title">
+        <item quantity="one">Prestali ste pratiti %1$s korisnički račun.</item>
+        <item quantity="few">Prestali ste pratiti %1$s korisnička računa.</item>
+        <item quantity="other">Prestali ste pratiti %1$s korisničkih računa.</item>
+    </plurals>
+    <plurals name="unfollow_flagged_accounts_title_plu">
+        <item quantity="one">Želite li prestati pratiti %1$s korisnički račun označen zastavicom?</item>
+        <item quantity="few">Želite li prestati pratiti %1$s korisnička računa označena zastavicom?</item>
+        <item quantity="other">Želite li prestati pratiti %1$s korisničkih računa označenih zastavicom?</item>
+    </plurals>
+    <plurals name="unfollow_x_following_failed">
+        <item quantity="other">Zahtjev za prestanak praćenja ovih korisnika nije uspio. Pokušajte ponovo poslije.</item>
+    </plurals>
+    <plurals name="unfollow_x_following_success">
+        <item quantity="one">Prestali ste pratiti %1$s korisnički račun</item>
+        <item quantity="few">Prestali ste pratiti %1$s korisnička računa</item>
+        <item quantity="other">Prestali ste pratiti %1$s korisničkih računa</item>
+    </plurals>
+    <plurals name="unified_feedback_comments_from_fb">
+        <item quantity="one">%1$s komentar</item>
+        <item quantity="other">%1$s komentara</item>
+    </plurals>
+    <plurals name="unified_feedback_plays_from_fb">
+        <item quantity="other">%1$s prikaza</item>
+    </plurals>
+    <plurals name="unified_feedback_reactions_from_fb">
+        <item quantity="few">%1$s reakcije</item>
+        <item quantity="other">%1$s reakcija</item>
+    </plurals>
+    <plurals name="unified_feedback_views_from_fb">
+        <item quantity="one">%1$s pregled</item>
+        <item quantity="other">%1$s pregleda</item>
+    </plurals>
+    <plurals name="unseen_like_notification">
+        <item quantity="one">Imate %1$d novu oznaku \"sviđa mi se\"</item>
+        <item quantity="few">Imate %1$d nove oznake \"sviđa mi se\"</item>
+        <item quantity="other">Imate %1$d novih oznaka \"sviđa mi se\"</item>
+    </plurals>
+    <plurals name="updated_days_ago_label">
+        <item quantity="other">Ažurirano prije %1$d dana</item>
+    </plurals>
+    <plurals name="updated_hours_ago_label">
+        <item quantity="other">Ažurirano prije %1$d h</item>
+    </plurals>
+    <plurals name="updated_mins_ago_label">
+        <item quantity="other">Ažurirano prije %1$d min</item>
+    </plurals>
+    <plurals name="user_pay_badges_thanks_sticker_list_supporters_title">
+        <item quantity="other">%1$d podržavatelja</item>
+    </plurals>
+    <plurals name="user_pay_badges_thanks_sticker_notified_supporters_number">
+        <item quantity="one">Kad podijelite ovu priču, o tome ćemo obavijestiti %1$d korisnika koji je kupio značku tijekom emitiranja vašeg najnovijeg videoprijenosa uživo. Prikaži</item>
+        <item quantity="other">Kad podijelite ovu priču, o tome ćemo obavijestiti %1$d korisnika koji su kupili značku tijekom emitiranja vašeg najnovijeg videoprijenosa uživo. Prikaži</item>
+    </plurals>
+    <plurals name="videocall_join_multiple_blocked_user_message">
+        <item quantity="other">U ovom pozivu su %1$s, %2$s i njih još %3$d koje ste blokirali.</item>
+    </plurals>
+    <plurals name="view_count">
+        <item quantity="other">%1$d pregleda</item>
+    </plurals>
+    <plurals name="view_x_more_replies">
+        <item quantity="other">Prikaži još %1$d odgovora</item>
+    </plurals>
+    <plurals name="view_x_previous_replies">
+        <item quantity="other">Prikaži prethodne odgovore (njih %1$d)</item>
+    </plurals>
+    <plurals name="voter_count_on_surfaces">
+        <item quantity="one">%1$s odgovor · Glasaj</item>
+        <item quantity="other">%1$s odgovora · Glasaj</item>
+    </plurals>
+    <plurals name="voter_count_on_surfaces_voted_viewer">
+        <item quantity="one">%1$s odgovor · Prikaži</item>
+        <item quantity="other">%1$s odgovora · Prikaži</item>
+    </plurals>
+    <plurals name="voters_count">
+        <item quantity="other">%1$s odgovora</item>
+    </plurals>
+    <plurals name="x_and_n_others_follow_p">
+        <item quantity="other">%1$s i &lt;font face=sans-serif-medium>njih još %2$s &lt;/font> prate korisnika %3$s</item>
+    </plurals>
+    <plurals name="x_and_n_others_replied">
+        <item quantity="other">%1$s i &lt;b>njih još %2$s&lt;/b> odgovaraju</item>
+    </plurals>
+    <plurals name="x_and_n_others_replied_with_action">
+        <item quantity="other">%1$s i &lt;b>njih još %2$s&lt;/b> šalju odgovor · &lt;b>Odgovorite&lt;/b></item>
+    </plurals>
+    <plurals name="x_and_n_others_voted">
+        <item quantity="other">Glasali su %1$s i &lt;b>njih još %2$s&lt;/b></item>
+    </plurals>
+    <plurals name="x_and_n_others_voted_on_surfaces">
+        <item quantity="other">Glasali su %1$s i &lt;b>njih još %2$s&lt;/b> · &lt;b>Glasujte&lt;/b></item>
+    </plurals>
+    <plurals name="x_and_n_others_voted_on_surfaces_voted_viewer">
+        <item quantity="other">Glasali su %1$s i &lt;b>njih još %2$s&lt;/b> · &lt;b>Prikaži&lt;/b></item>
+    </plurals>
+    <plurals name="x_brand_partners">
+        <item quantity="one">%1$d partner za robnu marku</item>
+        <item quantity="other">%1$d partnera za robnu marku</item>
+    </plurals>
+    <plurals name="x_chats_started">
+        <item quantity="other">Započetih razgovora: %1$s</item>
+    </plurals>
+    <plurals name="x_comments_deleted">
+        <item quantity="one">Izbrisan %1$d komentar.</item>
+        <item quantity="few">Izbrisana %1$d komentara.</item>
+        <item quantity="other">Izbrisano %1$d komentara.</item>
+    </plurals>
+    <plurals name="x_days">
+        <item quantity="one">%1$s dan</item>
+        <item quantity="other">%1$s dana</item>
+    </plurals>
+    <plurals name="x_days_ago">
+        <item quantity="other">Prije %1$s dana</item>
+    </plurals>
+    <plurals name="x_days_left">
+        <item quantity="one">Još %1$s dan</item>
+        <item quantity="other">Još %1$s dana</item>
+    </plurals>
+    <plurals name="x_hours">
+        <item quantity="other">%1$s h</item>
+    </plurals>
+    <plurals name="x_hours_ago">
+        <item quantity="other">Prije %1$s h</item>
+    </plurals>
+    <plurals name="x_hours_left">
+        <item quantity="other">Još %1$s h</item>
+    </plurals>
+    <plurals name="x_locations">
+        <item quantity="few">%1$d lokacije</item>
+        <item quantity="other">%1$d lokacija</item>
+    </plurals>
+    <plurals name="x_minutes">
+        <item quantity="other">%1$s min</item>
+    </plurals>
+    <plurals name="x_minutes_ago">
+        <item quantity="other">Prije %1$s min</item>
+    </plurals>
+    <plurals name="x_minutes_left">
+        <item quantity="other">Još %1$s min</item>
+    </plurals>
+    <plurals name="x_new_post">
+        <item quantity="one">%1$d nova objava</item>
+        <item quantity="few">%1$d nove objave</item>
+        <item quantity="other">%1$d novih objava</item>
+    </plurals>
+    <plurals name="x_people">
+        <item quantity="other">%1$d ljudi</item>
+    </plurals>
+    <plurals name="x_replies_deleted">
+        <item quantity="one">Izbrisan je %1$d odgovor.</item>
+        <item quantity="few">Izbrisana su %1$d odgovora.</item>
+        <item quantity="other">Izbrisano je %1$d odgovora.</item>
+    </plurals>
+    <plurals name="x_seconds">
+        <item quantity="other">%1$s s</item>
+    </plurals>
+    <plurals name="x_seconds_ago">
+        <item quantity="other">Prije %1$s s</item>
+    </plurals>
+    <plurals name="x_seconds_left">
+        <item quantity="other">Još %1$s s</item>
+    </plurals>
+    <plurals name="x_selected">
+        <item quantity="other">Odabrano: (%1$d)</item>
+    </plurals>
+    <plurals name="x_weeks">
+        <item quantity="other">%1$s tj.</item>
+    </plurals>
+    <plurals name="x_weeks_ago">
+        <item quantity="other">Prije %1$s tj.</item>
+    </plurals>
+    <plurals name="x_weeks_left">
+        <item quantity="one">Još %1$s tjedan</item>
+        <item quantity="few">Još %1$s tjedna</item>
+        <item quantity="other">Još %1$s tjedana</item>
+    </plurals>
+    <plurals name="x_y_and_n_others_replied">
+        <item quantity="other">%1$s, %2$s i &lt;b>njih još %3$s&lt;/b> odgovaraju</item>
+    </plurals>
+    <plurals name="x_y_and_n_others_replied_with_action">
+        <item quantity="other">Odgovaraju %1$s, %2$s i &lt;b>njih još %3$s&lt;/b> · &lt;b>Odgovorite&lt;/b></item>
+    </plurals>
+    <plurals name="x_y_and_n_others_voted">
+        <item quantity="other">Glasali su %1$s, %2$s i &lt;b>njih još %3$s&lt;/b></item>
+    </plurals>
+    <plurals name="x_y_and_n_others_voted_on_surfaces">
+        <item quantity="other">Glasali su %1$s, %2$s i &lt;b>njih još %3$s&lt;/b> · &lt;b>Glasujte&lt;/b></item>
+    </plurals>
+    <plurals name="x_y_and_n_others_voted_on_surfaces_voted_viewer">
+        <item quantity="other">Glasali su %1$s, %2$s i &lt;b>njih još %3$s&lt;/b> · &lt;b>Prikaži&lt;/b></item>
+    </plurals>
+    <plurals name="x_y_z_and_n_others_follow_p">
+        <item quantity="other">%1$s, %2$s, %3$s i &lt;font face=sans-serif-medium>njih još %4$s &lt;/font> prate korisnika %5$s</item>
+    </plurals>
+    <plurals name="xmds_bottom_section_f3_header_text">
+        <item quantity="other">Drugi profili</item>
+    </plurals>
+    <plurals name="xpost_continuity_post_reply_count_subtitle">
+        <item quantity="one">Ova objava ima %1$s odgovor u Threadsu</item>
+        <item quantity="other">Ova objava ima %1$s odgovora u Threadsu</item>
+    </plurals>
+    <plurals name="xpost_continuity_reel_reply_count_subtitle">
+        <item quantity="other">Ovaj videouradak ima %1$s odgovora na Threadsu</item>
+    </plurals>
+    <plurals name="xpost_continuity_reply_count_title">
+        <item quantity="one">Pogledajte %1$s odgovor na Threadsu</item>
+        <item quantity="other">Pogledajte %1$s odgovora na Threadsu</item>
+    </plurals>
+    <plurals name="xpost_continuity_social_proof_others">
+        <item quantity="other">%1$s i njih još %2$d odgovaraju na Threadsu</item>
+    </plurals>
+    <plurals name="zar_confirm_birthday_label_with_age">
+        <item quantity="other">Datum rođenja (%1$d g.)</item>
+    </plurals>
+    <plurals name="zar_facepile_count_only">
+        <item quantity="one">%1$d osoba koju pratite već je na Facebooku.</item>
+        <item quantity="few">%1$d osobe koje pratite već su na Facebooku.</item>
+        <item quantity="other">%1$d osoba koje pratite već je na Facebooku.</item>
+    </plurals>
+    <plurals name="zar_facepile_names_and_others">
+        <item quantity="other">%1$s i njih još %2$d koje pratite već upotrebljavaju Facebook.</item>
+    </plurals>
+    <plurals name="zari_a11y_post_preview">
+        <item quantity="few">Objava autora %1$s, %2$s, %3$d reakcije</item>
+        <item quantity="other">Objava autora %1$s, %2$s, %3$d reakcija</item>
+    </plurals>
+</resources>

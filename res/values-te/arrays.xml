@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="add_comment_for_non_self_hint_variants">
+        <item>%1$s కోసం కామెంట్‌ను యాడ్ చేయి</item>
+        <item>సంభాషణను ప్రారంభించండి…</item>
+        <item>దీనిపై మీ అభిప్రాయం ఏమిటి?</item>
+    </string-array>
+    <string-array name="add_comment_for_non_self_hint_variants_with_comments">
+        <item>%1$s కోసం కామెంట్‌ను యాడ్ చేయి</item>
+        <item>సంభాషణలో చేరండి...</item>
+        <item>దీనిపై మీ అభిప్రాయం ఏమిటి?</item>
+    </string-array>
+    <string-array name="comments_sorting_options">
+        <item>అధికమంది స్పందించిన వ్యాఖ్యలు</item>
+        <item>కొత్తవి ముందుగా చూపు</item>
+    </string-array>
+    <string-array name="exo_controls_playback_speeds">
+        <item>0.25x</item>
+        <item>0.5x</item>
+        <item>0.75x</item>
+        <item>సాధారణం</item>
+        <item>1.25x</item>
+        <item>1.5x</item>
+        <item>2x</item>
+    </string-array>
+    <string-array name="notes_birthday_blocked_words">
+        <item>ఆత్మ శాంతి కలగాలి</item>
+        <item>రిప్</item>
+        <item>ప్రశాంతంగా ఉండండి</item>
+        <item>మరణించారు</item>
+        <item>ప్రేమ జ్ఞాపకాలలో</item>
+        <item>చిన్న వయస్సులోనే చనిపోయారు</item>
+        <item>స్వర్గంలో విశ్రాంతి పొందు</item>
+        <item>ద్వేషం</item>
+        <item>బాగాలేదు</item>
+        <item>నచ్చలేదు</item>
+        <item>😭</item>
+        <item>🥺</item>
+        <item>😢</item>
+        <item>😥</item>
+        <item>😪</item>
+        <item>😓</item>
+        <item>😔</item>
+        <item>☹️</item>
+        <item>😕</item>
+        <item>🙁</item>
+        <item>😟</item>
+        <item>😞</item>
+        <item>🪦</item>
+        <item>💔</item>
+        <item>🕊</item>
+        <item>🤬</item>
+        <item>😡</item>
+        <item>⚰️</item>
+        <item>⚱</item>
+        <item>❤️‍🩹</item>
+    </string-array>
+    <string-array name="notes_birthday_trigger_words">
+        <item>పుట్టినరోజు శుభాకాంక్షలు</item>
+        <item>జన్మదిన శుభాకాంక్షలు</item>
+        <item>హ్యాపీబర్త్‌డే</item>
+        <item>పుట్టినరోజు సందడి</item>
+        <item>ఏదైనా కోరుకోండి</item>
+        <item>పుట్టినరోజు క్వీన్</item>
+        <item>పుట్టినరోజు కింగ్</item>
+        <item>నా పుట్టినరోజు</item>
+        <item>🎂</item>
+        <item>🎁</item>
+        <item>🎈</item>
+        <item>🥳</item>
+        <item>🎉</item>
+    </string-array>
+    <string-array name="quiz_sticker_answer_row_hint_text">
+        <item>ఎంపిక 1</item>
+        <item>ఎంపిక 2</item>
+        <item>ఎంపిక 3</item>
+        <item>ఎంపిక 4</item>
+    </string-array>
+</resources>

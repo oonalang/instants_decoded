@@ -1,0 +1,1920 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="add_mentioned_users_success_message">
+        <item quantity="other">উল্লেখ যোগ করা হয়েছে।</item>
+    </plurals>
+    <plurals name="agent_permission_requested_time_days">
+        <item quantity="other">%1$d দিন আগে</item>
+    </plurals>
+    <plurals name="agent_permission_requested_time_hours">
+        <item quantity="other">%1$d ঘণ্টা আগে</item>
+    </plurals>
+    <plurals name="agent_permission_requested_time_minutes">
+        <item quantity="other">%1$d মিনিট আগে</item>
+    </plurals>
+    <plurals name="ai_character_memory_settings_delete_confirmation_body">
+        <item quantity="other">আপনার আসল মেসেজ চ্যাটে থেকে যাবে এবং AI এখনও তা রেফারেন্স হিসাবে ব্যবহার করতে পারবে।</item>
+    </plurals>
+    <plurals name="ai_chat_messages_count_text">
+        <item quantity="one">1টি মেসেজ</item>
+        <item quantity="other">%1$s টি মেসেজ</item>
+    </plurals>
+    <plurals name="ai_home_chats_count">
+        <item quantity="other">%1$sটি মেসেজ</item>
+    </plurals>
+    <plurals name="ai_memory_settings_delete_confirmation_body">
+        <item quantity="other">আপনার আসল মেসেজ চ্যাটে থেকে যাবে এবং এরপরেও Meta AI এটি রেফারেন্স হিসাবে ব্যবহার করতে পারে।</item>
+    </plurals>
+    <plurals name="ai_restyle_preset_usage_count_with_effect_label">
+        <item quantity="other">এফেক্ট • %1$sটি স্টোরিতে ব্যবহার করা হয়েছে</item>
+    </plurals>
+    <plurals name="ai_restyle_preset_usage_count_without_effect_label">
+        <item quantity="other">%1$sটি স্টোরিতে ব্যবহার করা হয়েছে</item>
+    </plurals>
+    <plurals name="ai_subscription_multiple_delete_popup_title">
+        <item quantity="one">1টি আপডেট বাদ দিতে চান?</item>
+        <item quantity="other">%1$dটি আপডেট মুছতে চান?</item>
+    </plurals>
+    <plurals name="alt_text_popup_description">
+        <item quantity="one">দৃষ্টিশক্তিহীন লোকজনের জন্য আপনার ফটোর বর্ণনা দিন।</item>
+        <item quantity="other">দৃষ্টিশক্তিহীন লোকজনের জন্য আপনার ফটো বর্ণনা করুন।</item>
+    </plurals>
+    <plurals name="anonymous_comments_message">
+        <item quantity="one">{original_post}-এ 1টি কমেন্ট দেখুন।</item>
+        <item quantity="other">{original_post}-এ %1$dটি কমেন্ট দেখুন।</item>
+    </plurals>
+    <plurals name="anonymous_likers_message">
+        <item quantity="one">{original_post}-এ 1টি লাইক দেখুন।</item>
+        <item quantity="other">{original_post}-এ %1$dটি লাইক দেখুন।</item>
+    </plurals>
+    <plurals name="approve_x_comments_dialog_body">
+        <item quantity="one">আপনি 1টি কমেন্ট বেছে নিয়েছেন। আপনি কোনো জবাব অনুমোদন করলে, অরিজিনাল কমেন্টটিও অনুমোদিত হবে।</item>
+        <item quantity="other">আপনি %1$dটি কমেন্ট বেছে নিয়েছেন। আপনি কোনো জবাব অনুমোদন করলে, অরিজিনাল কমেন্টটিও অনুমোদিত হবে।</item>
+    </plurals>
+    <plurals name="approve_x_comments_dialog_primary_button">
+        <item quantity="other">কমেন্ট অনুমোদন করুন</item>
+    </plurals>
+    <plurals name="approve_x_comments_dialog_title">
+        <item quantity="one">1টি কমেন্টকে অনুমোদন করবেন?</item>
+        <item quantity="other">%1$dটি কমেন্ট কি অনুমোদন করবেন?</item>
+    </plurals>
+    <plurals name="approve_x_replies_dialog_title">
+        <item quantity="one">এই জবাবটি কি অনুমোদন করবেন?</item>
+        <item quantity="other">এইসব জবাব অনুমোদন করতে চান?</item>
+    </plurals>
+    <plurals name="attribution_story_template_plural_label">
+        <item quantity="other">%1$sটি স্টোরি</item>
+    </plurals>
+    <plurals name="audience_picker_members_section_title">
+        <item quantity="one">1 জন ব্যক্তি</item>
+        <item quantity="other">%1$d জন লোক</item>
+    </plurals>
+    <plurals name="audio_mix_attribution_abbreviated">
+        <item quantity="other">%1$s ও আরও %2$dটি</item>
+    </plurals>
+    <plurals name="audio_replace_sheet_headline">
+        <item quantity="one">আপনার রিলের একটি অডিও ট্র্যাক আর উপলভ্য নেই।</item>
+        <item quantity="other">আপনার রিলের অডিও ট্র্যাক আর উপলভ্য নেই।</item>
+    </plurals>
+    <plurals name="average_time_spent_hours">
+        <item quantity="other">%1$d ঘণ্টা</item>
+    </plurals>
+    <plurals name="average_time_spent_minutes">
+        <item quantity="other">%1$d মিনিট</item>
+    </plurals>
+    <plurals name="ayt_clips_gallery_max_selection_header">
+        <item quantity="one">1টি ফটো বা ভিডিও বেছে নিন</item>
+        <item quantity="other">%1$dটি ফটো বা ভিডিও বেছে নিন</item>
+    </plurals>
+    <plurals name="barcelona_community_cards_answers_this_week">
+        <item quantity="other">%1$sটি নতুন কার্ড ·</item>
+    </plurals>
+    <plurals name="barcelona_community_cards_member_count_footer">
+        <item quantity="other">%1$s · %2$s জন সদস্য</item>
+    </plurals>
+    <plurals name="basel_bottom_sheet_social_context_text_multiple_users">
+        <item quantity="one">&lt;b>%1$s&lt;/b> এবং আরও %2$s জন Edits-এ রয়েছেন</item>
+        <item quantity="other">&lt;b>%1$s&lt;/b> এবং আরও %2$s জন Edits-এ আছেন</item>
+    </plurals>
+    <plurals name="basel_trimming_screen_time_ruler_second_label">
+        <item quantity="other">%1$d সেকেন্ড</item>
+    </plurals>
+    <plurals name="basketball_score_card_points">
+        <item quantity="one">পয়েন্ট</item>
+        <item quantity="other">পয়েন্টগুলো</item>
+    </plurals>
+    <plurals name="batch_follow_request_confirmation">
+        <item quantity="other">%1$sটি ফলো রিকোয়েস্ট নিশ্চিত করা হয়েছে।</item>
+    </plurals>
+    <plurals name="batch_follow_request_deleted_confirmation">
+        <item quantity="one">%1$sটি ফলো রিকোয়েস্ট মোছা হয়েছে।</item>
+        <item quantity="other">%1$sটি ফলো রিকোয়েস্ট মুছে ফেলা হয়েছে।</item>
+    </plurals>
+    <plurals name="batch_fr_confirmation_failed">
+        <item quantity="other">আপনার ফলো রিকোয়েস্ট এই মুহূর্তে নিশ্চিত করা যাবে না। পরে আবার চেষ্টা করুন।</item>
+    </plurals>
+    <plurals name="batch_fr_deletion_completed">
+        <item quantity="one">1টি ফলো রিকোয়েস্ট মুছে ফেলা হয়েছে।</item>
+        <item quantity="other">%1$sটি ফলো রিকোয়েস্ট মুছে ফেলা হয়েছে।</item>
+    </plurals>
+    <plurals name="batch_fr_deletion_failed">
+        <item quantity="one">আপনার ফলো রিকোয়েস্ট এই মুহূর্তে মুছে ফেলা যাবে না। পরে আবার চেষ্টা করুন।</item>
+        <item quantity="other">আপনার ফলো রিকোয়েস্ট এই মুহূর্তে মুছে ফেলা যাচ্ছে না। পরে আবার চেষ্টা করুন।</item>
+    </plurals>
+    <plurals name="batch_fr_deletion_in_progress">
+        <item quantity="one">1টি ফলো রিকোয়েস্ট মোছা হচ্ছে। এতে কিছুটা সময় লাগতে পারে।</item>
+        <item quantity="other">%1$sটি ফলো রিকোয়েস্ট মোছা হচ্ছে। এতে কিছুটা সময় লাগতে পারে।</item>
+    </plurals>
+    <plurals name="batch_non_recip_follow_failed">
+        <item quantity="one">এই ইউজারকে আপনি ফলো করতে পারেননি৷ পরে আবার চেষ্টা করুন।</item>
+        <item quantity="other">এইসব ইউজারকে আপনি ফলো করতে পারেননি। পরে আবার চেষ্টা করুন।</item>
+    </plurals>
+    <plurals name="batch_non_recip_remove_failed">
+        <item quantity="one">এই ফলোয়ারকে আপনি সরাতে পারেননি৷ পরে আবার চেষ্টা করুন।</item>
+        <item quantity="other">এইসব ফলোয়ারকে আপনি সরাতে পারেননি৷ পরে আবার চেষ্টা করুন।</item>
+    </plurals>
+    <plurals name="batch_non_recip_remove_success">
+        <item quantity="one">1 জন ফলোয়ার সরানো হয়েছে</item>
+        <item quantity="other">%1$s জন ফলোয়ার সরানো হয়েছে</item>
+    </plurals>
+    <plurals name="blend_midcard_recommended_for_x_and_n_others">
+        <item quantity="one">%1$s ও &lt;font face=sans-serif-medium>আরও 1 জনের&lt;/font> জন্য</item>
+        <item quantity="other">%1$s ও &lt;font face=sans-serif-medium>আরও %2$s জনের&lt;/font> জন্য</item>
+    </plurals>
+    <plurals name="blend_participants_x_y_z_and_n_others">
+        <item quantity="one">&lt;b>%1$s, %2$s, %3$s&lt;/b> ও &lt;b>আরও 1 জন&lt;/b> এই ব্লেন্ডে যোগ দিয়েছেন।</item>
+        <item quantity="other">&lt;b>%1$s, %2$s, %3$s&lt;/b> ও &lt;b>আরও %4$s জন&lt;/b> এই ব্লেন্ডে যোগ দিয়েছেন।</item>
+    </plurals>
+    <plurals name="blend_recommended_for_x_and_n_others">
+        <item quantity="one">%1$s ও &lt;font face=sans-serif-medium>আরও 1 জনের&lt;/font> জন্য প্রস্তাবিত</item>
+        <item quantity="other">%1$s ও &lt;font face=sans-serif-medium>আরও %2$s জনের&lt;/font> জন্য প্রস্তাবিত</item>
+    </plurals>
+    <plurals name="blend_recommended_for_x_y_and_n_others">
+        <item quantity="one">%1$s, %2$s ও &lt;font face=sans-serif-medium>আরও 1 জনের&lt;/font> জন্য প্রস্তাবিত</item>
+        <item quantity="other">%1$s, %2$s ও &lt;font face=sans-serif-medium>আরও %3$s জনের&lt;/font> জন্য প্রস্তাবিত</item>
+    </plurals>
+    <plurals name="blend_recommended_for_x_y_z_and_n_others">
+        <item quantity="one">%1$s, %2$s, %3$s ও &lt;font face=sans-serif-medium>আরও 1 জনের&lt;/font> জন্য প্রস্তাবিত</item>
+        <item quantity="other">%1$s, %2$s, %3$s ও &lt;font face=sans-serif-medium>আরও %4$s জনের&lt;/font> জন্য প্রস্তাবিত</item>
+    </plurals>
+    <plurals name="block_x_accounts_dialog_body">
+        <item quantity="one">আপনি 1টি অ্যাকাউন্ট বেছে নিয়েছেন। তারা Instagram-এ আপনার প্রোফাইল, পোস্ট বা স্টোরি খুঁজে পাবেন না।</item>
+        <item quantity="other">আপনি %1$dটি অ্যাকাউন্ট বেছে নিয়েছেন। তারা Instagram-এ আপনার প্রোফাইল, পোস্ট বা স্টোরি খুঁজে পাবেন না।</item>
+    </plurals>
+    <plurals name="block_x_accounts_dialog_primary_button">
+        <item quantity="other">অ্যাকাউন্ট ব্লক করুন</item>
+    </plurals>
+    <plurals name="block_x_accounts_dialog_title">
+        <item quantity="one">1টি অ্যাকাউন্ট ব্লক করতে চান?</item>
+        <item quantity="other">%1$dটি অ্যাকাউন্ট ব্লক করবেন?</item>
+    </plurals>
+    <plurals name="bloom_saved_reels_count">
+        <item quantity="other">%1$dটি রিল</item>
+    </plurals>
+    <plurals name="bottom_sheet_music_note_save_count">
+        <item quantity="one">%1$d জন ব্যক্তি এই গানটি Spotify-এ যোগ করেছেন</item>
+        <item quantity="other">%1$d জন লোক এই গানটি Spotify-এ যোগ করেছেন</item>
+    </plurals>
+    <plurals name="bottom_sheet_spotify_note_save_count">
+        <item quantity="one">%1$d জন ব্যক্তি আপনার নোট থেকে Spotify-তে গান যোগ করেছেন</item>
+        <item quantity="other">%1$d জন আপনার নোট থেকে গান নিয়ে Spotify-এ যোগ করেছেন</item>
+    </plurals>
+    <plurals name="bugreporter_error_not_enough_characters">
+        <item quantity="other">অন্তত %1$dটি অক্ষরের একটি বর্ণনা লিখুন</item>
+    </plurals>
+    <plurals name="bugreporter_error_not_enough_words">
+        <item quantity="other">অনুগ্রহ করে অন্তত %1$dটি শব্দের কোনো বর্ণনা লিখুন</item>
+    </plurals>
+    <plurals name="bulk_block_confirmation_toast">
+        <item quantity="one">অ্যাকাউন্ট ব্লক করা হয়েছে</item>
+        <item quantity="other">অ্যাকাউন্টগুলো ব্লক করা হয়েছে</item>
+    </plurals>
+    <plurals name="carrera_review_interests_add_topics_button">
+        <item quantity="other">%1$dটি প্রসঙ্গ যোগ করুন</item>
+    </plurals>
+    <plurals name="ccp_feed_comments_feedback_for_consumers">
+        <item quantity="other">Facebook থেকে %1$sটি কমেন্ট</item>
+    </plurals>
+    <plurals name="ccp_feed_comments_feedback_for_producers">
+        <item quantity="other">Facebook-এর %1$sটি কমেন্ট দেখুন</item>
+    </plurals>
+    <plurals name="ccp_feed_likes_and_reaction_feedback_for_consumers">
+        <item quantity="one">Facebook থেকে %1$sটি প্রতিক্রিয়া</item>
+        <item quantity="other">Facebook থেকে আসা %1$sটি প্রতিক্রিয়া</item>
+    </plurals>
+    <plurals name="ccp_feed_likes_and_reaction_feedback_for_producers">
+        <item quantity="one">Facebook-এর %1$sটি প্রতিক্রিয়া দেখুন</item>
+        <item quantity="other">Facebook থেকে পাওয়া %1$sটি প্রতিক্রিয়া দেখুন</item>
+    </plurals>
+    <plurals name="channel_label">
+        <item quantity="other">চ্যানেল</item>
+    </plurals>
+    <plurals name="channel_performance_recommended_actions_weekly_goal_completed_subtitle">
+        <item quantity="other">আপনি এই সপ্তাহে সব কিছু সম্পূর্ণ করেছেন। নতুন প্রস্তাবিত পদক্ষেপের জন্য %1$s দিন পরে ফিরে আসুন।</item>
+    </plurals>
+    <plurals name="channels_context_line">
+        <item quantity="other">%1$s • %2$s জন সদস্য</item>
+    </plurals>
+    <plurals name="channels_context_line_without_type">
+        <item quantity="other">%1$s জন সদস্য</item>
+    </plurals>
+    <plurals name="chat_badge">
+        <item quantity="one">1টি চ্যাট</item>
+        <item quantity="other">%1$dটি চ্যাট</item>
+    </plurals>
+    <plurals name="clips_follow_prompt_followed_by_others_you_know">
+        <item quantity="one">আপনার চেনা &lt;font face=sans-serif-medium>আরও %1$s জন&lt;/font> ফলো করছেন</item>
+        <item quantity="other">আপনার চেনা &lt;font face=sans-serif-medium>আরও %1$s জন&lt;/font> ফলো করেন</item>
+    </plurals>
+    <plurals name="clips_follow_prompt_mutuals">
+        <item quantity="other">%1$s জন কমন ফলোয়ার</item>
+    </plurals>
+    <plurals name="clips_hidden_products_attribution_text">
+        <item quantity="other">%1$dটি প্রোডাক্ট লুকানো আছে</item>
+    </plurals>
+    <plurals name="clips_only_preloading_suggested_fix">
+        <item quantity="one">1টি প্রস্তাবিত সমাধান</item>
+        <item quantity="other">%1$dটি প্রস্তাবিত সমাধান</item>
+    </plurals>
+    <plurals name="clips_question_sticker_response_count_text">
+        <item quantity="one">%1$dটি প্রতিক্রিয়া</item>
+        <item quantity="other">%1$d টি উত্তর</item>
+    </plurals>
+    <plurals name="clips_reshare_series_episode_count">
+        <item quantity="other">%1$dটি পর্ব</item>
+    </plurals>
+    <plurals name="clips_snippets_attribution_label">
+        <item quantity="one">{username1}-এর উপাদান</item>
+        <item quantity="other">{username1} এবং আরও {count} জনের উপাদান</item>
+    </plurals>
+    <plurals name="clips_timeline_auto_mix_clips_remaining">
+        <item quantity="other">%1$sটি ক্লিপ বাকি আছে</item>
+    </plurals>
+    <plurals name="clips_timeline_auto_mix_completed_toast">
+        <item quantity="other">%1$dটি ক্লিপে অডিও আপডেট করা হয়েছে</item>
+    </plurals>
+    <plurals name="clips_timeline_auto_mix_sheet_adjust_volume">
+        <item quantity="other">%1$dটি ক্লিপে ভলিউম অ্যাডজাস্ট করুন</item>
+    </plurals>
+    <plurals name="clips_timeline_auto_mix_sheet_remove_noise">
+        <item quantity="one">%1$dটি ক্লিপে নয়েজ সরিয়ে দিন</item>
+        <item quantity="other">%1$dটি ক্লিপ থেকে নয়েজ সরিয়ে দিন</item>
+    </plurals>
+    <plurals name="clips_timeline_block_pick_count_msg">
+        <item quantity="other">এই কম্বো ব্যবহার করতে %1$dটি আইটেম বাছুন</item>
+    </plurals>
+    <plurals name="clips_timeline_bottomsheet_suggested_fix">
+        <item quantity="other">%1$sটি প্রস্তাবিত সমাধান</item>
+    </plurals>
+    <plurals name="clips_watch_full_video_view_count">
+        <item quantity="one">%1$s ভিউ</item>
+        <item quantity="other">%1$sটি ভিউ</item>
+    </plurals>
+    <plurals name="collaborators_and_n_others">
+        <item quantity="one">এবং &lt;b>%1$s জন%2$sঅন্য&lt;/b></item>
+        <item quantity="other">এবং &lt;b>%1$sজন%2$sঅন্যান্য&lt;/b></item>
+    </plurals>
+    <plurals name="collaborators_w_and_n_others">
+        <item quantity="other">%1$s এবং আরও &lt;b>%2$s %3$sজন&lt;/b></item>
+    </plurals>
+    <plurals name="collection_post_count">
+        <item quantity="one">1টি পোস্ট</item>
+        <item quantity="other">%1$dটি পোস্ট</item>
+    </plurals>
+    <plurals name="comment_badge">
+        <item quantity="one">1টি কমেন্ট</item>
+        <item quantity="other">%1$dটি কমেন্ট</item>
+    </plurals>
+    <plurals name="comment_prompt_interactive_cta_reply_count">
+        <item quantity="other">%1$sটি জবাব</item>
+    </plurals>
+    <plurals name="comment_prompt_reply_count">
+        <item quantity="other">জবাব দিন · %1$sটি জবাব</item>
+    </plurals>
+    <plurals name="commented_by_x_and_n_others">
+        <item quantity="one">%1$s এবং &lt;b>আরও 1 জন&lt;/b> কমেন্ট করেছেন</item>
+        <item quantity="other">%1$s এবং &lt;b>আরও%2$s জন&lt;/b> কমেন্ট করেছেন</item>
+    </plurals>
+    <plurals name="commented_by_x_y_z_and_n_others">
+        <item quantity="one">%1$s, %2$s, %3$s এবং &lt;b>আরও 1 জন&lt;/b> কমেন্ট করেছেন</item>
+        <item quantity="other">%1$s, %2$s, %3$s এবং &lt;b>আরও%4$s জন&lt;/b> কমেন্ট করেছেন</item>
+    </plurals>
+    <plurals name="commerce_page_free_returns_within_days">
+        <item quantity="other">%1$d দিনের মধ্যে &lt;b>ফ্রি রিটার্ন&lt;/b></item>
+    </plurals>
+    <plurals name="commerce_page_grid_tile_color_count">
+        <item quantity="other">%1$dটি রং</item>
+    </plurals>
+    <plurals name="commerce_page_merchant_follower_count">
+        <item quantity="other">· %1$s জন ফলোয়ার</item>
+    </plurals>
+    <plurals name="commerce_page_promo_ends_in_days">
+        <item quantity="other">%1$d দিনের মধ্যে শেষ হবে</item>
+    </plurals>
+    <plurals name="commerce_page_reviews_count">
+        <item quantity="other">%1$dটি রিভিউ</item>
+    </plurals>
+    <plurals name="commerce_page_reviews_star_count">
+        <item quantity="other">%1$d স্টার</item>
+    </plurals>
+    <plurals name="commerce_page_seller_follower_count">
+        <item quantity="other">%1$s জন ফলোয়ার</item>
+    </plurals>
+    <plurals name="countdown_sticker_day">
+        <item quantity="other">দিন</item>
+    </plurals>
+    <plurals name="countdown_sticker_hour">
+        <item quantity="one">ঘণ্টা</item>
+        <item quantity="other">ঘন্টা</item>
+    </plurals>
+    <plurals name="countdown_sticker_minute">
+        <item quantity="other">মিনিট</item>
+    </plurals>
+    <plurals name="countdown_sticker_month">
+        <item quantity="other">মাস</item>
+    </plurals>
+    <plurals name="countdown_sticker_second">
+        <item quantity="other">সেকেন্ড</item>
+    </plurals>
+    <plurals name="countdown_timer_days_remaining">
+        <item quantity="other">%1$d দিনের মধ্যে শেষ হবে</item>
+    </plurals>
+    <plurals name="cutout_anything_sticker_not_saved_due_to_max_saved_limit_description">
+        <item quantity="other">আপনি শুধুমাত্র %1$sটি কাস্টম স্টিকার সেভ করতে পারবেন</item>
+    </plurals>
+    <plurals name="cutouts_multi_attribution_sheet_option">
+        <item quantity="other">কাটআউট স্টিকার দেখুন</item>
+    </plurals>
+    <plurals name="desktop_browser_tasks_count">
+        <item quantity="one">%1$dটি ব্রাউজার কাজ</item>
+        <item quantity="other">%1$dটি ব্রাউজার সম্পর্কিত কাজ</item>
+    </plurals>
+    <plurals name="dialog_user_bulk_unblocked_title">
+        <item quantity="other">%1$dটি অ্যাকাউন্ট আনব্লক করা হয়েছে</item>
+    </plurals>
+    <plurals name="direct_activity_indicator_seen_by_count">
+        <item quantity="other">%1$s জন দেখেছেন</item>
+    </plurals>
+    <plurals name="direct_add_member_dialog_message_without_all">
+        <item quantity="one">%1$s এই কথোপকথনের আগের সব মেসেজ দেখতে পাবেন।</item>
+        <item quantity="other">তারা এই কথোপকথনে থাকা আগের মেসেজ দেখতে পাবেন।</item>
+    </plurals>
+    <plurals name="direct_blocked_users_in_channel_title">
+        <item quantity="one">আপনার ব্লক করা কেউ এই চ্যানেলে রয়েছেন</item>
+        <item quantity="other">আপনার ব্লক করা %1$dটি অ্যাকাউন্ট এই চ্যানেলে রয়েছে</item>
+    </plurals>
+    <plurals name="direct_blocked_users_in_community_chat_title">
+        <item quantity="one">আপনি ব্লক করছেন এমন কেউ এই চ্যাটে আছেন</item>
+        <item quantity="other">এই চ্যাটে আপনার ব্লক করা %1$dটি অ্যাকাউন্ট রয়েছে</item>
+    </plurals>
+    <plurals name="direct_blocked_users_in_group_title">
+        <item quantity="one">আপনার ব্লক করা কেউ এই চ্যাটে আছেন</item>
+        <item quantity="other">আপনার ব্লক করা %1$dটি অ্যাকাউন্ট এই চ্যাটে রয়েছে</item>
+    </plurals>
+    <plurals name="direct_broadcast_chats_max_collaborators_message">
+        <item quantity="other">আপনি একবারে কোনো চ্যানেলের জন্য সর্বাধিক %1$d জন কোলাবোরেটর পেতে পারেন।</item>
+    </plurals>
+    <plurals name="direct_community_chat_join_requests">
+        <item quantity="one">চ্যাটে যোগ দেওয়ার অনুরোধ (%1$s)</item>
+        <item quantity="other">চ্যাটে যোগ দেওয়ার অনুরোধ (%1$sটি)</item>
+    </plurals>
+    <plurals name="direct_community_chat_sticker_subtitle">
+        <item quantity="other">কমিউনিটি চ্যাট • %1$s জন সদস্য</item>
+    </plurals>
+    <plurals name="direct_community_chat_waitlist">
+        <item quantity="other">ওয়েটলিস্ট (%1$s)</item>
+    </plurals>
+    <plurals name="direct_cutout_stickers_deletion_dialog_message">
+        <item quantity="one">অন্যরা এই স্টিকার দিয়ে যে রিল ও স্টোরি তৈরি করেছেন, তা মুছে দেওয়া হবে। আপনার তৈরি করা রিল ও স্টোরি মুছে দেওয়া হবে না, তবে আপনি এই স্টিকারটি আর অ্যাক্সেস করতে বা ব্যবহার করতে পারবেন না।</item>
+        <item quantity="other">অন্যরা এই স্টিকার দিয়ে যে রিল ও স্টোরি তৈরি করেছেন, তা মুছে দেওয়া হবে। আপনার তৈরি করা রিল ও স্টোরি মুছে দেওয়া হবে না, তবে আপনি এই স্টিকার আর অ্যাক্সেস করতে বা ব্যবহার করতে পারবেন না।</item>
+    </plurals>
+    <plurals name="direct_cutout_stickers_deletion_dialog_title">
+        <item quantity="one">স্টিকার মুছতে চান?</item>
+        <item quantity="other">%1$dটি স্টিকার মুছতে চান?</item>
+    </plurals>
+    <plurals name="direct_cutout_stickers_deletion_failed">
+        <item quantity="other">%1$dটি স্টিকার মোছা যায়নি। আবার চেষ্টা করুন।</item>
+    </plurals>
+    <plurals name="direct_delete_message_toast">
+        <item quantity="one">আপনার জন্য %1$dটি মেসেজ মোছা হয়েছে</item>
+        <item quantity="other">আপনার জন্য %1$dটি মেসেজ মোছা হয়েছে।</item>
+    </plurals>
+    <plurals name="direct_digest_is_active_x_hours_ago">
+        <item quantity="one">1 ঘন্টা আগে অনলাইন ছিলেন</item>
+        <item quantity="other">%1$d ঘণ্টা আগে অনলাইন ছিলেন</item>
+    </plurals>
+    <plurals name="direct_digest_is_active_x_mins_ago">
+        <item quantity="one">1মিনিট আগে অনলাইন ছিলেন</item>
+        <item quantity="other">%1$dমিনিট আগে অনলাইন ছিলেন</item>
+    </plurals>
+    <plurals name="direct_faq_import_bottom_button_footer">
+        <item quantity="one">সর্বাধিক 1টি প্রশ্ন বেছে নিন</item>
+        <item quantity="other">সর্বাধিক%1$dটি প্রশ্ন বেছে নিন</item>
+    </plurals>
+    <plurals name="direct_faq_import_max_limit_reached_message">
+        <item quantity="one">আপনি 1টির বেশি প্রশ্ন আমদানি করতে পারবেন না</item>
+        <item quantity="other">আপনি %1$dটির বেশি প্রশ্ন ইমপোর্ট করতে পারবেন না</item>
+    </plurals>
+    <plurals name="direct_feature_limits_blocked_composer_title_days">
+        <item quantity="one">%1$s দিনের জন্য আপনি মেসেজ পাঠাতে পারবেন না</item>
+        <item quantity="other">আপনি %1$s দিন মেসেজ পাঠাতে পারবেন না</item>
+    </plurals>
+    <plurals name="direct_feature_limits_blocked_composer_title_hours">
+        <item quantity="one">আপনি %1$s ঘণ্টার জন্য মেসেজ পাঠাতে পারবেন না</item>
+        <item quantity="other">%1$s ঘণ্টার জন্য আপনি মেসেজ পাঠাতে পারবেন না</item>
+    </plurals>
+    <plurals name="direct_fragment_broadcast_chats_members_subtitle">
+        <item quantity="other">%1$s জন সদস্য</item>
+    </plurals>
+    <plurals name="direct_frequently_asked_questions_headline_in_feed">
+        <item quantity="other">প্রায়শই জিজ্ঞাসা করা প্রশ্ন</item>
+    </plurals>
+    <plurals name="direct_inbox_discovery_channels_custom_snippet_social_context">
+        <item quantity="one">%1$s + 1 জন সদস্য যোগ দিয়েছেন</item>
+        <item quantity="other">%1$s + আরও %2$s জন সদস্য যোগ দিয়েছেন</item>
+    </plurals>
+    <plurals name="direct_max_recipients_reached_body">
+        <item quantity="other">কোনো গ্রুপে মোট %1$s জন লোকজন থাকতে পারবেন। এই গ্রুপ তৈরি করা শেষ করতে অনুগ্রহ করে আপনি নিজেকে সহ লোকজনের সংখ্যা সীমিত করে %1$s করুন।</item>
+    </plurals>
+    <plurals name="direct_media_composer_send_button_description">
+        <item quantity="one">পাঠান</item>
+        <item quantity="other">%1$sটি পাঠান</item>
+    </plurals>
+    <plurals name="direct_message_pending_secondary_title">
+        <item quantity="other">মেয়াদ শেষ হবে %1$s দিনে</item>
+    </plurals>
+    <plurals name="direct_messages">
+        <item quantity="one">1টি মেসেজ</item>
+        <item quantity="other">%1$dটি মেসেজ</item>
+    </plurals>
+    <plurals name="direct_notification_summary_more_messages">
+        <item quantity="other">আরও %1$dটি বার্তা</item>
+    </plurals>
+    <plurals name="direct_pending_group_messages_banner_expired">
+        <item quantity="one">%1$s-কে সরিয়ে দেওয়া হয়েছে কারণ তাকে যোগ করার 7 দিনের মধ্যে আপনাকে ইনি ফলো করেননি।</item>
+        <item quantity="other">যোগ করার 7 দিনের মধ্যে আপনাকে ফলো না করার কারণে %1$s-কে সরিয়ে দেওয়া হয়েছে।</item>
+    </plurals>
+    <plurals name="direct_pending_group_messages_banner_pending">
+        <item quantity="other">%1$s জন বাকি আছেন। তিনি আপনাকে ফলো না করলে, 7 দিনের মধ্যে তাকে সরিয়ে দেওয়া হবে। তাকে ফলো করলে, সেটা সাহায্য করতে পারে।</item>
+    </plurals>
+    <plurals name="direct_pending_requests_action_bar">
+        <item quantity="other">%1$dটি অনুরোধ</item>
+    </plurals>
+    <plurals name="direct_permissions_choice_delete_revamp_bottom_sheet_body">
+        <item quantity="one">আপনি লুকানো অনুরোধ ফোল্ডারে নতুন মেসেজ আপনা থেকেই পাঠিয়ে এই চ্যাটে সেগুলো লুকানো যায়।</item>
+        <item quantity="other">আপনি লুকানো অনুরোধ ফোল্ডারে নতুন মেসেজ আপনা থেকেই পাঠিয়ে এইসব চ্যাটে সেগুলো লুকানো যায়।</item>
+    </plurals>
+    <plurals name="direct_permissions_choice_delete_revamp_bottom_sheet_body_spam">
+        <item quantity="one">এছাড়াও আপনি স্প্যাম ফোল্ডারে অটোমেটিক্যালি নতুন মেসেজ পাঠিয়ে এই চ্যাটে সেগুলো লুকাতে পারবেন।</item>
+        <item quantity="other">এছাড়াও আপনি স্প্যাম ফোল্ডারে অটোমেটিক্যালি নতুন মেসেজ পাঠিয়ে এইসব চ্যাটে সেগুলো লুকাতে পারেন।</item>
+    </plurals>
+    <plurals name="direct_permissions_choice_delete_revamp_bottom_sheet_title">
+        <item quantity="other">মেসেজের অনুরোধ কি মুছবেন?</item>
+    </plurals>
+    <plurals name="direct_permissions_choice_delete_x_chats">
+        <item quantity="one">স্থায়ীভাবে চ্যাট মুছবেন?</item>
+        <item quantity="other">%1$dটি চ্যাট স্থায়ীভাবে মুছে ফেলতে চান?</item>
+    </plurals>
+    <plurals name="direct_permissions_inviter_follower_count_with_string_parameter">
+        <item quantity="one">1 জন ফলোয়ার</item>
+        <item quantity="other">%1$s জন ফলোয়ার</item>
+    </plurals>
+    <plurals name="direct_poll_message_total_votes_text">
+        <item quantity="other">%1$sটি ভোট</item>
+    </plurals>
+    <plurals name="direct_scheduled_message_bar_header">
+        <item quantity="other">%1$dটি শিডিউল করা মেসেজ</item>
+    </plurals>
+    <plurals name="direct_search_see_all_threads">
+        <item quantity="other">%1$dটির সবগুলো দেখুন</item>
+    </plurals>
+    <plurals name="direct_thread_agents_requests_title">
+        <item quantity="other">Muse-এর যোগদানের অনুরোধ (%1$dটি)</item>
+    </plurals>
+    <plurals name="direct_thread_agents_section_title">
+        <item quantity="one">Muse এজেন্ট (%1$d)</item>
+        <item quantity="other">Muse এজেন্ট (%1$d জন)</item>
+    </plurals>
+    <plurals name="direct_thread_n_new_messages">
+        <item quantity="one">1টি নতুন মেসেজ</item>
+        <item quantity="other">%1$dটি নতুন মেসেজ</item>
+    </plurals>
+    <plurals name="direct_thread_n_unwatched_reels">
+        <item quantity="one">1টি না দেখা রিল</item>
+        <item quantity="other">%1$dটি না দেখা রিল</item>
+    </plurals>
+    <plurals name="direct_threads">
+        <item quantity="one">1টি চ্যাট</item>
+        <item quantity="other">%1$dটি চ্যাট</item>
+    </plurals>
+    <plurals name="direct_welcome_message_edit_character_limit_reached_error">
+        <item quantity="one">ওয়েলকাম মেসেজটি 1টি অক্ষরের মধ্যে হতে হবে।</item>
+        <item quantity="other">ওয়েলকাম মেসেজ %1$dটি অক্ষরের মধ্যে হতে হবে।</item>
+    </plurals>
+    <plurals name="distribution_chart_views_text">
+        <item quantity="one">%1$sবার দেখা হয়েছে</item>
+        <item quantity="other">%1$s বার দেখা হয়েছে</item>
+    </plurals>
+    <plurals name="dmm_after_viewed_action_log_turn_on_message_expiration_duration_days_for_after_send_messages">
+        <item quantity="other">নতুন মেসেজ পাঠানোর %1$d দিন পরে তা অদৃশ্য হয়ে যাবে।</item>
+    </plurals>
+    <plurals name="dmm_after_viewed_action_log_turn_on_message_expiration_duration_days_for_after_viewed_messages">
+        <item quantity="one">সবাই নতুন মেসেজ ও প্রতিক্রিয়া দেখার %1$d দিন পরে তা অদৃশ্য হয়ে যাবে।</item>
+        <item quantity="other">নতুন মেসেজ ও প্রতিক্রিয়া সবাই দেখার %1$d দিন পরে অদৃশ্য হয়ে যাবে।</item>
+    </plurals>
+    <plurals name="dmm_after_viewed_action_log_turn_on_message_expiration_duration_hours_for_after_send_messages">
+        <item quantity="other">পাঠানোর %1$d ঘণ্টা পরে মেসেজ অদৃশ্য হয়ে যাবে।</item>
+    </plurals>
+    <plurals name="dmm_after_viewed_action_log_turn_on_message_expiration_duration_hours_for_after_viewed_messages">
+        <item quantity="other">সবাই দেখার %1$d ঘণ্টা পরে নতুন মেসেজ ও প্রতিক্রিয়া অদৃশ্য হয়ে যাবে।</item>
+    </plurals>
+    <plurals name="dmm_after_viewed_action_log_turn_on_message_expiration_duration_minutes_for_after_send_messages">
+        <item quantity="other">নতুন মেসেজ পাঠানোর %1$d মিনিট পরে তা অদৃশ্য হয়ে যাবে।</item>
+    </plurals>
+    <plurals name="dmm_after_viewed_action_log_turn_on_message_expiration_duration_minutes_for_after_viewed_messages">
+        <item quantity="one">সবাই দেখার %1$d মিনিট পরে নতুন মেসেজ ও প্রতিক্রিয়া অদৃশ্য হয়ে যাবে।</item>
+        <item quantity="other">সবাই দেখার %1$d ঘণ্টা পরে নতুন মেসেজ ও প্রতিক্রিয়া অদৃশ্য হয়ে যাবে।</item>
+    </plurals>
+    <plurals name="dmm_after_viewed_action_log_turn_on_message_expiration_duration_seconds_for_after_send_messages">
+        <item quantity="other">নতুন মেসেজ পাঠানোর %1$d সেকেন্ড পরে তা অদৃশ্য হয়ে যাবে।</item>
+    </plurals>
+    <plurals name="dmm_after_viewed_action_log_turn_on_message_expiration_duration_seconds_for_after_viewed_messages">
+        <item quantity="other">সবাই দেখার %1$d সেকেন্ড পরে নতুন মেসেজ ও প্রতিক্রিয়া অদৃশ্য হয়ে যাবে।</item>
+    </plurals>
+    <plurals name="event_join_requests_banner_body">
+        <item quantity="one">এই গ্রুপ চ্যাটে যোগ দেওয়ার জন্য %1$dটি অনুরোধ।</item>
+        <item quantity="other">এই গ্রুপ চ্যাটে যোগ দেওয়ার %1$dটি অনুরোধ।</item>
+    </plurals>
+    <plurals name="exo_controls_fastforward_by_amount_description">
+        <item quantity="one">%d সেকেন্ড ফাস্ট ফরওয়ার্ড করুন</item>
+        <item quantity="other">%d সেকেন্ড ফাস্ট ফরওয়ার্ড করুন</item>
+    </plurals>
+    <plurals name="exo_controls_rewind_by_amount_description">
+        <item quantity="one">%d সেকেন্ড রিওয়াইন্ড করুন</item>
+        <item quantity="other">%d সেকেন্ড রিওয়াইন্ড করুন</item>
+    </plurals>
+    <plurals name="feed_products_hidden_row">
+        <item quantity="other">এই পোস্টে %1$dটি প্রোডাক্ট লুকানো আছে</item>
+    </plurals>
+    <plurals name="feed_shopping_pill_shop_products">
+        <item quantity="other">প্রোডাক্ট কিনুন</item>
+    </plurals>
+    <plurals name="find_similar_detected_products">
+        <item quantity="other">%1$dটি প্রোডাক্ট শনাক্ত করা হয়েছে</item>
+    </plurals>
+    <plurals name="follow_badge">
+        <item quantity="one">1 জন ফলোয়ার</item>
+        <item quantity="other">%1$d জন ফলো করেন</item>
+    </plurals>
+    <plurals name="follow_count">
+        <item quantity="one">1 জন ফলো করছেন</item>
+        <item quantity="other">%1$d জন ফলো করেন</item>
+    </plurals>
+    <plurals name="followed_by_x_and_n_others">
+        <item quantity="one">%1$s এবং &lt;font face=sans-serif-medium>আরও 1 জন&lt;/font> ফলো করেছেন</item>
+        <item quantity="other">%1$s এবং &lt;font face=sans-serif-medium>আরও %2$s জন&lt;/font> ফলো করছেন</item>
+    </plurals>
+    <plurals name="followed_by_x_plus_n">
+        <item quantity="one">%1$s +1 জন ফলো করছেন</item>
+        <item quantity="other">%1$s +%2$s জন ফলো করছেন</item>
+    </plurals>
+    <plurals name="followed_by_x_plus_n_others">
+        <item quantity="one">%1$s&lt;font face=sans-serif-medium> এবং আরও 1 জন&lt;/font> ফলো করেছেন</item>
+        <item quantity="other">%1$s &lt;font face=sans-serif-medium>আরও +%2$s জন&lt;/font> ফলো করেছেন</item>
+    </plurals>
+    <plurals name="followed_by_x_y_and_n_others">
+        <item quantity="one">%1$s, %2$s এবং &lt;font face=sans-serif-medium>আরও 1 জন&lt;/font> ফলো করছেন</item>
+        <item quantity="other">%1$s, %2$s এবং &lt;font face=sans-serif-medium>আরও %3$s জন&lt;/font> ফলো করেছেন</item>
+    </plurals>
+    <plurals name="followed_by_x_y_z_and_n_others">
+        <item quantity="one">%1$s, %2$s, %3$s এবং &lt;font face=sans-serif-medium>আরও 1 জন&lt;/font> ফলো করেছেন</item>
+        <item quantity="other">%1$s, %2$s, %3$s এবং &lt;font face=sans-serif-medium>আরও %4$s জন&lt;/font> ফলো করেছেন</item>
+    </plurals>
+    <plurals name="followers_with_count">
+        <item quantity="other">%1$s জন ফলোয়ার</item>
+    </plurals>
+    <plurals name="following_tab_limited_list_footer_text">
+        <item quantity="other">এবং &lt;b>আরও %1$s জন&lt;/b></item>
+    </plurals>
+    <plurals name="friend_apps_instants_new_count">
+        <item quantity="other">%1$dটি নতুন</item>
+    </plurals>
+    <plurals name="friend_apps_notes_new_count">
+        <item quantity="other">%1$dটি নতুন</item>
+    </plurals>
+    <plurals name="friend_map_event_liked_by_formatted_count">
+        <item quantity="other">%1$s জন লাইক করেছেন</item>
+    </plurals>
+    <plurals name="friend_map_event_liked_by_username_and_others">
+        <item quantity="other">%1$s + আরও %2$s জন লাইক করেছেন</item>
+    </plurals>
+    <plurals name="full_screen_reel_reshare_attribution_others_label">
+        <item quantity="other">%1$s এবং অন্য %2$d জন</item>
+    </plurals>
+    <plurals name="gallery_formats_picker_edit_selection_n_photos">
+        <item quantity="one">%1$dটি ফটো</item>
+        <item quantity="other">%1$dটি ছবি</item>
+    </plurals>
+    <plurals name="gallery_formats_picker_edit_selection_n_photos_one_video">
+        <item quantity="other">%1$dটি ফটো ও 1টি ভিডিও</item>
+    </plurals>
+    <plurals name="gallery_formats_picker_edit_selection_n_videos">
+        <item quantity="one">%1$d টি ভিডিও</item>
+        <item quantity="other">%1$dটি ভিডিও</item>
+    </plurals>
+    <plurals name="gallery_formats_picker_edit_selection_one_photo_n_videos">
+        <item quantity="other">1টি ফটো এবং %1$dটি ভিডিও</item>
+    </plurals>
+    <plurals name="gallery_reframe_replace_x_clips">
+        <item quantity="one">%1$dটি ক্লিপ বদল করুন</item>
+        <item quantity="other">%1$dটি ক্লিপ বদলান</item>
+    </plurals>
+    <plurals name="gallery_unplayable_media_some_left_message">
+        <item quantity="one">%1$dটি ভিডিও এই ডিভাইসে এডিট করা যাবে না তাই সেগুলো সরিয়ে দেওয়া হয়েছে। আপনার অন্যান্য আইটেম এখনও যোগ করা হবে।</item>
+        <item quantity="other">%1$dটি ভিডিও এই ডিভাইসে এডিট করা যাবে না তাই সেগুলো সরিয়ে দেওয়া হয়েছে। আপনার অন্যান্য আইটেম যথারীতি যোগ করা হবে।</item>
+    </plurals>
+    <plurals name="game_hub_catalog_play_count">
+        <item quantity="one">%1$s বার চালানো হয়েছে</item>
+        <item quantity="other">%1$s বার খেলা হয়েছে</item>
+    </plurals>
+    <plurals name="game_hub_high_score">
+        <item quantity="other">হাই স্কোর: %1$s পয়েন্ট</item>
+    </plurals>
+    <plurals name="granted_extension_time_hours">
+        <item quantity="one">আরও %1$d ঘণ্টা</item>
+        <item quantity="other">আরও %1$d ঘন্টা</item>
+    </plurals>
+    <plurals name="granted_extension_time_minutes">
+        <item quantity="other">আরও %1$d মিনিট</item>
+    </plurals>
+    <plurals name="grid_carousel_n_photos_one_video">
+        <item quantity="other">সারি %3$d, কলাম %4$d-এ %2$s-এর %1$dটি ফটো ও 1টি ভিডিও</item>
+    </plurals>
+    <plurals name="grid_carousel_one_photo_n_videos">
+        <item quantity="other">সারি %3$d, কলাম %4$d-এ %2$s-এর 1টি ফটো ও %1$dটি ভিডিও</item>
+    </plurals>
+    <plurals name="group_follower_heading">
+        <item quantity="one">1 জন ফলোয়ার</item>
+        <item quantity="other">%1$s জন ফলোয়ার</item>
+    </plurals>
+    <plurals name="group_link_preview_subscribers">
+        <item quantity="other">%1$d জন সাবস্ক্রাইবার</item>
+    </plurals>
+    <plurals name="hall_pass_followers_count">
+        <item quantity="one">1 জন ফলোয়ার</item>
+        <item quantity="other">%1$d জন ফলোয়ার</item>
+    </plurals>
+    <plurals name="hatch_agent_permission_checkout_expires_in_hours">
+        <item quantity="other">%1$d ঘণ্টার মধ্যে মেয়াদ শেষ হবে</item>
+    </plurals>
+    <plurals name="hatch_agent_permission_checkout_expires_in_minutes">
+        <item quantity="other">%1$d মিনিটের মধ্যে মেয়াদ শেষ হবে</item>
+    </plurals>
+    <plurals name="hatch_agent_permission_composer_review">
+        <item quantity="one">একটি কাজের রিভিউ করতে হবে</item>
+        <item quantity="other">%1$dটি কাজের রিভিউ করতে হবে</item>
+    </plurals>
+    <plurals name="hatch_agent_permission_flight_passenger_count">
+        <item quantity="other">%1$d জন যাত্রী</item>
+    </plurals>
+    <plurals name="hatch_agent_permission_pending_card_text">
+        <item quantity="one">%1$dটি কাজ রিভিউ করতে হবে</item>
+        <item quantity="other">%1$dটি কাজের রিভিউ করতে হবে</item>
+    </plurals>
+    <plurals name="hatch_agent_permission_shopify_item_count">
+        <item quantity="other">%1$dটি আইটেম</item>
+    </plurals>
+    <plurals name="hatch_chat_inbox_unread">
+        <item quantity="one">%1$dটি না পড়া মেসেজ</item>
+        <item quantity="other">%1$dটি মেসেজ পড়া হয়নি</item>
+    </plurals>
+    <plurals name="hatch_connector_catalog_custom_count">
+        <item quantity="other">%1$dটি কানেক্টর</item>
+    </plurals>
+    <plurals name="hatch_facepile_one_friend_and_others">
+        <item quantity="other">%1$s এবং আরও %2$d জন Muse ব্যবহার করছেন।</item>
+    </plurals>
+    <plurals name="hatch_facepile_three_friends_and_others">
+        <item quantity="other">%1$s, %2$s, %3$s এবং আরও %4$d জন Muse ব্যবহার করছেন।</item>
+    </plurals>
+    <plurals name="hatch_facepile_two_friends_and_others">
+        <item quantity="other">%1$s, %2$s এবং আরও %3$d জন Muse ব্যবহার করছেন।</item>
+    </plurals>
+    <plurals name="hatch_flight_details_carry_on_bags">
+        <item quantity="other">%1$dটি ক্যারি-অন ব্যাগ</item>
+    </plurals>
+    <plurals name="hatch_flight_details_checked_bags">
+        <item quantity="other">%1$dটি চেক করা ব্যাগ</item>
+    </plurals>
+    <plurals name="hatch_flight_stops">
+        <item quantity="other">%1$dটি স্টপ</item>
+    </plurals>
+    <plurals name="hatch_generic_list_flight_stops">
+        <item quantity="other">%1$dটি স্টপ</item>
+    </plurals>
+    <plurals name="hatch_image_options_multi_selection_message">
+        <item quantity="other">বিকল্প %1$s</item>
+    </plurals>
+    <plurals name="hatch_image_options_use_images">
+        <item quantity="other">%1$dটি ছবি ব্যবহার করুন</item>
+    </plurals>
+    <plurals name="hatch_pdp_returns_free_for_days">
+        <item quantity="other">%1$d দিন পর্যন্ত ফ্রিতে রিটার্ন করার সুবিধা</item>
+    </plurals>
+    <plurals name="hatch_pdp_returns_window">
+        <item quantity="other">%1$d দিনের মধ্যে রিটার্ন</item>
+    </plurals>
+    <plurals name="hatch_permission_expiry_hours">
+        <item quantity="other">%1$d ঘণ্টার মধ্যে অস্থায়ী কার্ডের মেয়াদ শেষ হয়ে যাবে</item>
+    </plurals>
+    <plurals name="hatch_product_items_count">
+        <item quantity="other">%1$dটি আইটেম</item>
+    </plurals>
+    <plurals name="hatch_shopping_cart_item_count">
+        <item quantity="other">%1$dটি আইটেম</item>
+    </plurals>
+    <plurals name="highlight_unseen_count">
+        <item quantity="one">1টি নতুন হাইলাইট</item>
+        <item quantity="other">%1$dটি নতুন হাইলাইট</item>
+    </plurals>
+    <plurals name="highlight_update_text">
+        <item quantity="other">হাইলাইটে যোগ করা হয়েছে</item>
+    </plurals>
+    <plurals name="horizontal_notification_text">
+        <item quantity="other">%1$dটি নোটিফিকেশন</item>
+    </plurals>
+    <plurals name="igd_inbox_thread_batch_deletion_snack_bar_message">
+        <item quantity="one">চ্যাট মুছে ফেলা হয়েছে।</item>
+        <item quantity="other">চ্যাট মোছা হয়েছে।</item>
+    </plurals>
+    <plurals name="igds_carousel_dot_position">
+        <item quantity="other">%2$dটি পেজের মধ্যে %1$d নম্বর পেজ</item>
+    </plurals>
+    <plurals name="iglive_audience_mode_close_friends_edit_option_close_friends_added">
+        <item quantity="one">%1$d জন ব্যক্তি</item>
+        <item quantity="other">%1$d জন লোক</item>
+    </plurals>
+    <plurals name="iglive_chain_preview_main_text_with_guest">
+        <item quantity="one">%1$s এবং আরও 1 জন লাইভ আছেন</item>
+        <item quantity="other">%1$s এবং আরও %2$d জন লাইভ আছেন</item>
+    </plurals>
+    <plurals name="iglive_chain_preview_whos_watching_text">
+        <item quantity="one">%1$d জন ব্যক্তি দেখছেন</item>
+        <item quantity="other">%1$d জন লোক দেখছেন</item>
+    </plurals>
+    <plurals name="iglive_gift_goal_gift_price">
+        <item quantity="one">%1$d স্টার</item>
+        <item quantity="other">%1$dটি স্টার</item>
+    </plurals>
+    <plurals name="iglive_leaderboard_facepile_description">
+        <item quantity="one">%1$s জন ব্যক্তি দেখছেন</item>
+        <item quantity="other">%1$s জন লোক দেখছেন</item>
+    </plurals>
+    <plurals name="iglive_presence_text">
+        <item quantity="other">%1$d জন ফলোয়ার এখন অনলাইন আছেন</item>
+    </plurals>
+    <plurals name="impression_count">
+        <item quantity="one">1টি ইম্প্রেশন</item>
+        <item quantity="other">%1$dটি ইম্প্রেশান</item>
+    </plurals>
+    <plurals name="inbox_folder_request_thread_move_dialog_title">
+        <item quantity="one">%1$sথেকে এতে মেসেজ সরানো:</item>
+        <item quantity="other">গ্রুপের তথ্য থেকে মেসেজ এখানে সরিয়ে নিন:</item>
+    </plurals>
+    <plurals name="insights_hidden_products_body">
+        <item quantity="one">এই প্রোডাক্টটি লুকানো আছে কারণ এটি আপনার কনটেন্টে দেখা যাচ্ছে না। পরের বার, আপনি যা ফিচার করছেন শুধুমাত্র সেগুলো যোগ করুন যাতে লোকজন ট্যাপ করে সেগুলো কিনতে পারেন। %1$s</item>
+        <item quantity="other">এই প্রোডাক্টগুলো লুকানো আছে কারণ সেগুলো আপনার কনটেন্টে দেখা যাচ্ছে না। পরের বার, আপনি যা ফিচার করছেন শুধুমাত্র সেগুলো যোগ করুন যাতে লোকজন ট্যাপ করে সেগুলো কিনতে পারেন। %1$s</item>
+    </plurals>
+    <plurals name="insights_hidden_products_title">
+        <item quantity="one">লুকানো প্রোডাক্টটি রিভিউ করুন</item>
+        <item quantity="other">লুকানো প্রোডাক্ট রিভিউ করুন</item>
+    </plurals>
+    <plurals name="lead_ad_otp_screen_code_resend_countdown">
+        <item quantity="one">1 সেকেন্ড পরে নতুন কোড পাঠানো যাবে।</item>
+        <item quantity="other">নতুন কোড পাঠাতে আর %1$d সেকেন্ড বাকি।</item>
+    </plurals>
+    <plurals name="lead_ad_post_submission_otp_screen_code_resend_countdown">
+        <item quantity="one">কোড পাননি? আপনি 1 সেকেন্ড পরে আবার এটি পাঠাতে পারবেন।</item>
+        <item quantity="other">কোড পাননি? আপনি %1$d সেকেন্ড পরে আবার এটি পাঠাতে পারবেন।</item>
+    </plurals>
+    <plurals name="lead_ad_whatsapp_otp_screen_code_resend_countdown">
+        <item quantity="one">কোড পাননি? আপনি 1 সেকেন্ড পরে আবার এটি পাঠাতে পারেন বা অন্য কোনো ভেরিফিকেশনের পদ্ধতি বেছে নিতে পারেন।</item>
+        <item quantity="other">কোড পাননি? আপনি %1$d সেকেন্ড পরে আবার কোড পাঠাতে পারেন বা ভেরিফিকেশনের অন্য কোনো পদ্ধতি বেছে নিতে পারেন।</item>
+    </plurals>
+    <plurals name="lead_ads_multi_submit_continue_with_businesses_button">
+        <item quantity="other">%1$dটি বিজনেসের সাথে চালিয়ে যান</item>
+    </plurals>
+    <plurals name="lead_gen_consumer_form_discard_confirmation_steps_left">
+        <item quantity="one">শেষ করতে আরও %1$dটি ধাপ বাকি রয়েছে</item>
+        <item quantity="other">শেষ করতে আরও %1$dটি ধাপ বাকি আছে</item>
+    </plurals>
+    <plurals name="like_badge">
+        <item quantity="one">1টি লাইক</item>
+        <item quantity="other">%1$dটি লাইক</item>
+    </plurals>
+    <plurals name="like_count">
+        <item quantity="one">1টি লাইক</item>
+        <item quantity="other">%1$dটি লাইক</item>
+    </plurals>
+    <plurals name="liked_by_x_and_n_others">
+        <item quantity="one">%1$s এবং &lt;font face=sans-serif-medium>আরও 1 জন&lt;/font> লাইক করেছেন</item>
+        <item quantity="other">%1$s এবং &lt;font face=sans-serif-medium>আরও %2$s জন&lt;/font> লাইক করেছেন</item>
+    </plurals>
+    <plurals name="liked_by_x_plus_n">
+        <item quantity="one">%1$s +1 জন লাইক করেছেন</item>
+        <item quantity="other">%1$s +%2$s জন লাইক করেছেন</item>
+    </plurals>
+    <plurals name="liked_by_x_y_and_n_others">
+        <item quantity="one">%1$s, %2$s এবং &lt;font face=sans-serif-medium>আরও 1 জন&lt;/font> লাইক করেছেন</item>
+        <item quantity="other">%1$s, %2$s এবং &lt;font face=sans-serif-medium>আরও %3$s জন&lt;/font> লাইক করেছেন</item>
+    </plurals>
+    <plurals name="liked_by_x_y_z_and_n_others">
+        <item quantity="one">%1$s, %2$s, %3$s এবং &lt;font face=sans-serif-medium>আরও 1 জন&lt;/font> লাইক করেছেন</item>
+        <item quantity="other">%1$s, %2$s, %3$s এবং &lt;font face=sans-serif-medium>আরও %4$s জন&lt;/font> লাইক করেছেন</item>
+    </plurals>
+    <plurals name="limits_plus_reminder_day_unit">
+        <item quantity="other">দিন</item>
+    </plurals>
+    <plurals name="limits_plus_reminder_week_unit">
+        <item quantity="other">সপ্তাহ</item>
+    </plurals>
+    <plurals name="limits_plus_when_row_subtext_day">
+        <item quantity="one">1 দিনের মধ্যে</item>
+        <item quantity="other">%1$d দিনের মধ্যে</item>
+    </plurals>
+    <plurals name="limits_plus_when_row_subtext_week">
+        <item quantity="one">1 সপ্তাহে</item>
+        <item quantity="other">%1$d সপ্তাহের মধ্যে</item>
+    </plurals>
+    <plurals name="live_in_reels_watching_now_social_context">
+        <item quantity="other">%1$s জন এখন দেখছেন</item>
+    </plurals>
+    <plurals name="live_preview_in_reels_viewer_count_social_context">
+        <item quantity="one">%1$s জন এখন দেখছেন</item>
+        <item quantity="other">%1$s জন লোক এখন দেখছেন</item>
+    </plurals>
+    <plurals name="live_question_like_count">
+        <item quantity="one">1 টি লাইক</item>
+        <item quantity="other">%1$dটি লাইক</item>
+    </plurals>
+    <plurals name="live_serp_tile_viewer_description">
+        <item quantity="other">%1$s, %2$d জন দর্শক</item>
+    </plurals>
+    <plurals name="location_list_title">
+        <item quantity="other">%1$dটি স্থান</item>
+    </plurals>
+    <plurals name="longform_upload_action_share_without_clips">
+        <item quantity="one">এটি ছাড়াই শেয়ার করুন</item>
+        <item quantity="other">এগুলো ছাড়াই শেয়ার করুন</item>
+    </plurals>
+    <plurals name="longform_upload_failed_clips_mismatch">
+        <item quantity="other">%1$dটি ক্লিপে এমন ফুটেজ আছে যা এই ভিডিওতে নেই। %2$s</item>
+    </plurals>
+    <plurals name="longform_upload_failed_reels_unavailable">
+        <item quantity="other">%1$dটি রিল যোগ করা যায়নি</item>
+    </plurals>
+    <plurals name="longform_upload_posted_reels_linked">
+        <item quantity="other">%1$dটি রিল শেয়ার করা হয়েছে</item>
+    </plurals>
+    <plurals name="longform_upload_uploading_video_with_reels">
+        <item quantity="other">আপনার ভিডিও এবং %1$dটি রিল আপলোড করা হচ্ছে</item>
+    </plurals>
+    <plurals name="loot_canvas_item_detail_added_by_friends">
+        <item quantity="other">%1$d জন ফ্রেন্ড যোগ করেছেন</item>
+    </plurals>
+    <plurals name="loot_inventory_added_by_count">
+        <item quantity="one">%1$d জন ব্যক্তি যোগ করেছেন</item>
+        <item quantity="other">%1$d জন লোক যোগ করেছেন</item>
+    </plurals>
+    <plurals name="madrid_connections_follow_all">
+        <item quantity="other">সবাইকে ফলো করুন (%1$d জন)</item>
+    </plurals>
+    <plurals name="madrid_connections_follow_selected">
+        <item quantity="one">ফলো করুন (%1$d জন)</item>
+        <item quantity="other">ফলো করুন (%1$dজন)</item>
+    </plurals>
+    <plurals name="madrid_ig_request_mutual_connections_count">
+        <item quantity="other">%1$d জন কমন চেনাজানা</item>
+    </plurals>
+    <plurals name="madrid_ig_request_mutual_followers_count">
+        <item quantity="other">%1$d জন কমন ফলোয়ার</item>
+    </plurals>
+    <plurals name="madrid_ig_request_mutual_followers_with_name">
+        <item quantity="other">%1$s এবং আরও %2$d জন</item>
+    </plurals>
+    <plurals name="media_event_sheet_liked_by_count">
+        <item quantity="one">%1$s জন ব্যক্তি</item>
+        <item quantity="other">%1$s জন লোক</item>
+    </plurals>
+    <plurals name="media_event_sheet_liked_by_username_and_others">
+        <item quantity="one">%1$s এবং অন্যান্য %2$s জন</item>
+        <item quantity="other">%1$s এবং আরও %2$s জন</item>
+    </plurals>
+    <plurals name="meta_one_edit_link_time_remaining">
+        <item quantity="other">Meta One · এডিট করার জন্য আর %1$d মিনিট বাকি আছে</item>
+    </plurals>
+    <plurals name="meta_one_upgrade_dialog_current_links">
+        <item quantity="other">%1$dটি লিঙ্ক</item>
+    </plurals>
+    <plurals name="meta_one_upgrade_dialog_more_links">
+        <item quantity="other">আরও %1$dটি লিঙ্ক</item>
+    </plurals>
+    <plurals name="meta_verified_edit_link_time_remaining">
+        <item quantity="other">এডিট করার জন্য আর %1$d মিনিট সময় বাকি আছে</item>
+    </plurals>
+    <plurals name="moonshot_camera_new_instants_count">
+        <item quantity="other">%1$dটি নতুন</item>
+    </plurals>
+    <plurals name="msys_add_friend_banner_subtitle">
+        <item quantity="other">%1$d জন মিউচুয়াল ফ্রেন্ড</item>
+    </plurals>
+    <plurals name="msys_ds_4xu0wn">
+        <item quantity="one">একটি ফটো পাঠানো হয়েছে</item>
+        <item quantity="other">%1$dটি ফটো পাঠিয়েছেন</item>
+    </plurals>
+    <plurals name="msys_ds_FqxrU">
+        <item quantity="one">%1$d জন নতুন ফ্রেন্ড</item>
+        <item quantity="other">%1$dজন নতুন ফ্রেন্ড</item>
+    </plurals>
+    <plurals name="msys_ds_Tey2G">
+        <item quantity="one">%1$s কোনো ফটো পাঠিয়েছেন</item>
+        <item quantity="other">%1$s %2$dটি ফটো পাঠিয়েছেন</item>
+    </plurals>
+    <plurals name="msys_ds_l81ip">
+        <item quantity="one">আপনি কোনো ফটো পাঠিয়েছেন</item>
+        <item quantity="other">আপনি %1$dটি ফটো পাঠিয়েছেন</item>
+    </plurals>
+    <plurals name="msys_ds_lceem">
+        <item quantity="one">%1$s কোনো ফটো পাঠিয়েছেন৷</item>
+        <item quantity="other">%1$s %2$dটি ফটো পাঠিয়েছেন</item>
+    </plurals>
+    <plurals name="msys_frx_report_confirmation_title_multiple_participants">
+        <item quantity="other">%1$s, %2$s ও অন্য %3$d জনের সঙ্গে চ্যাটের বিষয়ে কি অভিযোগ জানাবেন?</item>
+    </plurals>
+    <plurals name="msys_gcu_countdown_banner_duration_in_days">
+        <item quantity="other">%1$d দিনের মধ্যে</item>
+    </plurals>
+    <plurals name="msys_gcu_countdown_banner_duration_in_hours">
+        <item quantity="other">%1$d ঘণ্টার মধ্যে</item>
+    </plurals>
+    <plurals name="msys_group_invite_unconnected_members_context_line">
+        <item quantity="other">আপনি %1$d জন সদস্যের সাথে সংযুক্ত নন</item>
+    </plurals>
+    <plurals name="msys_homebase_authorize_newly_enabled_admin_message">
+        <item quantity="other">%1$s এই চ্যাটের জন্য একটি হোমবেস তৈরি করেছেন। ইভেন্ট এবং কাজ তৈরি করতে পরবর্তী %2$dটি মেসেজ AI-এর মাধ্যমে শেয়ার করা হবে।</item>
+    </plurals>
+    <plurals name="msys_homebase_authorize_reauthorized_admin_message">
+        <item quantity="other">%1$s এই চ্যাটে পরবর্তী %2$dটি মেসেজের জন্য হোমবেস AI মেসেজ শেয়ারের সুবিধা আবার শুরু করেছেন।</item>
+    </plurals>
+    <plurals name="msys_homebase_daily_summary_n_months">
+        <item quantity="other">%1$d মাস</item>
+    </plurals>
+    <plurals name="msys_homebase_daily_summary_n_weeks">
+        <item quantity="other">%1$d সপ্তাহ</item>
+    </plurals>
+    <plurals name="msys_homebase_local_authorize_newly_enabled_admin_message">
+        <item quantity="other">আপনি এই চ্যাটের জন্য হোমবেস তৈরি করেছেন। ইভেন্ট ও কাজ তৈরি করতে পরবর্তী %1$dটি মেসেজ AI-এর মাধ্যমে শেয়ার করা হবে।</item>
+    </plurals>
+    <plurals name="msys_homebase_local_authorize_reauthorized_admin_message">
+        <item quantity="other">আপনি এই চ্যাটে পরবর্তী %1$dটি মেসেজের জন্য হোমবেস AI মেসেজ শেয়ারের সুবিধা আবার শুরু করেছেন।</item>
+    </plurals>
+    <plurals name="msys_jewel_aggregate_message_request_body">
+        <item quantity="one">আপনার কাছে একটি নতুন মেসেজ রিকোয়েস্ট আছে</item>
+        <item quantity="other">আপনার কাছে %1$d টি নতুন মেসেজ রিকোয়েস্ট আছে</item>
+    </plurals>
+    <plurals name="msys_local_user_added_many_participants_to_group">
+        <item quantity="other">আপনি %1$s এবং আরও %2$d জনকে গ্রুপে যোগ করেছেন।</item>
+    </plurals>
+    <plurals name="msys_local_user_removed_many_patricipants_from_group">
+        <item quantity="other">আপনি %1$s এবং আরও %2$d জনকে গ্রুপ থেকে সরিয়ে দিয়েছেন।</item>
+    </plurals>
+    <plurals name="msys_lsrtc__call__unnamed_raised_hands">
+        <item quantity="other">%1$d জন হাত তুলেছেন</item>
+    </plurals>
+    <plurals name="msys_lsrtc__rooms__pending_join_requests">
+        <item quantity="one">%1$d জন ব্যক্তি যোগদান করার জন্য অপেক্ষা করছেন</item>
+        <item quantity="other">%1$d জন লোক যোগদান করার জন্য অপেক্ষা করছেন</item>
+    </plurals>
+    <plurals name="msys_magic_word_changed_by_theme_multiple">
+        <item quantity="other">%2$s থেকে %1$dটি ওয়ার্ড এফেক্ট যোগ করা হয়েছে %3$s</item>
+    </plurals>
+    <plurals name="msys_magic_word_changed_with_adding_and_removing_by_local_user">
+        <item quantity="other">আপনি %1$dটি ওয়ার্ড এফেক্ট পরিবর্তন করেছেন।</item>
+    </plurals>
+    <plurals name="msys_magic_word_changed_with_adding_and_removing_by_other_user">
+        <item quantity="other">%1$s %2$dটি ওয়ার্ড এফেক্ট পরিবর্তন করেছেন।</item>
+    </plurals>
+    <plurals name="msys_magic_word_changed_with_multiple_adding_by_local_user">
+        <item quantity="one">আপনি %1$dটি ওয়ার্ড এফেক্ট সেট করেছেন %2$s</item>
+        <item quantity="other">আপনি %1$dটি ওয়ার্ড এফেক্ট সেট করেছেন%2$s</item>
+    </plurals>
+    <plurals name="msys_magic_word_changed_with_multiple_adding_by_other_user">
+        <item quantity="other">%1$s %2$dটি ওয়ার্ড এফেক্ট সেট করেছেন %3$s</item>
+    </plurals>
+    <plurals name="msys_magic_word_changed_with_multiple_removing_by_local_user">
+        <item quantity="other">আপনি %1$dটি ওয়ার্ড এফেক্ট সরিয়েছেন।</item>
+    </plurals>
+    <plurals name="msys_magic_word_changed_with_multiple_removing_by_other_user">
+        <item quantity="other">%1$s %2$dটি ওয়ার্ড এফেক্ট সরিয়েছেন।</item>
+    </plurals>
+    <plurals name="msys_n_days">
+        <item quantity="other">%1$d দিন</item>
+    </plurals>
+    <plurals name="msys_n_hours">
+        <item quantity="other">%1$d ঘণ্টা</item>
+    </plurals>
+    <plurals name="msys_n_minutes">
+        <item quantity="other">%1$d মিনিট</item>
+    </plurals>
+    <plurals name="msys_n_seconds">
+        <item quantity="other">%1$d সেকেন্ড</item>
+    </plurals>
+    <plurals name="msys_notification_n_days_ago">
+        <item quantity="other">%1$d দিন আগে</item>
+    </plurals>
+    <plurals name="msys_notification_n_hours_ago">
+        <item quantity="other">%1$d ঘণ্টা আগে</item>
+    </plurals>
+    <plurals name="msys_notification_n_minutes_ago">
+        <item quantity="other">%1$d মিনিট আগে</item>
+    </plurals>
+    <plurals name="msys_notification_n_seconds_ago">
+        <item quantity="other">%1$d সেকেন্ড আগে</item>
+    </plurals>
+    <plurals name="msys_participant_added_local_user_and_many_participants_to_group">
+        <item quantity="other">%1$s আপনাকে এবং আরও %2$d জনকে গ্রুপে যোগ করেছেন।</item>
+    </plurals>
+    <plurals name="msys_participant_added_many_other_participants_to_group">
+        <item quantity="other">%1$s %2$s এবং আরও %3$d জনকে গ্রুপে যোগ করেছেন।</item>
+    </plurals>
+    <plurals name="msys_participant_removed_local_user_and_many_users_from_group">
+        <item quantity="other">%1$s আপনাকে এবং আরও %2$d জনকে গ্রুপ থেকে সরিয়ে দিয়েছেন।</item>
+    </plurals>
+    <plurals name="msys_participant_removed_many_other_participants_from_group">
+        <item quantity="other">%1$s %2$s এবং আরও %3$d জনকে গ্রুপ থেকে সরিয়ে দিয়েছেন।</item>
+    </plurals>
+    <plurals name="msys_people_will_see_chat_history">
+        <item quantity="one">এই ব্যক্তি চ্যাটের ইতিহাস দেখতে পাবেন</item>
+        <item quantity="other">এই লোকেরা চ্যাটের ইতিহাস দেখতে পাবেন</item>
+    </plurals>
+    <plurals name="msys_pinned_banner_storytelling_prompt_count">
+        <item quantity="other">%1$dটি প্রম্পট</item>
+    </plurals>
+    <plurals name="msys_pinned_banner_storytelling_response_count">
+        <item quantity="other">%1$dটি উত্তর</item>
+    </plurals>
+    <plurals name="msys_shared_album_local_user_added_to_album">
+        <item quantity="one">আপনি %2$s অ্যালবামে %1$dটি আইটেম যোগ করেছেন।</item>
+        <item quantity="other">"আপনি '%2$s' অ্যালবামে %1$dটি আইটেম যোগ করেছেন।"</item>
+    </plurals>
+    <plurals name="msys_shared_album_local_user_removed_album_content">
+        <item quantity="other">"আপনি '%2$s' অ্যালবাম থেকে %1$dটি আইটেম সরিয়ে দিয়েছেন।"</item>
+    </plurals>
+    <plurals name="msys_shared_album_participant_added_to_album">
+        <item quantity="other">"%1$s '%3$s' অ্যালবামে %2$dটি আইটেম যোগ করেছেন।"</item>
+    </plurals>
+    <plurals name="msys_shared_album_participant_removed_album_content">
+        <item quantity="other">"%1$s '%3$s' অ্যালবাম থেকে %2$dটি আইটেম সরিয়ে দিয়েছেন।"</item>
+    </plurals>
+    <plurals name="msys_unknown_user_add_local_user_and_many_participants_to_group">
+        <item quantity="one">আপনাকে এবং আরও %1$d জনকে গ্রুপ থেকে সরিয়ে দেওয়া হয়েছে।</item>
+        <item quantity="other">আপনাকে এবং আরও %1$d জনকে গ্রুপে যোগ করা হয়েছে।</item>
+    </plurals>
+    <plurals name="msys_unknown_user_added_many_participants_to_group">
+        <item quantity="other">%1$s এবং আরও %2$d জনকে গ্রুপে যোগ করা হয়েছে।</item>
+    </plurals>
+    <plurals name="msys_unknown_user_removed_local_user_and_many_participants_from_group">
+        <item quantity="other">আপনি এবং আরও %1$d জনকে গ্রুপ থেকে সরিয়ে দেওয়া হয়েছে।</item>
+    </plurals>
+    <plurals name="msys_unknown_user_removed_many_participants_from_group">
+        <item quantity="other">%1$s এবং আরও %2$d জনকে গ্রুপ থেকে সরিয়ে দেওয়া হয়েছে।</item>
+    </plurals>
+    <plurals name="msys_you_added_people">
+        <item quantity="one">আপনি %1$d জন ব্যাক্তিকে যোগ করেছেন</item>
+        <item quantity="other">আপনি %1$d জনকে যোগ করেছেন</item>
+    </plurals>
+    <plurals name="msys_you_added_people_with_names">
+        <item quantity="one">আপনি %1$s, %2$s এবং আরেকজন ব্যক্তিকে যোগ করেছেন</item>
+        <item quantity="other">আপনি %1$s, %2$s এবং আরও %3$d জন লোককে যোগ করেছেন</item>
+    </plurals>
+    <plurals name="msys_you_sent_photos">
+        <item quantity="one">আপনি কোনো ফটো পাঠিয়েছেন৷</item>
+        <item quantity="other">আপনি %1$dটি ফটো পাঠিয়েছেন।</item>
+    </plurals>
+    <plurals name="multi_author_story_view_count_nux_photo_title_plural">
+        <item quantity="one">%1$s স্টোরি এবং অন্য একটিতে আপনার ফটো রয়েছে।</item>
+        <item quantity="other">আপনার ফটো %1$s স্টোরি এবং আরও %2$sটিতে রয়েছে।</item>
+    </plurals>
+    <plurals name="multi_author_story_view_count_nux_video_title_plural">
+        <item quantity="one">%1$s স্টোরি এবং অন্য একটিতে আপনার ভিডিওটি রয়েছে।</item>
+        <item quantity="other">আপনার ভিডিও %1$s স্টোরিতে এবং আরও %2$s জনের কাছে রয়েছে।</item>
+    </plurals>
+    <plurals name="multi_effects_with_title_styled">
+        <item quantity="other">&lt;b>%1$s&lt;/b> ও আরও %3$sটি এফেক্ট</item>
+    </plurals>
+    <plurals name="multi_select_count">
+        <item quantity="other">%1$dটি বেছে নেওয়া হয়েছে</item>
+    </plurals>
+    <plurals name="multi_select_dialog_delete_channel_title">
+        <item quantity="one">%1$dটি চ্যানেল মুছতে চান?</item>
+        <item quantity="other">%1$dটি চ্যানেল মুছে দিতে চান?</item>
+    </plurals>
+    <plurals name="multi_select_dialog_delete_chat_title">
+        <item quantity="other">%1$dটি চ্যাট মুছতে চান?</item>
+    </plurals>
+    <plurals name="multi_select_footer_button_accept">
+        <item quantity="one">(%1$dটি) স্বীকার করুন</item>
+        <item quantity="other">(%1$d)টি স্বীকার করুন</item>
+    </plurals>
+    <plurals name="multi_select_footer_button_delete">
+        <item quantity="one">(%1$d)টি মুছুন</item>
+        <item quantity="other">(%1$d) টি মুছুন</item>
+    </plurals>
+    <plurals name="multi_select_footer_button_folder_general">
+        <item quantity="other">সাধারণ (%1$d)</item>
+    </plurals>
+    <plurals name="multi_select_footer_button_folder_primary">
+        <item quantity="one">প্রাইমারি (%1$dটি)</item>
+        <item quantity="other">মূল (%1$d)</item>
+    </plurals>
+    <plurals name="n_people_follow_p_feedback_row">
+        <item quantity="one">&lt;font face=sans-serif-medium>1 জন ব্যক্তি&lt;/font> %1$s-কে ফলো করেন</item>
+        <item quantity="other">&lt;font face=sans-serif-medium>%1$s জন লোক&lt;/font> %2$s-কে ফলো করেন</item>
+    </plurals>
+    <plurals name="name_with_count">
+        <item quantity="one">%1$s</item>
+        <item quantity="other">%1$s এবং %2$d</item>
+    </plurals>
+    <plurals name="new_leads_count">
+        <item quantity="one">আপনি 1টি নতুন লিড পেয়েছেন।</item>
+        <item quantity="other">আপনি %1$dটি নতুন লিড পেয়েছেন।</item>
+    </plurals>
+    <plurals name="new_post_badge">
+        <item quantity="one">1টি নতুন পোস্ট</item>
+        <item quantity="other">নতুন পোস্ট</item>
+    </plurals>
+    <plurals name="note_tray_friend_map_entrypoint_nearby_label">
+        <item quantity="other">%1$s + %2$dটি কাছাকাছি</item>
+    </plurals>
+    <plurals name="note_tray_friend_map_entrypoint_sharing_label">
+        <item quantity="one">%1$s + আরও 1 জন</item>
+        <item quantity="other">%1$s + আরও %2$dটি</item>
+    </plurals>
+    <plurals name="notes_comments_count_label">
+        <item quantity="other">%1$dটি কমেন্ট</item>
+    </plurals>
+    <plurals name="notes_dsp_self_note_save_count_text">
+        <item quantity="other">%1$d জন ফ্রেন্ড মিউজিক অ্যাপে যোগ করেছেন</item>
+    </plurals>
+    <plurals name="notes_poll_response_count_label">
+        <item quantity="other">%1$dটি উত্তর</item>
+    </plurals>
+    <plurals name="notes_view_comments_count_label">
+        <item quantity="other">%1$dটি কমেন্ট দেখুন</item>
+    </plurals>
+    <plurals name="notification_badge">
+        <item quantity="one">1টি নোটিফিকেশন</item>
+        <item quantity="other">%1$dটি নোটিফিকেশন</item>
+    </plurals>
+    <plurals name="num_collections_formatted">
+        <item quantity="one">1টি প্রোডাক্টের কালেকশন</item>
+        <item quantity="other">%1$dটি প্রোডাক্ট কালেকশন</item>
+    </plurals>
+    <plurals name="num_products_formatted">
+        <item quantity="one">1টি প্রোডাক্ট</item>
+        <item quantity="other">%1$dটি প্রোডাক্ট</item>
+    </plurals>
+    <plurals name="number_of_comments">
+        <item quantity="other">%1$sটি কমেন্ট</item>
+    </plurals>
+    <plurals name="number_of_likes">
+        <item quantity="other">%1$sটি লাইক</item>
+    </plurals>
+    <plurals name="number_of_plays">
+        <item quantity="one">%1$sটি প্লে</item>
+        <item quantity="other">%1$s বারা চালানো হয়েছে</item>
+    </plurals>
+    <plurals name="number_of_posts">
+        <item quantity="other">%1$sটি পোস্ট</item>
+    </plurals>
+    <plurals name="number_of_public_posts">
+        <item quantity="other">%1$sটি সর্বজনীন পোস্ট</item>
+    </plurals>
+    <plurals name="number_of_reactions">
+        <item quantity="one">%1$sটি লাইক বা প্রতিক্রিয়া</item>
+        <item quantity="other">%1$sটি লাইক এবং প্রতিক্রিয়া</item>
+    </plurals>
+    <plurals name="number_of_shares">
+        <item quantity="other">%1$sটি শেয়ার</item>
+    </plurals>
+    <plurals name="number_of_views">
+        <item quantity="other">%1$sটি দর্শন</item>
+    </plurals>
+    <plurals name="on_this_day_subtitle">
+        <item quantity="one">1 বছর আগে আজকের দিনে৷</item>
+        <item quantity="other">%1$d বছর আগে আজকের দিনে।</item>
+    </plurals>
+    <plurals name="on_x_countries">
+        <item quantity="one">(1টি দেশ)-এ</item>
+        <item quantity="other">(%1$dটি দেশ)-এ</item>
+    </plurals>
+    <plurals name="our_story_people_count">
+        <item quantity="other">%1$d জন</item>
+    </plurals>
+    <plurals name="partnered_with_x_and_n_others">
+        <item quantity="one">%1$s ও &lt;font face=sans-serif-medium>আরও 1 জনের&lt;/font> সাথে পার্টনার হয়েছেন</item>
+        <item quantity="other">%1$s ও &lt;font face=sans-serif-medium>আরও %2$s জনের&lt;/font> সাথে পার্টনার হয়েছেন</item>
+    </plurals>
+    <plurals name="pending_group_adds_others_not_added_plurals_toast">
+        <item quantity="other">%1$s ও আরও %2$d জনকে যোগ করা হয়নি।</item>
+    </plurals>
+    <plurals name="pending_promoted_posts">
+        <item quantity="one">আপনার কাছে 1টি পেন্ডিং বিজ্ঞাপন রয়েছে৷</item>
+        <item quantity="other">আপনার কাছে %1$dটি পেন্ডিং বিজ্ঞাপন রয়েছে৷</item>
+    </plurals>
+    <plurals name="personal_dictionary_description_too_long_error">
+        <item quantity="other">বর্ণনায় সর্বাধিক %1$dটি ক্যারেক্টার থাকতে পারে।</item>
+    </plurals>
+    <plurals name="personal_dictionary_keyword_limit_error">
+        <item quantity="other">আপনি সর্বাধিক %1$dটি কীওয়ার্ড যোগ করতে পারবেন।</item>
+    </plurals>
+    <plurals name="personal_dictionary_keyword_too_long_error">
+        <item quantity="other">কীওয়ার্ডে সর্বাধিক %1$dটি ক্যারেক্টার থাকতে পারে।</item>
+    </plurals>
+    <plurals name="personal_dictionary_keyword_too_short_error">
+        <item quantity="one">কীওয়ার্ডে অবশ্যই অন্তত %1$dটি ক্যারেক্টার থাকতে হবে।</item>
+        <item quantity="other">কীওয়ার্ডে অন্তত %1$dটি ক্যারেক্টার থাকতে হবে।</item>
+    </plurals>
+    <plurals name="plus_n_followers">
+        <item quantity="other">আরও %1$s জন ফলোয়ার</item>
+    </plurals>
+    <plurals name="pocket_install_sheet_social_context_multiple">
+        <item quantity="other">%1$s এবং আরও %2$d জন পকেট-এ রয়েছেন</item>
+    </plurals>
+    <plurals name="post_live_broadcaster_user_pay_summary_info">
+        <item quantity="one">1টি ব্যাজ থেকে আপনি আনুমানিক %1$s আয় করেছেন।</item>
+        <item quantity="other">আপনি %2$sটি ব্যাজ থেকে আনুমানিক %1$s আয় করেছেন।</item>
+    </plurals>
+    <plurals name="post_live_viewer_count">
+        <item quantity="one">%1$s আপনার লাইভ ভিডিও দেখেছেন।</item>
+        <item quantity="other">%1$s, %2$s, +আরও %3$d জন আপনার লাইভ ভিডিও দেখেছেন।</item>
+    </plurals>
+    <plurals name="post_live_viewer_user_pay_summary_info">
+        <item quantity="one">আপনি একটি ব্যাজ কিনেছেন। %1$s ব্যাজ কিনেছেন এমন সবার একটি লিস্ট দেখতে পাবেন।</item>
+        <item quantity="other">আপনি %2$dটি ব্যাজ কিনেছেন। %1$s ব্যাজ কিনেছেন এমন প্রত্যেকের একটি লিস্ট দেখতে পাবেন।</item>
+    </plurals>
+    <plurals name="preferred_languages_add_sheet_add_button">
+        <item quantity="other">ভাষা যোগ করুন</item>
+    </plurals>
+    <plurals name="preloads_montage_threads_badge_headline">
+        <item quantity="other">আপনি Threads-এ %1$dটি নোটিফিকেশন পড়েননি</item>
+    </plurals>
+    <plurals name="premium_reactions_likes_sheet_header">
+        <item quantity="one">1টি প্রিমিয়াম প্রতিক্রিয়া অন্তর্ভুক্ত রয়েছে।</item>
+        <item quantity="other">%1$sটি প্রিমিয়াম প্রতিক্রিয়া অন্তর্ভুক্ত রয়েছে।</item>
+    </plurals>
+    <plurals name="premium_reactions_likes_sheet_header_crossposted">
+        <item quantity="one">Instagram থেকে 1টি প্রিমিয়াম প্রতিক্রিয়া, Facebook থেকে %2$sটি প্রতিক্রিয়া এবং উভয় অ্যাপ থেকে %3$sটি ভিউ অন্তর্ভুক্ত রয়েছে।</item>
+        <item quantity="other">Instagram থেকে %1$sটি প্রিমিয়াম প্রতিক্রিয়া, Facebook থেকে %2$sটি প্রতিক্রিয়া এবং উভয় অ্যাপ থেকে %3$sটি ভিউ অন্তর্ভুক্ত রয়েছে।</item>
+    </plurals>
+    <plurals name="premium_reactions_likes_sheet_header_crossposted_no_fb_reactions">
+        <item quantity="other">Facebook থেকে %1$sটি প্রিমিয়াম প্রতিক্রিয়া ও %2$sটি ভিউ অন্তর্ভুক্ত রয়েছে।</item>
+    </plurals>
+    <plurals name="product_tag_relevance_tip_composer_alert">
+        <item quantity="one">এই প্রোডাক্টটি আপনার রিলে নাও দেখা যেতে পারে। %1$s</item>
+        <item quantity="other">এইসব প্রোডাক্ট আপনার রিলে নাও দেখা যেতে পারে। %1$s</item>
+    </plurals>
+    <plurals name="product_tag_relevance_tip_composer_alert_enforced">
+        <item quantity="one">এই প্রোডাক্টটি আপনার রিলে দেখা যাবে না। %1$s</item>
+        <item quantity="other">এই প্রোডাক্টগুলো আপনার রিলে দেখা যাবে না। %1$s</item>
+    </plurals>
+    <plurals name="product_tag_relevance_tip_composer_upsell">
+        <item quantity="one">এই রিলে একটি প্রোডাক্ট লিঙ্ক আনলক করুন। %1$s</item>
+        <item quantity="other">এই রিলে প্রোডাক্ট লিঙ্ক আনলক করুন। %1$s</item>
+    </plurals>
+    <plurals name="product_tag_relevance_tip_details_footer">
+        <item quantity="one">আপনি এখনও শেয়ার করতে পারবেন, তবে এই প্রোডাক্টটি নাও দেখা যেতে পারে। আপনি পরিবর্তন করলে আমরা আবার চেক করব।</item>
+        <item quantity="other">আপনি এখনও শেয়ার করতে পারবেন, তবে এইসব প্রোডাক্ট নাও দেখা যেতে পারে। আপনি পরিবর্তন করলে আমরা আবার দেখে নেব।</item>
+    </plurals>
+    <plurals name="product_tag_relevance_tip_details_footer_enforced">
+        <item quantity="one">আপনি এখনও শেয়ার করতে পারবেন, তবে এই প্রোডাক্টটি দেখা যাবে না। আপনি পরিবর্তন করলে আমরা আবার দেখে নেব।</item>
+        <item quantity="other">আপনি এখনও শেয়ার করতে পারবেন, তবে এইসব প্রোডাক্ট দেখা যাবে না। আপনি পরিবর্তন করলে আমরা আবার দেখে নেব।</item>
+    </plurals>
+    <plurals name="product_tag_relevance_tip_details_link_subtitle">
+        <item quantity="one">আপনার ভিডিওতে প্রোডাক্টটি স্পষ্টভাবে দেখা গেলে তবেই প্রোডাক্টের লিঙ্ক দেখা যাবে।</item>
+        <item quantity="other">আপনার ভিডিওতে প্রোডাক্ট স্পষ্টভাবে দেখা গেলে শুধুমাত্র তবেই প্রোডাক্টের লিঙ্ক দেখা যায়।</item>
+    </plurals>
+    <plurals name="product_tag_relevance_tip_details_link_title">
+        <item quantity="one">এই রিলে প্রোডাক্টের লিঙ্ক নাও দেখা যেতে পারে</item>
+        <item quantity="other">এই রিলে প্রোডাক্ট লিঙ্ক নাও দেখা যেতে পারে</item>
+    </plurals>
+    <plurals name="product_tag_relevance_tip_details_link_title_enforced">
+        <item quantity="one">এই রিলে প্রোডাক্টের লিঙ্ক দেখা যাবে না</item>
+        <item quantity="other">এই রিলে প্রোডাক্ট লিঙ্ক দেখানো হবে না</item>
+    </plurals>
+    <plurals name="product_tagging_post_product_limit_reached">
+        <item quantity="other">আপনি সর্বাধিক %1$dটি প্রোডাক্ট যোগ করতে পারবেন। নতুন প্রোডাক্ট যোগ করতে কোনো প্রোডাক্ট সরিয়ে দিন।</item>
+    </plurals>
+    <plurals name="product_tagging_suggested_products">
+        <item quantity="other">পরামর্শ রয়েছে</item>
+    </plurals>
+    <plurals name="profile_header_followers_lc">
+        <item quantity="other">ফলোয়ার</item>
+    </plurals>
+    <plurals name="profile_picture_update_text">
+        <item quantity="other">নতুন প্রোফাইল ছবি</item>
+    </plurals>
+    <plurals name="profile_user_list_follower_with_count">
+        <item quantity="other">%1$s জন ফলোয়ার</item>
+    </plurals>
+    <plurals name="profile_user_list_group_profile_admins_with_count">
+        <item quantity="other">%1$s জন অ্যাডমিন</item>
+    </plurals>
+    <plurals name="profile_user_list_group_profile_blocked_with_count">
+        <item quantity="other">%1$s জনকে ব্লক করা হয়েছে</item>
+    </plurals>
+    <plurals name="profile_user_list_group_profile_members_with_count">
+        <item quantity="other">%1$s জন সদস্য</item>
+    </plurals>
+    <plurals name="promote_ad_tools_n_ads_overlay">
+        <item quantity="other">%1$dটি বিজ্ঞাপন</item>
+    </plurals>
+    <plurals name="prompt_used_by_people">
+        <item quantity="one">&lt;b>%1$s&lt;/b> এবং আরও &lt;b>1 জন &lt;/b> এটি যোগ করেছেন</item>
+        <item quantity="other">&lt;b>%1$s&lt;/b> এবং আরও &lt;b>%2$s জন &lt;/b> এটি যোগ করেছেন</item>
+    </plurals>
+    <plurals name="quick_snap_archive_delete_confirmation_title">
+        <item quantity="one">ইন্সট্যান্ট মুছতে চান?</item>
+        <item quantity="other">%1$dটি ইনস্ট্যান্ট মুছতে চান?</item>
+    </plurals>
+    <plurals name="quick_snap_archive_shared_with_people_count">
+        <item quantity="one">%1$d জন ব্যক্তি</item>
+        <item quantity="other">%1$d জন লোক</item>
+    </plurals>
+    <plurals name="quick_snap_archive_video_duration_seconds">
+        <item quantity="other">%1$d সেকেন্ড</item>
+    </plurals>
+    <plurals name="quick_snap_camera_mention_chip_count">
+        <item quantity="one">%1$d জন ব্যক্তি</item>
+        <item quantity="other">%1$d জন লোক</item>
+    </plurals>
+    <plurals name="quick_snap_camera_mention_limit_toast">
+        <item quantity="other">আপনি সর্বাধিক %1$d জনকে ট্যাগ করতে পারবেন</item>
+    </plurals>
+    <plurals name="quick_snap_corner_stack_arc_text_instants">
+        <item quantity="other">%1$sটি ইন্সট্যান্ট</item>
+    </plurals>
+    <plurals name="quick_snap_corner_stack_arc_text_new">
+        <item quantity="other">%1$sটি নতুন</item>
+    </plurals>
+    <plurals name="quick_snap_moods_v2_other_participant_content_description">
+        <item quantity="other">আরও %1$d জন ব্যবহার করেছেন</item>
+    </plurals>
+    <plurals name="quick_snap_viewer_mention_chip_count">
+        <item quantity="one">%1$d জন ব্যক্তি</item>
+        <item quantity="other">%1$d জন লোক</item>
+    </plurals>
+    <plurals name="quiz_voter_count_on_surfaces">
+        <item quantity="one">%1$sটি প্রতিক্রিয়া · উত্তর</item>
+        <item quantity="other">%1$sটি উত্তর · উত্তর দিন</item>
+    </plurals>
+    <plurals name="quiz_voter_count_on_surfaces_voted_viewer">
+        <item quantity="one">%1$sটি প্রতিক্রিয়া · দেখুন</item>
+        <item quantity="other">%1$s টি উত্তর · দেখুন</item>
+    </plurals>
+    <plurals name="recipient_picker_close_friends_count">
+        <item quantity="one">1 জন ব্যক্তি</item>
+        <item quantity="other">%1$s জন ব্যক্তি</item>
+    </plurals>
+    <plurals name="reel_dashboard_poll_result_option_tally_label">
+        <item quantity="one">%1$s-এর জন্য ভোট দিন</item>
+        <item quantity="other">%1$s-এর জন্য ভোট</item>
+    </plurals>
+    <plurals name="reel_dashboard_slider_results_summary">
+        <item quantity="one">1 জন ব্যক্তি উত্তর দিয়েছেন। এটি হল গড় উত্তর।</item>
+        <item quantity="other">%1$d জন উত্তর দিয়েছেন৷ এটি হল গড় উত্তর৷</item>
+    </plurals>
+    <plurals name="reel_netego_threads_in_stories_likes">
+        <item quantity="other">%1$sটি লাইক</item>
+    </plurals>
+    <plurals name="reel_netego_threads_in_stories_replies">
+        <item quantity="other">%1$sটি জবাব</item>
+    </plurals>
+    <plurals name="reel_products_hidden_snackbar_message">
+        <item quantity="one">%1$dটি প্রোডাক্ট লুকানো আছে কারণ এটি আপনার রিলে দেখা যাচ্ছে না।</item>
+        <item quantity="other">%1$dটি প্রোডাক্ট লুকানো আছে কারণ সেগুলো আপনার রিলে দেখা যাচ্ছে না।</item>
+    </plurals>
+    <plurals name="reel_story_digest_header_button_accessibility_label">
+        <item quantity="one">আরও 1টি স্টোরি</item>
+        <item quantity="other">আরও %1$dটি স্টোরি</item>
+    </plurals>
+    <plurals name="reel_story_digest_header_button_label">
+        <item quantity="one">আরও 1টি</item>
+        <item quantity="other">আরও %1$dটি</item>
+    </plurals>
+    <plurals name="reel_story_friend_digest_attribution_label_with_count">
+        <item quantity="one">আরও 1টি স্টোরি</item>
+        <item quantity="other">আরও %1$dটি স্টোরি</item>
+    </plurals>
+    <plurals name="remove_spam_followers_title_plu">
+        <item quantity="one">1 জন ফলোয়ারকে সরিয়ে দিতে চান?</item>
+        <item quantity="other">%1$s জন ফলোয়ারকে সরিয়ে দিতে চান?</item>
+    </plurals>
+    <plurals name="remove_x_non_recip_followers_confirmation">
+        <item quantity="one">1 জন ফলোয়ারকে কি সরিয়ে দেবেন?</item>
+        <item quantity="other">%1$s জন ফলোয়ারকে কি সরিয়ে দেবেন?</item>
+    </plurals>
+    <plurals name="removed_spam_followers_async_title">
+        <item quantity="other">%1$s জন ফলোয়ারকে সরানো হচ্ছে</item>
+    </plurals>
+    <plurals name="removed_spam_followers_sync_title">
+        <item quantity="other">%1$s জন ফলোয়ারকে সরানো হয়েছে।</item>
+    </plurals>
+    <plurals name="reposted_by_x_and_n_others">
+        <item quantity="one">%1$s এবং &lt;font face=sans-serif-medium>আরও 1 জন&lt;/font> রিপোস্ট করেছেন</item>
+        <item quantity="other">%1$s এবং &lt;font face=sans-serif-medium>আরও %2$s জন&lt;/font> রিপোস্ট করেছেন</item>
+    </plurals>
+    <plurals name="reshare_metadata_text">
+        <item quantity="other">%1$sটি আবার শেয়ার করুন</item>
+    </plurals>
+    <plurals name="restrict_group_chat_warning_message_user_overflow">
+        <item quantity="one">আপনি %1$s, %2$s এবং আরও %3$dটি অ্যাকাউন্টকে সীমিত করেছেন</item>
+        <item quantity="other">%1$s, %2$s এবং আরও %3$dটি অ্যাকাউন্ট আপনি সীমিত করেছেন</item>
+    </plurals>
+    <plurals name="rff_message_sender_footer_text">
+        <item quantity="one">আপনি 1টি সুপারিশ পাঠিয়েছেন।</item>
+        <item quantity="other">আপনি %1$dটি সুপারিশ পাঠিয়েছেন।</item>
+    </plurals>
+    <plurals name="rff_message_sent_confirmation">
+        <item quantity="other">%1$dটি সুপারিশ পাঠানো হয়েছে।</item>
+    </plurals>
+    <plurals name="riff_error_not_saved_due_to_max_saved_limit_description">
+        <item quantity="other">আপনি শুধুমাত্র %1$sটি কাস্টম স্টিকার সেভ করতে পারবেন</item>
+    </plurals>
+    <plurals name="row_comment_combined_crosspost_threads_only">
+        <item quantity="other">Threads-এ %1$sটি জবাব দেখুন</item>
+    </plurals>
+    <plurals name="saved_collection_add_collaborator_dialog_title_more_than_two_users_username_text">
+        <item quantity="one">%1$s, %2$s এবং আরও %3$d জন</item>
+        <item quantity="other">%1$s, %2$s, এবং অন্যান্য %3$d জন</item>
+    </plurals>
+    <plurals name="search_social_context_new_post">
+        <item quantity="other">নতুন পোস্ট</item>
+    </plurals>
+    <plurals name="search_social_context_x_new_post">
+        <item quantity="one">1টি নতুন পোস্ট</item>
+        <item quantity="other">%1$sটি নতুন পোস্ট</item>
+    </plurals>
+    <plurals name="segmented_video_block_blacklist_subtitle">
+        <item quantity="one">কিছু দেশে 1টি ভিডিও ব্লক ছিল ।</item>
+        <item quantity="other">কিছু দেশে %1$dটি ভিডিও ব্লক করা হয়েছে।</item>
+    </plurals>
+    <plurals name="segmented_video_block_global_subtitle">
+        <item quantity="one">1টি ভিডিও ব্লক করা হয়েছে।</item>
+        <item quantity="other">%1$dটি ভিডিও ব্লক করা হয়েছে</item>
+    </plurals>
+    <plurals name="segmented_video_block_whitelist_subtitle">
+        <item quantity="one">1টি ভিডিও শুধুমাত্র কিছু দেশে উপলভ্য</item>
+        <item quantity="other">কিছু দেশে শুধুমাত্র %1$dটি ভিডিও পাওয়া যাচ্ছে।</item>
+    </plurals>
+    <plurals name="selection_max_reached">
+        <item quantity="one">আপনি একই সময়ে কেবলমাত্র 1টি মন্তব্য বেছে নিতে পারেন।</item>
+        <item quantity="other">আপনি একই সময়ে কেবলমাত্র %1$dটি কমেন্ট বেছে নিতে পারেন৷</item>
+    </plurals>
+    <plurals name="series_insights_episode_likes_content_description">
+        <item quantity="other">পর্ব %1$d, %2$sটি লাইক</item>
+    </plurals>
+    <plurals name="series_insights_episode_views_content_description">
+        <item quantity="other">পর্ব %1$d, %2$sটি ভিউ</item>
+    </plurals>
+    <plurals name="settings_panavision_public_bottom_sheet_follow_request_label">
+        <item quantity="other">আপনি এখনই সব পেন্ডিং ফলো রিকোয়েস্ট মুছে না দিলে, সেগুলো অটোমেটিকভাবে অনুমোদিত হয়ে যাবে। %1$sটি পেন্ডিং ফলো রিকোয়েস্ট রিভিউ করুন।</item>
+    </plurals>
+    <plurals name="sfd_comment_sheet_more_comments">
+        <item quantity="other">আরও %1$sটি কমেন্ট</item>
+    </plurals>
+    <plurals name="share_count_text">
+        <item quantity="one">%1$sটি শেয়ার</item>
+        <item quantity="other">%1$s টি শেয়ার</item>
+    </plurals>
+    <plurals name="sharesheet_creator_guidance_bottomsheet_subtitle">
+        <item quantity="one">আমরা দেখতে পাচ্ছি যে, Instagram-এ রিল শেয়ার করার আগে আপনার কাছে তা উন্নত করার জন্য 1টি সুযোগ আছে।</item>
+        <item quantity="other">Instagram-এ শেয়ার করার আগে আমরা আপনার রিল উন্নত করার %1$dটি সুযোগ খুঁজে পেয়েছি।</item>
+    </plurals>
+    <plurals name="sharesheet_creator_guidance_bottomsheet_title">
+        <item quantity="other">প্রস্তাবিত সমাধান</item>
+    </plurals>
+    <plurals name="shop_selector_product_count_label">
+        <item quantity="other">%1$sটি প্রোডাক্ট</item>
+    </plurals>
+    <plurals name="shopping_cart_count_content_description">
+        <item quantity="one">আপনার কার্টে 1টি আইটেম আছে</item>
+        <item quantity="other">আপনার কার্টে %1$dটি আইটেম রয়েছে</item>
+    </plurals>
+    <plurals name="short_drama_episode_count">
+        <item quantity="other">%1$dটি পর্ব</item>
+    </plurals>
+    <plurals name="short_drama_feed_series_attribution_from_others">
+        <item quantity="one">%1$s এবং অন্যান্য %2$d জনের থেকে</item>
+        <item quantity="other">%1$s এবং আরও %2$d জনের থেকে</item>
+    </plurals>
+    <plurals name="short_drama_select_reels_added_episodes">
+        <item quantity="other">সিরিজে %1$dটি পর্ব যোগ করা হয়েছে।</item>
+    </plurals>
+    <plurals name="short_drama_select_reels_remaining_capacity_reached">
+        <item quantity="other">আপনি এই সিরিজে আরও সর্বাধিক %1$dটি পর্ব যোগ করতে পারবেন।</item>
+    </plurals>
+    <plurals name="sidechat_summarize_message">
+        <item quantity="other">আমার %1$dটি না পড়া মেসেজের সারসংক্ষেপ করুন</item>
+    </plurals>
+    <plurals name="spam_follow_requests_subtitle">
+        <item quantity="other">ফলো করার %1$sটি অনুরোধ</item>
+    </plurals>
+    <plurals name="standalone_fundraiser_sticker_social_context">
+        <item quantity="other">%1$s জন দান করেছেন · %2$s সংগ্রহ করা হয়েছে</item>
+    </plurals>
+    <plurals name="standalone_fundraiser_with_cohost_label">
+        <item quantity="one">&lt;b>%1$s&lt;/b> এবং &lt;b>1 other&lt;/b></item>
+        <item quantity="other">&lt;b>%1$s&lt;/b> এবং &lt;b>%2$s others&lt;/b></item>
+    </plurals>
+    <plurals name="status_task_schedule_interval_hours">
+        <item quantity="other">প্রতি %1$d ঘণ্টায়</item>
+    </plurals>
+    <plurals name="status_task_schedule_interval_minutes">
+        <item quantity="other">প্রতি %1$d মিনিটে</item>
+    </plurals>
+    <plurals name="status_task_schedule_interval_seconds">
+        <item quantity="other">প্রতি %1$d সেকেন্ডে</item>
+    </plurals>
+    <plurals name="sticker_category_card_previews_description">
+        <item quantity="other">%1$s, %2$dটি প্রিভিউ দেখানো হচ্ছে</item>
+    </plurals>
+    <plurals name="sticker_count_limit">
+        <item quantity="one">আপনি কোনো স্টোরিতে একাধিকবার এই স্টিকার যোগ করতে পারবেন না</item>
+        <item quantity="other">আপনি প্রতিটি স্টোরিতে %1$d বারের বেশি এই স্টিকারটি যোগ করতে পারবেন না</item>
+    </plurals>
+    <plurals name="stories_inapp_notification_title_and_others">
+        <item quantity="other">%1$s এবং অন্য %2$dটি</item>
+    </plurals>
+    <plurals name="story_chaining_midcard_more_authors">
+        <item quantity="other">আরও %1$d জন</item>
+    </plurals>
+    <plurals name="story_count_label">
+        <item quantity="other">%1$d স্টোরি</item>
+    </plurals>
+    <plurals name="story_drafts_confirmation_title">
+        <item quantity="other">ড্রাফ্ট মুছবেন?</item>
+    </plurals>
+    <plurals name="story_superlike_viewer_text_for_heart_count">
+        <item quantity="other">%1$dটি সুপার হার্ট</item>
+    </plurals>
+    <plurals name="suggested_product_pill_subtitle_suggestions">
+        <item quantity="other">%1$dটি পরামর্শ</item>
+    </plurals>
+    <plurals name="support_unread_messages_count">
+        <item quantity="one">1টি প‌ড়েননি</item>
+        <item quantity="other">%1$dটি প‌ড়েননি</item>
+    </plurals>
+    <plurals name="switcher_unpacked_notifs_birthday_reminder_string">
+        <item quantity="other">%1$dটি জন্মদিনের রিমাইন্ডার</item>
+    </plurals>
+    <plurals name="switcher_unpacked_notifs_birthday_reminder_string_with_extras">
+        <item quantity="other">%1$dটি জন্মদিনের রিমাইন্ডার ও আরও %2$dটি</item>
+    </plurals>
+    <plurals name="switcher_unpacked_notifs_chat_string">
+        <item quantity="other">%1$dটি চ্যাট</item>
+    </plurals>
+    <plurals name="switcher_unpacked_notifs_chat_string_with_extras">
+        <item quantity="other">%1$dটি চ্যাট ও আরও %2$dটি</item>
+    </plurals>
+    <plurals name="switcher_unpacked_notifs_comment_string">
+        <item quantity="other">%1$dটি কমেন্ট</item>
+    </plurals>
+    <plurals name="switcher_unpacked_notifs_comment_string_with_extras">
+        <item quantity="other">%1$dটি কমেন্ট ও আরও %2$dটি</item>
+    </plurals>
+    <plurals name="switcher_unpacked_notifs_follow_string">
+        <item quantity="other">%1$d ফলো</item>
+    </plurals>
+    <plurals name="switcher_unpacked_notifs_follow_string_with_extras">
+        <item quantity="other">%1$d ফলো ও আরও %2$d</item>
+    </plurals>
+    <plurals name="switcher_unpacked_notifs_friend_request_string">
+        <item quantity="other">%1$dটি ফ্রেন্ড রিকোয়েস্ট</item>
+    </plurals>
+    <plurals name="switcher_unpacked_notifs_friend_request_string_with_extras">
+        <item quantity="other">%1$dটি ফ্রেন্ড রিকোয়েস্ট ও আরও %2$dটি</item>
+    </plurals>
+    <plurals name="switcher_unpacked_notifs_friend_update_string">
+        <item quantity="other">%1$dটি ফ্রেন্ড আপডেট</item>
+    </plurals>
+    <plurals name="switcher_unpacked_notifs_friend_update_string_with_extras">
+        <item quantity="other">%1$dটি ফ্রেন্ড আপডেট ও আরও %2$dটি</item>
+    </plurals>
+    <plurals name="switcher_unpacked_notifs_group_update_string">
+        <item quantity="other">%1$dটি গ্রুপ আপডেট</item>
+    </plurals>
+    <plurals name="switcher_unpacked_notifs_group_update_string_with_extras">
+        <item quantity="other">%1$dটি গ্রুপ আপডেট ও আরও %2$dটি</item>
+    </plurals>
+    <plurals name="switcher_unpacked_notifs_like_string">
+        <item quantity="other">%1$dটি লাইক</item>
+    </plurals>
+    <plurals name="switcher_unpacked_notifs_like_string_with_extras">
+        <item quantity="other">%1$dটি লাইক ও আরও %2$dটি</item>
+    </plurals>
+    <plurals name="switcher_unpacked_notifs_reaction_string">
+        <item quantity="other">%1$dটি প্রতিক্রিয়া</item>
+    </plurals>
+    <plurals name="switcher_unpacked_notifs_reaction_string_with_extras">
+        <item quantity="one">%1$dটি প্রতিক্রিয়া এবং আরও %2$dটি</item>
+        <item quantity="other">%1$dটি প্রতিক্রিয়া ও আরও %2$dটি</item>
+    </plurals>
+    <plurals name="tagged_accounts_plural">
+        <item quantity="other">ট্যাগ করা অ্যাকাউন্ট:</item>
+    </plurals>
+    <plurals name="template_eligibility_blocked_many">
+        <item quantity="other">টেমপ্লেটে এই রিলের কিছু টুল সাপোর্ট করে না: %1$s, %2$s এবং আরও %3$dটি। এগুলো সরিয়ে দিয়ে আবার চেষ্টা করুন।</item>
+    </plurals>
+    <plurals name="template_eligibility_unsupported_many">
+        <item quantity="other">এই রিলের কিছু টুল টেমপ্লেটে সাপোর্ট করে না: %1$s, %2$s এবং আরও %3$dটি।</item>
+    </plurals>
+    <plurals name="text_format_language_filter_number_of_fonts">
+        <item quantity="other">%1$dটি ফন্ট</item>
+    </plurals>
+    <plurals name="thread_title_suffix_n_others">
+        <item quantity="one">… এবং আরও 1 জন</item>
+        <item quantity="other">… এবং অন্যান্য %1$d জন</item>
+    </plurals>
+    <plurals name="thread_title_x_and_n_others">
+        <item quantity="one">%1$s এবং অন্য 1 জন</item>
+        <item quantity="other">%1$s এবং অন্যান্য %2$d জন</item>
+    </plurals>
+    <plurals name="thread_title_x_y_and_n_others">
+        <item quantity="one">%1$s, %2$s ও অন্য 1 জন</item>
+        <item quantity="other">%1$s, %2$s ও অন্য %3$s জন</item>
+    </plurals>
+    <plurals name="thread_title_x_y_z_and_n_others">
+        <item quantity="one">%1$s, %2$s ও অন্য 1 জন</item>
+        <item quantity="other">%1$s, %2$s, %3$s ও অন্য %4$s জন</item>
+    </plurals>
+    <plurals name="trending_midcard_participant_count">
+        <item quantity="other">আরও %1$sটি স্টোরি</item>
+    </plurals>
+    <plurals name="trending_sheet_story_count">
+        <item quantity="other">%1$sটি স্টোরি</item>
+    </plurals>
+    <plurals name="tt_daily_limit_near_body_blocking">
+        <item quantity="one">আপনি আজকে আরও %1$d মিনিটের জন্য %2$s ব্যবহার করতে পারবেন।</item>
+        <item quantity="other">আজ %2$s ব্যবহার করার জন্য আপনার কাছে আরও %1$d মিনিট সময় আছে।</item>
+    </plurals>
+    <plurals name="tt_daily_limit_request_more_time_minutes">
+        <item quantity="other">আরও %1$d মিনিট চেয়ে অনুরোধ করুন</item>
+    </plurals>
+    <plurals name="tt_duration_hours">
+        <item quantity="other">%1$d ঘণ্টা</item>
+    </plurals>
+    <plurals name="tt_duration_minutes">
+        <item quantity="other">%1$d মিনিট</item>
+    </plurals>
+    <plurals name="tt_night_mode_near_body">
+        <item quantity="other">অতিরিক্ত গভীর রাতের বিধি-নিষেধ %1$d মিনিটের মধ্যে শুরু হবে।</item>
+    </plurals>
+    <plurals name="twinbox_accept_request_dialog_title">
+        <item quantity="one">মেসেজ অনুমোদন করতে চান?</item>
+        <item quantity="other">মেসেজের অনুমতি দিতে চান?</item>
+    </plurals>
+    <plurals name="unfollow_flagged_accounts_async_title">
+        <item quantity="other">%1$sটি অ্যাকাউন্ট আনফলো করা হচ্ছে</item>
+    </plurals>
+    <plurals name="unfollow_flagged_accounts_sync_title">
+        <item quantity="other">%1$sটি অ্যাকাউন্ট আনফলো করা হয়েছে।</item>
+    </plurals>
+    <plurals name="unfollow_flagged_accounts_title_plu">
+        <item quantity="one">%1$sটি ফ্ল্যাগ করা অ্যাকাউন্ট আনফলো করতে চান?</item>
+        <item quantity="other">%1$sটি ফ্ল্যাগ করা অ্যাকাউন্টকে আনফলো করবেন?</item>
+    </plurals>
+    <plurals name="unfollow_x_following_failed">
+        <item quantity="one">এই ইউজারকে আনফলো করার অনুরোধটি প্রক্রিয়া করা যায়নি। পরে আবার চেষ্টা করুন।</item>
+        <item quantity="other">এই ইউজারদেরকে আনফলো করার অনুরোধটি প্রক্রিয়া করা যায়নি। পরে আবার চেষ্টা করুন।</item>
+    </plurals>
+    <plurals name="unfollow_x_following_success">
+        <item quantity="one">1টি অ্যাকাউন্টকে আনফলো করেছেন</item>
+        <item quantity="other">%1$sটি অ্যাকাউন্টকে আনফলো করেছেন</item>
+    </plurals>
+    <plurals name="unified_feedback_comments_from_fb">
+        <item quantity="other">%1$sটি কমেন্ট</item>
+    </plurals>
+    <plurals name="unified_feedback_plays_from_fb">
+        <item quantity="one">%1$sটি প্লে হয়</item>
+        <item quantity="other">%1$s বার প্লে করা হয়েছে</item>
+    </plurals>
+    <plurals name="unified_feedback_reactions_from_fb">
+        <item quantity="other">%1$sটি প্রতিক্রিয়া</item>
+    </plurals>
+    <plurals name="unified_feedback_views_from_fb">
+        <item quantity="one">%1$sবার দেখা হয়েছে</item>
+        <item quantity="other">%1$s বার দেখা হয়েছে</item>
+    </plurals>
+    <plurals name="unseen_like_notification">
+        <item quantity="one">আপনি 1টি নতুন লাইক পেয়েছেন</item>
+        <item quantity="other">আপনি %1$dটি নতুন লাইক পেয়েছেন</item>
+    </plurals>
+    <plurals name="updated_days_ago_label">
+        <item quantity="other">%1$d দিন আগে আপডেট করা হয়েছে</item>
+    </plurals>
+    <plurals name="updated_hours_ago_label">
+        <item quantity="other">%1$d ঘণ্টা আগে আপডেট করা হয়েছে</item>
+    </plurals>
+    <plurals name="updated_mins_ago_label">
+        <item quantity="other">%1$d মিনিট আগে আপডেট করা হয়েছে</item>
+    </plurals>
+    <plurals name="user_pay_badges_thanks_sticker_list_supporters_title">
+        <item quantity="one">1 জন সমর্থক</item>
+        <item quantity="other">%1$d জন সমর্থক</item>
+    </plurals>
+    <plurals name="user_pay_badges_thanks_sticker_notified_supporters_number">
+        <item quantity="one">আপনি এই স্টোরিটি শেয়ার করলে আপনার অতি সাম্প্রতিক লাইভ ভিডিও থেকে 1 জন ব্যাজ সমর্থককে জানানো হবে। দেখুন</item>
+        <item quantity="other">আপনি এই স্টোরিটি শেয়ার করলে আপনার অতি সাম্প্রতিক লাইভ ভিডিও থেকে %1$d জন ব্যাজ সমর্থককে জানানো হবে। দেখুন</item>
+    </plurals>
+    <plurals name="videocall_join_multiple_blocked_user_message">
+        <item quantity="one">এই কলে %1$s, %2$s এবং আরও 1 জন আছেন যাদের আপনি ব্লক করেছেন।</item>
+        <item quantity="other">এই কলে %1$s, %2$s এবং আরও %3$d জন আছেন যাদের আপনি ব্লক করেছেন।</item>
+    </plurals>
+    <plurals name="view_count">
+        <item quantity="one">1টি ভিউ</item>
+        <item quantity="other">%1$dটি ভিউ</item>
+    </plurals>
+    <plurals name="view_x_more_replies">
+        <item quantity="one">আরও %1$dটি জবাব দেখুন</item>
+        <item quantity="other">আরো %1$dটি উত্তর দেখুন</item>
+    </plurals>
+    <plurals name="view_x_previous_replies">
+        <item quantity="one">আগের %1$dটি জবাব দেখুন</item>
+        <item quantity="other">%1$dটি পূর্ববর্তী জবাব দেখুন</item>
+    </plurals>
+    <plurals name="voter_count_on_surfaces">
+        <item quantity="other">%1$s জন উত্তর দিয়েছেন · ভোট</item>
+    </plurals>
+    <plurals name="voter_count_on_surfaces_voted_viewer">
+        <item quantity="one">%1$sটি জবাব · দেখুন</item>
+        <item quantity="other">%1$sটি উত্তর · দেখুন</item>
+    </plurals>
+    <plurals name="voters_count">
+        <item quantity="other">%1$sটি উত্তর</item>
+    </plurals>
+    <plurals name="x_and_n_others_follow_p">
+        <item quantity="one">%1$s ও &lt;font face=sans-serif-medium>আরও 1 জন&lt;/font> %2$s-কে ফলো করেন</item>
+        <item quantity="other">%1$s ও &lt;font face=sans-serif-medium>আরও %2$s জন&lt;/font> %3$s-কে ফলো করেন</item>
+    </plurals>
+    <plurals name="x_and_n_others_replied">
+        <item quantity="one">%1$s ও &lt;b>আরও 1 জন&lt;/b> জবাব দিয়েছেন</item>
+        <item quantity="other">%1$s ও &lt;b>আরও %2$s জন&lt;/b> জবাব দিয়েছেন</item>
+    </plurals>
+    <plurals name="x_and_n_others_replied_with_action">
+        <item quantity="one">%1$s ও &lt;b>আরও 1 জন&lt;/b> জবাব দিয়েছেন · &lt;b>জবাব দিন&lt;/b></item>
+        <item quantity="other">%1$s ও &lt;b>আরও %2$s জন&lt;/b> জবাব দিয়েছেন · &lt;b>জবাব দিন&lt;/b></item>
+    </plurals>
+    <plurals name="x_and_n_others_voted">
+        <item quantity="one">%1$s এবং আরও &lt;b>1 জন&lt;/b> ভোট দিয়েছেন</item>
+        <item quantity="other">%1$s এবং আরও &lt;b>%2$s জন&lt;/b> ভোট দিয়েছেন</item>
+    </plurals>
+    <plurals name="x_and_n_others_voted_on_surfaces">
+        <item quantity="one">%1$s ও &lt;b>আরও 1 জন&lt;/b> ভোট দিয়েছেন · &lt;b>ভোট দিন&lt;/b></item>
+        <item quantity="other">%1$s ও &lt;b>আরও %2$s জন&lt;/b> ভোট দিয়েছেন · &lt;b>ভোট দিন&lt;/b></item>
+    </plurals>
+    <plurals name="x_and_n_others_voted_on_surfaces_voted_viewer">
+        <item quantity="one">%1$s ও &lt;b>আরও 1 জন&lt;/b> ভোট দিয়েছেন · &lt;b>দেখুন&lt;/b></item>
+        <item quantity="other">%1$s ও &lt;b>আরও %2$s জন&lt;/b> ভোট দিয়েছেন · &lt;b>দেখুন&lt;/b></item>
+    </plurals>
+    <plurals name="x_brand_partners">
+        <item quantity="other">%1$d জন ব্র্যান্ড পার্টনার</item>
+    </plurals>
+    <plurals name="x_chats_started">
+        <item quantity="one">1টি চ্যাট শুরু হয়েছে</item>
+        <item quantity="other">%1$sটি চ্যাট শুরু হয়েছে</item>
+    </plurals>
+    <plurals name="x_comments_deleted">
+        <item quantity="one">কমেন্ট মোছা হয়েছে।</item>
+        <item quantity="other">%1$dটি কমেন্ট মোছা হয়েছে।</item>
+    </plurals>
+    <plurals name="x_days">
+        <item quantity="other">%1$s দিন</item>
+    </plurals>
+    <plurals name="x_days_ago">
+        <item quantity="other">%1$s দিন আগে</item>
+    </plurals>
+    <plurals name="x_days_left">
+        <item quantity="other">%1$s দিন বাকি</item>
+    </plurals>
+    <plurals name="x_hours">
+        <item quantity="other">%1$s ঘন্টা</item>
+    </plurals>
+    <plurals name="x_hours_ago">
+        <item quantity="one">%1$s ঘন্টা আগে</item>
+        <item quantity="other">%1$s ঘণ্টা আগে</item>
+    </plurals>
+    <plurals name="x_hours_left">
+        <item quantity="other">%1$s ঘণ্টা বাকি</item>
+    </plurals>
+    <plurals name="x_locations">
+        <item quantity="other">%1$dটি লোকেশন</item>
+    </plurals>
+    <plurals name="x_minutes">
+        <item quantity="other">%1$s মিনিট</item>
+    </plurals>
+    <plurals name="x_minutes_ago">
+        <item quantity="other">%1$s মিনিট আগে</item>
+    </plurals>
+    <plurals name="x_minutes_left">
+        <item quantity="other">%1$s মিনিট বাকি</item>
+    </plurals>
+    <plurals name="x_new_post">
+        <item quantity="one">1টি নতুন পোস্ট</item>
+        <item quantity="other">%1$dটি নতুন পোস্ট</item>
+    </plurals>
+    <plurals name="x_people">
+        <item quantity="one">1 জন ব্যক্তি</item>
+        <item quantity="other">%1$d জন লোক</item>
+    </plurals>
+    <plurals name="x_replies_deleted">
+        <item quantity="one">জবাব মুছে ফেলা হয়েছে।</item>
+        <item quantity="other">%1$dটি জবাব মুছে ফেলা হয়েছে।</item>
+    </plurals>
+    <plurals name="x_seconds">
+        <item quantity="other">%1$s সেকেন্ড</item>
+    </plurals>
+    <plurals name="x_seconds_ago">
+        <item quantity="other">%1$s সেকেন্ড আগে</item>
+    </plurals>
+    <plurals name="x_seconds_left">
+        <item quantity="other">%1$s সেকেন্ড বাকি</item>
+    </plurals>
+    <plurals name="x_selected">
+        <item quantity="one">1টি বেছে নেওয়া হযেছে</item>
+        <item quantity="other">%1$dটি বেছে নেওয়া হয়েছে</item>
+    </plurals>
+    <plurals name="x_weeks">
+        <item quantity="other">%1$s সপ্তাহ</item>
+    </plurals>
+    <plurals name="x_weeks_ago">
+        <item quantity="other">%1$s সপ্তাহ আগে</item>
+    </plurals>
+    <plurals name="x_weeks_left">
+        <item quantity="other">%1$s সপ্তাহ বাকি</item>
+    </plurals>
+    <plurals name="x_y_and_n_others_replied">
+        <item quantity="one">%1$s, %2$s ও &lt;b>আরও 1 জন&lt;/b> জবাব দিয়েছেন</item>
+        <item quantity="other">%1$s, %2$s ও &lt;b>আরও %3$s জন&lt;/b> জবাব দিয়েছেন</item>
+    </plurals>
+    <plurals name="x_y_and_n_others_replied_with_action">
+        <item quantity="one">%1$s, %2$s ও &lt;b>আরও 1 জন&lt;/b> জবাব দিয়েছেন · &lt;b>জবাব দিন&lt;/b></item>
+        <item quantity="other">%1$s, %2$s ও &lt;b>আরও %3$s জন&lt;/b> জবাব দিয়েছেন · &lt;b>জবাব দিন&lt;/b></item>
+    </plurals>
+    <plurals name="x_y_and_n_others_voted">
+        <item quantity="one">%1$s, %2$s এবং আরও &lt;b>1 জন&lt;/b> ভোট দিয়েছেন</item>
+        <item quantity="other">%1$s, %2$s এবং আরও &lt;b>%3$s জন&lt;/b> ভোট দিয়েছেন</item>
+    </plurals>
+    <plurals name="x_y_and_n_others_voted_on_surfaces">
+        <item quantity="one">%1$s, %2$s ও &lt;b>আরও 1 জন&lt;/b> ভোট দিয়েছেন · &lt;b>ভোট দিন&lt;/b></item>
+        <item quantity="other">%1$s, %2$s ও &lt;b>আরও %3$s জন&lt;/b> ভোট দিয়েছেন · &lt;b>ভোট দিন&lt;/b></item>
+    </plurals>
+    <plurals name="x_y_and_n_others_voted_on_surfaces_voted_viewer">
+        <item quantity="one">%1$s, %2$s ও &lt;b>আরও 1 জন&lt;/b> ভোট দিয়েছেন · &lt;b>দেখুন&lt;/b></item>
+        <item quantity="other">%1$s, %2$s ও &lt;b>আরও %3$s জন&lt;/b> ভোট দিয়েছেন · &lt;b>দেখুন&lt;/b></item>
+    </plurals>
+    <plurals name="x_y_z_and_n_others_follow_p">
+        <item quantity="one">%1$s, %2$s, %3$s ও &lt;font face=sans-serif-medium>আরও 1 জন&lt;/font> %4$s-কে ফলো করেন</item>
+        <item quantity="other">%1$s, %2$s, %3$s ও &lt;font face=sans-serif-medium>আরও %4$s জন&lt;/font> %5$s-কে ফলো করেন</item>
+    </plurals>
+    <plurals name="xmds_bottom_section_f3_header_text">
+        <item quantity="one">অন্যান্য প্রোফাইল</item>
+        <item quantity="other">অন্য প্রোফাইল</item>
+    </plurals>
+    <plurals name="xpost_continuity_post_reply_count_subtitle">
+        <item quantity="other">এই পোস্টে Threads-এ %1$sটি জবাব এসেছে</item>
+    </plurals>
+    <plurals name="xpost_continuity_reel_reply_count_subtitle">
+        <item quantity="other">এই রিলে Threads-এ %1$sটি জবাব এসেছে</item>
+    </plurals>
+    <plurals name="xpost_continuity_reply_count_title">
+        <item quantity="other">Threads-এ %1$sটি জবাব দেখুন</item>
+    </plurals>
+    <plurals name="xpost_continuity_social_proof_others">
+        <item quantity="one">%1$s এবং আরও 1 জন Threads-এ জবাব দিয়েছেন</item>
+        <item quantity="other">%1$s এবং আরও %2$d জন Threads-এ জবাব দিয়েছেন</item>
+    </plurals>
+    <plurals name="zar_confirm_birthday_label_with_age">
+        <item quantity="other">জন্মদিন (%1$d বছর বয়স)</item>
+    </plurals>
+    <plurals name="zar_facepile_count_only">
+        <item quantity="one">আপনার ফলো করা %1$d জন ব্যক্তি আগে থেকেই Facebook-এ রয়েছেন।</item>
+        <item quantity="other">আপনার ফলো করা %1$d জন আগে থেকেই Facebook-এ রয়েছেন।</item>
+    </plurals>
+    <plurals name="zar_facepile_names_and_others">
+        <item quantity="other">আপনার ফলো করা %1$s এবং আরও %2$d জন আগে থেকেই Facebook-এ রয়েছেন।</item>
+    </plurals>
+    <plurals name="zari_a11y_post_preview">
+        <item quantity="other">%1$s-এর পোস্ট, %2$s, %3$dটি প্রতিক্রিয়া</item>
+    </plurals>
+</resources>

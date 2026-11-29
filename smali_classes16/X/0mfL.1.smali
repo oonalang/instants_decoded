@@ -1,0 +1,51 @@
+.class public abstract LX/0mfL;
+.super Ljava/lang/Object;
+.source ""
+
+
+# direct methods
+.method public static A00(Ljava/lang/Object;)LX/0gdF;
+    .locals 2
+
+    new-instance v1, LX/0gdF;
+
+    invoke-direct {v1}, Ljava/lang/Object;-><init>()V
+
+    iput-object p0, v1, LX/0gdF;->A00:Ljava/lang/Object;
+
+    invoke-static {}, LX/0005;->A0p()Ljava/util/ArrayList;
+
+    move-result-object v0
+
+    iput-object v0, v1, LX/0gdF;->A01:Ljava/util/List;
+
+    const/4 v0, 0x0
+
+    sput v0, Lredex/$StoreFenceHelper;->DUMMY_VOLATILE:I
+
+    return-object v1
+.end method
+
+.method public static A01(Ljava/lang/Object;Ljava/lang/Object;)Z
+    .locals 3
+
+    const/4 v2, 0x1
+
+    if-eq p0, p1, :cond_0
+
+    const/4 v1, 0x0
+
+    if-eqz p0, :cond_1
+
+    invoke-virtual {p0, p1}, Ljava/lang/Object;->equals(Ljava/lang/Object;)Z
+
+    move-result v0
+
+    if-eqz v0, :cond_1
+
+    :cond_0
+    return v2
+
+    :cond_1
+    return v1
+.end method

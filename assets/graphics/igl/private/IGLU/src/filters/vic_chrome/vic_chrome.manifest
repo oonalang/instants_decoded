@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "sdkVersion": 1,
+  "identifier": "713c0383-9366-4fd4-b323-7a34e064715c",
+  "displayName": "Cafuné",
+  "description": "[IG Edits] Color filter name. With \"Cafuné\", the creator can apply a punchy chrome LUT grade with deep contrast and vivid, saturated color.",
+  "iglu": {
+    "legacyId": 2310
+  },
+  "attribution": "@vicgaibar",
+  "assets": [
+    {
+      "name": "lut_vic_chrome.png",
+      "assetHash": "0fca14bc8f8bca3e3efd90e8d27596781052960622278feb3681b748357db792",
+      "hubAssetId": "1498810175764513"
+    }
+  ]
+}

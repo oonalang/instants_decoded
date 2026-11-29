@@ -1,0 +1,82 @@
+{
+  "schemaVersion": 1,
+  "sdkVersion": 1,
+  "identifier": "784cb9b3-ef99-4f75-96fe-01288abfdecf",
+  "displayName": "Product Outline Final No Glow No AA",
+  "description": "[IG Visual Discovery] Product highlight effect name. With \"Product Outline Final No Glow No AA\", a hard-edged gradient outline traces the product a viewer selected in a paused reel.",
+  "iglu": {
+    "behavior": {
+      "type": "fixedIntro",
+      "durationMs": 4000,
+      "curve": "linear"
+    },
+    "customization": [
+      {
+        "name": "thickness",
+        "default": 6.25,
+        "min": 0,
+        "max": 25
+      },
+      {
+        "name": "softness",
+        "default": 0.15,
+        "min": 0,
+        "max": 1
+      },
+      {
+        "name": "falloffLead",
+        "default": 47,
+        "min": 0,
+        "max": 360
+      },
+      {
+        "name": "falloffTrail",
+        "default": 360,
+        "min": 0,
+        "max": 360
+      },
+      {
+        "name": "radialMod",
+        "default": 1,
+        "min": 1,
+        "max": 4
+      },
+      {
+        "name": "easeIn",
+        "default": 0.336957,
+        "min": 0,
+        "max": 1
+      },
+      {
+        "name": "easeInPower",
+        "default": 3.77174,
+        "min": 1,
+        "max": 6
+      },
+      {
+        "name": "easeOut",
+        "default": 0.4,
+        "min": 0,
+        "max": 1
+      },
+      {
+        "name": "easeOutPower",
+        "default": 4.1,
+        "min": 1,
+        "max": 6
+      },
+      {
+        "name": "baseOpacity",
+        "default": 0,
+        "min": 0,
+        "max": 1
+      },
+      {
+        "name": "opacity",
+        "default": 0.9,
+        "min": 0,
+        "max": 1
+      }
+    ]
+  }
+}

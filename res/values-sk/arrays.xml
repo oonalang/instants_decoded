@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="add_comment_for_non_self_hint_variants">
+        <item>Pridajte komentár pre používateľa %1$s</item>
+        <item>Začnite konverzáciu…</item>
+        <item>Čo si o tom myslíte?</item>
+    </string-array>
+    <string-array name="add_comment_for_non_self_hint_variants_with_comments">
+        <item>Pridajte komentár pre používateľa %1$s</item>
+        <item>Zapojte sa do konverzácie…</item>
+        <item>Čo si o tom myslíte?</item>
+    </string-array>
+    <string-array name="comments_sorting_options">
+        <item>Najlepšie komentáre</item>
+        <item>Od najnovších</item>
+    </string-array>
+    <string-array name="exo_controls_playback_speeds">
+        <item>0,25 ×</item>
+        <item>0,5 ×</item>
+        <item>0,75 ×</item>
+        <item>Normálne</item>
+        <item>1,25 ×</item>
+        <item>1,5 ×</item>
+        <item>2 ×</item>
+    </string-array>
+    <string-array name="notes_birthday_blocked_words">
+        <item>odpočívaj v pokoji</item>
+        <item>rip</item>
+        <item>odpočívaj v mieri</item>
+        <item>zomrel</item>
+        <item>bude žiť v spomienkach</item>
+        <item>odišiel priskoro</item>
+        <item>odpočívaj v nebi</item>
+        <item>nenávidím</item>
+        <item>na nič</item>
+        <item>nanič</item>
+        <item>😭</item>
+        <item>🥺</item>
+        <item>😢</item>
+        <item>😥</item>
+        <item>😪</item>
+        <item>😓</item>
+        <item>😔</item>
+        <item>☹️</item>
+        <item>😕</item>
+        <item>🙁</item>
+        <item>😟</item>
+        <item>😞</item>
+        <item>🪦</item>
+        <item>💔</item>
+        <item>🕊</item>
+        <item>🤬</item>
+        <item>😡</item>
+        <item>⚰️</item>
+        <item>⚱</item>
+        <item>❤️‍🩹</item>
+    </string-array>
+    <string-array name="notes_birthday_trigger_words">
+        <item>všetko najlepšie k narodeninám</item>
+        <item>všetko naj k narodeninám</item>
+        <item>všetko naj</item>
+        <item>narodeninová nálada</item>
+        <item>želajte si niečo</item>
+        <item>oslávenkyňa</item>
+        <item>oslávenec</item>
+        <item>moje narodeniny</item>
+        <item>🎂</item>
+        <item>🎁</item>
+        <item>🎈</item>
+        <item>🥳</item>
+        <item>🎉</item>
+    </string-array>
+    <string-array name="quiz_sticker_answer_row_hint_text">
+        <item>Možnosť 1</item>
+        <item>Možnosť 2</item>
+        <item>Možnosť 3</item>
+        <item>Možnosť 4</item>
+    </string-array>
+</resources>

@@ -1,0 +1,91 @@
+.class public final LX/0fTm;
+.super Ljava/lang/Object;
+.source ""
+
+# interfaces
+.implements Ljava/lang/Runnable;
+
+
+# instance fields
+.field public final synthetic A00:Lcom/instagram/ui/legibilityoverlay/FrostedOverlayView;
+
+.field public final synthetic A01:LX/0W4n;
+
+
+# direct methods
+.method public constructor <init>(Lcom/instagram/ui/legibilityoverlay/FrostedOverlayView;LX/0W4n;)V
+    .locals 0
+
+    iput-object p2, p0, LX/0fTm;->A01:LX/0W4n;
+
+    iput-object p1, p0, LX/0fTm;->A00:Lcom/instagram/ui/legibilityoverlay/FrostedOverlayView;
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final run()V
+    .locals 3
+
+    iget-object v0, p0, LX/0fTm;->A01:LX/0W4n;
+
+    iget-object v0, v0, LX/0W4n;->A01:Lkotlin/jvm/functions/Function0;
+
+    invoke-interface {v0}, Lkotlin/jvm/functions/Function0;->invoke()Ljava/lang/Object;
+
+    move-result-object v2
+
+    check-cast v2, Lcom/instagram/common/ui/widget/imageview/IgProgressImageView;
+
+    if-eqz v2, :cond_0
+
+    iget-object v1, p0, LX/0fTm;->A00:Lcom/instagram/ui/legibilityoverlay/FrostedOverlayView;
+
+    invoke-virtual {v1}, Landroid/view/View;->isAttachedToWindow()Z
+
+    move-result v0
+
+    if-eqz v0, :cond_0
+
+    invoke-virtual {v1}, Landroid/view/View;->getWidth()I
+
+    move-result v0
+
+    if-lez v0, :cond_0
+
+    invoke-virtual {v1}, Landroid/view/View;->getHeight()I
+
+    move-result v0
+
+    if-lez v0, :cond_0
+
+    invoke-virtual {v2}, Landroid/view/View;->getWidth()I
+
+    move-result v0
+
+    if-lez v0, :cond_0
+
+    invoke-virtual {v2}, Landroid/view/View;->getHeight()I
+
+    move-result v0
+
+    if-lez v0, :cond_0
+
+    invoke-virtual {v1, v2, v2}, Lcom/instagram/ui/legibilityoverlay/FrostedOverlayView;->setupFrom(Landroid/view/View;Lcom/instagram/common/ui/widget/imageview/IgProgressImageView;)V
+
+    return-void
+
+    :cond_0
+    iget-object v2, p0, LX/0fTm;->A00:Lcom/instagram/ui/legibilityoverlay/FrostedOverlayView;
+
+    const v1, 0x7f081dd5
+
+    const v0, 0xdb7c90b
+
+    invoke-static {v2, v1, v0}, LX/0EOE;->A0R(Landroid/view/View;II)V
+
+    return-void
+.end method

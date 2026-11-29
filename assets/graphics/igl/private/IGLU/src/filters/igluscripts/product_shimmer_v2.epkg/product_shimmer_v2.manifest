@@ -1,0 +1,94 @@
+{
+  "schemaVersion": 1,
+  "sdkVersion": 1,
+  "identifier": "59910fdc-7079-4663-bba0-6df34c9cdb68",
+  "displayName": "Product Shimmer V2",
+  "description": "[IG Visual Discovery] Product highlight effect name. With \"Product Shimmer V2\", a band of light sweeps across the product a viewer selected in a paused reel.",
+  "iglu": {
+    "behavior": {
+      "type": "fixedIntro",
+      "durationMs": 3500,
+      "curve": "linear"
+    },
+    "customization": [
+      {
+        "name": "waveWidth",
+        "default": 1.55489,
+        "min": 0.05,
+        "max": 2
+      },
+      {
+        "name": "opacity",
+        "default": 0.35,
+        "min": 0,
+        "max": 1
+      },
+      {
+        "name": "type",
+        "default": 0.25,
+        "min": 0,
+        "max": 1
+      },
+      {
+        "name": "easeIn",
+        "default": 0,
+        "min": 0,
+        "max": 1
+      },
+      {
+        "name": "easeOut",
+        "default": 1,
+        "min": 0,
+        "max": 1
+      },
+      {
+        "name": "dipAmount",
+        "default": 0.293478,
+        "min": 0,
+        "max": 1
+      },
+      {
+        "name": "dipSlope",
+        "default": 0.25,
+        "min": 0.25,
+        "max": 6
+      },
+      {
+        "name": "edgeGain",
+        "default": 8.86957,
+        "min": 0,
+        "max": 16
+      },
+      {
+        "name": "edgeBlur",
+        "default": 4,
+        "min": 0,
+        "max": 8
+      },
+      {
+        "name": "edgeAmount",
+        "default": 1,
+        "min": 0,
+        "max": 1
+      },
+      {
+        "name": "outlineThickness",
+        "default": 9.23913,
+        "min": 0,
+        "max": 25
+      },
+      {
+        "name": "outlineSoftness",
+        "default": 0.15,
+        "min": 0,
+        "max": 1
+      },
+      {
+        "name": "outlineAmount",
+        "default": 0,
+        "min": 0,
+        "max": 1
+      }
+    ]
+  }
+}

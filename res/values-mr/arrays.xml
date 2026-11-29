@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="add_comment_for_non_self_hint_variants">
+        <item>%1$s साठी एक कमेंट जोडा</item>
+        <item>संभाषण सुरू करा...</item>
+        <item>तुम्हाला याविषयी काय वाटते?</item>
+    </string-array>
+    <string-array name="add_comment_for_non_self_hint_variants_with_comments">
+        <item>%1$s साठी एक कमेंट जोडा</item>
+        <item>संभाषणात सामील व्हा...</item>
+        <item>तुम्हाला याविषयी काय वाटते?</item>
+    </string-array>
+    <string-array name="comments_sorting_options">
+        <item>शीर्ष टिप्पण्या</item>
+        <item>नवीन सर्वात प्रथम</item>
+    </string-array>
+    <string-array name="exo_controls_playback_speeds">
+        <item>०.२५x</item>
+        <item>०.५x</item>
+        <item>०.७५x</item>
+        <item>सामान्य</item>
+        <item>१.२५x</item>
+        <item>१.५x</item>
+        <item>२x</item>
+    </string-array>
+    <string-array name="notes_birthday_blocked_words">
+        <item>आत्म्यास शांती मिळो</item>
+        <item>श्रद्धांजली</item>
+        <item>त्यांच्या आत्म्यास शांती लाभो</item>
+        <item>निधन झाले</item>
+        <item>यांच्या प्रेमळ आठवणीत</item>
+        <item>खूप लवकर गेले</item>
+        <item>कैलासवासी</item>
+        <item>आवडत नाही</item>
+        <item>अजिबात आवडत नाही</item>
+        <item>कंटाळवाणा</item>
+        <item>😭</item>
+        <item>🥺</item>
+        <item>😢</item>
+        <item>😥</item>
+        <item>😪</item>
+        <item>😓</item>
+        <item>😔</item>
+        <item>☹️</item>
+        <item>😕</item>
+        <item>🙁</item>
+        <item>😟</item>
+        <item>😞</item>
+        <item>🪦</item>
+        <item>💔</item>
+        <item>🕊</item>
+        <item>🤬</item>
+        <item>😡</item>
+        <item>⚰️</item>
+        <item>⚱</item>
+        <item>❤️‍🩹</item>
+    </string-array>
+    <string-array name="notes_birthday_trigger_words">
+        <item>वाढदिवसाच्या शुभेच्छा</item>
+        <item>वाढदिवसाच्या शुभेच्छा</item>
+        <item>वाढदिवसाच्या शुभेच्छा</item>
+        <item>वाढदिवसाच्या व्हाइब</item>
+        <item>काय हवे ते मागा</item>
+        <item>वाढदिवसाची उत्सवमूर्ती</item>
+        <item>वाढदिवसाचा उत्सवमूर्ती</item>
+        <item>माझा वाढदिवस</item>
+        <item>🎂</item>
+        <item>🎁</item>
+        <item>🎈</item>
+        <item>🥳</item>
+        <item>🎉</item>
+    </string-array>
+    <string-array name="quiz_sticker_answer_row_hint_text">
+        <item>पर्याय 1</item>
+        <item>पर्याय 2</item>
+        <item>पर्याय 3</item>
+        <item>पर्याय 4</item>
+    </string-array>
+    <string-array name="quiz_sticker_answer_row_options">
+        <item>ए</item>
+        <item>बी</item>
+        <item>C</item>
+        <item>D</item>
+    </string-array>
+</resources>

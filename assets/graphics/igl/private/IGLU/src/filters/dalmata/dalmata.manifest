@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "sdkVersion": 1,
+  "identifier": "8C97BC4B-DBF3-406D-A1D7-CA12B082926D",
+  "displayName": "DÁLMATA",
+  "description": "[IG Edits] Video effect name. With \"DALMATA\", the creator gets furry dalmatian puppy ears, a puppy muzzle and face glitter tracked to the face.",
+  "iglu": {
+    "legacyId": 3254
+  },
+  "assets": [
+    {
+      "name": "dalmata_face_texture.png",
+      "assetHash": "ff226d929bcb6a44e5899fc47b9a3f49f4ca98598204577422cf01a6c26e82ce",
+      "hubAssetId": "1113889684704538"
+    },
+    {
+      "name": "dalmata_ears.png",
+      "assetHash": "b6b48c2167bce9cf54e71ecaffee0094e89728ee732ee37dd8413aa49384452b",
+      "hubAssetId": "1146460114474072"
+    },
+    {
+      "name": "dalmata_lut.png",
+      "assetHash": "f9bab0139925cee47c48fa2c015c17645778ee465876500065d929c532c1576d",
+      "hubAssetId": "1819974899343017"
+    },
+    {
+      "name": "dalmata_glitter.png",
+      "assetHash": "5c287a9a678e2f705d895ead2a1a4e40aebd115da6beca60879af13bebdbfcd9",
+      "hubAssetId": "1439988994732424"
+    },
+    {
+      "name": "dalmata_nose.png",
+      "assetHash": "d6495a13be686a20c4d36d0293d5c086ccaa975ca76a1cc6378ded5c05e10dc9",
+      "hubAssetId": "1826151151740434"
+    }
+  ],
+  "ios": {
+    "previewAsset": {
+      "handle": "AQAD2ke0-k2d"
+    }
+  },
+  "android": {
+    "previewAsset": {
+      "key": "8f13c8a2",
+      "handle": "AQAFQOeP_o2q",
+      "md5": "5133f3b6e2d30d8e9bebc586772c6dc7"
+    }
+  },
+  "desktop": {
+    "previewAsset": {
+      "handle": "GPhw9DIrD_lnr0YFAO0aCj6Q6MpLbhQoAAAD"
+    }
+  }
+}

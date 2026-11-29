@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="add_comment_for_non_self_hint_variants">
+        <item>%1$s के लिए कमेंट लिखें</item>
+        <item>चैट शुरू करें…</item>
+        <item>इस बारे में आपकी क्या राय है?</item>
+    </string-array>
+    <string-array name="add_comment_for_non_self_hint_variants_with_comments">
+        <item>%1$s के लिए कमेंट लिखें</item>
+        <item>चैट में शामिल हों…</item>
+        <item>इस बारे में आपकी क्या राय है?</item>
+    </string-array>
+    <string-array name="comments_sorting_options">
+        <item>टॉप कमेंट</item>
+        <item>सबसे नया पहले</item>
+    </string-array>
+    <string-array name="exo_controls_playback_speeds">
+        <item>0.25x</item>
+        <item>0.5x</item>
+        <item>0.75x</item>
+        <item>सामान्य</item>
+        <item>1.25x</item>
+        <item>1.5x</item>
+        <item>2x</item>
+    </string-array>
+    <string-array name="notes_birthday_blocked_words">
+        <item>आत्मा को शांति मिले</item>
+        <item>भगवान शांति दे</item>
+        <item>ईश्वर शांति दे</item>
+        <item>गुज़र गए</item>
+        <item>किसी की याद में</item>
+        <item>बहुत जल्दी दुनिया को अलविदा कह दिया</item>
+        <item>आत्मा को शांति मिले</item>
+        <item>नफ़रत</item>
+        <item>बेकार</item>
+        <item>बेकार</item>
+        <item>😭</item>
+        <item>🥺</item>
+        <item>😢</item>
+        <item>😥</item>
+        <item>😪</item>
+        <item>😓</item>
+        <item>😔</item>
+        <item>☹️</item>
+        <item>😕</item>
+        <item>🙁</item>
+        <item>😟</item>
+        <item>😞</item>
+        <item>🪦</item>
+        <item>💔</item>
+        <item>🕊</item>
+        <item>🤬</item>
+        <item>😡</item>
+        <item>⚰️</item>
+        <item>⚱</item>
+        <item>❤️‍🩹</item>
+    </string-array>
+    <string-array name="notes_birthday_trigger_words">
+        <item>जन्मदिन की शुभकामनाएँ</item>
+        <item>जन्मदिन की शुभकामनाएँ</item>
+        <item>जन्मदिन की शुभकामनाएँ</item>
+        <item>बर्थडे वाइब्स</item>
+        <item>कोई दुआ माँगें</item>
+        <item>बर्थडे क्वीन</item>
+        <item>बर्थडे किंग</item>
+        <item>अपने जन्मदिन</item>
+        <item>🎂</item>
+        <item>🎁</item>
+        <item>🎈</item>
+        <item>🥳</item>
+        <item>🎉</item>
+    </string-array>
+    <string-array name="quiz_sticker_answer_row_hint_text">
+        <item>विकल्प 1</item>
+        <item>विकल्प 2</item>
+        <item>विकल्प 3</item>
+        <item>विकल्प 4</item>
+    </string-array>
+</resources>

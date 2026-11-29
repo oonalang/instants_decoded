@@ -1,0 +1,2161 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="add_mentioned_users_success_message">
+        <item quantity="one">Omnämnandet har lagts till.</item>
+        <item quantity="other">Omnämnanden har lagts till.</item>
+    </plurals>
+    <plurals name="agent_permission_requested_time_days">
+        <item quantity="one">%1$d dag sedan</item>
+        <item quantity="other">%1$d dagar sedan</item>
+    </plurals>
+    <plurals name="agent_permission_requested_time_hours">
+        <item quantity="other">%1$d tim sedan</item>
+    </plurals>
+    <plurals name="agent_permission_requested_time_minutes">
+        <item quantity="other">%1$d min sedan</item>
+    </plurals>
+    <plurals name="ai_character_memory_settings_delete_confirmation_body">
+        <item quantity="one">Ditt ursprungliga meddelande kommer att finnas kvar i chatten och AI:n kan fortfarande referera till det.</item>
+        <item quantity="other">Dina ursprungliga meddelanden finns kvar i chatten och AI:n kan fortfarande referera till dem.</item>
+    </plurals>
+    <plurals name="ai_chat_messages_count_text">
+        <item quantity="one">1 meddelande</item>
+        <item quantity="other">%1$s meddelanden</item>
+    </plurals>
+    <plurals name="ai_home_chats_count">
+        <item quantity="one">%1$s meddelande</item>
+        <item quantity="other">%1$s meddelanden</item>
+    </plurals>
+    <plurals name="ai_memory_settings_delete_confirmation_body">
+        <item quantity="one">Det ursprungliga meddelandet finns kvar i chatten och Meta AI kan fortfarande referera till det.</item>
+        <item quantity="other">Dina ursprungliga meddelanden finns kvar i chatten och Meta AI kan fortfarande referera till dem.</item>
+    </plurals>
+    <plurals name="ai_restyle_preset_usage_count_with_effect_label">
+        <item quantity="one">Effekt • Används i %1$s händelse</item>
+        <item quantity="other">Effekt • Används i %1$s händelser</item>
+    </plurals>
+    <plurals name="ai_restyle_preset_usage_count_without_effect_label">
+        <item quantity="one">Används i %1$s händelse</item>
+        <item quantity="other">Används i %1$s händelser</item>
+    </plurals>
+    <plurals name="ai_subscription_multiple_delete_popup_title">
+        <item quantity="one">Vill du ta bort 1 uppdatering?</item>
+        <item quantity="other">Vill du ta bort %1$d uppdateringar?</item>
+    </plurals>
+    <plurals name="alt_text_popup_description">
+        <item quantity="one">Beskriv ditt foto för personer med synnedsättning.</item>
+        <item quantity="other">Beskriv dina foton för personer med synnedsättning.</item>
+    </plurals>
+    <plurals name="anonymous_comments_message">
+        <item quantity="one">Visa 1 kommentar om {original_post}.</item>
+        <item quantity="other">Visa %1$d kommentarer om {original_post}.</item>
+    </plurals>
+    <plurals name="anonymous_likers_message">
+        <item quantity="one">Visa 1 gilla-markering i {original_post}.</item>
+        <item quantity="other">Visa %1$d gilla-markeringar på {original_post}.</item>
+    </plurals>
+    <plurals name="approve_x_comments_dialog_body">
+        <item quantity="one">Du har valt 1 kommentar. Om du godkänner ett svar godkänns även den ursprungliga kommentaren.</item>
+        <item quantity="other">Du har valt %1$d kommentarer. Om du godkänner ett svar godkänns även den ursprungliga kommentaren.</item>
+    </plurals>
+    <plurals name="approve_x_comments_dialog_primary_button">
+        <item quantity="one">Godkänn kommentar</item>
+        <item quantity="other">Godkänn kommentarer</item>
+    </plurals>
+    <plurals name="approve_x_comments_dialog_title">
+        <item quantity="one">Vill du godkänna 1 kommentar?</item>
+        <item quantity="other">Vill du godkänna %1$d kommentarer?</item>
+    </plurals>
+    <plurals name="approve_x_replies_dialog_title">
+        <item quantity="one">Vill du godkänna svaret?</item>
+        <item quantity="other">Vill du godkänna svaren?</item>
+    </plurals>
+    <plurals name="attachment_card_hosted_by">
+        <item quantity="other">Anordnat av %1$s</item>
+    </plurals>
+    <plurals name="attachment_card_hosted_by_x_y_and_n_others">
+        <item quantity="one">Anordnas av %1$s, %2$s och 1 till</item>
+        <item quantity="other">Anordnas av %1$s, %2$s och %3$d andra</item>
+    </plurals>
+    <plurals name="attribution_story_template_plural_label">
+        <item quantity="one">%1$s händelse</item>
+        <item quantity="other">%1$s händelser</item>
+    </plurals>
+    <plurals name="audience_picker_members_section_title">
+        <item quantity="one">1 person</item>
+        <item quantity="other">%1$d personer</item>
+    </plurals>
+    <plurals name="audio_mix_attribution_abbreviated">
+        <item quantity="other">%1$s och %2$d andra</item>
+    </plurals>
+    <plurals name="audio_replace_sheet_headline">
+        <item quantity="one">Ett ljudspår i din reel är inte längre tillgängligt.</item>
+        <item quantity="other">Ljudspår i din reel är inte längre tillgängliga.</item>
+    </plurals>
+    <plurals name="average_time_spent_hours">
+        <item quantity="one">%1$d timme</item>
+        <item quantity="other">%1$d timmar</item>
+    </plurals>
+    <plurals name="average_time_spent_minutes">
+        <item quantity="one">%1$d minut</item>
+        <item quantity="other">%1$d minuter</item>
+    </plurals>
+    <plurals name="ayt_clips_gallery_max_selection_header">
+        <item quantity="one">Välj ett foto eller en video</item>
+        <item quantity="other">Välj %1$d foton eller videor</item>
+    </plurals>
+    <plurals name="barcelona_community_cards_answers_this_week">
+        <item quantity="one">%1$s nytt kort ·</item>
+        <item quantity="other">%1$s nya kort ·</item>
+    </plurals>
+    <plurals name="barcelona_community_cards_member_count_footer">
+        <item quantity="one">%1$s · %2$s medlem</item>
+        <item quantity="other">%1$s · %2$s medlemmar</item>
+    </plurals>
+    <plurals name="barcelona_expand_replies">
+        <item quantity="other">%1$s svar</item>
+    </plurals>
+    <plurals name="barcelona_live_chat_card_joined_count">
+        <item quantity="one">%1$d har anslutit</item>
+        <item quantity="other">%1$d har anslutit</item>
+    </plurals>
+    <plurals name="barcelona_magic_word_recs_reply_label">
+        <item quantity="one">Rekommendationen har lagts till</item>
+        <item quantity="other">Rekommendationer har lagts till</item>
+    </plurals>
+    <plurals name="barcelona_magic_word_recs_summary">
+        <item quantity="one">%1$d rekommendation i svar:</item>
+        <item quantity="other">%1$d rekommendationer i svar:</item>
+    </plurals>
+    <plurals name="barcelona_poll_vote_row_text">
+        <item quantity="one">%1$d röst</item>
+        <item quantity="other">%1$d röster</item>
+    </plurals>
+    <plurals name="barcelona_post_like_count">
+        <item quantity="one">%1$s gilla-markering</item>
+        <item quantity="other">%1$s gilla-markeringar</item>
+    </plurals>
+    <plurals name="barcelona_search_topic_recent_post_count_label">
+        <item quantity="one">%1$s nytt inlägg</item>
+        <item quantity="other">%1$s nya inlägg</item>
+    </plurals>
+    <plurals name="barcelona_serp_topic_members_label">
+        <item quantity="one">%1$s medlem</item>
+        <item quantity="other">%1$s medlemmar</item>
+    </plurals>
+    <plurals name="basel_bottom_sheet_social_context_text_multiple_users">
+        <item quantity="one">&lt;b>%1$s&lt;/b> och %2$s till använder Edits</item>
+        <item quantity="other">&lt;b>%1$s&lt;/b> och %2$s andra använder Edits</item>
+    </plurals>
+    <plurals name="basel_trimming_screen_time_ruler_second_label">
+        <item quantity="other">%1$d s</item>
+    </plurals>
+    <plurals name="basketball_score_card_points">
+        <item quantity="other">Poäng</item>
+    </plurals>
+    <plurals name="batch_follow_request_confirmation">
+        <item quantity="one">%1$s följförfrågan har bekräftats.</item>
+        <item quantity="other">%1$s följförfrågningar har bekräftats.</item>
+    </plurals>
+    <plurals name="batch_follow_request_deleted_confirmation">
+        <item quantity="one">%1$s följförfrågan har tagits bort.</item>
+        <item quantity="other">%1$s följförfrågningar har tagits bort.</item>
+    </plurals>
+    <plurals name="batch_fr_confirmation_failed">
+        <item quantity="one">Det gick inte att bekräfta din följförfrågan. Försök igen senare.</item>
+        <item quantity="other">Det gick inte att bekräfta dina följförfrågningar. Försök igen senare.</item>
+    </plurals>
+    <plurals name="batch_fr_deletion_completed">
+        <item quantity="one">1 följförfrågan har tagits bort.</item>
+        <item quantity="other">%1$s följförfrågningar har tagits bort.</item>
+    </plurals>
+    <plurals name="batch_fr_deletion_failed">
+        <item quantity="one">Det gick inte att ta bort din följförfrågan. Försök igen senare.</item>
+        <item quantity="other">Det gick inte att ta bort dina följförfrågningar. Försök igen senare.</item>
+    </plurals>
+    <plurals name="batch_fr_deletion_in_progress">
+        <item quantity="one">1 följförfrågning tas bort. Det här kan ta ett tag.</item>
+        <item quantity="other">%1$s följförfrågningar tas bort. Det här kan ta ett tag.</item>
+    </plurals>
+    <plurals name="batch_non_recip_follow_failed">
+        <item quantity="one">Din begäran om att följa användaren tillbaka misslyckades. Försök igen senare.</item>
+        <item quantity="other">Din begäran om att följa användarna tillbaka misslyckades. Försök igen senare.</item>
+    </plurals>
+    <plurals name="batch_non_recip_remove_failed">
+        <item quantity="one">Din begäran om att ta bort följaren misslyckades. Försök igen senare.</item>
+        <item quantity="other">Din begäran om att ta bort följarna misslyckades. Försök igen senare.</item>
+    </plurals>
+    <plurals name="batch_non_recip_remove_success">
+        <item quantity="one">1 följare har tagits bort</item>
+        <item quantity="other">%1$s följare har tagits bort</item>
+    </plurals>
+    <plurals name="blend_midcard_recommended_for_x_and_n_others">
+        <item quantity="one">för %1$s och &lt;font face=sans-serif-medium>en person till&lt;/font></item>
+        <item quantity="other">för %1$s och &lt;font face=sans-serif-medium>%2$s andra personer&lt;/font></item>
+    </plurals>
+    <plurals name="blend_participants_x_y_z_and_n_others">
+        <item quantity="one">&lt;b>%1$s, %2$s, %3$s&lt;/b> och &lt;b>1 person till&lt;/b> deltar i den här blandningen.</item>
+        <item quantity="other">&lt;b>%1$s, %2$s, %3$s&lt;/b> och &lt;b>%4$s andra&lt;/b> deltar i den här blandningen.</item>
+    </plurals>
+    <plurals name="blend_recommended_for_x_and_n_others">
+        <item quantity="one">Föreslås för %1$s och &lt;font face=sans-serif-medium>en person till&lt;/font></item>
+        <item quantity="other">Föreslås för %1$s och &lt;font face=sans-serif-medium>%2$s andra &lt;/font></item>
+    </plurals>
+    <plurals name="blend_recommended_for_x_y_and_n_others">
+        <item quantity="one">Föreslås för %1$s, %2$s och &lt;font face=sans-serif-medium>en person till&lt;/font></item>
+        <item quantity="other">Föreslås för %1$s, %2$s och &lt;font face=sans-serif-medium>%3$s andra personer&lt;/font></item>
+    </plurals>
+    <plurals name="blend_recommended_for_x_y_z_and_n_others">
+        <item quantity="one">Föreslås för %1$s, %2$s, %3$s och &lt;font face=sans-serif-medium>en person till&lt;/font></item>
+        <item quantity="other">Föreslås för %1$s, %2$s, %3$s och &lt;font face=sans-serif-medium>%4$s andra personer &lt;/font></item>
+    </plurals>
+    <plurals name="block_x_accounts_dialog_body">
+        <item quantity="one">Du har valt 1 konto. Personen kommer inte att kunna hitta din profil, dina inlägg eller din händelse på Instagram.</item>
+        <item quantity="other">Du har valt %1$d konton. De kommer inte att kunna hitta din profil, dina inlägg eller din händelse på Instagram.</item>
+    </plurals>
+    <plurals name="block_x_accounts_dialog_primary_button">
+        <item quantity="one">Blockera konto</item>
+        <item quantity="other">Blockera konton</item>
+    </plurals>
+    <plurals name="block_x_accounts_dialog_title">
+        <item quantity="one">Vill du blockera 1 konto?</item>
+        <item quantity="other">Vill du blockera %1$d konton?</item>
+    </plurals>
+    <plurals name="bottom_sheet_music_note_save_count">
+        <item quantity="one">%1$d person har lagt till den här låten på Spotify</item>
+        <item quantity="other">%1$d personer har lagt till den här låten på Spotify</item>
+    </plurals>
+    <plurals name="bottom_sheet_spotify_note_save_count">
+        <item quantity="one">%1$d person har lagt till låtar från din anteckning på Spotify</item>
+        <item quantity="other">%1$d personer har lagt till låtar från din anteckning på Spotify</item>
+    </plurals>
+    <plurals name="bugreporter_error_not_enough_characters">
+        <item quantity="other">Ange en beskrivning med minst %1$d tecken</item>
+    </plurals>
+    <plurals name="bugreporter_error_not_enough_words">
+        <item quantity="other">Ange en beskrivning som innehåller minst %1$d ord</item>
+    </plurals>
+    <plurals name="bulk_block_confirmation_toast">
+        <item quantity="one">Kontot har blockerats</item>
+        <item quantity="other">Konton har blockerats</item>
+    </plurals>
+    <plurals name="carrera_review_interests_add_topics_button">
+        <item quantity="one">Lägg till %1$d ämne</item>
+        <item quantity="other">Lägg till %1$d ämnen</item>
+    </plurals>
+    <plurals name="ccp_feed_comments_feedback_for_consumers">
+        <item quantity="one">%1$s kommentar från Facebook</item>
+        <item quantity="other">%1$s kommentarer från Facebook</item>
+    </plurals>
+    <plurals name="ccp_feed_comments_feedback_for_producers">
+        <item quantity="one">Visa %1$s kommentarer på Facebook</item>
+        <item quantity="other">Se %1$s kommentarer på Facebook</item>
+    </plurals>
+    <plurals name="ccp_feed_likes_and_reaction_feedback_for_consumers">
+        <item quantity="one">%1$s reaktion från Facebook</item>
+        <item quantity="other">%1$s reaktioner från Facebook</item>
+    </plurals>
+    <plurals name="ccp_feed_likes_and_reaction_feedback_for_producers">
+        <item quantity="one">Visa %1$s reaktioner från Facebook</item>
+        <item quantity="other">Visa %1$s och reaktioner från Facebook</item>
+    </plurals>
+    <plurals name="channel_label">
+        <item quantity="one">Kanal</item>
+        <item quantity="other">Kanaler</item>
+    </plurals>
+    <plurals name="channel_performance_recommended_actions_weekly_goal_completed_subtitle">
+        <item quantity="other">Du har slutfört allt den här veckan. Kom tillbaka om %1$s dagar och få nya rekommenderade åtgärder.</item>
+    </plurals>
+    <plurals name="channels_context_line">
+        <item quantity="one">%1$s • %2$s medlem</item>
+        <item quantity="other">%1$s • %2$s medlemmar</item>
+    </plurals>
+    <plurals name="channels_context_line_without_type">
+        <item quantity="one">%1$s medlem</item>
+        <item quantity="other">%1$s medlemmar</item>
+    </plurals>
+    <plurals name="chat_badge">
+        <item quantity="one">1 chatt</item>
+        <item quantity="other">%1$d chattar</item>
+    </plurals>
+    <plurals name="clips_follow_prompt_followed_by_others_you_know">
+        <item quantity="other">Följs av &lt;font face=sans-serif-medium>%1$s andra&lt;/font> som du känner</item>
+    </plurals>
+    <plurals name="clips_follow_prompt_mutuals">
+        <item quantity="one">%1$s gemensamma</item>
+        <item quantity="other">%1$s gemensamma följare</item>
+    </plurals>
+    <plurals name="clips_hidden_products_attribution_text">
+        <item quantity="one">%1$d produkt har dolts</item>
+        <item quantity="other">%1$d produkter har dolts</item>
+    </plurals>
+    <plurals name="clips_only_preloading_suggested_fix">
+        <item quantity="one">1 föreslagen åtgärd</item>
+        <item quantity="other">%1$d föreslagna åtgärder</item>
+    </plurals>
+    <plurals name="clips_question_sticker_response_count_text">
+        <item quantity="other">%1$d svar</item>
+    </plurals>
+    <plurals name="clips_reshare_series_episode_count">
+        <item quantity="other">%1$d avsnitt</item>
+    </plurals>
+    <plurals name="clips_snippets_attribution_label">
+        <item quantity="one">Element från {username1}</item>
+        <item quantity="other">Element från {username1} och {count} andra</item>
+    </plurals>
+    <plurals name="clips_timeline_auto_mix_clips_remaining">
+        <item quantity="other">%1$s klipp kvar</item>
+    </plurals>
+    <plurals name="clips_timeline_auto_mix_completed_toast">
+        <item quantity="other">Ljud har uppdaterats i %1$d klipp</item>
+    </plurals>
+    <plurals name="clips_timeline_auto_mix_sheet_adjust_volume">
+        <item quantity="other">Justera volymen på %1$d klipp</item>
+    </plurals>
+    <plurals name="clips_timeline_auto_mix_sheet_remove_noise">
+        <item quantity="one">Ta bort brus på %1$d klipp</item>
+        <item quantity="other">Ta bort ljud i %1$d klipp</item>
+    </plurals>
+    <plurals name="clips_timeline_block_pick_count_msg">
+        <item quantity="other">Välj %1$d objekt för att använda kombinationen</item>
+    </plurals>
+    <plurals name="clips_timeline_bottomsheet_suggested_fix">
+        <item quantity="one">%1$s föreslagen åtgärd</item>
+        <item quantity="other">%1$s föreslagna åtgärder</item>
+    </plurals>
+    <plurals name="clips_watch_full_video_view_count">
+        <item quantity="one">%1$s visning</item>
+        <item quantity="other">%1$s visningar</item>
+    </plurals>
+    <plurals name="collaborators_and_n_others">
+        <item quantity="one">och &lt;b>%1$s %2$still&lt;/b></item>
+        <item quantity="other">och &lt;b>%1$s %2$sandra&lt;/b></item>
+    </plurals>
+    <plurals name="collaborators_w_and_n_others">
+        <item quantity="one">%1$s och &lt;b>%2$s %3$sannan&lt;/b></item>
+        <item quantity="other">%1$s och &lt;b>%2$s %3$sandra&lt;/b></item>
+    </plurals>
+    <plurals name="collection_post_count">
+        <item quantity="one">1 inlägg</item>
+        <item quantity="other">%1$d inlägg</item>
+    </plurals>
+    <plurals name="comment_badge">
+        <item quantity="one">1 kommentar</item>
+        <item quantity="other">%1$d kommentarer</item>
+    </plurals>
+    <plurals name="comment_prompt_interactive_cta_reply_count">
+        <item quantity="other">%1$s svar</item>
+    </plurals>
+    <plurals name="comment_prompt_reply_count">
+        <item quantity="other">Svar · %1$s svar</item>
+    </plurals>
+    <plurals name="commented_by_x_and_n_others">
+        <item quantity="one">%1$s och &lt;b>1 person till&lt;/b> har kommenterat</item>
+        <item quantity="other">%1$s och &lt;b>%2$s andra &lt;/b> har kommenterat</item>
+    </plurals>
+    <plurals name="commented_by_x_y_z_and_n_others">
+        <item quantity="one">%1$s, %2$s, %3$s och &lt;b>1 person till&lt;/b> har kommenterat</item>
+        <item quantity="other">%1$s, %2$s, %3$s och &lt;b>%4$s andra&lt;/b> har kommenterat</item>
+    </plurals>
+    <plurals name="commerce_page_free_returns_within_days">
+        <item quantity="one">&lt;b>Gratis returer&lt;/b> inom %1$d dag</item>
+        <item quantity="other">&lt;b>Gratis retur&lt;/b> inom %1$d dagar</item>
+    </plurals>
+    <plurals name="commerce_page_grid_tile_color_count">
+        <item quantity="one">%1$d färg</item>
+        <item quantity="other">%1$d färger</item>
+    </plurals>
+    <plurals name="commerce_page_merchant_follower_count">
+        <item quantity="other">· %1$s följare</item>
+    </plurals>
+    <plurals name="commerce_page_promo_ends_in_days">
+        <item quantity="one">Avslutas om %1$d dag</item>
+        <item quantity="other">Avslutas om %1$d dagar</item>
+    </plurals>
+    <plurals name="commerce_page_reviews_count">
+        <item quantity="one">%1$d recension</item>
+        <item quantity="other">%1$d recensioner</item>
+    </plurals>
+    <plurals name="commerce_page_reviews_star_count">
+        <item quantity="one">%1$d stjärna</item>
+        <item quantity="other">%1$d stjärnor</item>
+    </plurals>
+    <plurals name="commerce_page_seller_follower_count">
+        <item quantity="other">%1$s följare</item>
+    </plurals>
+    <plurals name="countdown_sticker_day">
+        <item quantity="one">dag</item>
+        <item quantity="other">dagar</item>
+    </plurals>
+    <plurals name="countdown_sticker_hour">
+        <item quantity="one">timme</item>
+        <item quantity="other">timmar</item>
+    </plurals>
+    <plurals name="countdown_sticker_minute">
+        <item quantity="one">minut</item>
+        <item quantity="other">minuter</item>
+    </plurals>
+    <plurals name="countdown_sticker_month">
+        <item quantity="one">månad</item>
+        <item quantity="other">månader</item>
+    </plurals>
+    <plurals name="countdown_sticker_second">
+        <item quantity="one">sekund</item>
+        <item quantity="other">sekunder</item>
+    </plurals>
+    <plurals name="countdown_timer_days_remaining">
+        <item quantity="one">Avslutas om %1$d dag</item>
+        <item quantity="other">Avslutas om %1$d dagar</item>
+    </plurals>
+    <plurals name="cutout_anything_sticker_not_saved_due_to_max_saved_limit_description">
+        <item quantity="other">Du kan bara spara %1$s anpassade dekaler</item>
+    </plurals>
+    <plurals name="cutouts_multi_attribution_sheet_option">
+        <item quantity="one">Visa urklippsdekal</item>
+        <item quantity="other">Visa urklippsdekaler</item>
+    </plurals>
+    <plurals name="desktop_browser_tasks_count">
+        <item quantity="one">%1$d webbläsaruppgift</item>
+        <item quantity="other">%1$d webbläsaruppgifter</item>
+    </plurals>
+    <plurals name="dialog_user_bulk_unblocked_title">
+        <item quantity="one">%1$d konto har avblockerats</item>
+        <item quantity="other">%1$d konton har avblockerats</item>
+    </plurals>
+    <plurals name="direct_activity_indicator_seen_by_count">
+        <item quantity="other">Visat av %1$s</item>
+    </plurals>
+    <plurals name="direct_add_member_dialog_message_without_all">
+        <item quantity="one">%1$s kommer att se alla tidigare meddelanden i den här konversationen.</item>
+        <item quantity="other">De kommer att se alla föregående meddelanden i den här konversationen.</item>
+    </plurals>
+    <plurals name="direct_blocked_users_in_channel_title">
+        <item quantity="one">Någon du har blockerat är med i den här kanalen</item>
+        <item quantity="other">%1$d konton som du har blockerat är i denna kanal</item>
+    </plurals>
+    <plurals name="direct_blocked_users_in_community_chat_title">
+        <item quantity="one">Någon du har blockerat finns i den här chatten</item>
+        <item quantity="other">%1$d konton som du har blockerat är med i chatten</item>
+    </plurals>
+    <plurals name="direct_blocked_users_in_group_title">
+        <item quantity="one">Någon du har blockerat är med i den här chatten</item>
+        <item quantity="other">%1$d konton som du har blockerat är i chatten</item>
+    </plurals>
+    <plurals name="direct_broadcast_chats_max_collaborators_message">
+        <item quantity="one">Du kan bara ha %1$d samarbetspartner åt gången i en kanal.</item>
+        <item quantity="other">Du kan bara ha %1$d samarbetspartner i en kanal åt gången.</item>
+    </plurals>
+    <plurals name="direct_community_chat_join_requests">
+        <item quantity="one">Begäran om att få ansluta till chatten (%1$s)</item>
+        <item quantity="other">Förfrågningar om att ansluta till chatten (%1$s)</item>
+    </plurals>
+    <plurals name="direct_community_chat_sticker_subtitle">
+        <item quantity="one">Communitychatt • %1$s medlem</item>
+        <item quantity="other">Communitychatt • %1$s medlemmar</item>
+    </plurals>
+    <plurals name="direct_community_chat_waitlist">
+        <item quantity="other">Väntelista (%1$s)</item>
+    </plurals>
+    <plurals name="direct_cutout_stickers_deletion_dialog_message">
+        <item quantity="one">Alla reels och händelser som andra har skapat med dekalen tas bort. Reels och händelser du har skapat tas inte bort, men du kan inte komma åt eller använda dekalen igen.</item>
+        <item quantity="other">Alla reels och händelser som andra har skapat med dekalerna tas bort. Reels och händelser du har skapat tas inte bort, men du kan inte komma åt eller använda dekalerna igen.</item>
+    </plurals>
+    <plurals name="direct_cutout_stickers_deletion_dialog_title">
+        <item quantity="one">Vill du ta bort dekalen?</item>
+        <item quantity="other">Vill du ta bort %1$d dekaler?</item>
+    </plurals>
+    <plurals name="direct_cutout_stickers_deletion_failed">
+        <item quantity="one">Det gick inte att ta bort %1$d dekal. Försök igen.</item>
+        <item quantity="other">Det gick inte att ta bort %1$d dekaler. Försök igen.</item>
+    </plurals>
+    <plurals name="direct_delete_message_toast">
+        <item quantity="one">%1$d meddelande har tagits bort för dig.</item>
+        <item quantity="other">%1$d meddelanden har tagits bort för dig.</item>
+    </plurals>
+    <plurals name="direct_digest_is_active_x_hours_ago">
+        <item quantity="one">Aktiv för 1 timme sedan</item>
+        <item quantity="other">Aktiv för %1$d tim sedan</item>
+    </plurals>
+    <plurals name="direct_digest_is_active_x_mins_ago">
+        <item quantity="one">Aktiv för 1 minut sedan</item>
+        <item quantity="other">Aktiv för %1$d min sedan</item>
+    </plurals>
+    <plurals name="direct_faq_import_bottom_button_footer">
+        <item quantity="one">Välj upp till en fråga</item>
+        <item quantity="other">Välj upp till %1$d frågor</item>
+    </plurals>
+    <plurals name="direct_faq_import_max_limit_reached_message">
+        <item quantity="one">Du kan inte importera fler än en fråga</item>
+        <item quantity="other">Du kan inte importera fler än %1$d frågor</item>
+    </plurals>
+    <plurals name="direct_feature_limits_blocked_composer_title_days">
+        <item quantity="one">Du kan inte skicka meddelanden på %1$s dag</item>
+        <item quantity="other">Du kan inte skicka meddelanden på %1$s dagar</item>
+    </plurals>
+    <plurals name="direct_feature_limits_blocked_composer_title_hours">
+        <item quantity="one">Du kan inte skicka meddelanden på %1$s timme</item>
+        <item quantity="other">Du kan inte skicka meddelanden på %1$s timmar</item>
+    </plurals>
+    <plurals name="direct_fragment_broadcast_chats_members_subtitle">
+        <item quantity="one">%1$s medlem</item>
+        <item quantity="other">%1$s medlemmar</item>
+    </plurals>
+    <plurals name="direct_frequently_asked_questions_headline_in_feed">
+        <item quantity="one">Vanlig fråga</item>
+        <item quantity="other">Vanliga frågor</item>
+    </plurals>
+    <plurals name="direct_inbox_discovery_channels_custom_snippet_social_context">
+        <item quantity="one">%1$s och en medlem har anslutit</item>
+        <item quantity="other">%1$s och %2$s medlemmar har anslutit</item>
+    </plurals>
+    <plurals name="direct_max_recipients_reached_body">
+        <item quantity="other">Totalt antal personer som kan vara med i gruppen är %1$s. Begränsa antalet personer till %1$s, inklusive dig själv, för att göra klart gruppen.</item>
+    </plurals>
+    <plurals name="direct_media_composer_send_button_description">
+        <item quantity="one">Skicka</item>
+        <item quantity="other">Skicka %1$s</item>
+    </plurals>
+    <plurals name="direct_message_pending_secondary_title">
+        <item quantity="one">Går ut om %1$s dag</item>
+        <item quantity="other">Går ut om %1$s dagar</item>
+    </plurals>
+    <plurals name="direct_messages">
+        <item quantity="one">1 meddelande</item>
+        <item quantity="other">%1$d meddelanden</item>
+    </plurals>
+    <plurals name="direct_notification_summary_more_messages">
+        <item quantity="one">%1$d meddelande till</item>
+        <item quantity="other">%1$d meddelanden till</item>
+    </plurals>
+    <plurals name="direct_pending_group_messages_banner_expired">
+        <item quantity="one">%1$s har tagits bort eftersom hen inte började följa dig inom sju dagar efter att hen lades till.</item>
+        <item quantity="other">%1$s har tagits bort eftersom de inte började följa dig inom sju dagar efter att de lades till.</item>
+    </plurals>
+    <plurals name="direct_pending_group_messages_banner_pending">
+        <item quantity="other">%1$s är väntande. Hen tas bort om sju dagar om hen inte följer dig. Det kan hjälpa att följa hen.</item>
+    </plurals>
+    <plurals name="direct_pending_requests_action_bar">
+        <item quantity="one">%1$d förfrågan</item>
+        <item quantity="other">%1$d förfrågningar</item>
+    </plurals>
+    <plurals name="direct_permissions_choice_delete_revamp_bottom_sheet_body">
+        <item quantity="one">Du kan också dölja nya meddelanden i chatten genom att automatiskt skicka dem till mappen med dolda förfrågningar.</item>
+        <item quantity="other">Du kan också dölja nya meddelanden i chattarna genom att automatiskt skicka dem till mappen med dolda förfrågningar.</item>
+    </plurals>
+    <plurals name="direct_permissions_choice_delete_revamp_bottom_sheet_body_spam">
+        <item quantity="one">Du kan också dölja nya meddelanden i chatten genom att automatiskt skicka dem till skräppostmappen.</item>
+        <item quantity="other">Du kan också dölja nya meddelanden i chattarna genom att automatiskt skicka dem till skräppostmappen.</item>
+    </plurals>
+    <plurals name="direct_permissions_choice_delete_revamp_bottom_sheet_title">
+        <item quantity="one">Vill du ta bort meddelandeförfrågan?</item>
+        <item quantity="other">Vill du ta bort meddelandeförfrågningar?</item>
+    </plurals>
+    <plurals name="direct_permissions_choice_delete_x_chats">
+        <item quantity="one">Vill du ta bort chatten permanent?</item>
+        <item quantity="other">Vill du ta bort %1$d chattar permanent?</item>
+    </plurals>
+    <plurals name="direct_permissions_inviter_follower_count_with_string_parameter">
+        <item quantity="one">1 följare</item>
+        <item quantity="other">%1$s följare</item>
+    </plurals>
+    <plurals name="direct_poll_message_total_votes_text">
+        <item quantity="one">%1$s röst</item>
+        <item quantity="other">%1$s röster</item>
+    </plurals>
+    <plurals name="direct_scheduled_message_bar_header">
+        <item quantity="one">%1$d schemalagt meddelande</item>
+        <item quantity="other">%1$d schemalagda meddelanden</item>
+    </plurals>
+    <plurals name="direct_search_see_all_threads">
+        <item quantity="other">Visa alla %1$d</item>
+    </plurals>
+    <plurals name="direct_thread_agents_requests_title">
+        <item quantity="other">Begäranden om att få gå med i Muse (%1$d)</item>
+    </plurals>
+    <plurals name="direct_thread_agents_section_title">
+        <item quantity="other">Muse-agenter (%1$d)</item>
+    </plurals>
+    <plurals name="direct_thread_n_new_messages">
+        <item quantity="one">1 nytt meddelande</item>
+        <item quantity="other">%1$d nya meddelanden</item>
+    </plurals>
+    <plurals name="direct_thread_n_unwatched_reels">
+        <item quantity="one">1 reel du inte har tittat på</item>
+        <item quantity="other">%1$d reels du inte har tittat på</item>
+    </plurals>
+    <plurals name="direct_threads">
+        <item quantity="one">1 chatt</item>
+        <item quantity="other">%1$d chattar</item>
+    </plurals>
+    <plurals name="direct_welcome_message_edit_character_limit_reached_error">
+        <item quantity="one">Välkomstmeddelandet är begränsat till 1 tecken.</item>
+        <item quantity="other">Välkomstmeddelandet är begränsat till %1$d tecken.</item>
+    </plurals>
+    <plurals name="distribution_chart_views_text">
+        <item quantity="one">%1$s visning</item>
+        <item quantity="other">%1$s visningar</item>
+    </plurals>
+    <plurals name="dmm_after_viewed_action_log_turn_on_message_expiration_duration_days_for_after_send_messages">
+        <item quantity="one">Nya meddelanden försvinner %1$d dag efter att de har skickats.</item>
+        <item quantity="other">Nya meddelanden försvinner %1$d dagar efter att de har skickats.</item>
+    </plurals>
+    <plurals name="dmm_after_viewed_action_log_turn_on_message_expiration_duration_days_for_after_viewed_messages">
+        <item quantity="one">Nya meddelanden och reaktioner försvinner %1$d dag efter att alla har sett dem.</item>
+        <item quantity="other">Nya meddelanden och reaktioner försvinner %1$d dagar efter att alla har sett dem.</item>
+    </plurals>
+    <plurals name="dmm_after_viewed_action_log_turn_on_message_expiration_duration_hours_for_after_send_messages">
+        <item quantity="one">Nya meddelanden försvinner %1$d timme efter att de har skickats.</item>
+        <item quantity="other">Nya meddelanden försvinner %1$d timmar efter att de har skickats.</item>
+    </plurals>
+    <plurals name="dmm_after_viewed_action_log_turn_on_message_expiration_duration_hours_for_after_viewed_messages">
+        <item quantity="one">Nya meddelanden och reaktioner försvinner %1$d timme efter att alla har sett dem.</item>
+        <item quantity="other">Nya meddelanden och reaktioner försvinner %1$d timmar efter att alla har sett dem.</item>
+    </plurals>
+    <plurals name="dmm_after_viewed_action_log_turn_on_message_expiration_duration_minutes_for_after_send_messages">
+        <item quantity="one">Nya meddelanden försvinner %1$d minut efter att de har skickats.</item>
+        <item quantity="other">Nya meddelanden försvinner %1$d minuter efter att de har skickats.</item>
+    </plurals>
+    <plurals name="dmm_after_viewed_action_log_turn_on_message_expiration_duration_minutes_for_after_viewed_messages">
+        <item quantity="one">Nya meddelanden och reaktioner försvinner %1$d minut efter att alla har sett dem.</item>
+        <item quantity="other">Nya meddelanden och reaktioner försvinner %1$d minuter efter att alla har sett dem.</item>
+    </plurals>
+    <plurals name="dmm_after_viewed_action_log_turn_on_message_expiration_duration_seconds_for_after_send_messages">
+        <item quantity="one">Nya meddelanden försvinner %1$d sekund efter att de har skickats.</item>
+        <item quantity="other">Nya meddelanden försvinner %1$d sekunder efter att de har skickats.</item>
+    </plurals>
+    <plurals name="dmm_after_viewed_action_log_turn_on_message_expiration_duration_seconds_for_after_viewed_messages">
+        <item quantity="one">Nya meddelanden och reaktioner försvinner %1$d sekund efter att alla har sett dem.</item>
+        <item quantity="other">Nya meddelanden och reaktioner försvinner %1$d sekunder efter att alla har sett dem.</item>
+    </plurals>
+    <plurals name="ends_in">
+        <item quantity="other">Slutar om %1$s</item>
+    </plurals>
+    <plurals name="ends_on">
+        <item quantity="other">Avslutas %1$s</item>
+    </plurals>
+    <plurals name="event_join_requests_banner_body">
+        <item quantity="other">%1$d begäranden om att gå med i den här gruppchatten.</item>
+    </plurals>
+    <plurals name="exo_controls_fastforward_by_amount_description">
+        <item quantity="one">Spola framåt %d sekund</item>
+        <item quantity="other">Spola framåt %d sekunder</item>
+    </plurals>
+    <plurals name="exo_controls_rewind_by_amount_description">
+        <item quantity="one">Spola tillbaka %d sekund</item>
+        <item quantity="other">Spola tillbaka %d sekunder</item>
+    </plurals>
+    <plurals name="feed_products_hidden_row">
+        <item quantity="one">%1$d produkt har dolts från det här inlägget</item>
+        <item quantity="other">%1$d produkter döljs från det här inlägget</item>
+    </plurals>
+    <plurals name="feed_shopping_pill_shop_products">
+        <item quantity="one">Köp produkt</item>
+        <item quantity="other">Handla produkter</item>
+    </plurals>
+    <plurals name="find_similar_detected_products">
+        <item quantity="one">%1$d produkt har identifierats</item>
+        <item quantity="other">%1$d produkter har identifierats</item>
+    </plurals>
+    <plurals name="follow_badge">
+        <item quantity="one">1 följer</item>
+        <item quantity="other">%1$d följer</item>
+    </plurals>
+    <plurals name="follow_count">
+        <item quantity="one">1 följer</item>
+        <item quantity="other">%1$d följer</item>
+    </plurals>
+    <plurals name="followed_by_x_and_n_others">
+        <item quantity="one">Följs av %1$s och &lt;font face=sans-serif-medium>1 annan&lt;/font></item>
+        <item quantity="other">Följs av %1$s och &lt;font face=sans-serif-medium>%2$s andra&lt;/font></item>
+    </plurals>
+    <plurals name="followed_by_x_plus_n">
+        <item quantity="one">Följs av %1$s +1</item>
+        <item quantity="other">Följs av %1$s +%2$s</item>
+    </plurals>
+    <plurals name="followed_by_x_plus_n_others">
+        <item quantity="one">Följs av %1$s&lt;font face=sans-serif-medium> +1 annan&lt;/font></item>
+        <item quantity="other">Följs av %1$s&lt;font face=sans-serif-medium> +%2$s andra&lt;/font></item>
+    </plurals>
+    <plurals name="followed_by_x_y_and_n_others">
+        <item quantity="one">Följs av %1$s, %2$s och &lt;font face=sans-serif-medium>1 till &lt;/font></item>
+        <item quantity="other">Följs av %1$s, %2$s och &lt;font face=sans-serif-medium>%3$s andra&lt;/font></item>
+    </plurals>
+    <plurals name="followed_by_x_y_z_and_n_others">
+        <item quantity="one">Följs av %1$s, %2$s, %3$s och &lt;font face=sans-serif-medium>1 annan&lt;/font></item>
+        <item quantity="other">Följs av %1$s, %2$s, %3$s och &lt;font face=sans-serif-medium>%4$s andra&lt;/font></item>
+    </plurals>
+    <plurals name="followers_with_count">
+        <item quantity="other">%1$s följare</item>
+    </plurals>
+    <plurals name="following_tab_limited_list_footer_text">
+        <item quantity="one">Och &lt;b>%1$s till&lt;/b></item>
+        <item quantity="other">Och &lt;b>%1$s andra&lt;/b></item>
+    </plurals>
+    <plurals name="friend_apps_instants_new_count">
+        <item quantity="one">%1$d nytt</item>
+        <item quantity="other">%1$d nya</item>
+    </plurals>
+    <plurals name="friend_apps_notes_new_count">
+        <item quantity="one">%1$d ny</item>
+        <item quantity="other">%1$d nya</item>
+    </plurals>
+    <plurals name="friend_map_event_liked_by_formatted_count">
+        <item quantity="other">Gillas av %1$s</item>
+    </plurals>
+    <plurals name="friend_map_event_liked_by_username_and_others">
+        <item quantity="other">Gillas av %1$s + %2$s till</item>
+    </plurals>
+    <plurals name="full_screen_reel_reshare_attribution_others_label">
+        <item quantity="other">%1$s och %2$d andra</item>
+    </plurals>
+    <plurals name="gallery_formats_picker_edit_selection_n_photos">
+        <item quantity="one">%1$d foto</item>
+        <item quantity="other">%1$d foton</item>
+    </plurals>
+    <plurals name="gallery_formats_picker_edit_selection_n_photos_one_video">
+        <item quantity="one">%1$d foto och 1 video</item>
+        <item quantity="other">%1$d foton och 1 video</item>
+    </plurals>
+    <plurals name="gallery_formats_picker_edit_selection_n_videos">
+        <item quantity="one">%1$d video</item>
+        <item quantity="other">%1$d videor</item>
+    </plurals>
+    <plurals name="gallery_formats_picker_edit_selection_one_photo_n_videos">
+        <item quantity="one">1 foto och %1$d video</item>
+        <item quantity="other">1 foto och %1$d videor</item>
+    </plurals>
+    <plurals name="gallery_reframe_replace_x_clips">
+        <item quantity="other">Ersätt %1$d klipp</item>
+    </plurals>
+    <plurals name="gallery_unplayable_media_some_left_message">
+        <item quantity="one">%1$d video kan inte redigeras på den här enheten och har tagits bort. Dina andra objekt läggs fortfarande till.</item>
+        <item quantity="other">%1$d videor kan inte redigeras på den här enheten och har tagits bort. Dina andra objekt läggs fortfarande till.</item>
+    </plurals>
+    <plurals name="game_hub_catalog_play_count">
+        <item quantity="one">%1$s uppspelning</item>
+        <item quantity="other">%1$s uppspelningar</item>
+    </plurals>
+    <plurals name="game_hub_high_score">
+        <item quantity="other">Poängrekord: %1$s poäng</item>
+    </plurals>
+    <plurals name="granted_extension_time_hours">
+        <item quantity="one">%1$d timme till</item>
+        <item quantity="other">%1$d timmar till</item>
+    </plurals>
+    <plurals name="granted_extension_time_minutes">
+        <item quantity="other">%1$d minuter till</item>
+    </plurals>
+    <plurals name="grid_carousel_n_photos_one_video">
+        <item quantity="one">%1$d foto och 1 video av %2$s på rad %3$d, kolumn %4$d</item>
+        <item quantity="other">%1$d foton och 1 video av %2$s på rad %3$d, kolumn %4$d</item>
+    </plurals>
+    <plurals name="grid_carousel_one_photo_n_videos">
+        <item quantity="one">1 foto och %1$d video av %2$s på rad %3$d, kolumn %4$d</item>
+        <item quantity="other">1 foto och %1$d videor av %2$s på rad %3$d, kolumn %4$d</item>
+    </plurals>
+    <plurals name="group_follower_heading">
+        <item quantity="one">1 följare</item>
+        <item quantity="other">%1$s följare</item>
+    </plurals>
+    <plurals name="group_link_preview_subscribers">
+        <item quantity="one">%1$d prenumerant</item>
+        <item quantity="other">%1$d prenumeranter</item>
+    </plurals>
+    <plurals name="hall_pass_followers_count">
+        <item quantity="one">En följare</item>
+        <item quantity="other">%1$d följare</item>
+    </plurals>
+    <plurals name="hatch_agent_permission_checkout_expires_in_hours">
+        <item quantity="one">Går ut om %1$d timme</item>
+        <item quantity="other">Går ut om %1$d timmar</item>
+    </plurals>
+    <plurals name="hatch_agent_permission_checkout_expires_in_minutes">
+        <item quantity="one">Går ut om %1$d minut</item>
+        <item quantity="other">Går ut om %1$d minuter</item>
+    </plurals>
+    <plurals name="hatch_agent_permission_composer_review">
+        <item quantity="one">En uppgift behöver granskas</item>
+        <item quantity="other">%1$d uppgifter behöver granskas</item>
+    </plurals>
+    <plurals name="hatch_agent_permission_flight_passenger_count">
+        <item quantity="other">%1$d passagerare</item>
+    </plurals>
+    <plurals name="hatch_agent_permission_pending_card_text">
+        <item quantity="one">%1$d uppgift behöver granskas</item>
+        <item quantity="other">%1$d uppgifter behöver granskas</item>
+    </plurals>
+    <plurals name="hatch_agent_permission_shopify_item_count">
+        <item quantity="one">%1$d objekt</item>
+        <item quantity="other">%1$d varor</item>
+    </plurals>
+    <plurals name="hatch_chat_inbox_unread">
+        <item quantity="one">%1$d oläst meddelande</item>
+        <item quantity="other">%1$d olästa meddelanden</item>
+    </plurals>
+    <plurals name="hatch_connector_catalog_custom_count">
+        <item quantity="one">%1$d anslutning</item>
+        <item quantity="other">%1$d anslutningar</item>
+    </plurals>
+    <plurals name="hatch_facepile_one_friend_and_others">
+        <item quantity="one">%1$s och %2$d till använder Muse.</item>
+        <item quantity="other">%1$s och %2$d andra använder Muse.</item>
+    </plurals>
+    <plurals name="hatch_facepile_three_friends_and_others">
+        <item quantity="one">%1$s, %2$s, %3$s och %4$d till använder Muse.</item>
+        <item quantity="other">%1$s, %2$s, %3$s och %4$d andra använder Muse.</item>
+    </plurals>
+    <plurals name="hatch_facepile_two_friends_and_others">
+        <item quantity="one">%1$s, %2$s och %3$d till använder Muse.</item>
+        <item quantity="other">%1$s, %2$s och %3$d andra använder Muse.</item>
+    </plurals>
+    <plurals name="hatch_flight_details_carry_on_bags">
+        <item quantity="other">%1$d handbagage</item>
+    </plurals>
+    <plurals name="hatch_flight_details_checked_bags">
+        <item quantity="one">%1$d incheckat bagage</item>
+        <item quantity="other">%1$d incheckade väskor</item>
+    </plurals>
+    <plurals name="hatch_flight_stops">
+        <item quantity="other">%1$d stopp</item>
+    </plurals>
+    <plurals name="hatch_generic_list_flight_stops">
+        <item quantity="other">%1$d stopp</item>
+    </plurals>
+    <plurals name="hatch_image_options_multi_selection_message">
+        <item quantity="other">Alternativ %1$s</item>
+    </plurals>
+    <plurals name="hatch_image_options_use_images">
+        <item quantity="one">Använd %1$d bild</item>
+        <item quantity="other">Använd %1$d bilder</item>
+    </plurals>
+    <plurals name="hatch_pdp_returns_free_for_days">
+        <item quantity="one">Gratis retur i %1$d dag</item>
+        <item quantity="other">Gratis returer i %1$d dagar</item>
+    </plurals>
+    <plurals name="hatch_pdp_returns_window">
+        <item quantity="one">%1$d-dagarsretur</item>
+        <item quantity="other">%1$d-dagarsreturer</item>
+    </plurals>
+    <plurals name="hatch_permission_expiry_hours">
+        <item quantity="one">Det tillfälliga kortet går ut om %1$d timme</item>
+        <item quantity="other">Det tillfälliga kortet går ut om %1$d timmar</item>
+    </plurals>
+    <plurals name="hatch_product_items_count">
+        <item quantity="one">%1$d objekt</item>
+        <item quantity="other">%1$d objekt</item>
+    </plurals>
+    <plurals name="hatch_shopping_cart_item_count">
+        <item quantity="one">%1$d objekt</item>
+        <item quantity="other">%1$d varor</item>
+    </plurals>
+    <plurals name="highlight_unseen_count">
+        <item quantity="one">En ny höjdpunkt</item>
+        <item quantity="other">%1$d nya höjdpunkter</item>
+    </plurals>
+    <plurals name="highlight_update_text">
+        <item quantity="other">Tillagt i höjdpunkter</item>
+    </plurals>
+    <plurals name="horizontal_notification_text">
+        <item quantity="one">%1$d avisering</item>
+        <item quantity="other">%1$d aviseringar</item>
+    </plurals>
+    <plurals name="igd_inbox_thread_batch_deletion_snack_bar_message">
+        <item quantity="one">Chatten har tagits bort.</item>
+        <item quantity="other">Chattarna har tagits bort.</item>
+    </plurals>
+    <plurals name="igds_carousel_dot_position">
+        <item quantity="other">Sida %1$d av %2$d</item>
+    </plurals>
+    <plurals name="iglive_audience_mode_close_friends_edit_option_close_friends_added">
+        <item quantity="one">%1$d person</item>
+        <item quantity="other">%1$d personer</item>
+    </plurals>
+    <plurals name="iglive_chain_preview_main_text_with_guest">
+        <item quantity="one">%1$s och 1 till sänder live</item>
+        <item quantity="other">%1$s och %2$d andra sänder live</item>
+    </plurals>
+    <plurals name="iglive_chain_preview_whos_watching_text">
+        <item quantity="one">%1$d person tittar</item>
+        <item quantity="other">%1$d personer tittar</item>
+    </plurals>
+    <plurals name="iglive_gift_goal_gift_price">
+        <item quantity="one">%1$d stjärna</item>
+        <item quantity="other">%1$d stjärnor</item>
+    </plurals>
+    <plurals name="iglive_leaderboard_facepile_description">
+        <item quantity="one">%1$s person tittar</item>
+        <item quantity="other">%1$s personer tittar</item>
+    </plurals>
+    <plurals name="iglive_presence_text">
+        <item quantity="one">%1$d följare är aktiv nu</item>
+        <item quantity="other">%1$d följare är aktiva nu</item>
+    </plurals>
+    <plurals name="impression_count">
+        <item quantity="one">1 exponering</item>
+        <item quantity="other">%1$d exponeringar</item>
+    </plurals>
+    <plurals name="inbox_folder_request_thread_move_dialog_title">
+        <item quantity="one">Flytta meddelanden från %1$s till:</item>
+        <item quantity="other">Flytta meddelanden från grupp till:</item>
+    </plurals>
+    <plurals name="insights_hidden_products_body">
+        <item quantity="one">Den här produkten har dolts eftersom den inte visas i ditt innehåll. Lägg bara till det du visar nästa gång så att andra kan trycka för att shoppa. %1$s</item>
+        <item quantity="other">Produkterna har dolts eftersom de inte visas i ditt innehåll. Lägg bara till det du visar nästa gång så att andra kan trycka för att shoppa. %1$s</item>
+    </plurals>
+    <plurals name="insights_hidden_products_title">
+        <item quantity="one">Granska produkt som har dolts</item>
+        <item quantity="other">Granska produkter som har dolts</item>
+    </plurals>
+    <plurals name="lead_ad_otp_screen_code_resend_countdown">
+        <item quantity="one">1 sekund tills det går att skicka en ny kod.</item>
+        <item quantity="other">%1$d sekunder tills det går att skicka en ny kod.</item>
+    </plurals>
+    <plurals name="lead_ad_post_submission_otp_screen_code_resend_countdown">
+        <item quantity="one">Fick du ingen kod? Du kan skicka den igen om en sekund.</item>
+        <item quantity="other">Fick du ingen kod? Du kan skicka den igen om %1$d sekunder.</item>
+    </plurals>
+    <plurals name="lead_ad_whatsapp_otp_screen_code_resend_countdown">
+        <item quantity="one">Fick du ingen kod? Du kan skicka den igen om en sekund eller välja en annan verifieringsmetod.</item>
+        <item quantity="other">Fick du ingen kod? Du kan skicka den igen om %1$d sekunder eller välja en annan verifieringsmetod.</item>
+    </plurals>
+    <plurals name="lead_ads_multi_submit_continue_with_businesses_button">
+        <item quantity="other">Fortsätt med %1$d företag</item>
+    </plurals>
+    <plurals name="lead_gen_consumer_form_discard_confirmation_steps_left">
+        <item quantity="other">%1$d steg kvar att slutföra</item>
+    </plurals>
+    <plurals name="like_badge">
+        <item quantity="one">1 gilla-markering</item>
+        <item quantity="other">%1$d gilla-markeringar</item>
+    </plurals>
+    <plurals name="like_count">
+        <item quantity="one">1 gillar detta</item>
+        <item quantity="other">%1$d gillar detta</item>
+    </plurals>
+    <plurals name="liked_by_x_and_n_others">
+        <item quantity="one">Gillas av %1$s och &lt;font face=sans-serif-medium>1 till &lt;/font></item>
+        <item quantity="other">Gillas av %1$s och &lt;font face=sans-serif-medium>%2$s andra&lt;/font></item>
+    </plurals>
+    <plurals name="liked_by_x_plus_n">
+        <item quantity="one">Gillas av %1$s +1</item>
+        <item quantity="other">Gillas av %1$s +%2$s</item>
+    </plurals>
+    <plurals name="liked_by_x_y_and_n_others">
+        <item quantity="one">Gillas av %1$s, %2$s och &lt;font face=sans-serif-medium>1 till&lt;/font></item>
+        <item quantity="other">Gillas av %1$s, %2$s och &lt;font face=sans-serif-medium>%3$s andra&lt;/font></item>
+    </plurals>
+    <plurals name="liked_by_x_y_z_and_n_others">
+        <item quantity="one">Gillas av %1$s, %2$s, %3$s och &lt;font face=sans-serif-medium>1 till&lt;/font></item>
+        <item quantity="other">Gillas av %1$s, %2$s, %3$s och &lt;font face=sans-serif-medium>%4$s andra&lt;/font></item>
+    </plurals>
+    <plurals name="limits_plus_reminder_day_unit">
+        <item quantity="one">dag</item>
+        <item quantity="other">dagar</item>
+    </plurals>
+    <plurals name="limits_plus_reminder_week_unit">
+        <item quantity="one">vecka</item>
+        <item quantity="other">veckor</item>
+    </plurals>
+    <plurals name="limits_plus_when_row_subtext_day">
+        <item quantity="one">Om 1 dag</item>
+        <item quantity="other">Om %1$d dagar</item>
+    </plurals>
+    <plurals name="limits_plus_when_row_subtext_week">
+        <item quantity="one">Om 1 vecka</item>
+        <item quantity="other">Om %1$d veckor</item>
+    </plurals>
+    <plurals name="live_in_reels_watching_now_social_context">
+        <item quantity="other">%1$s tittar nu</item>
+    </plurals>
+    <plurals name="live_preview_in_reels_viewer_count_social_context">
+        <item quantity="one">%1$s person tittar nu</item>
+        <item quantity="other">%1$s personer tittar nu</item>
+    </plurals>
+    <plurals name="live_question_like_count">
+        <item quantity="one">1 gilla-markering</item>
+        <item quantity="other">%1$d gilla-markeringar</item>
+    </plurals>
+    <plurals name="live_serp_tile_viewer_description">
+        <item quantity="other">%1$s, %2$d tittare</item>
+    </plurals>
+    <plurals name="location_list_title">
+        <item quantity="one">%1$d plats</item>
+        <item quantity="other">%1$d platser</item>
+    </plurals>
+    <plurals name="longform_upload_action_share_without_clips">
+        <item quantity="one">Dela utan den</item>
+        <item quantity="other">Dela utan dem</item>
+    </plurals>
+    <plurals name="longform_upload_failed_clips_mismatch">
+        <item quantity="other">%1$d klipp har bildmaterial som inte finns i den här videon. %2$s</item>
+    </plurals>
+    <plurals name="longform_upload_failed_reels_unavailable">
+        <item quantity="one">Det gick inte att lägga till %1$d reel</item>
+        <item quantity="other">Det gick inte att lägga till %1$d reels</item>
+    </plurals>
+    <plurals name="longform_upload_posted_reels_linked">
+        <item quantity="one">%1$d reel har delats</item>
+        <item quantity="other">%1$d reels har delats</item>
+    </plurals>
+    <plurals name="longform_upload_uploading_video_with_reels">
+        <item quantity="one">Laddar upp din video och en reel (%1$d)</item>
+        <item quantity="other">Laddar upp din video och %1$d reels</item>
+    </plurals>
+    <plurals name="loot_canvas_item_detail_added_by_friends">
+        <item quantity="one">Tillagd av %1$d vän</item>
+        <item quantity="other">Tillagd av %1$d vänner</item>
+    </plurals>
+    <plurals name="loot_inventory_added_by_count">
+        <item quantity="one">Tillagd av %1$d person</item>
+        <item quantity="other">Tillagd av %1$d personer</item>
+    </plurals>
+    <plurals name="madrid_connections_follow_all">
+        <item quantity="other">Följ alla (%1$d)</item>
+    </plurals>
+    <plurals name="madrid_connections_follow_selected">
+        <item quantity="other">Följ (%1$d)</item>
+    </plurals>
+    <plurals name="madrid_ig_request_mutual_connections_count">
+        <item quantity="one">%1$d gemensam kontakt</item>
+        <item quantity="other">%1$d gemensamma kontakter</item>
+    </plurals>
+    <plurals name="madrid_ig_request_mutual_followers_count">
+        <item quantity="one">%1$d gemensam följare</item>
+        <item quantity="other">%1$d gemensamma följare</item>
+    </plurals>
+    <plurals name="madrid_ig_request_mutual_followers_with_name">
+        <item quantity="one">%1$s och %2$d till</item>
+        <item quantity="other">%1$s och %2$d andra</item>
+    </plurals>
+    <plurals name="media_event_sheet_liked_by_count">
+        <item quantity="one">%1$s person</item>
+        <item quantity="other">%1$s personer</item>
+    </plurals>
+    <plurals name="media_event_sheet_liked_by_username_and_others">
+        <item quantity="other">%1$s och %2$s till</item>
+    </plurals>
+    <plurals name="meta_one_edit_link_time_remaining">
+        <item quantity="other">Meta One · %1$d min kvar att redigera</item>
+    </plurals>
+    <plurals name="meta_one_upgrade_dialog_current_links">
+        <item quantity="one">%1$d länk</item>
+        <item quantity="other">%1$d länkar</item>
+    </plurals>
+    <plurals name="meta_one_upgrade_dialog_more_links">
+        <item quantity="one">%1$d länk till</item>
+        <item quantity="other">%1$d fler länkar</item>
+    </plurals>
+    <plurals name="meta_verified_edit_link_time_remaining">
+        <item quantity="other">%1$d min kvar att redigera</item>
+    </plurals>
+    <plurals name="moonshot_camera_new_instants_count">
+        <item quantity="other">%1$d nytt</item>
+    </plurals>
+    <plurals name="msys_add_friend_banner_subtitle">
+        <item quantity="one">%1$d gemensam vän</item>
+        <item quantity="other">%1$d gemensamma vänner</item>
+    </plurals>
+    <plurals name="msys_ds_4xu0wn">
+        <item quantity="one">Har skickat ett foto</item>
+        <item quantity="other">Har skickat %1$d foton</item>
+    </plurals>
+    <plurals name="msys_ds_FqxrU">
+        <item quantity="other">%1$d nya vänner</item>
+    </plurals>
+    <plurals name="msys_ds_Tey2G">
+        <item quantity="one">%1$s har skickat ett foto</item>
+        <item quantity="other">%1$s har skickat %2$d foton</item>
+    </plurals>
+    <plurals name="msys_ds_l81ip">
+        <item quantity="one">Du har skickat ett foto</item>
+        <item quantity="other">Du har skickat %1$d foton</item>
+    </plurals>
+    <plurals name="msys_ds_lceem">
+        <item quantity="one">%1$s har skickat ett foto.</item>
+        <item quantity="other">%1$s har skickat %2$d foton.</item>
+    </plurals>
+    <plurals name="msys_frx_report_confirmation_title_multiple_participants">
+        <item quantity="other">Vill du anmäla chatten med %1$s, %2$s och %3$d andra?</item>
+    </plurals>
+    <plurals name="msys_gcu_countdown_banner_duration_in_days">
+        <item quantity="one">om %1$d dag</item>
+        <item quantity="other">om %1$d dagar</item>
+    </plurals>
+    <plurals name="msys_gcu_countdown_banner_duration_in_hours">
+        <item quantity="one">om %1$d timme</item>
+        <item quantity="other">om %1$d timmar</item>
+    </plurals>
+    <plurals name="msys_group_invite_unconnected_members_context_line">
+        <item quantity="other">Du är inte kontakt till %1$d medlemmar</item>
+    </plurals>
+    <plurals name="msys_homebase_authorize_newly_enabled_admin_message">
+        <item quantity="one">%1$s har skapat en Homebase för den här chatten. Det kommande %2$d meddelandet delas med AI för att skapa händelser och uppgifter.</item>
+        <item quantity="other">%1$s har skapat en Homebase för den här chatten. De kommande %2$d meddelandena delas med AI för att skapa händelser och uppgifter.</item>
+    </plurals>
+    <plurals name="msys_homebase_authorize_reauthorized_admin_message">
+        <item quantity="one">%1$s har återupptagit meddelandedelning för Homebase AI för det kommande %2$d meddelandet i den här chatten.</item>
+        <item quantity="other">%1$s har återupptagit meddelandedelning för Homebase AI för de kommande %2$d meddelandena i den här chatten.</item>
+    </plurals>
+    <plurals name="msys_homebase_daily_summary_n_months">
+        <item quantity="one">%1$d månad</item>
+        <item quantity="other">%1$d månader</item>
+    </plurals>
+    <plurals name="msys_homebase_daily_summary_n_weeks">
+        <item quantity="one">%1$d vecka</item>
+        <item quantity="other">%1$d veckor</item>
+    </plurals>
+    <plurals name="msys_homebase_local_authorize_newly_enabled_admin_message">
+        <item quantity="one">Du har skapat en Homebase för den här chatten. Det kommande %1$d meddelandet delas med AI för att skapa händelser och uppgifter.</item>
+        <item quantity="other">Du har skapat en Homebase för den här chatten. De kommande %1$d meddelandena delas med AI för att skapa händelser och uppgifter.</item>
+    </plurals>
+    <plurals name="msys_homebase_local_authorize_reauthorized_admin_message">
+        <item quantity="one">Du har återupptagit meddelandedelning för Homebase AI för det kommande %1$d meddelandet i den här chatten.</item>
+        <item quantity="other">Du har återupptagit meddelandedelning för Homebase AI för de kommande %1$d meddelandena i den här chatten.</item>
+    </plurals>
+    <plurals name="msys_jewel_aggregate_message_request_body">
+        <item quantity="one">Du har en ny meddelandeförfrågan</item>
+        <item quantity="other">Du har %1$d nya meddelandeförfrågningar</item>
+    </plurals>
+    <plurals name="msys_local_user_added_many_participants_to_group">
+        <item quantity="one">Du har lagt till %1$s och %2$d andra till gruppen.</item>
+        <item quantity="other">Du har lagt till %1$s och %2$d i gruppen.</item>
+    </plurals>
+    <plurals name="msys_local_user_removed_many_patricipants_from_group">
+        <item quantity="other">Du har tagit bort %1$s och %2$d andra från gruppen.</item>
+    </plurals>
+    <plurals name="msys_lsrtc__call__unnamed_raised_hands">
+        <item quantity="one">%1$d uppsträckt hand</item>
+        <item quantity="other">%1$d uppsträckta händer</item>
+    </plurals>
+    <plurals name="msys_lsrtc__rooms__pending_join_requests">
+        <item quantity="one">%1$d person väntar på att ansluta</item>
+        <item quantity="other">%1$d personer väntar på att ansluta</item>
+    </plurals>
+    <plurals name="msys_magic_word_changed_by_theme_multiple">
+        <item quantity="other">%1$d ordeffekter från %2$s har lagts till, bland annat %3$s</item>
+    </plurals>
+    <plurals name="msys_magic_word_changed_with_adding_and_removing_by_local_user">
+        <item quantity="one">Du har ändrat %1$d ordeffekt.</item>
+        <item quantity="other">Du har ändrat %1$d ordeffekter.</item>
+    </plurals>
+    <plurals name="msys_magic_word_changed_with_adding_and_removing_by_other_user">
+        <item quantity="one">%1$s har ändrat %2$d ordeffekt.</item>
+        <item quantity="other">%1$s har ändrat %2$d ordeffekter.</item>
+    </plurals>
+    <plurals name="msys_magic_word_changed_with_multiple_adding_by_local_user">
+        <item quantity="other">Du har angett %1$d ordeffekter, bland annat %2$s</item>
+    </plurals>
+    <plurals name="msys_magic_word_changed_with_multiple_adding_by_other_user">
+        <item quantity="other">%1$s har angett %2$d ordeffekter, bland annat %3$s</item>
+    </plurals>
+    <plurals name="msys_magic_word_changed_with_multiple_removing_by_local_user">
+        <item quantity="one">Du har tagit bort %1$d ordeffekt.</item>
+        <item quantity="other">Du har tagit bort %1$d ordeffekter.</item>
+    </plurals>
+    <plurals name="msys_magic_word_changed_with_multiple_removing_by_other_user">
+        <item quantity="one">%1$s har tagit bort %2$d ordeffekt.</item>
+        <item quantity="other">%1$s har tagit bort %2$d ordeffekter.</item>
+    </plurals>
+    <plurals name="msys_n_days">
+        <item quantity="one">%1$d dag</item>
+        <item quantity="other">%1$d dagar</item>
+    </plurals>
+    <plurals name="msys_n_hours">
+        <item quantity="one">%1$d timme</item>
+        <item quantity="other">%1$d timmar</item>
+    </plurals>
+    <plurals name="msys_n_minutes">
+        <item quantity="one">%1$d minut</item>
+        <item quantity="other">%1$d minuter</item>
+    </plurals>
+    <plurals name="msys_n_seconds">
+        <item quantity="one">%1$d sekund</item>
+        <item quantity="other">%1$d sekunder</item>
+    </plurals>
+    <plurals name="msys_notification_n_days_ago">
+        <item quantity="one">%1$d dag sedan</item>
+        <item quantity="other">%1$d dagar sedan</item>
+    </plurals>
+    <plurals name="msys_notification_n_hours_ago">
+        <item quantity="one">%1$d timme sedan</item>
+        <item quantity="other">%1$d timmar sedan</item>
+    </plurals>
+    <plurals name="msys_notification_n_minutes_ago">
+        <item quantity="one">%1$d minut sedan</item>
+        <item quantity="other">%1$d minuter sedan</item>
+    </plurals>
+    <plurals name="msys_notification_n_seconds_ago">
+        <item quantity="one">%1$d sekund sedan</item>
+        <item quantity="other">%1$d sekunder sedan</item>
+    </plurals>
+    <plurals name="msys_participant_added_local_user_and_many_participants_to_group">
+        <item quantity="other">%1$s har lagt till dig och %2$d andra i gruppen.</item>
+    </plurals>
+    <plurals name="msys_participant_added_many_other_participants_to_group">
+        <item quantity="other">%1$s har lagt till %2$s och %3$d andra i gruppen.</item>
+    </plurals>
+    <plurals name="msys_participant_removed_local_user_and_many_users_from_group">
+        <item quantity="other">%1$s har tagit bort dig och %2$d andra från gruppen.</item>
+    </plurals>
+    <plurals name="msys_participant_removed_many_other_participants_from_group">
+        <item quantity="other">%1$s har tagit bort %2$s och %3$d andra från gruppen.</item>
+    </plurals>
+    <plurals name="msys_people_will_see_chat_history">
+        <item quantity="one">Den här personen kommer att kunna se chatthistoriken</item>
+        <item quantity="other">De här personerna kommer att kunna se chatthistoriken</item>
+    </plurals>
+    <plurals name="msys_pinned_banner_storytelling_prompt_count">
+        <item quantity="one">%1$d prompt</item>
+        <item quantity="other">%1$d promptar</item>
+    </plurals>
+    <plurals name="msys_pinned_banner_storytelling_response_count">
+        <item quantity="other">%1$d svar</item>
+    </plurals>
+    <plurals name="msys_shared_album_local_user_added_to_album">
+        <item quantity="other">Du har lagt till %1$d objekt i %2$s.</item>
+    </plurals>
+    <plurals name="msys_shared_album_local_user_removed_album_content">
+        <item quantity="other">Du har tagit bort %1$d objekt från %2$s.</item>
+    </plurals>
+    <plurals name="msys_shared_album_participant_added_to_album">
+        <item quantity="other">%1$s har lagt till %2$d objekt i %3$s.</item>
+    </plurals>
+    <plurals name="msys_shared_album_participant_removed_album_content">
+        <item quantity="other">%1$s har tagit bort %2$d objekt från %3$s.</item>
+    </plurals>
+    <plurals name="msys_unknown_user_add_local_user_and_many_participants_to_group">
+        <item quantity="other">Du och %1$d andra har lagts till i gruppen.</item>
+    </plurals>
+    <plurals name="msys_unknown_user_added_many_participants_to_group">
+        <item quantity="other">%1$s och %2$d andra har lagts till i gruppen.</item>
+    </plurals>
+    <plurals name="msys_unknown_user_removed_local_user_and_many_participants_from_group">
+        <item quantity="other">Du och %1$d andra har tagits bort från gruppen.</item>
+    </plurals>
+    <plurals name="msys_unknown_user_removed_many_participants_from_group">
+        <item quantity="other">%1$s och %2$d andra har tagits bort från gruppen.</item>
+    </plurals>
+    <plurals name="msys_you_added_people">
+        <item quantity="one">Du har lagt till %1$d person</item>
+        <item quantity="other">Du har lagt till %1$d personer</item>
+    </plurals>
+    <plurals name="msys_you_added_people_with_names">
+        <item quantity="one">Du har lagt till %1$s, %2$s och en annan person</item>
+        <item quantity="other">Du har lagt till %1$s, %2$s och %3$d andra personer</item>
+    </plurals>
+    <plurals name="msys_you_sent_photos">
+        <item quantity="one">Du har skickat ett foto.</item>
+        <item quantity="other">Du har skickat %1$d foton.</item>
+    </plurals>
+    <plurals name="multi_author_story_view_count_nux_photo_title_plural">
+        <item quantity="one">Ditt foto finns i händelsen %1$s och en till.</item>
+        <item quantity="other">Ditt foto finns i händelsen %1$s och %2$s andra.</item>
+    </plurals>
+    <plurals name="multi_author_story_view_count_nux_video_title_plural">
+        <item quantity="one">Din video finns i händelsen %1$s och en till.</item>
+        <item quantity="other">Din video finns i händelsen %1$s och %2$s andra.</item>
+    </plurals>
+    <plurals name="multi_effects_with_title_styled">
+        <item quantity="one">&lt;b>%1$s&lt;/b> och %3$s effekt till</item>
+        <item quantity="other">&lt;b>%1$s&lt;/b> och %3$s andra effekter</item>
+    </plurals>
+    <plurals name="multi_select_count">
+        <item quantity="one">%1$d vald</item>
+        <item quantity="other">%1$d valda</item>
+    </plurals>
+    <plurals name="multi_select_dialog_delete_channel_title">
+        <item quantity="one">Vill du ta bort %1$d kanal?</item>
+        <item quantity="other">Vill du ta bort %1$d kanaler?</item>
+    </plurals>
+    <plurals name="multi_select_dialog_delete_chat_title">
+        <item quantity="one">Vill du ta bort %1$d chatt?</item>
+        <item quantity="other">Vill du ta bort %1$d chattar?</item>
+    </plurals>
+    <plurals name="multi_select_footer_button_accept">
+        <item quantity="other">Godkänn (%1$d)</item>
+    </plurals>
+    <plurals name="multi_select_footer_button_delete">
+        <item quantity="other">Ta bort (%1$d)</item>
+    </plurals>
+    <plurals name="multi_select_footer_button_folder_general">
+        <item quantity="other">Allmän (%1$d)</item>
+    </plurals>
+    <plurals name="multi_select_footer_button_folder_primary">
+        <item quantity="other">Primär (%1$d)</item>
+    </plurals>
+    <plurals name="n_people_follow_p_feedback_row">
+        <item quantity="one">&lt;font face=sans-serif-medium>1 person&lt;/font> följer %1$s</item>
+        <item quantity="other">&lt;font face=sans-serif-medium>%1$s personer&lt;/font> följer %2$s</item>
+    </plurals>
+    <plurals name="new_leads_count">
+        <item quantity="one">Du har en ny lead.</item>
+        <item quantity="other">Du har %1$d nya leads.</item>
+    </plurals>
+    <plurals name="new_post_badge">
+        <item quantity="one">1 nytt inlägg</item>
+        <item quantity="other">Nya inlägg</item>
+    </plurals>
+    <plurals name="note_tray_friend_map_entrypoint_nearby_label">
+        <item quantity="other">%1$s + %2$d i närheten</item>
+    </plurals>
+    <plurals name="note_tray_friend_map_entrypoint_sharing_label">
+        <item quantity="one">%1$s + 1 till</item>
+        <item quantity="other">%1$s + %2$d andra</item>
+    </plurals>
+    <plurals name="notes_comments_count_label">
+        <item quantity="one">%1$d kommentar</item>
+        <item quantity="other">%1$d kommentarer</item>
+    </plurals>
+    <plurals name="notes_dsp_self_note_save_count_text">
+        <item quantity="one">Har lagts till i musikappar av %1$d vän</item>
+        <item quantity="other">Har lagts till i musikappar av %1$d vänner</item>
+    </plurals>
+    <plurals name="notes_poll_response_count_label">
+        <item quantity="other">%1$d svar</item>
+    </plurals>
+    <plurals name="notes_view_comments_count_label">
+        <item quantity="one">Visa %1$d kommentar</item>
+        <item quantity="other">Se %1$d kommentarer</item>
+    </plurals>
+    <plurals name="notification_badge">
+        <item quantity="one">1 avisering</item>
+        <item quantity="other">%1$d aviseringar</item>
+    </plurals>
+    <plurals name="num_collections_formatted">
+        <item quantity="one">1 produktsamling</item>
+        <item quantity="other">%1$d produktsamlingar</item>
+    </plurals>
+    <plurals name="num_products_formatted">
+        <item quantity="one">1 produkt</item>
+        <item quantity="other">%1$d produkter</item>
+    </plurals>
+    <plurals name="number_of_comments">
+        <item quantity="one">%1$s kommentar</item>
+        <item quantity="other">%1$s kommentarer</item>
+    </plurals>
+    <plurals name="number_of_likes">
+        <item quantity="one">%1$s gilla-markering</item>
+        <item quantity="other">%1$s gilla-markeringar</item>
+    </plurals>
+    <plurals name="number_of_plays">
+        <item quantity="one">%1$s playuppspelning</item>
+        <item quantity="other">%1$s uppspelningar</item>
+    </plurals>
+    <plurals name="number_of_posts">
+        <item quantity="other">%1$s inlägg</item>
+    </plurals>
+    <plurals name="number_of_public_posts">
+        <item quantity="one">%1$s offentligt inlägg</item>
+        <item quantity="other">%1$s offentliga inlägg</item>
+    </plurals>
+    <plurals name="number_of_reactions">
+        <item quantity="one">%1$s gilla-markering eller reaktion</item>
+        <item quantity="other">%1$s gilla-markeringar och reaktioner</item>
+    </plurals>
+    <plurals name="number_of_shares">
+        <item quantity="one">%1$s delning</item>
+        <item quantity="other">%1$s delningar</item>
+    </plurals>
+    <plurals name="number_of_views">
+        <item quantity="one">%1$s visning</item>
+        <item quantity="other">%1$s visningar</item>
+    </plurals>
+    <plurals name="on_this_day_subtitle">
+        <item quantity="one">För 1 år sedan i dag.</item>
+        <item quantity="other">För %1$d år sedan i dag.</item>
+    </plurals>
+    <plurals name="on_x_countries">
+        <item quantity="one">På (1 land)</item>
+        <item quantity="other">På (%1$d länder)</item>
+    </plurals>
+    <plurals name="our_story_people_count">
+        <item quantity="one">%1$d person</item>
+        <item quantity="other">%1$d personer</item>
+    </plurals>
+    <plurals name="partnered_with_x_and_n_others">
+        <item quantity="one">Har inlett samarbete med %1$s och &lt;font face=sans-serif-medium>1 till&lt;/font></item>
+        <item quantity="other">Har inlett samarbete med %1$s och &lt;font face=sans-serif-medium>%2$s andra&lt;/font></item>
+    </plurals>
+    <plurals name="pending_group_adds_others_not_added_plurals_toast">
+        <item quantity="other">%1$s och %2$d andra har inte lagts till.</item>
+    </plurals>
+    <plurals name="pending_promoted_posts">
+        <item quantity="one">Du har en väntande annons.</item>
+        <item quantity="other">Du har %1$d väntande annonser.</item>
+    </plurals>
+    <plurals name="personal_dictionary_description_too_long_error">
+        <item quantity="other">Beskrivningar får bestå av högst %1$d tecken.</item>
+    </plurals>
+    <plurals name="personal_dictionary_keyword_limit_error">
+        <item quantity="one">Du kan lägga till upp till %1$d sökord.</item>
+        <item quantity="other">Du kan lägga till upp till %1$d sökord.</item>
+    </plurals>
+    <plurals name="personal_dictionary_keyword_too_long_error">
+        <item quantity="other">Sökord får bestå av högst %1$d tecken.</item>
+    </plurals>
+    <plurals name="personal_dictionary_keyword_too_short_error">
+        <item quantity="one">Nyckelord måste bestå av minst %1$d tecken.</item>
+        <item quantity="other">Sökord måste bestå av minst %1$d tecken.</item>
+    </plurals>
+    <plurals name="plus_n_followers">
+        <item quantity="other">+%1$s följare</item>
+    </plurals>
+    <plurals name="pocket_install_sheet_social_context_multiple">
+        <item quantity="one">%1$s och %2$d till finns på Pocket</item>
+        <item quantity="other">%1$s och %2$d andra finns på Pocket</item>
+    </plurals>
+    <plurals name="post_live_broadcaster_user_pay_summary_info">
+        <item quantity="one">Du har tjänat uppskattningsvis %1$s från ett varumärke.</item>
+        <item quantity="other">Du har tjänat ungefär %1$s från %2$s märken.</item>
+    </plurals>
+    <plurals name="post_live_viewer_count">
+        <item quantity="one">%1$s har tittat på din livevideo.</item>
+        <item quantity="other">%1$s, %2$s och %3$d andra har tittat på din livevideo.</item>
+    </plurals>
+    <plurals name="post_live_viewer_user_pay_summary_info">
+        <item quantity="one">Du har köpt ett märke. %1$s ser en lista med alla som som har köpt märken.</item>
+        <item quantity="other">Du har köpt %2$d märken. %1$s kommer att se en lista med alla som har köpt märken.</item>
+    </plurals>
+    <plurals name="preferred_languages_add_sheet_add_button">
+        <item quantity="other">Lägg till språk</item>
+    </plurals>
+    <plurals name="preloads_montage_threads_badge_headline">
+        <item quantity="one">Du har %1$d oläst avisering på Threads</item>
+        <item quantity="other">Du har %1$d olästa aviseringar på Threads</item>
+    </plurals>
+    <plurals name="premium_reactions_likes_sheet_header">
+        <item quantity="one">Inkluderar 1 premiumreaktion.</item>
+        <item quantity="other">Inkluderar %1$s premiumreaktioner.</item>
+    </plurals>
+    <plurals name="premium_reactions_likes_sheet_header_crossposted">
+        <item quantity="one">Inkluderar 1 premiumreaktion från Instagram, %2$s reaktioner från Facebook och %3$s visningar från båda apparna.</item>
+        <item quantity="other">Inkluderar %1$s premiumreaktioner från Instagram, %2$s reaktioner från Facebook och %3$s visningar från båda apparna.</item>
+    </plurals>
+    <plurals name="premium_reactions_likes_sheet_header_crossposted_no_fb_reactions">
+        <item quantity="one">Inkluderar %1$s premiumreaktion och %2$s visningar från Facebook.</item>
+        <item quantity="other">Inkluderar %1$s premiumreaktioner och %2$s visningar från Facebook.</item>
+    </plurals>
+    <plurals name="product_tag_relevance_tip_composer_alert">
+        <item quantity="one">Den här produkten kanske inte visas i din reel. %1$s</item>
+        <item quantity="other">De här produkterna kanske inte visas i din reel. %1$s</item>
+    </plurals>
+    <plurals name="product_tag_relevance_tip_composer_alert_enforced">
+        <item quantity="one">Den här produkten visas inte i din reel. %1$s</item>
+        <item quantity="other">De här produkterna visas inte i din reel. %1$s</item>
+    </plurals>
+    <plurals name="product_tag_relevance_tip_composer_upsell">
+        <item quantity="one">Lås upp en produktlänk i den här reelen. %1$s</item>
+        <item quantity="other">Lås upp produktlänkar i den här reelen. %1$s</item>
+    </plurals>
+    <plurals name="product_tag_relevance_tip_details_footer">
+        <item quantity="one">Du kan fortfarande dela, men den här produkten kanske inte visas. Vi kollar igen när du gör ändringar.</item>
+        <item quantity="other">Du kan fortfarande dela, men de här produkterna kanske inte visas. Vi kollar igen när du gör ändringar.</item>
+    </plurals>
+    <plurals name="product_tag_relevance_tip_details_footer_enforced">
+        <item quantity="one">Du kan fortfarande dela, men den här produkten visas inte. Vi kollar igen när du gör ändringar.</item>
+        <item quantity="other">Du kan fortfarande dela, men de här produkterna visas inte. Vi kollar igen när du gör ändringar.</item>
+    </plurals>
+    <plurals name="product_tag_relevance_tip_details_link_subtitle">
+        <item quantity="one">Produktlänken visas bara när produkten visas tydligt i videon.</item>
+        <item quantity="other">Produktlänkar visas bara när produkterna visas tydligt i din video.</item>
+    </plurals>
+    <plurals name="product_tag_relevance_tip_details_link_title">
+        <item quantity="one">Produktlänken kanske inte visas i den här reelen</item>
+        <item quantity="other">Produktlänkar kanske inte visas i den här reelen</item>
+    </plurals>
+    <plurals name="product_tag_relevance_tip_details_link_title_enforced">
+        <item quantity="one">Produktlänken visas inte i den här reelen</item>
+        <item quantity="other">Produktlänkar visas inte i den här reelen</item>
+    </plurals>
+    <plurals name="product_tagging_post_product_limit_reached">
+        <item quantity="one">Du kan bara lägga till upp till %1$d produkt. Ta bort en produkt för att lägga till en ny.</item>
+        <item quantity="other">Du kan bara lägga till upp till %1$d produkter. Ta bort en produkt för att lägga till en ny.</item>
+    </plurals>
+    <plurals name="product_tagging_suggested_products">
+        <item quantity="one">Förslag är tillgängligt</item>
+        <item quantity="other">Tillgängliga förslag</item>
+    </plurals>
+    <plurals name="profile_header_followers_lc">
+        <item quantity="other">följare</item>
+    </plurals>
+    <plurals name="profile_picture_update_text">
+        <item quantity="other">Ny profilbild</item>
+    </plurals>
+    <plurals name="profile_user_list_follower_with_count">
+        <item quantity="other">%1$s följare</item>
+    </plurals>
+    <plurals name="profile_user_list_group_profile_admins_with_count">
+        <item quantity="one">%1$s administratör</item>
+        <item quantity="other">%1$s administratörer</item>
+    </plurals>
+    <plurals name="profile_user_list_group_profile_blocked_with_count">
+        <item quantity="other">%1$s blockerade</item>
+    </plurals>
+    <plurals name="profile_user_list_group_profile_members_with_count">
+        <item quantity="one">%1$s medlem</item>
+        <item quantity="other">%1$s medlemmar</item>
+    </plurals>
+    <plurals name="promote_ad_tools_n_ads_overlay">
+        <item quantity="one">%1$d annons</item>
+        <item quantity="other">%1$d annonser</item>
+    </plurals>
+    <plurals name="prompt_used_by_people">
+        <item quantity="one">&lt;b>%1$s&lt;/b> och &lt;b>1 person till&lt;/b> har lagt till något</item>
+        <item quantity="other">&lt;b>%1$s&lt;/b> och &lt;b>%2$s andra&lt;/b> har lagt till något</item>
+    </plurals>
+    <plurals name="quick_snap_archive_delete_confirmation_title">
+        <item quantity="one">Vill du ta bort ögonblick?</item>
+        <item quantity="other">Vill du ta bort %1$d ögonblick?</item>
+    </plurals>
+    <plurals name="quick_snap_archive_shared_with_people_count">
+        <item quantity="one">%1$d person</item>
+        <item quantity="other">%1$d personer</item>
+    </plurals>
+    <plurals name="quick_snap_archive_video_duration_seconds">
+        <item quantity="other">%1$d s</item>
+    </plurals>
+    <plurals name="quick_snap_camera_mention_chip_count">
+        <item quantity="one">%1$d person</item>
+        <item quantity="other">%1$d personer</item>
+    </plurals>
+    <plurals name="quick_snap_camera_mention_limit_toast">
+        <item quantity="one">Du kan nämna upp till %1$d person</item>
+        <item quantity="other">Du kan nämna upp till %1$d personer</item>
+    </plurals>
+    <plurals name="quick_snap_corner_stack_arc_text_new">
+        <item quantity="one">%1$s NYTT</item>
+        <item quantity="other">%1$s NYA</item>
+    </plurals>
+    <plurals name="quick_snap_moods_v2_other_participant_content_description">
+        <item quantity="one">Används av %1$d person till</item>
+        <item quantity="other">Används av %1$d andra</item>
+    </plurals>
+    <plurals name="quick_snap_viewer_mention_chip_count">
+        <item quantity="one">%1$d person</item>
+        <item quantity="other">%1$d personer</item>
+    </plurals>
+    <plurals name="quiz_voter_count_on_surfaces">
+        <item quantity="other">%1$s svar · Svara</item>
+    </plurals>
+    <plurals name="quiz_voter_count_on_surfaces_voted_viewer">
+        <item quantity="other">%1$s svar · Visa</item>
+    </plurals>
+    <plurals name="recipient_picker_close_friends_count">
+        <item quantity="one">1 person</item>
+        <item quantity="other">%1$s personer</item>
+    </plurals>
+    <plurals name="reel_dashboard_poll_result_option_tally_label">
+        <item quantity="one">röst på %1$s</item>
+        <item quantity="other">röster på %1$s</item>
+    </plurals>
+    <plurals name="reel_dashboard_slider_results_summary">
+        <item quantity="one">1 person har svarat. Detta är det genomsnittliga svaret.</item>
+        <item quantity="other">%1$d personer har svarat. Detta är det genomsnittliga svaret.</item>
+    </plurals>
+    <plurals name="reel_netego_threads_in_stories_likes">
+        <item quantity="one">%1$s gilla-markering</item>
+        <item quantity="other">%1$s gilla-markeringar</item>
+    </plurals>
+    <plurals name="reel_netego_threads_in_stories_replies">
+        <item quantity="other">%1$s svar</item>
+    </plurals>
+    <plurals name="reel_products_hidden_snackbar_message">
+        <item quantity="one">%1$d produkt har dolts eftersom den inte visas i din reel.</item>
+        <item quantity="other">%1$d produkter har dolts eftersom de inte visas i din reel.</item>
+    </plurals>
+    <plurals name="reel_story_digest_header_button_accessibility_label">
+        <item quantity="one">En händelse till</item>
+        <item quantity="other">%1$d händelser till</item>
+    </plurals>
+    <plurals name="reel_story_digest_header_button_label">
+        <item quantity="one">1 till</item>
+        <item quantity="other">%1$d till</item>
+    </plurals>
+    <plurals name="reel_story_friend_digest_attribution_label_with_count">
+        <item quantity="one">1 händelse till</item>
+        <item quantity="other">%1$d händelser till</item>
+    </plurals>
+    <plurals name="remove_spam_followers_title_plu">
+        <item quantity="one">Vill du ta bort 1 följare?</item>
+        <item quantity="other">Vill du ta bort %1$s följare?</item>
+    </plurals>
+    <plurals name="remove_x_non_recip_followers_confirmation">
+        <item quantity="one">Vill du ta bort 1 följare?</item>
+        <item quantity="other">Vill du ta bort %1$s följare?</item>
+    </plurals>
+    <plurals name="removed_spam_followers_async_title">
+        <item quantity="other">%1$s följare tas bort</item>
+    </plurals>
+    <plurals name="removed_spam_followers_sync_title">
+        <item quantity="other">Har tagit bort %1$s följare.</item>
+    </plurals>
+    <plurals name="reposted_by_x_and_n_others">
+        <item quantity="one">Har återpublicerats av %1$s och &lt;font face=sans-serif-medium>1 till&lt;/font></item>
+        <item quantity="other">Har återpublicerats av %1$s och &lt;font face=sans-serif-medium>%2$s andra&lt;/font></item>
+    </plurals>
+    <plurals name="reshare_metadata_text">
+        <item quantity="one">%1$s vidaredelning</item>
+        <item quantity="other">%1$s vidaredelningar</item>
+    </plurals>
+    <plurals name="restrict_group_chat_warning_message_user_overflow">
+        <item quantity="one">%1$s, %2$s och %3$d annat konto du har begränsat</item>
+        <item quantity="other">%1$s, %2$s och %3$d andra konton du har begränsat</item>
+    </plurals>
+    <plurals name="rff_message_sender_footer_text">
+        <item quantity="one">Du har skickat 1 rekommendation.</item>
+        <item quantity="other">Du har skickat %1$d rekommendationer.</item>
+    </plurals>
+    <plurals name="rff_message_sent_confirmation">
+        <item quantity="one">%1$d rekommendation har skickats.</item>
+        <item quantity="other">%1$d rekommendationer har skickats.</item>
+    </plurals>
+    <plurals name="riff_error_not_saved_due_to_max_saved_limit_description">
+        <item quantity="other">Du kan bara spara %1$s anpassade dekaler</item>
+    </plurals>
+    <plurals name="row_comment_combined_crosspost_threads_only">
+        <item quantity="one">Se %1$s svar i Threads</item>
+        <item quantity="other">Se %1$s svar på Threads</item>
+    </plurals>
+    <plurals name="saved_collection_add_collaborator_dialog_title_more_than_two_users_username_text">
+        <item quantity="one">%1$s, %2$s och %3$d till</item>
+        <item quantity="other">%1$s, %2$s och %3$d andra</item>
+    </plurals>
+    <plurals name="search_social_context_new_post">
+        <item quantity="one">Nytt inlägg</item>
+        <item quantity="other">Nya inlägg</item>
+    </plurals>
+    <plurals name="search_social_context_x_new_post">
+        <item quantity="one">1 nytt inlägg</item>
+        <item quantity="other">%1$s nya inlägg</item>
+    </plurals>
+    <plurals name="segmented_video_block_blacklist_subtitle">
+        <item quantity="one">1 video har blockerats i vissa länder.</item>
+        <item quantity="other">%1$d videoklipp har blockerats i vissa länder.</item>
+    </plurals>
+    <plurals name="segmented_video_block_global_subtitle">
+        <item quantity="one">1 video har blockerats.</item>
+        <item quantity="other">%1$d videor har blockerats</item>
+    </plurals>
+    <plurals name="segmented_video_block_whitelist_subtitle">
+        <item quantity="one">1 video är bara tillgänglig i vissa länder.</item>
+        <item quantity="other">%1$d videoklipp är bara tillgängliga i vissa länder.</item>
+    </plurals>
+    <plurals name="selection_max_reached">
+        <item quantity="one">Du kan bara välja 1 kommentar åt gången.</item>
+        <item quantity="other">Du kan bara välja %1$d kommentarer åt gången.</item>
+    </plurals>
+    <plurals name="series_insights_episode_likes_content_description">
+        <item quantity="one">Avsnitt %1$d, %2$s gilla-markering</item>
+        <item quantity="other">Avsnitt %1$d, %2$s gilla-markeringar</item>
+    </plurals>
+    <plurals name="series_insights_episode_views_content_description">
+        <item quantity="one">Avsnitt %1$d, %2$s visning</item>
+        <item quantity="other">Avsnitt %1$d, %2$s visningar</item>
+    </plurals>
+    <plurals name="settings_panavision_public_bottom_sheet_follow_request_label">
+        <item quantity="other">Alla väntande följförfrågningar godkänns automatiskt om du inte tar bort dem nu. Granska %1$s väntande följförfrågningar.</item>
+    </plurals>
+    <plurals name="sfd_comment_sheet_more_comments">
+        <item quantity="one">%1$s kommentar till</item>
+        <item quantity="other">%1$s kommentarer till</item>
+    </plurals>
+    <plurals name="share_count_text">
+        <item quantity="one">%1$s delning</item>
+        <item quantity="other">%1$s delningar</item>
+    </plurals>
+    <plurals name="sharesheet_creator_guidance_bottomsheet_subtitle">
+        <item quantity="one">Vi har hittat 1 möjlighet att förbättra din reel innan du delar den på Instagram.</item>
+        <item quantity="other">Vi har hittat %1$d möjligheter att förbättra din reel innan du delar den på Instagram.</item>
+    </plurals>
+    <plurals name="sharesheet_creator_guidance_bottomsheet_title">
+        <item quantity="one">Föreslagen åtgärd</item>
+        <item quantity="other">Föreslagna åtgärder</item>
+    </plurals>
+    <plurals name="shop_selector_product_count_label">
+        <item quantity="one">%1$s produkt</item>
+        <item quantity="other">%1$s produkter</item>
+    </plurals>
+    <plurals name="shopping_cart_count_content_description">
+        <item quantity="one">1 vara i din kundvagn</item>
+        <item quantity="other">%1$d varor i din kundvagn</item>
+    </plurals>
+    <plurals name="short_drama_episode_count">
+        <item quantity="other">%1$d avsnitt</item>
+    </plurals>
+    <plurals name="short_drama_feed_series_attribution_from_others">
+        <item quantity="other">Från %1$s och %2$d andra</item>
+    </plurals>
+    <plurals name="short_drama_select_reels_added_episodes">
+        <item quantity="one">%1$d avsnitt har lagts till i serien.</item>
+        <item quantity="other">Har lagt till %1$d avsnitt i serien.</item>
+    </plurals>
+    <plurals name="short_drama_select_reels_remaining_capacity_reached">
+        <item quantity="one">Du kan bara lägga till högst %1$d avsnitt till i den här serien.</item>
+        <item quantity="other">Du kan lägga till högst %1$d avsnitt till i den här serien.</item>
+    </plurals>
+    <plurals name="sidechat_summarize_message">
+        <item quantity="one">Sammanfatta mitt %1$d olästa meddelande</item>
+        <item quantity="other">Sammanfatta mina %1$d olästa meddelanden</item>
+    </plurals>
+    <plurals name="spam_follow_requests_subtitle">
+        <item quantity="one">%1$s följförfrågan</item>
+        <item quantity="other">%1$s följförfrågningar</item>
+    </plurals>
+    <plurals name="standalone_fundraiser_sticker_social_context">
+        <item quantity="one">%1$s har skänkt · %2$s insamlat</item>
+        <item quantity="other">%1$s skänkt · %2$s insamlat</item>
+    </plurals>
+    <plurals name="standalone_fundraiser_with_cohost_label">
+        <item quantity="one">&lt;b>%1$s&lt;/b> och &lt;b>1 other&lt;/b></item>
+        <item quantity="other">&lt;b>%1$s&lt;/b> och &lt;b>%2$s others&lt;/b></item>
+    </plurals>
+    <plurals name="starts">
+        <item quantity="other">Startar %1$s</item>
+    </plurals>
+    <plurals name="starts_in">
+        <item quantity="one">Börjar om %1$s</item>
+        <item quantity="other">Startar om %1$s</item>
+    </plurals>
+    <plurals name="starts_on">
+        <item quantity="other">Startar %1$s</item>
+    </plurals>
+    <plurals name="status_task_schedule_interval_hours">
+        <item quantity="one">Varje %1$d timme</item>
+        <item quantity="other">Var %1$d timme</item>
+    </plurals>
+    <plurals name="status_task_schedule_interval_minutes">
+        <item quantity="other">Var %1$d minut</item>
+    </plurals>
+    <plurals name="status_task_schedule_interval_seconds">
+        <item quantity="one">Var %1$d sekund</item>
+        <item quantity="other">Med %1$d sekunders mellanrum</item>
+    </plurals>
+    <plurals name="sticker_category_card_previews_description">
+        <item quantity="one">%1$s, visar %2$d förhandsgranskning</item>
+        <item quantity="other">%1$s, visar %2$d förhandsgranskningar</item>
+    </plurals>
+    <plurals name="sticker_count_limit">
+        <item quantity="one">Du kan inte lägga till den här dekalen mer än en gång per händelse</item>
+        <item quantity="other">Du kan inte lägga till den här dekalen mer än %1$d gånger per händelse</item>
+    </plurals>
+    <plurals name="stories_inapp_notification_title_and_others">
+        <item quantity="one">%1$s och %2$d till</item>
+        <item quantity="other">%1$s och %2$d andra</item>
+    </plurals>
+    <plurals name="story_chaining_midcard_more_authors">
+        <item quantity="one">%1$d till</item>
+        <item quantity="other">%1$d andra</item>
+    </plurals>
+    <plurals name="story_count_label">
+        <item quantity="one">%1$d händelse</item>
+        <item quantity="other">%1$d händelser</item>
+    </plurals>
+    <plurals name="story_drafts_confirmation_title">
+        <item quantity="other">Vill du ta bort utkast?</item>
+    </plurals>
+    <plurals name="story_superlike_viewer_text_for_heart_count">
+        <item quantity="one">%1$d superhjärta</item>
+        <item quantity="other">%1$d superhjärtan</item>
+    </plurals>
+    <plurals name="suggested_product_pill_subtitle_suggestions">
+        <item quantity="other">%1$d förslag</item>
+    </plurals>
+    <plurals name="support_unread_messages_count">
+        <item quantity="one">1 oläst</item>
+        <item quantity="other">%1$d olästa</item>
+    </plurals>
+    <plurals name="switcher_unpacked_notifs_birthday_reminder_string">
+        <item quantity="one">%1$d födelsedagspåminnelse</item>
+        <item quantity="other">%1$d födelsedagspåminnelser</item>
+    </plurals>
+    <plurals name="switcher_unpacked_notifs_birthday_reminder_string_with_extras">
+        <item quantity="one">%1$d födelsedagspåminnelse och %2$d till</item>
+        <item quantity="other">%1$d födelsedagspåminnelser och %2$d till</item>
+    </plurals>
+    <plurals name="switcher_unpacked_notifs_chat_string">
+        <item quantity="one">%1$d chatt</item>
+        <item quantity="other">%1$d chattar</item>
+    </plurals>
+    <plurals name="switcher_unpacked_notifs_chat_string_with_extras">
+        <item quantity="one">%1$d chatt och %2$d till</item>
+        <item quantity="other">%1$d chattar och %2$d till</item>
+    </plurals>
+    <plurals name="switcher_unpacked_notifs_comment_string">
+        <item quantity="one">%1$d kommentar</item>
+        <item quantity="other">%1$d kommentarer</item>
+    </plurals>
+    <plurals name="switcher_unpacked_notifs_comment_string_with_extras">
+        <item quantity="one">%1$d kommentar och %2$d till</item>
+        <item quantity="other">%1$d kommentarer och %2$d till</item>
+    </plurals>
+    <plurals name="switcher_unpacked_notifs_follow_string">
+        <item quantity="other">%1$d följare</item>
+    </plurals>
+    <plurals name="switcher_unpacked_notifs_follow_string_with_extras">
+        <item quantity="other">%1$d följare och %2$d till</item>
+    </plurals>
+    <plurals name="switcher_unpacked_notifs_friend_request_string">
+        <item quantity="one">%1$d vänförfrågan</item>
+        <item quantity="other">%1$d vänförfrågningar</item>
+    </plurals>
+    <plurals name="switcher_unpacked_notifs_friend_request_string_with_extras">
+        <item quantity="one">%1$d vänförfrågan och %2$d till</item>
+        <item quantity="other">%1$d vänförfrågningar och %2$d till</item>
+    </plurals>
+    <plurals name="switcher_unpacked_notifs_friend_update_string">
+        <item quantity="one">%1$d uppdatering från vänner</item>
+        <item quantity="other">%1$d uppdateringar från vänner</item>
+    </plurals>
+    <plurals name="switcher_unpacked_notifs_friend_update_string_with_extras">
+        <item quantity="one">%1$d uppdatering från vänner och %2$d till</item>
+        <item quantity="other">%1$d uppdateringar från vänner och %2$d till</item>
+    </plurals>
+    <plurals name="switcher_unpacked_notifs_group_update_string">
+        <item quantity="one">%1$d gruppuppdatering</item>
+        <item quantity="other">%1$d gruppuppdateringar</item>
+    </plurals>
+    <plurals name="switcher_unpacked_notifs_group_update_string_with_extras">
+        <item quantity="one">%1$d gruppuppdatering och %2$d till</item>
+        <item quantity="other">%1$d gruppuppdateringar och %2$d till</item>
+    </plurals>
+    <plurals name="switcher_unpacked_notifs_like_string">
+        <item quantity="one">%1$d gilla-markering</item>
+        <item quantity="other">%1$d gilla-markeringar</item>
+    </plurals>
+    <plurals name="switcher_unpacked_notifs_like_string_with_extras">
+        <item quantity="one">%1$d gilla-markering och %2$d till</item>
+        <item quantity="other">%1$d gilla-markeringar och %2$d till</item>
+    </plurals>
+    <plurals name="switcher_unpacked_notifs_reaction_string">
+        <item quantity="one">%1$d reaktion</item>
+        <item quantity="other">%1$d reaktioner</item>
+    </plurals>
+    <plurals name="switcher_unpacked_notifs_reaction_string_with_extras">
+        <item quantity="one">%1$d reaktion och %2$d till</item>
+        <item quantity="other">%1$d reaktioner och %2$d till</item>
+    </plurals>
+    <plurals name="tagged_accounts_plural">
+        <item quantity="one">taggat konto:</item>
+        <item quantity="other">taggade konton:</item>
+    </plurals>
+    <plurals name="template_eligibility_blocked_many">
+        <item quantity="other">Vissa verktyg i reelen stöds inte i mallar: %1$s, %2$s och %3$d till. Ta bort dem och försök igen.</item>
+    </plurals>
+    <plurals name="template_eligibility_unsupported_many">
+        <item quantity="other">Vissa verktyg i reelen stöds inte i mallar: %1$s, %2$s och %3$d till.</item>
+    </plurals>
+    <plurals name="text_format_language_filter_number_of_fonts">
+        <item quantity="other">%1$d teckensnitt</item>
+    </plurals>
+    <plurals name="thread_title_suffix_n_others">
+        <item quantity="one">… och 1 till</item>
+        <item quantity="other">… och %1$d andra</item>
+    </plurals>
+    <plurals name="thread_title_x_and_n_others">
+        <item quantity="one">%1$s och 1 till</item>
+        <item quantity="other">%1$s och %2$d andra</item>
+    </plurals>
+    <plurals name="thread_title_x_y_and_n_others">
+        <item quantity="one">%1$s, %2$s och 1 till</item>
+        <item quantity="other">%1$s, %2$s och %3$s andra</item>
+    </plurals>
+    <plurals name="thread_title_x_y_z_and_n_others">
+        <item quantity="one">%1$s, %2$s och 1 till</item>
+        <item quantity="other">%1$s, %2$s, %3$s och %4$s andra</item>
+    </plurals>
+    <plurals name="timestamp_date_at_time">
+        <item quantity="other">%1$s kl. %2$s</item>
+    </plurals>
+    <plurals name="timestamp_today_at">
+        <item quantity="other">idag kl. %1$s</item>
+    </plurals>
+    <plurals name="timestamp_tomorrow_at">
+        <item quantity="other">imorgon kl. %1$s</item>
+    </plurals>
+    <plurals name="trending_midcard_participant_count">
+        <item quantity="one">+%1$s händelse</item>
+        <item quantity="other">+%1$s händelser</item>
+    </plurals>
+    <plurals name="trending_sheet_story_count">
+        <item quantity="one">%1$s händelse</item>
+        <item quantity="other">%1$s händelser</item>
+    </plurals>
+    <plurals name="tt_daily_limit_near_body_blocking">
+        <item quantity="one">Du har %1$d minut till att använda %2$s idag.</item>
+        <item quantity="other">Du har %1$d minuter till att använda %2$s idag.</item>
+    </plurals>
+    <plurals name="tt_daily_limit_request_more_time_minutes">
+        <item quantity="one">Be om %1$d minut till</item>
+        <item quantity="other">Be om %1$d minuter till</item>
+    </plurals>
+    <plurals name="tt_duration_hours">
+        <item quantity="one">%1$d timme</item>
+        <item quantity="other">%1$d timmar</item>
+    </plurals>
+    <plurals name="tt_duration_minutes">
+        <item quantity="one">%1$d minut</item>
+        <item quantity="other">%1$d minuter</item>
+    </plurals>
+    <plurals name="tt_night_mode_near_body">
+        <item quantity="one">Ytterligare begränsningar på sena kvällen börjar om %1$d minut.</item>
+        <item quantity="other">Ytterligare begränsningar på sena kvällen börjar om %1$d minuter.</item>
+    </plurals>
+    <plurals name="twinbox_accept_request_dialog_title">
+        <item quantity="one">Vill du tillåta meddelande?</item>
+        <item quantity="other">Vill du tillåta meddelanden?</item>
+    </plurals>
+    <plurals name="unfollow_flagged_accounts_async_title">
+        <item quantity="one">Slutar följa %1$s konto</item>
+        <item quantity="other">Slutar följa %1$s konton</item>
+    </plurals>
+    <plurals name="unfollow_flagged_accounts_sync_title">
+        <item quantity="other">Du har slutat följa %1$s konton.</item>
+    </plurals>
+    <plurals name="unfollow_flagged_accounts_title_plu">
+        <item quantity="one">Vill du avfölja %1$s flaggat konto?</item>
+        <item quantity="other">Vill du avfölja %1$s flaggade konton?</item>
+    </plurals>
+    <plurals name="unfollow_x_following_failed">
+        <item quantity="one">Din begäran om att avfölja användaren misslyckades. Försök igen senare.</item>
+        <item quantity="other">Din begäran om att avfölja dessa användare har misslyckats. Försök igen senare.</item>
+    </plurals>
+    <plurals name="unfollow_x_following_success">
+        <item quantity="one">Avfölja 1 konto</item>
+        <item quantity="other">Du har slutat följa %1$s konton</item>
+    </plurals>
+    <plurals name="unified_feedback_comments_from_fb">
+        <item quantity="one">%1$s kommentar</item>
+        <item quantity="other">%1$s kommentarer</item>
+    </plurals>
+    <plurals name="unified_feedback_plays_from_fb">
+        <item quantity="one">%1$s uppspelning</item>
+        <item quantity="other">%1$s uppspelningar</item>
+    </plurals>
+    <plurals name="unified_feedback_reactions_from_fb">
+        <item quantity="one">%1$s reaktion</item>
+        <item quantity="other">%1$s reaktioner</item>
+    </plurals>
+    <plurals name="unified_feedback_views_from_fb">
+        <item quantity="one">%1$s visning</item>
+        <item quantity="other">%1$s visningar</item>
+    </plurals>
+    <plurals name="unseen_like_notification">
+        <item quantity="one">Du har en ny gilla-markering</item>
+        <item quantity="other">Du har %1$d nya gilla-markeringar</item>
+    </plurals>
+    <plurals name="updated_days_ago_label">
+        <item quantity="one">Har uppdaterats för %1$d dag sedan</item>
+        <item quantity="other">Har uppdaterats för %1$d dagar sedan</item>
+    </plurals>
+    <plurals name="updated_hours_ago_label">
+        <item quantity="other">Har uppdaterats för %1$d timmar sedan</item>
+    </plurals>
+    <plurals name="updated_mins_ago_label">
+        <item quantity="one">Har uppdaterats för %1$d minut sedan</item>
+        <item quantity="other">Uppdaterades för %1$d minuter sedan</item>
+    </plurals>
+    <plurals name="user_pay_badges_thanks_sticker_list_supporters_title">
+        <item quantity="one">1 supporter</item>
+        <item quantity="other">%1$d supportrar</item>
+    </plurals>
+    <plurals name="user_pay_badges_thanks_sticker_notified_supporters_number">
+        <item quantity="one">1 supporter med märke från din senaste livevideo aviseras när du delar händelsen. Visa</item>
+        <item quantity="other">%1$d supportrar med märken från din senaste livevideo aviseras när du delar den här händelsen. Visa</item>
+    </plurals>
+    <plurals name="videocall_join_multiple_blocked_user_message">
+        <item quantity="one">I samtalet deltar %1$s, %2$s och en till som du har blockerat.</item>
+        <item quantity="other">I samtalet finns %1$s, %2$s och %3$d till som du har blockerat.</item>
+    </plurals>
+    <plurals name="view_count">
+        <item quantity="one">1 visning</item>
+        <item quantity="other">%1$d visningar</item>
+    </plurals>
+    <plurals name="view_x_more_replies">
+        <item quantity="other">Visa %1$d svar till</item>
+    </plurals>
+    <plurals name="view_x_previous_replies">
+        <item quantity="other">Visa %1$d tidigare svar</item>
+    </plurals>
+    <plurals name="voter_count_on_surfaces">
+        <item quantity="one">%1$s Svar · Rösta</item>
+        <item quantity="other">%1$s svar · Rösta</item>
+    </plurals>
+    <plurals name="voter_count_on_surfaces_voted_viewer">
+        <item quantity="other">%1$s svar · Visa</item>
+    </plurals>
+    <plurals name="voters_count">
+        <item quantity="other">%1$s svar</item>
+    </plurals>
+    <plurals name="x_and_n_others_follow_p">
+        <item quantity="one">%1$s och &lt;font face=sans-serif-medium>1 till&lt;/font> följer %2$s</item>
+        <item quantity="other">%1$s och &lt;font face=sans-serif-medium>%2$s till&lt;/font> följer %3$s</item>
+    </plurals>
+    <plurals name="x_and_n_others_replied">
+        <item quantity="one">%1$s och &lt;b>1 till&lt;/b> har svarat</item>
+        <item quantity="other">%1$s och &lt;b>%2$s andra&lt;/b> har svarat</item>
+    </plurals>
+    <plurals name="x_and_n_others_replied_with_action">
+        <item quantity="one">%1$s och &lt;b>1 till&lt;/b> har svarat · &lt;b>Svara&lt;/b></item>
+        <item quantity="other">%1$s och &lt;b>%2$s andra&lt;/b> har svarat · &lt;b>Svara&lt;/b></item>
+    </plurals>
+    <plurals name="x_and_n_others_voted">
+        <item quantity="one">%1$s och &lt;b>1 till&lt;/b> har röstat</item>
+        <item quantity="other">%1$s och &lt;b>%2$s andra&lt;/b> har röstat</item>
+    </plurals>
+    <plurals name="x_and_n_others_voted_on_surfaces">
+        <item quantity="one">%1$s och &lt;b>1 annan&lt;/b> har röstat · &lt;b>Rösta&lt;/b></item>
+        <item quantity="other">%1$s och &lt;b>%2$s andra&lt;/b> har röstat · &lt;b>Rösta&lt;/b></item>
+    </plurals>
+    <plurals name="x_and_n_others_voted_on_surfaces_voted_viewer">
+        <item quantity="one">%1$s och &lt;b>1 annan&lt;/b> har röstat · &lt;b>Visa&lt;/b></item>
+        <item quantity="other">%1$s och &lt;b>%2$s andra&lt;/b> har röstat · &lt;b>Visa&lt;/b></item>
+    </plurals>
+    <plurals name="x_brand_partners">
+        <item quantity="other">%1$d varumärkespartner</item>
+    </plurals>
+    <plurals name="x_chats_started">
+        <item quantity="one">1 chatt har startats</item>
+        <item quantity="other">%1$s chattar har startats</item>
+    </plurals>
+    <plurals name="x_comments_deleted">
+        <item quantity="one">Kommentaren har tagits bort.</item>
+        <item quantity="other">%1$d kommentarer har tagits bort.</item>
+    </plurals>
+    <plurals name="x_days">
+        <item quantity="one">%1$s dag</item>
+        <item quantity="other">%1$s dagar</item>
+    </plurals>
+    <plurals name="x_days_ago">
+        <item quantity="one">För %1$s dag sedan</item>
+        <item quantity="other">För %1$s dagar sedan</item>
+    </plurals>
+    <plurals name="x_days_left">
+        <item quantity="one">%1$s dag kvar</item>
+        <item quantity="other">%1$s dagar kvar</item>
+    </plurals>
+    <plurals name="x_hours">
+        <item quantity="one">%1$s timme</item>
+        <item quantity="other">%1$s timmar</item>
+    </plurals>
+    <plurals name="x_hours_ago">
+        <item quantity="one">För %1$s timme sedan</item>
+        <item quantity="other">För %1$s timmar sedan</item>
+    </plurals>
+    <plurals name="x_hours_left">
+        <item quantity="one">%1$s timme kvar</item>
+        <item quantity="other">%1$s timmar kvar</item>
+    </plurals>
+    <plurals name="x_locations">
+        <item quantity="one">%1$d plats</item>
+        <item quantity="other">%1$d platser</item>
+    </plurals>
+    <plurals name="x_minutes">
+        <item quantity="one">%1$s minut</item>
+        <item quantity="other">%1$s minuter</item>
+    </plurals>
+    <plurals name="x_minutes_ago">
+        <item quantity="one">För %1$s minut sedan</item>
+        <item quantity="other">För %1$s minuter sedan</item>
+    </plurals>
+    <plurals name="x_minutes_left">
+        <item quantity="one">%1$s minut kvar</item>
+        <item quantity="other">%1$s minuter kvar</item>
+    </plurals>
+    <plurals name="x_new_post">
+        <item quantity="one">Ett nytt inlägg</item>
+        <item quantity="other">%1$d nya inlägg</item>
+    </plurals>
+    <plurals name="x_people">
+        <item quantity="one">1 person</item>
+        <item quantity="other">%1$d personer</item>
+    </plurals>
+    <plurals name="x_replies_deleted">
+        <item quantity="one">Svaret har tagits bort.</item>
+        <item quantity="other">%1$d svar har tagits bort.</item>
+    </plurals>
+    <plurals name="x_seconds">
+        <item quantity="one">%1$s sekund</item>
+        <item quantity="other">%1$s sekunder</item>
+    </plurals>
+    <plurals name="x_seconds_ago">
+        <item quantity="one">För %1$s sekund sedan</item>
+        <item quantity="other">För %1$s sekunder sedan</item>
+    </plurals>
+    <plurals name="x_seconds_left">
+        <item quantity="one">%1$s sekund kvar</item>
+        <item quantity="other">%1$s sekunder kvar</item>
+    </plurals>
+    <plurals name="x_selected">
+        <item quantity="one">1 vald</item>
+        <item quantity="other">%1$d valda</item>
+    </plurals>
+    <plurals name="x_weeks">
+        <item quantity="one">%1$s vecka</item>
+        <item quantity="other">%1$s veckor</item>
+    </plurals>
+    <plurals name="x_weeks_ago">
+        <item quantity="one">För %1$s vecka sedan</item>
+        <item quantity="other">För %1$s veckor sedan</item>
+    </plurals>
+    <plurals name="x_weeks_left">
+        <item quantity="one">%1$s vecka kvar</item>
+        <item quantity="other">%1$s veckor kvar</item>
+    </plurals>
+    <plurals name="x_y_and_n_others_replied">
+        <item quantity="one">%1$s, %2$s och &lt;b>1 till&lt;/b> har svarat</item>
+        <item quantity="other">%1$s, %2$s och &lt;b>%3$s till&lt;/b> har svarat</item>
+    </plurals>
+    <plurals name="x_y_and_n_others_replied_with_action">
+        <item quantity="one">%1$s, %2$s och &lt;b>1 till&lt;/b> har svarat · &lt;b>Svara&lt;/b></item>
+        <item quantity="other">%1$s, %2$s och &lt;b>%3$s andra&lt;/b> har svarat · &lt;b>Svara&lt;/b></item>
+    </plurals>
+    <plurals name="x_y_and_n_others_voted">
+        <item quantity="one">%1$s, %2$s och &lt;b>en person till&lt;/b> har röstat</item>
+        <item quantity="other">%1$s, %2$s och &lt;b>%3$s andra&lt;/b> har röstat</item>
+    </plurals>
+    <plurals name="x_y_and_n_others_voted_on_surfaces">
+        <item quantity="one">%1$s, %2$s och &lt;b>1 annan&lt;/b> har röstat · &lt;b>Rösta&lt;/b></item>
+        <item quantity="other">%1$s, %2$s och &lt;b>%3$s andra&lt;/b> har röstat · &lt;b>Rösta&lt;/b></item>
+    </plurals>
+    <plurals name="x_y_and_n_others_voted_on_surfaces_voted_viewer">
+        <item quantity="one">%1$s, %2$s och &lt;b>1 annan&lt;/b> har röstat · &lt;b>Visa&lt;/b></item>
+        <item quantity="other">%1$s, %2$s och &lt;b>%3$s andra&lt;/b> har röstat · &lt;b>Visa&lt;/b></item>
+    </plurals>
+    <plurals name="x_y_z_and_n_others_follow_p">
+        <item quantity="one">%1$s, %2$s, %3$s och &lt;font face=sans-serif-medium>1 till&lt;/font> följer %4$s</item>
+        <item quantity="other">%1$s, %2$s, %3$s och &lt;font face=sans-serif-medium>%4$s till&lt;/font> följer %5$s</item>
+    </plurals>
+    <plurals name="xmds_bottom_section_f3_header_text">
+        <item quantity="one">Annan profil</item>
+        <item quantity="other">Andra profiler</item>
+    </plurals>
+    <plurals name="xpost_continuity_post_reply_count_subtitle">
+        <item quantity="other">Det här inlägget har %1$s svar på Threads</item>
+    </plurals>
+    <plurals name="xpost_continuity_reel_reply_count_subtitle">
+        <item quantity="other">Den här reelen har %1$s svar på Threads</item>
+    </plurals>
+    <plurals name="xpost_continuity_reply_count_title">
+        <item quantity="one">Se %1$s svar i Threads</item>
+        <item quantity="other">Se %1$s svar på Threads</item>
+    </plurals>
+    <plurals name="xpost_continuity_social_proof_others">
+        <item quantity="one">%1$s och 1 till har svarat på Threads</item>
+        <item quantity="other">%1$s och %2$d andra har svarat på Threads</item>
+    </plurals>
+    <plurals name="zar_confirm_birthday_label_with_age">
+        <item quantity="other">Födelsedag (%1$d år)</item>
+    </plurals>
+    <plurals name="zar_facepile_count_only">
+        <item quantity="one">%1$d person du följer finns redan på Facebook.</item>
+        <item quantity="other">%1$d personer du följer använder redan Facebook.</item>
+    </plurals>
+    <plurals name="zar_facepile_names_and_others">
+        <item quantity="one">%1$s och %2$d till som du följer finns redan på Facebook.</item>
+        <item quantity="other">%1$s och %2$d till som du följer använder redan Facebook.</item>
+    </plurals>
+    <plurals name="zari_a11y_post_preview">
+        <item quantity="one">Inlägg från %1$s, %2$s, %3$d reaktion</item>
+        <item quantity="other">Inlägg från %1$s, %2$s, %3$d reaktioner</item>
+    </plurals>
+</resources>

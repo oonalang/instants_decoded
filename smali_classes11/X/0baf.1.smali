@@ -1,0 +1,14 @@
+.class public interface abstract LX/0baf;
+.super Ljava/lang/Object;
+.source ""
+
+
+# virtual methods
+.method public abstract Azz(Landroid/content/Context;Landroid/opengl/EGLContext;Landroid/opengl/EGLDisplay;Landroid/opengl/EGLSurface;LX/0PPE;LX/0POL;LX/0PQK;Lcom/facebook/mediacomposition/shared/transcoder/base/composition/MediaComposition;LX/0NVD;Ljava/lang/Integer;)LX/0ca6;
+.end method
+
+.method public abstract DKf()Landroid/opengl/EGLContext;
+.end method
+
+.method public abstract E0L()Z
+.end method

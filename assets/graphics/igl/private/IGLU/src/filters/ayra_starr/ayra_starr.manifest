@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "sdkVersion": 1,
+  "identifier": "12bb309a-1026-489b-ad1c-ec18af566fcf",
+  "displayName": "Starrgirl",
+  "description": "[IG Edits] Color filter name. With \"Starrgirl\", the creator can apply a violet-mauve night LUT grade with per-channel exposure, a soft RGB curve, and a cyan glow on the highlights.",
+  "iglu": {
+    "legacyId": 2308
+  },
+  "attribution": "@ayrastarr",
+  "assets": [
+    {
+      "name": "lut_ayra_starr.png",
+      "assetHash": "2e46cd8a0fd4f06c789612da42b41959868db771b8c9871dc2bafb289c4fc993",
+      "hubAssetId": "2861482304235000"
+    }
+  ]
+}

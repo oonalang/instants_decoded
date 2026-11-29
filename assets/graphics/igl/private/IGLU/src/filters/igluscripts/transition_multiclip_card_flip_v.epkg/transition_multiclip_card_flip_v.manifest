@@ -1,0 +1,36 @@
+{
+  "schemaVersion": 1,
+  "sdkVersion": 1,
+  "identifier": "c337d969-8d42-44c2-a05c-e5b1b1bdebfe",
+  "displayName": "Card flip vertical",
+  "description": "[IG Edits] Transition name. With \"Card flip vertical\", the current clip and the next one are two sides of a card that flips over side to side.",
+  "iglu": {
+    "behavior": {
+      "type": "transition",
+      "durationMs": 917,
+      "curve": "linear"
+    },
+    "customization": [
+      {
+        "name": "duration",
+        "default": 0.917,
+        "min": 0.1,
+        "max": 5.0,
+        "displayName": "Duration",
+        "displayMethod": "time"
+      }
+    ]
+  },
+  "ios": {
+    "previewAsset": {
+      "handle": "AQADY1hCtR_v"
+    }
+  },
+  "android": {
+    "previewAsset": {
+      "key": "cab6f97a",
+      "handle": "AQBjlH2VC6yw",
+      "md5": "0ff40af873a923af546f9f02ce29ae5c"
+    }
+  }
+}

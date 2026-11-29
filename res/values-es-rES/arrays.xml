@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="add_comment_for_non_self_hint_variants">
+        <item>Añade un comentario para %1$s</item>
+        <item>Inicia una conversación…</item>
+        <item>¿Qué opinas de esto?</item>
+    </string-array>
+    <string-array name="add_comment_for_non_self_hint_variants_with_comments">
+        <item>Añade un comentario para %1$s</item>
+        <item>Únete a la conversación…</item>
+        <item>¿Qué opinas de esto?</item>
+    </string-array>
+    <string-array name="comments_sorting_options">
+        <item>Comentarios destacados</item>
+        <item>Más recientes primero</item>
+    </string-array>
+    <string-array name="notes_birthday_blocked_words">
+        <item>descansa en paz</item>
+        <item>Q. E. P. D.</item>
+        <item>descanse en paz</item>
+        <item>fallecido</item>
+        <item>in memoriam</item>
+        <item>nos ha dejado muy pronto</item>
+        <item>descanse en paz</item>
+        <item>odio</item>
+        <item>horrible</item>
+        <item>horrible</item>
+        <item>😭</item>
+        <item>🥺</item>
+        <item>😢</item>
+        <item>😥</item>
+        <item>😪</item>
+        <item>😓</item>
+        <item>😔</item>
+        <item>☹️</item>
+        <item>😕</item>
+        <item>🙁</item>
+        <item>😟</item>
+        <item>😞</item>
+        <item>🪦</item>
+        <item>💔</item>
+        <item>🕊</item>
+        <item>🤬</item>
+        <item>😡</item>
+        <item>⚰️</item>
+        <item>⚱</item>
+        <item>❤️‍🩹</item>
+    </string-array>
+    <string-array name="notes_birthday_trigger_words">
+        <item>feliz cumpleaños</item>
+        <item>feliz cumple</item>
+        <item>feliz cumple</item>
+        <item>ambiente de cumple</item>
+        <item>pide un deseo</item>
+        <item>cumpleañera</item>
+        <item>rey del cumpleaños</item>
+        <item>mi cumpleaños</item>
+        <item>🎂</item>
+        <item>🎁</item>
+        <item>🎈</item>
+        <item>🥳</item>
+        <item>🎉</item>
+    </string-array>
+    <string-array name="quiz_sticker_answer_row_hint_text">
+        <item>Opción 1</item>
+        <item>Opción 2</item>
+        <item>Opción 3</item>
+        <item>Opción 4</item>
+    </string-array>
+</resources>

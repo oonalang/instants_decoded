@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="add_comment_for_non_self_hint_variants">
+        <item>Legg til en kommentar for %1$s</item>
+        <item>Start samtalen …</item>
+        <item>Hva synes du om dette?</item>
+    </string-array>
+    <string-array name="add_comment_for_non_self_hint_variants_with_comments">
+        <item>Legg til en kommentar for %1$s</item>
+        <item>Bli med i samtalen ...</item>
+        <item>Hva synes du om dette?</item>
+    </string-array>
+    <string-array name="comments_sorting_options">
+        <item>Toppkommentarer</item>
+        <item>Nyeste først</item>
+    </string-array>
+    <string-array name="exo_controls_playback_speeds">
+        <item>0,25x</item>
+        <item>0,5x</item>
+        <item>0,75x</item>
+        <item>Normal</item>
+        <item>1,25x</item>
+        <item>1,5x</item>
+        <item>2x</item>
+    </string-array>
+    <string-array name="notes_birthday_blocked_words">
+        <item>hvil i fred</item>
+        <item>rip</item>
+        <item>hvil i fred</item>
+        <item>gikk bort</item>
+        <item>til minne</item>
+        <item>forlot oss for tidlig</item>
+        <item>hvil i paradis</item>
+        <item>hat</item>
+        <item>suger</item>
+        <item>sug</item>
+        <item>😭</item>
+        <item>🥺</item>
+        <item>😢</item>
+        <item>😥</item>
+        <item>😪</item>
+        <item>😓</item>
+        <item>😔</item>
+        <item>☹️</item>
+        <item>😕</item>
+        <item>🙁</item>
+        <item>😟</item>
+        <item>😞</item>
+        <item>🪦</item>
+        <item>💔</item>
+        <item>🕊</item>
+        <item>🤬</item>
+        <item>😡</item>
+        <item>⚰️</item>
+        <item>⚱</item>
+        <item>❤️‍🩹</item>
+    </string-array>
+    <string-array name="notes_birthday_trigger_words">
+        <item>gratulerer med dagen</item>
+        <item>gratulerer med dagen</item>
+        <item>grattis med dagen</item>
+        <item>bursdagsvibber</item>
+        <item>ønske deg noe</item>
+        <item>bursdagsdronning</item>
+        <item>bursdagskonge</item>
+        <item>min bursdag</item>
+        <item>🎂</item>
+        <item>🎁</item>
+        <item>🎈</item>
+        <item>🥳</item>
+        <item>🎉</item>
+    </string-array>
+    <string-array name="quiz_sticker_answer_row_hint_text">
+        <item>Alternativ 1</item>
+        <item>Alternativ 2</item>
+        <item>Alternativ 3</item>
+        <item>Alternativ 4</item>
+    </string-array>
+</resources>

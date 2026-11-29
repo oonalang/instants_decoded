@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="add_comment_for_non_self_hint_variants">
+        <item>Lisää kommentti käyttäjälle %1$s</item>
+        <item>Aloita keskustelu…</item>
+        <item>Mitä mieltä olet tästä?</item>
+    </string-array>
+    <string-array name="add_comment_for_non_self_hint_variants_with_comments">
+        <item>Lisää kommentti käyttäjälle %1$s</item>
+        <item>Liity keskusteluun…</item>
+        <item>Mitä mieltä olet tästä?</item>
+    </string-array>
+    <string-array name="comments_sorting_options">
+        <item>Osuvimmat kommentit</item>
+        <item>Uusin ensin</item>
+    </string-array>
+    <string-array name="exo_controls_playback_speeds">
+        <item>0,25x</item>
+        <item>0,5x</item>
+        <item>0,75x</item>
+        <item>Normaali</item>
+        <item>1,25x</item>
+        <item>1,5x</item>
+        <item>2x</item>
+    </string-array>
+    <string-array name="notes_birthday_blocked_words">
+        <item>lepää rauhassa</item>
+        <item>RIP</item>
+        <item>kepeät mullat</item>
+        <item>menehtynyt</item>
+        <item>sydämellisesti kaivaten</item>
+        <item>lähti liian nuorena</item>
+        <item>lepää paratiisissa</item>
+        <item>viha</item>
+        <item>surkeaa</item>
+        <item>surkea</item>
+        <item>😭</item>
+        <item>🥺</item>
+        <item>😢</item>
+        <item>😥</item>
+        <item>😪</item>
+        <item>😓</item>
+        <item>😔</item>
+        <item>☹️</item>
+        <item>😕</item>
+        <item>🙁</item>
+        <item>😟</item>
+        <item>😞</item>
+        <item>🪦</item>
+        <item>💔</item>
+        <item>🕊</item>
+        <item>🤬</item>
+        <item>😡</item>
+        <item>⚰️</item>
+        <item>⚱</item>
+        <item>❤️‍🩹</item>
+    </string-array>
+    <string-array name="notes_birthday_trigger_words">
+        <item>hyvää syntymäpäivää</item>
+        <item>hyvää synttäriä</item>
+        <item>hyvää syntymäpäivää</item>
+        <item>syntymäpäivätunnelma</item>
+        <item>toivo jotain</item>
+        <item>syntymäpäiväsankari</item>
+        <item>syntymäpäiväsankari</item>
+        <item>oma syntymäpäivä</item>
+        <item>🎂</item>
+        <item>🎁</item>
+        <item>🎈</item>
+        <item>🥳</item>
+        <item>🎉</item>
+    </string-array>
+    <string-array name="quiz_sticker_answer_row_hint_text">
+        <item>Vaihtoehto 1</item>
+        <item>Vaihtoehto 2</item>
+        <item>Vaihtoehto 3</item>
+        <item>Vaihtoehto 4</item>
+    </string-array>
+</resources>

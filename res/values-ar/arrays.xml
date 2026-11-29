@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="add_comment_for_non_self_hint_variants">
+        <item>إضافة تعليق من أجل %1$s</item>
+        <item>بدء المحادثة...</item>
+        <item>ما رأيك في هذا؟</item>
+    </string-array>
+    <string-array name="add_comment_for_non_self_hint_variants_with_comments">
+        <item>إضافة تعليق من أجل %1$s</item>
+        <item>انضم إلى المحادثة...</item>
+        <item>ما رأيك في هذا؟</item>
+    </string-array>
+    <string-array name="comments_sorting_options">
+        <item>أبرز التعليقات</item>
+        <item>الأحدث أولاً</item>
+    </string-array>
+    <string-array name="exo_controls_playback_speeds">
+        <item>أسرع بـ 0.25 مرة</item>
+        <item>أسرع بـ 0.5 مرات</item>
+        <item>أسرع بـ 0.75 مرة</item>
+        <item>عادية</item>
+        <item>أسرع بـ 1.25 مرة</item>
+        <item>أسرع بـ 1.5 مرة</item>
+        <item>أسرع بمرتين</item>
+    </string-array>
+    <string-array name="notes_birthday_blocked_words">
+        <item>رقود في سلام</item>
+        <item>ارقد بسلام</item>
+        <item>اطمئن</item>
+        <item>متوفى</item>
+        <item>ذكرى حب</item>
+        <item>توفى في وقت قريب للغاية</item>
+        <item>رقود في الجنة</item>
+        <item>كراهية</item>
+        <item>غير مرضٍ</item>
+        <item>غير مرضٍ</item>
+        <item>😭</item>
+        <item>🥺</item>
+        <item>😢</item>
+        <item>😥</item>
+        <item>😪</item>
+        <item>😓</item>
+        <item>😔</item>
+        <item>☹️</item>
+        <item>😕</item>
+        <item>🙁</item>
+        <item>😟</item>
+        <item>😞</item>
+        <item>🪦</item>
+        <item>💔</item>
+        <item>🕊</item>
+        <item>🤬</item>
+        <item>😡</item>
+        <item>⚰️</item>
+        <item>⚱</item>
+        <item>❤️‍🩹</item>
+    </string-array>
+    <string-array name="notes_birthday_trigger_words">
+        <item>عيد ميلاد سعيد</item>
+        <item>عيد ميلاد سعيد</item>
+        <item>عيد ميلاد سعيد</item>
+        <item>أجواء عيد الميلاد</item>
+        <item>قل أمنيتك</item>
+        <item>عيد ميلاد سعيد أيتها الملكة</item>
+        <item>عيد ميلاد سعيد أيها الملك</item>
+        <item>عيد ميلادي</item>
+        <item>🎂</item>
+        <item>🎁</item>
+        <item>🎈</item>
+        <item>🥳</item>
+        <item>🎉</item>
+    </string-array>
+    <string-array name="quiz_sticker_answer_row_hint_text">
+        <item>الخيار 1</item>
+        <item>الخيار 2</item>
+        <item>الخيار 3</item>
+        <item>الخيار 4</item>
+    </string-array>
+    <string-array name="quiz_sticker_answer_row_options">
+        <item>أ</item>
+        <item>ب</item>
+        <item>ج</item>
+        <item>د</item>
+    </string-array>
+</resources>

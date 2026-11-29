@@ -1,0 +1,51 @@
+.class public final LX/0fIl;
+.super Ljava/lang/Object;
+.source ""
+
+# interfaces
+.implements Ljava/lang/Runnable;
+
+
+# instance fields
+.field public final synthetic A00:LX/0UOk;
+
+.field public final synthetic A01:Ljava/lang/String;
+
+
+# direct methods
+.method public constructor <init>(LX/0UOk;Ljava/lang/String;)V
+    .locals 0
+
+    iput-object p1, p0, LX/0fIl;->A00:LX/0UOk;
+
+    iput-object p2, p0, LX/0fIl;->A01:Ljava/lang/String;
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final run()V
+    .locals 2
+
+    iget-object v1, p0, LX/0fIl;->A00:LX/0UOk;
+
+    iget-object v0, p0, LX/0fIl;->A01:Ljava/lang/String;
+
+    invoke-static {v1, v0}, LX/0UOk;->A05(LX/0UOk;Ljava/lang/String;)V
+
+    iget-object v0, v1, LX/0UOk;->A01:Lcom/instagram/basel/postcapture/viewmodel/BaselPostcaptureViewModel;
+
+    if-eqz v0, :cond_0
+
+    invoke-virtual {v0}, Lcom/instagram/basel/postcapture/viewmodel/BaselPostcaptureViewModel;->A0i()V
+
+    :cond_0
+    sget-object v0, LX/0HZ1;->A00:LX/0HZ1;
+
+    iput-object v0, v1, LX/0UOk;->A0A:LX/0Ig4;
+
+    return-void
+.end method

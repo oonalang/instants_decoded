@@ -1,0 +1,150 @@
+.class public final LX/0KOP;
+.super Ljava/lang/Object;
+.source ""
+
+
+# instance fields
+.field public A00:I
+
+.field public A01:I
+
+.field public A02:J
+
+.field public A03:Landroid/view/View$OnAttachStateChangeListener;
+
+.field public A04:Landroidx/recyclerview/widget/RecyclerView;
+
+.field public A05:Lcom/instagram/common/session/UserSession;
+
+.field public A06:LX/0578;
+
+.field public A07:Ljava/lang/Runnable;
+
+.field public A08:Lkotlin/jvm/functions/Function0;
+
+.field public A09:Lkotlin/jvm/functions/Function0;
+
+.field public A0A:Lkotlin/jvm/functions/Function0;
+
+.field public A0B:Lkotlin/jvm/functions/Function0;
+
+.field public A0C:Z
+
+
+# virtual methods
+.method public final A00()V
+    .locals 2
+
+    iget-object v1, p0, LX/0KOP;->A04:Landroidx/recyclerview/widget/RecyclerView;
+
+    if-eqz v1, :cond_0
+
+    iget-object v0, p0, LX/0KOP;->A07:Ljava/lang/Runnable;
+
+    invoke-virtual {v1, v0}, Landroid/view/View;->removeCallbacks(Ljava/lang/Runnable;)Z
+
+    :cond_0
+    const/4 v0, 0x0
+
+    iput-boolean v0, p0, LX/0KOP;->A0C:Z
+
+    iput v0, p0, LX/0KOP;->A01:I
+
+    const-wide/16 v0, 0x0
+
+    iput-wide v0, p0, LX/0KOP;->A02:J
+
+    const/high16 v0, -0x80000000
+
+    iput v0, p0, LX/0KOP;->A00:I
+
+    return-void
+.end method
+
+.method public final A01()V
+    .locals 4
+
+    iget-object v0, p0, LX/0KOP;->A06:LX/0578;
+
+    invoke-virtual {v0}, LX/0578;->A23()Z
+
+    move-result v0
+
+    if-nez v0, :cond_1
+
+    iget-object v0, p0, LX/0KOP;->A0A:Lkotlin/jvm/functions/Function0;
+
+    invoke-static {v0}, LX/001K;->A1b(Lkotlin/jvm/functions/Function0;)Z
+
+    move-result v0
+
+    if-eqz v0, :cond_1
+
+    iget-object v0, p0, LX/0KOP;->A05:Lcom/instagram/common/session/UserSession;
+
+    const/4 v3, 0x0
+
+    invoke-static {v0, v3}, LX/0019;->A0V(LX/0NuT;Z)LX/0Zfn;
+
+    move-result-object v2
+
+    const-wide v0, 0x81135f00016cb2L
+
+    invoke-static {v2, v0, v1}, LX/0017;->A1a(Ljava/lang/Object;J)Z
+
+    move-result v0
+
+    if-eqz v0, :cond_1
+
+    iget-object v0, p0, LX/0KOP;->A03:Landroid/view/View$OnAttachStateChangeListener;
+
+    if-nez v0, :cond_0
+
+    iget-object v1, p0, LX/0KOP;->A04:Landroidx/recyclerview/widget/RecyclerView;
+
+    if-eqz v1, :cond_0
+
+    new-instance v0, LX/0QUZ;
+
+    invoke-direct {v0, p0, v3}, LX/0QUZ;-><init>(Ljava/lang/Object;I)V
+
+    iput-object v0, p0, LX/0KOP;->A03:Landroid/view/View$OnAttachStateChangeListener;
+
+    invoke-virtual {v1, v0}, Landroid/view/View;->addOnAttachStateChangeListener(Landroid/view/View$OnAttachStateChangeListener;)V
+
+    :cond_0
+    iput v3, p0, LX/0KOP;->A01:I
+
+    const/high16 v0, -0x80000000
+
+    iput v0, p0, LX/0KOP;->A00:I
+
+    invoke-static {}, Landroid/os/SystemClock;->uptimeMillis()J
+
+    move-result-wide v2
+
+    const-wide/16 v0, 0xbb8
+
+    add-long/2addr v2, v0
+
+    iput-wide v2, p0, LX/0KOP;->A02:J
+
+    iget-boolean v0, p0, LX/0KOP;->A0C:Z
+
+    if-nez v0, :cond_1
+
+    iget-object v1, p0, LX/0KOP;->A04:Landroidx/recyclerview/widget/RecyclerView;
+
+    if-eqz v1, :cond_1
+
+    const/4 v0, 0x1
+
+    iput-boolean v0, p0, LX/0KOP;->A0C:Z
+
+    iget-object v0, p0, LX/0KOP;->A07:Ljava/lang/Runnable;
+
+    invoke-virtual {v1, v0}, Landroid/view/View;->postOnAnimation(Ljava/lang/Runnable;)V
+
+    :cond_1
+    return-void
+.end method

@@ -1,0 +1,94 @@
+.class public abstract LX/0OEZ;
+.super Ljava/lang/Object;
+.source ""
+
+
+# direct methods
+.method public static final A00(LX/0M0o;LX/0dAg;)V
+    .locals 5
+
+    iget-object p0, p0, LX/0M0o;->A00:Landroid/view/DragEvent;
+
+    invoke-virtual {p0}, Landroid/view/DragEvent;->getClipData()Landroid/content/ClipData;
+
+    move-result-object v4
+
+    invoke-virtual {v4}, Landroid/content/ClipData;->getItemCount()I
+
+    move-result v3
+
+    const/4 v2, 0x0
+
+    :goto_0
+    if-ge v2, v3, :cond_0
+
+    invoke-virtual {v4, v2}, Landroid/content/ClipData;->getItemAt(I)Landroid/content/ClipData$Item;
+
+    move-result-object v0
+
+    invoke-virtual {v0}, Landroid/content/ClipData$Item;->getUri()Landroid/net/Uri;
+
+    move-result-object v0
+
+    if-eqz v0, :cond_2
+
+    invoke-virtual {v0}, Landroid/net/Uri;->getScheme()Ljava/lang/String;
+
+    move-result-object v1
+
+    const-string v0, "content"
+
+    invoke-virtual {v0, v1}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+
+    move-result v0
+
+    if-eqz v0, :cond_2
+
+    move-object v0, p1
+
+    check-cast v0, LX/0C5Y;
+
+    iget-object v0, v0, LX/0C5Y;->A03:LX/0C5Y;
+
+    iget-boolean v0, v0, LX/0C5Y;->A0A:Z
+
+    if-eqz v0, :cond_0
+
+    invoke-static {p1}, LX/0AwH;->A00(LX/0dAg;)Landroid/view/View;
+
+    move-result-object v0
+
+    invoke-virtual {v0}, Landroid/view/View;->getContext()Landroid/content/Context;
+
+    move-result-object v1
+
+    :goto_1
+    instance-of v0, v1, Landroid/content/ContextWrapper;
+
+    if-eqz v0, :cond_0
+
+    instance-of v0, v1, Landroid/app/Activity;
+
+    if-eqz v0, :cond_1
+
+    check-cast v1, Landroid/app/Activity;
+
+    if-eqz v1, :cond_0
+
+    invoke-virtual {v1, p0}, Landroid/app/Activity;->requestDragAndDropPermissions(Landroid/view/DragEvent;)Landroid/view/DragAndDropPermissions;
+
+    :cond_0
+    return-void
+
+    :cond_1
+    invoke-static {v1}, LX/020P;->A0G(Ljava/lang/Object;)Landroid/content/Context;
+
+    move-result-object v1
+
+    goto :goto_1
+
+    :cond_2
+    add-int/lit8 v2, v2, 0x1
+
+    goto :goto_0
+.end method

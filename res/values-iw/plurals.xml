@@ -1,0 +1,2221 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="add_mentioned_users_success_message">
+        <item quantity="one">האזכור נוסף.</item>
+        <item quantity="other">האזכורים נוספו.</item>
+    </plurals>
+    <plurals name="agent_permission_requested_time_days">
+        <item quantity="one">לפני %1$d יום</item>
+        <item quantity="other">לפני %1$d ימים</item>
+    </plurals>
+    <plurals name="agent_permission_requested_time_hours">
+        <item quantity="other">לפני %1$d שעות</item>
+    </plurals>
+    <plurals name="agent_permission_requested_time_minutes">
+        <item quantity="other">"לפני %1$d דק'"</item>
+    </plurals>
+    <plurals name="ai_character_memory_settings_delete_confirmation_body">
+        <item quantity="one">"ההודעה המקורית תישאר בצ'אט, וה-AI עדיין יוכל להשתמש בה."</item>
+        <item quantity="other">"ההודעות המקוריות יישארו בצ'אט, וה-AI עדיין יוכל להשתמש בהן."</item>
+    </plurals>
+    <plurals name="ai_chat_messages_count_text">
+        <item quantity="one">הודעה אחת</item>
+        <item quantity="other">‏%1$s הודעות</item>
+    </plurals>
+    <plurals name="ai_home_chats_count">
+        <item quantity="one">הודעה אחת (%1$s)</item>
+        <item quantity="other">%1$s הודעות</item>
+    </plurals>
+    <plurals name="ai_memory_settings_delete_confirmation_body">
+        <item quantity="one">"ההודעה המקורית שלך תישאר בצ'אט ו-Meta AI עדיין תוכל להפנות אל צ'אט זה."</item>
+        <item quantity="other">"ההודעות המקוריות שלך יישארו בצ'אט ו-Meta AI עדיין תוכל להפנות אל צ'אט זה."</item>
+    </plurals>
+    <plurals name="ai_restyle_preset_usage_count_with_effect_label">
+        <item quantity="one">אפקט • בשימוש בסטורי %1$s</item>
+        <item quantity="other">אפקט • בשימוש ב-%1$s סטוריז</item>
+    </plurals>
+    <plurals name="ai_restyle_preset_usage_count_without_effect_label">
+        <item quantity="one">היה בשימוש בסטורי %1$s</item>
+        <item quantity="other">משמש ב-%1$s סטוריז</item>
+    </plurals>
+    <plurals name="ai_subscription_multiple_delete_popup_title">
+        <item quantity="one">למחוק עדכון אחד?</item>
+        <item quantity="other">למחוק %1$d עדכונים?</item>
+    </plurals>
+    <plurals name="alt_text_popup_description">
+        <item quantity="one">תיאור תמונות לאנשים עם ליקויי ראייה.</item>
+        <item quantity="other">כדאי לתאר את התמונות לאנשים עם ליקויי ראייה.</item>
+    </plurals>
+    <plurals name="anonymous_comments_message">
+        <item quantity="one">להצגת תגובה אחת ב{original_post}.</item>
+        <item quantity="other">ראה/ראי %1$d תגובות בתוך {original_post}.</item>
+    </plurals>
+    <plurals name="anonymous_likers_message">
+        <item quantity="one">"ראה/ראי 'אהבתי' אחד בתוך {original_post}."</item>
+        <item quantity="other">אפשר לראות %1$d לייקים בתוך {original_post}.</item>
+    </plurals>
+    <plurals name="approve_x_comments_dialog_body">
+        <item quantity="one">בחרת תגובה אחת. אישור התשובה לתגובה פירושו אישור גם של התגובה המקורית.</item>
+        <item quantity="other">בחרת %1$d תגובות. אישור של תשובה לתגובה, יגרור אישור גם את התגובה.</item>
+    </plurals>
+    <plurals name="approve_x_comments_dialog_primary_button">
+        <item quantity="one">אישור תגובה</item>
+        <item quantity="other">אישור תגובות</item>
+    </plurals>
+    <plurals name="approve_x_comments_dialog_title">
+        <item quantity="one">לאשר תגובה אחת?</item>
+        <item quantity="other">לאשר %1$d תגובות?</item>
+    </plurals>
+    <plurals name="approve_x_replies_dialog_title">
+        <item quantity="one">לאשר את התשובה?</item>
+        <item quantity="other">לאשר את התשובות?</item>
+    </plurals>
+    <plurals name="attachment_card_hosted_by">
+        <item quantity="other">באירוח של %1$s</item>
+    </plurals>
+    <plurals name="attachment_card_hosted_by_x_y_and_n_others">
+        <item quantity="one">באירוח של %1$s,‏ %2$s ואדם אחד נוסף</item>
+        <item quantity="other">באירוח של %1$s,‏ %2$s ועוד %3$d אנשים</item>
+    </plurals>
+    <plurals name="attribution_story_template_plural_label">
+        <item quantity="one">סטורי %1$s</item>
+        <item quantity="other">%1$s סטוריז</item>
+    </plurals>
+    <plurals name="audience_picker_members_section_title">
+        <item quantity="one">אדם אחד</item>
+        <item quantity="other">%1$d אנשים</item>
+    </plurals>
+    <plurals name="audio_mix_attribution_abbreviated">
+        <item quantity="one">%1$s ורצועה %2$d נוספת</item>
+        <item quantity="other">%1$s ו-%2$d רצועות נוספות</item>
+    </plurals>
+    <plurals name="audio_replace_sheet_headline">
+        <item quantity="one">רצועת שמע בסרטון ה-Reels שלך לא זמינה יותר.</item>
+        <item quantity="other">רצועות שמע בסרטון ה-Reels כבר לא זמינות.</item>
+    </plurals>
+    <plurals name="average_time_spent_hours">
+        <item quantity="one">שעה אחת</item>
+        <item quantity="two">שעתיים</item>
+        <item quantity="other">%1$d שעות</item>
+    </plurals>
+    <plurals name="average_time_spent_minutes">
+        <item quantity="other">%1$d דקות</item>
+    </plurals>
+    <plurals name="ayt_clips_gallery_max_selection_header">
+        <item quantity="one">צריך לבחור תמונה אחת או סרטון אחד</item>
+        <item quantity="other">צריך לבחור %1$d תמונות או סרטונים</item>
+    </plurals>
+    <plurals name="barcelona_community_cards_answers_this_week">
+        <item quantity="one">%1$s כרטיס חדש ·</item>
+        <item quantity="other">%1$s כרטיסים חדשים ·</item>
+    </plurals>
+    <plurals name="barcelona_community_cards_member_count_footer">
+        <item quantity="one">%1$s · חבר אחד (%2$s)</item>
+        <item quantity="other">%1$s · %2$s חברים</item>
+    </plurals>
+    <plurals name="barcelona_expand_replies">
+        <item quantity="other">%1$s תשובות</item>
+    </plurals>
+    <plurals name="barcelona_live_chat_card_joined_count">
+        <item quantity="one">‏%1$d הצטרפ/ה</item>
+        <item quantity="other">‏%1$d הצטרפו</item>
+    </plurals>
+    <plurals name="barcelona_magic_word_recs_reply_label">
+        <item quantity="one">ההמלצה נוספה</item>
+        <item quantity="other">ההמלצות נוספו</item>
+    </plurals>
+    <plurals name="barcelona_magic_word_recs_summary">
+        <item quantity="one">המלצה אחת (%1$d) בתשובות:</item>
+        <item quantity="other">%1$d המלצות בתשובות:</item>
+    </plurals>
+    <plurals name="barcelona_poll_vote_row_text">
+        <item quantity="other">%1$d הצבעות</item>
+    </plurals>
+    <plurals name="barcelona_post_like_count">
+        <item quantity="other">%1$s לייקים</item>
+    </plurals>
+    <plurals name="barcelona_search_topic_recent_post_count_label">
+        <item quantity="one">פוסט %1$s שפורסם לאחרונה</item>
+        <item quantity="other">%1$s פוסטים שפורסמו לאחרונה</item>
+    </plurals>
+    <plurals name="barcelona_serp_topic_members_label">
+        <item quantity="one">חבר %1$s</item>
+        <item quantity="other">%1$s חברים</item>
+    </plurals>
+    <plurals name="basel_bottom_sheet_social_context_text_multiple_users">
+        <item quantity="one">&lt;b>%1$s&lt;/b> ועוד %2$s נוספים נמצאים ב-Edits‏</item>
+        <item quantity="other">&lt;b>%1$s&lt;/b> ועוד %2$s נוספים נמצאים ב-Edits‏‏</item>
+    </plurals>
+    <plurals name="basel_trimming_screen_time_ruler_second_label">
+        <item quantity="other">‫‫%1$d שניות</item>
+    </plurals>
+    <plurals name="basketball_score_card_points">
+        <item quantity="one">נקודה</item>
+        <item quantity="other">נקודות</item>
+    </plurals>
+    <plurals name="batch_follow_request_confirmation">
+        <item quantity="one">‏%1$s בקשת מעקב אושרה.</item>
+        <item quantity="other">%1$s בקשות מעקב אושרו.</item>
+    </plurals>
+    <plurals name="batch_follow_request_deleted_confirmation">
+        <item quantity="one">‏%1$s בקשת מעקב נמחקה.</item>
+        <item quantity="other">%1$s בקשות מעקב נמחקו.</item>
+    </plurals>
+    <plurals name="batch_fr_confirmation_failed">
+        <item quantity="one">כרגע לא ניתן לאשר את בקשת המעקב שלך. יש לנסות שוב מאוחר יותר.</item>
+        <item quantity="other">כרגע לא ניתן לאשר את בקשות המעקב שלך. יש לנסות שוב מאוחר יותר.</item>
+    </plurals>
+    <plurals name="batch_fr_deletion_completed">
+        <item quantity="one">בקשת מעקב אחת נמחקה.</item>
+        <item quantity="other">%1$s בקשות מעקב נמחקו.</item>
+    </plurals>
+    <plurals name="batch_fr_deletion_failed">
+        <item quantity="one">כרגע לא ניתן למחוק את בקשת המעקב שלך. יש לנסות שוב מאוחר יותר.</item>
+        <item quantity="other">לא ניתן למחוק את בקשות המעקב שלך כעת. נא לנסות שוב מאוחר יותר.</item>
+    </plurals>
+    <plurals name="batch_fr_deletion_in_progress">
+        <item quantity="one">המערכת מוחקת בקשת מעקב אחת. זה יכול לקחת זמן מה.</item>
+        <item quantity="other">%1$s בקשות מעקב נמחקות. זה יכול לקחת זמן מה.</item>
+    </plurals>
+    <plurals name="batch_non_recip_follow_failed">
+        <item quantity="one">בקשתך לעקוב שוב אחר משתמש זה נכשלה. יש לנסות שוב מאוחר יותר.</item>
+        <item quantity="other">בקשתך לעקוב שוב אחר משתמשים אלה נכשלה. יש לנסות שוב מאוחר יותר.</item>
+    </plurals>
+    <plurals name="batch_non_recip_remove_failed">
+        <item quantity="one">בקשתך להסיר עוקב זה נכשלה. כדאי לנסות מאוחר יותר.</item>
+        <item quantity="other">בקשתך להסיר את העוקבים האלה נכשלה. יש לנסות שוב מאוחר יותר.</item>
+    </plurals>
+    <plurals name="batch_non_recip_remove_success">
+        <item quantity="one">עוקב אחד הוסר</item>
+        <item quantity="other">%1$s עוקבים הוסרו</item>
+    </plurals>
+    <plurals name="blend_midcard_recommended_for_x_and_n_others">
+        <item quantity="one">עבור %1$s ו&lt;font face=sans-serif-medium>עוד מישהו&lt;/font></item>
+        <item quantity="other">עבור %1$s ועוד &lt;font face=sans-serif-medium>%2$s אחרים &lt;/font></item>
+    </plurals>
+    <plurals name="blend_participants_x_y_z_and_n_others">
+        <item quantity="one">&lt;b>%1$s, %2$s, %3$s&lt;/b> ו&lt;b>משתמש אחד נוסף&lt;/b> הצטרפתם לאוסף Reels הזה.</item>
+        <item quantity="other">&lt;b>%1$s, %2$s, %3$s&lt;/b> ו-&lt;b>%4$s נוספים&lt;/b> הצטרפתם לאוסף Reels הזה.</item>
+    </plurals>
+    <plurals name="blend_recommended_for_x_and_n_others">
+        <item quantity="one">הצעות עבור %1$s ו&lt;font face=sans-serif-medium>עוד אחד&lt;/font></item>
+        <item quantity="other">הצעות עבור %1$s ו-&lt;font face=sans-serif-medium>%2$s אחרים&lt;/font></item>
+    </plurals>
+    <plurals name="blend_recommended_for_x_y_and_n_others">
+        <item quantity="one">הצעות עבור %1$s, %2$s ו&lt;font face=sans-serif-medium>עוד אחד&lt;/font></item>
+        <item quantity="other">הצעות עבור %1$s, %2$s ו-&lt;font face=sans-serif-medium>%3$s אחרים&lt;/font></item>
+    </plurals>
+    <plurals name="blend_recommended_for_x_y_z_and_n_others">
+        <item quantity="one">הצעות עבור %1$s, %2$s, %3$s ו&lt;font face=sans-serif-medium>עוד אחד&lt;/font></item>
+        <item quantity="other">הצעות עבור %1$s, %2$s, %3$s ו-&lt;font face=sans-serif-medium>%4$s אחרים&lt;/font></item>
+    </plurals>
+    <plurals name="block_x_accounts_dialog_body">
+        <item quantity="one">בחרת חשבון אחד. לא תהיה לו אפשרות למצוא את הפרופיל, הפוסטים או הסטורי שלך באינסטגרם.</item>
+        <item quantity="other">בחרת %1$d חשבונות. לחשבונות הללו לא תהיה אפשרות למצוא את הפרופיל, הפוסטים או הסטוריז שלך באינסטגרם.</item>
+    </plurals>
+    <plurals name="block_x_accounts_dialog_primary_button">
+        <item quantity="one">חסימת החשבון</item>
+        <item quantity="other">חסימת חשבונות</item>
+    </plurals>
+    <plurals name="block_x_accounts_dialog_title">
+        <item quantity="one">האם לחסום חשבון אחד?</item>
+        <item quantity="other">האם לחסום %1$d חשבונות?</item>
+    </plurals>
+    <plurals name="bloom_saved_reels_count">
+        <item quantity="one">סרטון Reels אחד (%1$d)</item>
+        <item quantity="other">‏%1$d סרטוני Reels</item>
+    </plurals>
+    <plurals name="bottom_sheet_music_note_save_count">
+        <item quantity="one">השיר הזה נוסף ל-Spotify‏ על ידי אדם %1$d</item>
+        <item quantity="other">%1$d אנשים הוסיפו את השיר הזה ל-Spotify‏</item>
+    </plurals>
+    <plurals name="bottom_sheet_spotify_note_save_count">
+        <item quantity="one">אדם %1$d הוסיף שירים מהפתק שלך ל-Spotify‏</item>
+        <item quantity="other">%1$d אנשים הוסיפו שירים מהפתק שלך ל-Spotify‏</item>
+    </plurals>
+    <plurals name="bugreporter_error_not_enough_characters">
+        <item quantity="one">צריך להזין תיאור באורך של תו אחד (%1$d) לפחות</item>
+        <item quantity="other">צריך להזין תיאור באורך של %1$d תווים לפחות</item>
+    </plurals>
+    <plurals name="bugreporter_error_not_enough_words">
+        <item quantity="one">צריך להזין תיאור באורך של %1$d מילה לפחות</item>
+        <item quantity="other">צריך להזין תיאור באורך של %1$d מילים לפחות</item>
+    </plurals>
+    <plurals name="bulk_block_confirmation_toast">
+        <item quantity="one">החשבון חסום</item>
+        <item quantity="other">חשבונות חסומים</item>
+    </plurals>
+    <plurals name="carrera_review_interests_add_topics_button">
+        <item quantity="one">הוספת נושא אחד (%1$d)</item>
+        <item quantity="other">הוספת %1$d נושאים</item>
+    </plurals>
+    <plurals name="ccp_feed_comments_feedback_for_consumers">
+        <item quantity="one">תגובה אחת (%1$s) מפייסבוק</item>
+        <item quantity="other">‏%1$s תגובות מפייסבוק</item>
+    </plurals>
+    <plurals name="ccp_feed_comments_feedback_for_producers">
+        <item quantity="one">צפייה בתגובה אחת (%1$s) בפייסבוק</item>
+        <item quantity="other">צפייה ב-%1$s תגובות מפייסבוק</item>
+    </plurals>
+    <plurals name="ccp_feed_likes_and_reaction_feedback_for_consumers">
+        <item quantity="one">רגש אחד (%1$s) מפייסבוק</item>
+        <item quantity="other">‏%1$s רגשות מפייסבוק</item>
+    </plurals>
+    <plurals name="ccp_feed_likes_and_reaction_feedback_for_producers">
+        <item quantity="one">צפייה ברגש אחד (%1$s) מפייסבוק</item>
+        <item quantity="other">צפייה ב-%1$s רגשות מפייסבוק</item>
+    </plurals>
+    <plurals name="channel_label">
+        <item quantity="one">ערוץ</item>
+        <item quantity="other">ערוצים</item>
+    </plurals>
+    <plurals name="channel_performance_recommended_actions_weekly_goal_completed_subtitle">
+        <item quantity="one">השלמת את כל הפעולות לשבוע הזה. כדאי לחזור בעוד יום %1$s כדי לקבל המלצות חדשות לפעולות.</item>
+        <item quantity="other">השלמת את כל הפעולות לשבוע הזה. כדאי לחזור בעוד %1$s ימים כדי לקבל המלצות חדשות לפעולות.</item>
+    </plurals>
+    <plurals name="channels_context_line">
+        <item quantity="other">%1$s • %2$s משתתפים</item>
+    </plurals>
+    <plurals name="channels_context_line_without_type">
+        <item quantity="one">%1$s חבר/ה</item>
+        <item quantity="other">%1$s חברים</item>
+    </plurals>
+    <plurals name="chat_badge">
+        <item quantity="one">"צ'אט אחד"</item>
+        <item quantity="other">"%1$d שיחות צ'אט"</item>
+    </plurals>
+    <plurals name="clips_follow_prompt_followed_by_others_you_know">
+        <item quantity="one">במעקב של &lt;font face=sans-serif-medium>מישהו אחד (%1$s)&lt;/font> שמוכר לך</item>
+        <item quantity="other">במעקב של &lt;font face=sans-serif-medium>%1$s אנשים אחרים&lt;/font> שמוכרים לך</item>
+    </plurals>
+    <plurals name="clips_follow_prompt_mutuals">
+        <item quantity="one">אחד (%1$s) משותף</item>
+        <item quantity="other">‏%1$s משותפים</item>
+    </plurals>
+    <plurals name="clips_hidden_products_attribution_text">
+        <item quantity="one">מוצר אחד (%1$d) מוסתר</item>
+        <item quantity="other">%1$d מוצרים מוסתרים</item>
+    </plurals>
+    <plurals name="clips_only_preloading_suggested_fix">
+        <item quantity="one">הצעה אחת לתיקון</item>
+        <item quantity="other">%1$d הצעות לתיקונים</item>
+    </plurals>
+    <plurals name="clips_question_sticker_response_count_text">
+        <item quantity="one">תגובה אחת</item>
+        <item quantity="two">שתי תגובות</item>
+        <item quantity="other">%1$d תגובות</item>
+    </plurals>
+    <plurals name="clips_reshare_series_episode_count">
+        <item quantity="one">%1$d פרקים</item>
+        <item quantity="other">‏%1$d פרקים</item>
+    </plurals>
+    <plurals name="clips_snippets_attribution_label">
+        <item quantity="one">רכיבים של {username1}</item>
+        <item quantity="other">רכיבים של {username1} ושל {count} אנשים אחרים</item>
+    </plurals>
+    <plurals name="clips_timeline_auto_mix_clips_remaining">
+        <item quantity="one">נשאר %1$s קליפ</item>
+        <item quantity="other">נותרו %1$s קליפים</item>
+    </plurals>
+    <plurals name="clips_timeline_auto_mix_completed_toast">
+        <item quantity="one">השמע עודכן בקליפ %1$d</item>
+        <item quantity="other">השמע עודכן ב-%1$d קליפים</item>
+    </plurals>
+    <plurals name="clips_timeline_auto_mix_sheet_adjust_volume">
+        <item quantity="one">כוונון עוצמת הקול בקליפ %1$d</item>
+        <item quantity="other">כוונון עוצמת הקול ב-%1$d קליפים</item>
+    </plurals>
+    <plurals name="clips_timeline_auto_mix_sheet_remove_noise">
+        <item quantity="one">הסרת רעש מקליפ אחד (%1$d)</item>
+        <item quantity="other">הסרת רעש מ-%1$d קליפים</item>
+    </plurals>
+    <plurals name="clips_timeline_block_pick_count_msg">
+        <item quantity="one">כדי להשתמש בשילוב הזה, צריך לבחור פריט אחד (%1$d)</item>
+        <item quantity="other">כדי להשתמש בשילוב הזה, צריך לבחור %1$d פריטים</item>
+    </plurals>
+    <plurals name="clips_timeline_bottomsheet_suggested_fix">
+        <item quantity="one">‏%1$s הצעה לתיקון</item>
+        <item quantity="other">‏%1$s הצעות לתיקונים</item>
+    </plurals>
+    <plurals name="clips_watch_full_video_view_count">
+        <item quantity="one">צפייה %1$s</item>
+        <item quantity="other">%1$s צפיות</item>
+    </plurals>
+    <plurals name="collaborators_and_n_others">
+        <item quantity="one">ועוד &lt;b>%1$s %2$sנוספים&lt;/b></item>
+        <item quantity="other">ועוד &lt;b>%1$s %2$sנוסף&lt;/b></item>
+    </plurals>
+    <plurals name="collaborators_w_and_n_others">
+        <item quantity="one">%1$s ועוד &lt;b>%2$s %3$sנוסף&lt;/b></item>
+        <item quantity="other">%1$s ועוד &lt;b>%2$s %3$s נוספים&lt;/b></item>
+    </plurals>
+    <plurals name="collection_post_count">
+        <item quantity="one">פוסט אחד</item>
+        <item quantity="other">%1$d פוסטים</item>
+    </plurals>
+    <plurals name="comment_badge">
+        <item quantity="one">תגובה אחת</item>
+        <item quantity="other">%1$d תגובות</item>
+    </plurals>
+    <plurals name="comment_prompt_interactive_cta_reply_count">
+        <item quantity="one">תשובה %1$s</item>
+        <item quantity="other">%1$s תשובות</item>
+    </plurals>
+    <plurals name="comment_prompt_reply_count">
+        <item quantity="one">תשובה · תשובה אחת (%1$s)</item>
+        <item quantity="other">תשובה · %1$s תשובות</item>
+    </plurals>
+    <plurals name="commented_by_x_and_n_others">
+        <item quantity="one">%1$s &lt;b> ואדם נוסף &lt;/b> הגיבו</item>
+        <item quantity="other">%1$s &lt;b> ו-%2$s אחרים &lt;/b> הגיבו</item>
+    </plurals>
+    <plurals name="commented_by_x_y_z_and_n_others">
+        <item quantity="one">%1$s, %2$s, %3$s &lt;b> ואדם נוסף &lt;/b> הגיבו</item>
+        <item quantity="other">%1$s, %2$s, %3$s &lt;b> ו-%4$s אחרים &lt;/b> הגיבו</item>
+    </plurals>
+    <plurals name="commerce_page_free_returns_within_days">
+        <item quantity="other">&lt;b>החזרות בחינם&lt;/b> תוך %1$d ימים</item>
+    </plurals>
+    <plurals name="commerce_page_grid_tile_color_count">
+        <item quantity="other">%1$d צבעים</item>
+    </plurals>
+    <plurals name="commerce_page_merchant_follower_count">
+        <item quantity="one">· עוקב אחד (%1$s)</item>
+        <item quantity="other">‏· %1$s עוקבים</item>
+    </plurals>
+    <plurals name="commerce_page_promo_ends_in_days">
+        <item quantity="one">יסתיים בעוד יום %1$d</item>
+        <item quantity="other">יסתיים בעוד %1$d ימים</item>
+    </plurals>
+    <plurals name="commerce_page_reviews_count">
+        <item quantity="other">‫%1$d ביקורות</item>
+    </plurals>
+    <plurals name="commerce_page_reviews_star_count">
+        <item quantity="one">‫%1$d כוכב</item>
+        <item quantity="other">‫%1$d כוכבים</item>
+    </plurals>
+    <plurals name="commerce_page_seller_follower_count">
+        <item quantity="other">%1$s עוקבים</item>
+    </plurals>
+    <plurals name="countdown_sticker_day">
+        <item quantity="one">יום</item>
+        <item quantity="other">ימים</item>
+    </plurals>
+    <plurals name="countdown_sticker_hour">
+        <item quantity="one">שעה</item>
+        <item quantity="other">שעות</item>
+    </plurals>
+    <plurals name="countdown_sticker_minute">
+        <item quantity="one">דקה</item>
+        <item quantity="other">דקות</item>
+    </plurals>
+    <plurals name="countdown_sticker_month">
+        <item quantity="one">חודש</item>
+        <item quantity="other">חודשים</item>
+    </plurals>
+    <plurals name="countdown_sticker_second">
+        <item quantity="one">שנייה</item>
+        <item quantity="other">שניות</item>
+    </plurals>
+    <plurals name="countdown_timer_days_remaining">
+        <item quantity="other">מסתיים בעוד %1$d ימים</item>
+    </plurals>
+    <plurals name="cutout_anything_sticker_not_saved_due_to_max_saved_limit_description">
+        <item quantity="one">ניתן לשמור רק מדבקה מותאמת אישית %1$s</item>
+        <item quantity="other">ניתן לשמור רק %1$s מדבקות מותאמות אישית</item>
+    </plurals>
+    <plurals name="cutouts_multi_attribution_sheet_option">
+        <item quantity="one">הצגת מדבקה חתוכה</item>
+        <item quantity="other">הצגת מדבקות חתוכות</item>
+    </plurals>
+    <plurals name="desktop_browser_tasks_count">
+        <item quantity="one">%1$d משימת דפדפן</item>
+        <item quantity="other">%1$d משימות דפדפן</item>
+    </plurals>
+    <plurals name="dialog_user_bulk_unblocked_title">
+        <item quantity="one">חסימת חשבון אחד (%1$d) בוטלה</item>
+        <item quantity="other">חסימת %1$d חשבונות בוטלה</item>
+    </plurals>
+    <plurals name="direct_activity_indicator_seen_by_count">
+        <item quantity="other">נראתה יל ידי %1$s</item>
+    </plurals>
+    <plurals name="direct_add_member_dialog_message_without_all">
+        <item quantity="one">ההודעות הקודמות משיחה זו יוצגו ל%1$s.</item>
+        <item quantity="other">הם יראו הודעות קודמות משיחה זו.</item>
+    </plurals>
+    <plurals name="direct_blocked_users_in_channel_title">
+        <item quantity="one">מישהו שחסמת נמצא בערוץ הזה</item>
+        <item quantity="other">%1$d חשבונות שחסמת נמצאים בערוץ זה</item>
+    </plurals>
+    <plurals name="direct_blocked_users_in_community_chat_title">
+        <item quantity="one">"מישהו שחסמת נמצא בצ'אט זה"</item>
+        <item quantity="other">"בצ'אט הזה יש %1$d חשבונות שחסמת"</item>
+    </plurals>
+    <plurals name="direct_blocked_users_in_group_title">
+        <item quantity="one">"מישהו שחסמת נמצא בצ'אט הזה"</item>
+        <item quantity="other">"%1$d חשבונות שחסמת נמצאים בצ'אט הזה"</item>
+    </plurals>
+    <plurals name="direct_broadcast_chats_max_collaborators_message">
+        <item quantity="one">יכולים להיות רק %1$d משתתפים בערוץ בכל פעם.</item>
+        <item quantity="other">יכולים להיות רק %1$d משתתפים במקביל בערוץ.</item>
+    </plurals>
+    <plurals name="direct_community_chat_join_requests">
+        <item quantity="one">"בקשת הצטרפות לצ'אט (%1$s)"</item>
+        <item quantity="other">"בקשות הצטרפות לצ'אט (%1$s)"</item>
+    </plurals>
+    <plurals name="direct_community_chat_sticker_subtitle">
+        <item quantity="one">"צ'אט של הקהילה • חבר %1$s"</item>
+        <item quantity="other">"צ'אט של הקהילה • %1$s חברים"</item>
+    </plurals>
+    <plurals name="direct_community_chat_waitlist">
+        <item quantity="other">רשימת המתנה (%1$s)</item>
+    </plurals>
+    <plurals name="direct_cutout_stickers_deletion_dialog_message">
+        <item quantity="one">כל סרטוני ה-Reels והסטוריז שיצרו אחרים עם המדבקה הזו יימחקו. סרטוני Reels וסטוריז שיצרת לא יימחקו, אך לא תהיה לך גישה למדבקה וגם לא אפשרות להשתמש בה שוב.</item>
+        <item quantity="other">כל סרטוני ה-Reels והסטוריז שיצרו אחרים עם המדבקות האלה יימחקו. סרטוני Reels וסטוריז שיצרת לא יימחקו, אבל לא תהיה לך גישה למדבקות וגם לא אפשרות להשתמש בהן שוב.</item>
+    </plurals>
+    <plurals name="direct_cutout_stickers_deletion_dialog_title">
+        <item quantity="one">למחוק את המדבקה?</item>
+        <item quantity="other">למחוק %1$d מדבקות?</item>
+    </plurals>
+    <plurals name="direct_cutout_stickers_deletion_failed">
+        <item quantity="one">מחיקת %1$d מדבקה נכשלה. אפשר לנסות שוב.</item>
+        <item quantity="other">המחיקה של %1$d מדבקות נכשלה. אפשר לנסות שוב.</item>
+    </plurals>
+    <plurals name="direct_delete_message_toast">
+        <item quantity="one">הודעה אחת (%1$d) נמחקה אצלך.</item>
+        <item quantity="other">%1$d הודעות נמחקו בשבילך.</item>
+    </plurals>
+    <plurals name="direct_digest_is_active_x_hours_ago">
+        <item quantity="one">סטטוס פעיל לפני שעה</item>
+        <item quantity="other">פעיל לפני %1$d שעות</item>
+    </plurals>
+    <plurals name="direct_digest_is_active_x_mins_ago">
+        <item quantity="one">סטטוס פעיל לפני דקה</item>
+        <item quantity="other">סטטוס פעיל לפני %1$d דקות</item>
+    </plurals>
+    <plurals name="direct_faq_import_bottom_button_footer">
+        <item quantity="one">יש לבחור שאלה אחת לכל היותר</item>
+        <item quantity="other">יש לבחור %1$d שאלות לכל היותר</item>
+    </plurals>
+    <plurals name="direct_faq_import_max_limit_reached_message">
+        <item quantity="one">לא ניתן לייבא מעל שאלה אחת</item>
+        <item quantity="other">לא ניתן לייבא מעל %1$d שאלות</item>
+    </plurals>
+    <plurals name="direct_feature_limits_blocked_composer_title_days">
+        <item quantity="one">אין לך אפשרות לשלוח הודעות למשך %1$s יום</item>
+        <item quantity="other">אין לך אפשרות לשלוח הודעות למשך %1$s ימים</item>
+    </plurals>
+    <plurals name="direct_feature_limits_blocked_composer_title_hours">
+        <item quantity="one">אין לך אפשרות לשלוח הודעות למשך %1$s שעה</item>
+        <item quantity="other">אין לך אפשרות לשלוח הודעות למשך %1$s שעות</item>
+    </plurals>
+    <plurals name="direct_fragment_broadcast_chats_members_subtitle">
+        <item quantity="one">חבר %1$s</item>
+        <item quantity="other">%1$s חברים</item>
+    </plurals>
+    <plurals name="direct_frequently_asked_questions_headline_in_feed">
+        <item quantity="one">שאלה נפוצה</item>
+        <item quantity="other">שאלות נפוצות</item>
+    </plurals>
+    <plurals name="direct_inbox_discovery_channels_custom_snippet_social_context">
+        <item quantity="one">%1$s + חבר אחד נוסף הצטרפו</item>
+        <item quantity="other">%1$s + %2$s חברים הצטרפו</item>
+    </plurals>
+    <plurals name="direct_max_recipients_reached_body">
+        <item quantity="other">המספר הכולל של אנשים שיכולים להיות בקבוצה הוא %1$s. יש להגביל את מספר האנשים ל-%1$s, כולל את עצמך, כדי לסיים ליצור קבוצה זו.</item>
+    </plurals>
+    <plurals name="direct_media_composer_send_button_description">
+        <item quantity="one">שליחה</item>
+        <item quantity="other">לשלוח %1$s</item>
+    </plurals>
+    <plurals name="direct_message_pending_secondary_title">
+        <item quantity="one">התוקף יפוג בעוד יום אחד (%1$s)</item>
+        <item quantity="other">התוקף יפוג בעוד %1$s ימים</item>
+    </plurals>
+    <plurals name="direct_messages">
+        <item quantity="one">הודעה אחת</item>
+        <item quantity="other">%1$d הודעות</item>
+    </plurals>
+    <plurals name="direct_notification_summary_more_messages">
+        <item quantity="one">%1$d הודעה נוספת</item>
+        <item quantity="other">%1$d הודעות נוספות</item>
+    </plurals>
+    <plurals name="direct_pending_group_messages_banner_expired">
+        <item quantity="one">"המשתמש %1$s הוסר כי הוא לא התחיל לעקוב אחריך תוך 7 ימים מהצירוף לצ'אט."</item>
+        <item quantity="other">"המשתמשים %1$s הוסרו כי הם לא עקבו אחריך בתוך 7 ימים מהצירוף לצ'אט."</item>
+    </plurals>
+    <plurals name="direct_pending_group_messages_banner_pending">
+        <item quantity="other">ההצטרפות של %1$s בהמתנה, והיא תבוטל תוך 7 ימים אם הם לא יעקבו אחריך. יכול להיות שמעקב ממך יעזור.</item>
+    </plurals>
+    <plurals name="direct_pending_requests_action_bar">
+        <item quantity="one">בקשה %1$d</item>
+        <item quantity="other">%1$d בקשות</item>
+    </plurals>
+    <plurals name="direct_permissions_choice_delete_revamp_bottom_sheet_body">
+        <item quantity="one">"כמו כן אפשר להסתיר הודעות חדשות בצ'אט על ידי שליחה אוטומטית שלהן לתיקיית בקשות נסתרת."</item>
+        <item quantity="other">"כמו כן אפשר להסתיר הודעות חדשות בצ'אטים האלה על ידי שליחה אוטומטית שלהן לתיקיית בקשות נסתרת."</item>
+    </plurals>
+    <plurals name="direct_permissions_choice_delete_revamp_bottom_sheet_body_spam">
+        <item quantity="one">"אפשר גם להסתיר הודעות חדשות בצ'אט על ידי שליחה אוטומטית שלהן לתיקיית הספאם."</item>
+        <item quantity="other">"אפשר גם להסתיר הודעות חדשות בצ'אטים האלה על ידי שליחה אוטומטית שלהן לתיקיית הספאם."</item>
+    </plurals>
+    <plurals name="direct_permissions_choice_delete_revamp_bottom_sheet_title">
+        <item quantity="one">למחוק את בקשת ההודעה?</item>
+        <item quantity="other">למחוק את הבקשות להודעות?</item>
+    </plurals>
+    <plurals name="direct_permissions_choice_delete_x_chats">
+        <item quantity="one">"האם למחוק את הצ'אט לצמיתות?"</item>
+        <item quantity="other">"האם למחוק %1$d צ'אטים לצמיתות?"</item>
+    </plurals>
+    <plurals name="direct_permissions_inviter_follower_count_with_string_parameter">
+        <item quantity="one">עוקב אחד</item>
+        <item quantity="other">%1$s עוקבים</item>
+    </plurals>
+    <plurals name="direct_poll_message_total_votes_text">
+        <item quantity="one">%1$s הצבעה</item>
+        <item quantity="other">%1$s הצבעות</item>
+    </plurals>
+    <plurals name="direct_scheduled_message_bar_header">
+        <item quantity="one">הודעה מתוזמנת %1$d</item>
+        <item quantity="other">%1$d הודעות מתוזמנות</item>
+    </plurals>
+    <plurals name="direct_search_see_all_threads">
+        <item quantity="one">להציג הכול %1$d</item>
+        <item quantity="other">להציג הכול (%1$d)</item>
+    </plurals>
+    <plurals name="direct_thread_agents_requests_title">
+        <item quantity="other">בקשות הצטרפות של סוכני Muse‏ (%1$d)</item>
+    </plurals>
+    <plurals name="direct_thread_agents_section_title">
+        <item quantity="other">סוכני Muse (%1$d)</item>
+    </plurals>
+    <plurals name="direct_thread_n_new_messages">
+        <item quantity="one">הודעה חדשה אחת</item>
+        <item quantity="other">%1$d הודעות חדשות</item>
+    </plurals>
+    <plurals name="direct_thread_n_unwatched_reels">
+        <item quantity="one">סרטון Reels אחד שלא ראית</item>
+        <item quantity="other">%1$d סרטוני Reels שלא ראית</item>
+    </plurals>
+    <plurals name="direct_threads">
+        <item quantity="one">"צ'אט אחד"</item>
+        <item quantity="other">"%1$d שיחות צ'אט"</item>
+    </plurals>
+    <plurals name="direct_welcome_message_edit_character_limit_reached_error">
+        <item quantity="one">"הודעת 'ברוכים הבאים' מוגבלת לתו אחד."</item>
+        <item quantity="other">"הודעת 'ברוכים הבאים' זו מוגבלת ל-%1$d תווים."</item>
+    </plurals>
+    <plurals name="distribution_chart_views_text">
+        <item quantity="one">צפייה אחת (%1$s)</item>
+        <item quantity="other">%1$s צפיות</item>
+    </plurals>
+    <plurals name="dmm_after_viewed_action_log_turn_on_message_expiration_duration_days_for_after_send_messages">
+        <item quantity="one">הודעות חדשות ייעלמו יום %1$d לאחר השליחה שלהן.</item>
+        <item quantity="other">הודעות חדשות ייעלמו %1$d ימים לאחר השליחה שלהן.</item>
+    </plurals>
+    <plurals name="dmm_after_viewed_action_log_turn_on_message_expiration_duration_days_for_after_viewed_messages">
+        <item quantity="one">הודעות ורגשות חדשים ייעלמו יום אחד אחרי שכולם ראו אותם.</item>
+        <item quantity="two">הודעות ורגשות חדשים ייעלמו יומיים אחרי שכולם ראו אותם.</item>
+        <item quantity="many">הודעות ורגשות חדשים ייעלמו %1$d יום אחרי שכולם ראו אותם.</item>
+        <item quantity="other">הודעות ורגשות חדשים ייעלמו %1$d ימים אחרי שכולם ראו אותם.</item>
+    </plurals>
+    <plurals name="dmm_after_viewed_action_log_turn_on_message_expiration_duration_hours_for_after_send_messages">
+        <item quantity="one">הודעות חדשות ייעלמו שעה %1$d לאחר השליחה שלהן.</item>
+        <item quantity="other">הודעות חדשות ייעלמו %1$d שעות לאחר השליחה שלהן.</item>
+    </plurals>
+    <plurals name="dmm_after_viewed_action_log_turn_on_message_expiration_duration_hours_for_after_viewed_messages">
+        <item quantity="one">הודעות ורגשות חדשים ייעלמו שעה אחרי שכולם ראו אותם.</item>
+        <item quantity="two">הודעות ורגשות חדשים ייעלמו שעתיים אחרי שכולם ראו אותם.</item>
+        <item quantity="other">הודעות ורגשות חדשים ייעלמו %1$d שעות אחרי שכולם ראו אותם.</item>
+    </plurals>
+    <plurals name="dmm_after_viewed_action_log_turn_on_message_expiration_duration_minutes_for_after_send_messages">
+        <item quantity="one">הודעות חדשות ייעלמו דקה %1$d לאחר השליחה שלהן.</item>
+        <item quantity="other">הודעות חדשות ייעלמו %1$d דקות לאחר השליחה שלהן.</item>
+    </plurals>
+    <plurals name="dmm_after_viewed_action_log_turn_on_message_expiration_duration_minutes_for_after_viewed_messages">
+        <item quantity="other">הודעות ורגשות חדשים ייעלמו %1$d דקות אחרי שכולם ראו אותם.</item>
+    </plurals>
+    <plurals name="dmm_after_viewed_action_log_turn_on_message_expiration_duration_seconds_for_after_send_messages">
+        <item quantity="one">הודעות חדשות ייעלמו שנייה %1$d לאחר השליחה שלהן.</item>
+        <item quantity="other">הודעות חדשות ייעלמו לאחר %1$d שניות מרגע שליחתן.</item>
+    </plurals>
+    <plurals name="dmm_after_viewed_action_log_turn_on_message_expiration_duration_seconds_for_after_viewed_messages">
+        <item quantity="other">הודעות ורגשות חדשים ייעלמו %1$d שניות אחרי שכולם ראו אותם.</item>
+    </plurals>
+    <plurals name="ends_in">
+        <item quantity="other">מסתיים בעוד %1$s</item>
+    </plurals>
+    <plurals name="ends_on">
+        <item quantity="other">מסתיים ב-%1$s</item>
+    </plurals>
+    <plurals name="event_join_requests_banner_body">
+        <item quantity="one">"בקשה אחת (%1$d) להצטרף לצ'אט הקבוצתי הזה."</item>
+        <item quantity="other">"‏%1$d בקשות הצטרפות לצ'אט הקבוצתי הזה."</item>
+    </plurals>
+    <plurals name="exo_controls_fastforward_by_amount_description">
+        <item quantity="one">הרצה %d שניות קדימה</item>
+        <item quantity="two">הרצה %d שניות קדימה</item>
+        <item quantity="other">הרצה %d שניות קדימה</item>
+    </plurals>
+    <plurals name="exo_controls_rewind_by_amount_description">
+        <item quantity="one">הרצה %d שניות אחורה</item>
+        <item quantity="two">הרצה %d שניות אחורה</item>
+        <item quantity="other">הרצה %d שניות אחורה</item>
+    </plurals>
+    <plurals name="feed_products_hidden_row">
+        <item quantity="one">מוצר אחד (%1$d) מוסתר מהפוסט הזה</item>
+        <item quantity="other">%1$d מוצרים מוסתרים מהפוסט הזה</item>
+    </plurals>
+    <plurals name="feed_shopping_pill_shop_products">
+        <item quantity="one">קניית המוצר</item>
+        <item quantity="other">קניית המוצרים</item>
+    </plurals>
+    <plurals name="find_similar_detected_products">
+        <item quantity="one">נמצא מוצר אחד (%1$d)</item>
+        <item quantity="other">נמצאו %1$d מוצרים</item>
+    </plurals>
+    <plurals name="follow_badge">
+        <item quantity="one">עוקב אחד</item>
+        <item quantity="other">%1$d עוקבים</item>
+    </plurals>
+    <plurals name="follow_count">
+        <item quantity="one">מעקב אחד</item>
+        <item quantity="other">%1$d עוקבים</item>
+    </plurals>
+    <plurals name="followed_by_x_and_n_others">
+        <item quantity="one">במעקב של %1$s ועוד &lt;font face=sans-serif-medium>אדם נוסף&lt;/font></item>
+        <item quantity="other">במעקב של %1$s ועוד &lt;font face=sans-serif-medium>%2$s נוספים&lt;/font></item>
+    </plurals>
+    <plurals name="followed_by_x_plus_n">
+        <item quantity="one">במעקב של %1$s ואדם נוסף</item>
+        <item quantity="other">במעקב של %1$s ועוד %2$s</item>
+    </plurals>
+    <plurals name="followed_by_x_plus_n_others">
+        <item quantity="one">במעקב של %1$s&lt;font face=sans-serif-medium> ועוד אחד&lt;/font></item>
+        <item quantity="other">במעקב של %1$s&lt;font face=sans-serif-medium> +%2$s אחרים&lt;/font></item>
+    </plurals>
+    <plurals name="followed_by_x_y_and_n_others">
+        <item quantity="one">%1$s, %2$s ו&lt;font face=sans-serif-medium>אדם אחד אחר&lt;/font> עוקבים</item>
+        <item quantity="other">%1$s, %2$s ו-&lt;font face=sans-serif-medium>%3$s אחרים&lt;/font> עוקבים</item>
+    </plurals>
+    <plurals name="followed_by_x_y_z_and_n_others">
+        <item quantity="one">במעקב של %1$s, %2$s, %3$s ועוד &lt;font face=sans-serif-medium>אדם נוסף&lt;/font></item>
+        <item quantity="other">%1$s, %2$s ו-%3$s&lt;font face=sans-serif-medium>%4$s אחרים&lt;/font> עוקבים</item>
+    </plurals>
+    <plurals name="followers_with_count">
+        <item quantity="one">מספר עוקבים: %1$s</item>
+        <item quantity="other">%1$s עוקבים</item>
+    </plurals>
+    <plurals name="following_tab_limited_list_footer_text">
+        <item quantity="one">ועוד %1$s&lt;/b>&lt;b></item>
+        <item quantity="other">ועוד &lt;b>%1$s נוספים&lt;/b></item>
+    </plurals>
+    <plurals name="friend_apps_instants_new_count">
+        <item quantity="one">‏%1$d חדשים</item>
+        <item quantity="other">‏‏%1$d חדשים</item>
+    </plurals>
+    <plurals name="friend_apps_notes_new_count">
+        <item quantity="other">‏‏%1$d חדשים</item>
+    </plurals>
+    <plurals name="friend_map_event_liked_by_formatted_count">
+        <item quantity="other">סומן בלייק על ידי %1$s</item>
+    </plurals>
+    <plurals name="friend_map_event_liked_by_username_and_others">
+        <item quantity="other">‏%1$s ועוד %2$s אנשים סימנו לייק</item>
+    </plurals>
+    <plurals name="full_screen_reel_reshare_attribution_others_label">
+        <item quantity="other">%1$s ו-%2$d אנשים נוספים</item>
+    </plurals>
+    <plurals name="gallery_formats_picker_edit_selection_n_photos">
+        <item quantity="one">תמונה %1$d</item>
+        <item quantity="other">%1$d תמונות</item>
+    </plurals>
+    <plurals name="gallery_formats_picker_edit_selection_n_photos_one_video">
+        <item quantity="one">תמונה %1$d וסרטון אחד</item>
+        <item quantity="two">שתי תמונות וסרטון אחד</item>
+        <item quantity="other">%1$d תמונות וסרטון אחד</item>
+    </plurals>
+    <plurals name="gallery_formats_picker_edit_selection_n_videos">
+        <item quantity="one">סרטון אחד</item>
+        <item quantity="two">שני סרטונים</item>
+        <item quantity="other">%1$d סרטונים</item>
+    </plurals>
+    <plurals name="gallery_formats_picker_edit_selection_one_photo_n_videos">
+        <item quantity="one">תמונה אחת וסרטון %1$d</item>
+        <item quantity="other">תמונה אחת ו-%1$d סרטונים</item>
+    </plurals>
+    <plurals name="gallery_reframe_replace_x_clips">
+        <item quantity="one">להחליף %1$d קליפ</item>
+        <item quantity="other">להחליף %1$d קליפים</item>
+    </plurals>
+    <plurals name="gallery_unplayable_media_some_left_message">
+        <item quantity="one">לא ניתן לערוך סרטון אחד (%1$d) במכשיר זה והוא הוסר. שאר הפריטים יתווספו.</item>
+        <item quantity="other">לא ניתן לערוך %1$d סרטונים במכשיר זה והם הוסרו. שאר הפריטים יתווספו.</item>
+    </plurals>
+    <plurals name="game_hub_catalog_play_count">
+        <item quantity="one">הפעלה אחת (%1$s)</item>
+        <item quantity="other">‏%1$s הפעלות</item>
+    </plurals>
+    <plurals name="game_hub_high_score">
+        <item quantity="one">שיא: %1$s נקודה</item>
+        <item quantity="other">שיא: %1$s נקודות</item>
+    </plurals>
+    <plurals name="granted_extension_time_hours">
+        <item quantity="one">עוד שעה %1$d</item>
+        <item quantity="other">עוד %1$d שעות</item>
+    </plurals>
+    <plurals name="granted_extension_time_minutes">
+        <item quantity="other">עוד %1$d דקות</item>
+    </plurals>
+    <plurals name="grid_carousel_n_photos_one_video">
+        <item quantity="one">תמונה %1$d וסרטון אחד של %2$s בשורה %3$d, עמודה %4$d</item>
+        <item quantity="other">%1$d תמונות וסרטון אחד של %2$s בשורה %3$d, עמודה %4$d</item>
+    </plurals>
+    <plurals name="grid_carousel_one_photo_n_videos">
+        <item quantity="one">תמונה אחת וסרטון %1$d של %2$s בשורה %3$d, עמודה %4$d</item>
+        <item quantity="other">תמונה אחת ו-%1$d סרטונים של %2$s בשורה %3$d, עמודה %4$d</item>
+    </plurals>
+    <plurals name="group_follower_heading">
+        <item quantity="one">עוקב/ת 1</item>
+        <item quantity="other">%1$sעוקבים</item>
+    </plurals>
+    <plurals name="group_link_preview_subscribers">
+        <item quantity="other">%1$d מנויים</item>
+    </plurals>
+    <plurals name="hall_pass_followers_count">
+        <item quantity="one">עוקב אחד</item>
+        <item quantity="other">%1$d עוקבים</item>
+    </plurals>
+    <plurals name="hatch_agent_permission_checkout_expires_in_hours">
+        <item quantity="one">התוקף יפוג בעוד שעה אחת (%1$d)</item>
+        <item quantity="other">התוקף יפוג בעוד %1$d שעות</item>
+    </plurals>
+    <plurals name="hatch_agent_permission_checkout_expires_in_minutes">
+        <item quantity="one">יפוג בעוד %1$d דקות</item>
+        <item quantity="other">התוקף יפוג בעוד %1$d דקות</item>
+    </plurals>
+    <plurals name="hatch_agent_permission_composer_review">
+        <item quantity="one">יש משימה שדורשת בדיקה</item>
+        <item quantity="other">‏%1$d משימות מחכות לבדיקה</item>
+    </plurals>
+    <plurals name="hatch_agent_permission_flight_passenger_count">
+        <item quantity="one">נוסע %1$d</item>
+        <item quantity="other">%1$d נוסעים</item>
+    </plurals>
+    <plurals name="hatch_agent_permission_pending_card_text">
+        <item quantity="one">משימה אחת (%1$d) מחכה לבדיקה</item>
+        <item quantity="other">‏%1$d משימות מחכות לבדיקה</item>
+    </plurals>
+    <plurals name="hatch_agent_permission_shopify_item_count">
+        <item quantity="one">פריט אחד (%1$d)</item>
+        <item quantity="other">%1$d פריטים</item>
+    </plurals>
+    <plurals name="hatch_chat_inbox_unread">
+        <item quantity="one">‫%1$d הודעה שלא נקראה</item>
+        <item quantity="other">‏‏‏%1$d הודעות שלא נקראו</item>
+    </plurals>
+    <plurals name="hatch_connector_catalog_custom_count">
+        <item quantity="one">חיבור אחד (%1$d)</item>
+        <item quantity="other">‏%1$d חיבורים</item>
+    </plurals>
+    <plurals name="hatch_facepile_one_friend_and_others">
+        <item quantity="one">%1$s ו-%2$d אדם נוסף נמצאים ב-Muse.</item>
+        <item quantity="other">%1$s ו-%2$d אנשים נוספים נמצאים ב-Muse.</item>
+    </plurals>
+    <plurals name="hatch_facepile_three_friends_and_others">
+        <item quantity="one">%1$s,‏ %2$s,‏ %3$s ו-%4$d נוסף נמצאים ב-Muse.</item>
+        <item quantity="other">%1$s, %2$s, %3$s ו-%4$d נוספים נמצאים ב-Muse.</item>
+    </plurals>
+    <plurals name="hatch_facepile_two_friends_and_others">
+        <item quantity="one">%1$s,‏ %2$s ו-%3$d נוסף נמצאים ב-Muse.</item>
+        <item quantity="other">%1$s, %2$s ו-%3$d נוספים נמצאים ב-Muse.</item>
+    </plurals>
+    <plurals name="hatch_flight_details_carry_on_bags">
+        <item quantity="one">טרולי אחד (%1$d)</item>
+        <item quantity="other">‏%1$d מזוודות טרולי</item>
+    </plurals>
+    <plurals name="hatch_flight_details_checked_bags">
+        <item quantity="other">%1$d מזוודות</item>
+    </plurals>
+    <plurals name="hatch_flight_stops">
+        <item quantity="one">עצירה אחת (%1$d)</item>
+        <item quantity="other">%1$d עצירות</item>
+    </plurals>
+    <plurals name="hatch_generic_list_flight_stops">
+        <item quantity="one">עצירה %1$d</item>
+        <item quantity="other">%1$d עצירות</item>
+    </plurals>
+    <plurals name="hatch_image_options_multi_selection_message">
+        <item quantity="one">אפשרות %1$s</item>
+        <item quantity="other">אפשרויות %1$s</item>
+    </plurals>
+    <plurals name="hatch_image_options_use_images">
+        <item quantity="one">שימוש בתמונה %1$d</item>
+        <item quantity="other">שימוש ב-%1$d תמונות</item>
+    </plurals>
+    <plurals name="hatch_pdp_returns_free_for_days">
+        <item quantity="one">החזרות בחינם למשך יום אחד (%1$d)</item>
+        <item quantity="other">החזרות בחינם למשך %1$d ימים</item>
+    </plurals>
+    <plurals name="hatch_pdp_returns_window">
+        <item quantity="other">החזרות בטווח של %1$d ימים</item>
+    </plurals>
+    <plurals name="hatch_permission_expiry_hours">
+        <item quantity="one">תוקף הכרטיס הזמני יפוג בעוד שעה אחת (%1$d)</item>
+        <item quantity="other">תוקף הכרטיס הזמני יפוג בעוד %1$d שעות</item>
+    </plurals>
+    <plurals name="hatch_product_items_count">
+        <item quantity="one">פריט אחד (%1$d)</item>
+        <item quantity="other">%1$d פריטים</item>
+    </plurals>
+    <plurals name="hatch_shopping_cart_item_count">
+        <item quantity="one">פריט %1$d</item>
+        <item quantity="other">%1$d פריטים</item>
+    </plurals>
+    <plurals name="highlight_unseen_count">
+        <item quantity="one">קטע נבחר חדש אחד</item>
+        <item quantity="other">‏%1$d קטעים נבחרים חדשים</item>
+    </plurals>
+    <plurals name="highlight_update_text">
+        <item quantity="one">נוסף לנבחר</item>
+        <item quantity="other">נוסף לנבחרים</item>
+    </plurals>
+    <plurals name="horizontal_notification_text">
+        <item quantity="one">התראה אחת</item>
+        <item quantity="other">%1$d התראות</item>
+    </plurals>
+    <plurals name="igd_inbox_thread_batch_deletion_snack_bar_message">
+        <item quantity="one">"הצ'אט נמחק."</item>
+        <item quantity="other">"הצ'אטים נמחקו."</item>
+    </plurals>
+    <plurals name="igds_carousel_dot_position">
+        <item quantity="other">דף %1$d מתוך %2$d</item>
+    </plurals>
+    <plurals name="iglive_audience_mode_close_friends_edit_option_close_friends_added">
+        <item quantity="one">אדם (%1$d)</item>
+        <item quantity="other">%1$d אנשים</item>
+    </plurals>
+    <plurals name="iglive_chain_preview_main_text_with_guest">
+        <item quantity="one">%1$s ואדם נוסף בשידור חי</item>
+        <item quantity="other">שידור חי של%1$s ו-%2$d נוספים</item>
+    </plurals>
+    <plurals name="iglive_chain_preview_whos_watching_text">
+        <item quantity="one">אדם %1$d צופה</item>
+        <item quantity="other">%1$d אנשים צופים</item>
+    </plurals>
+    <plurals name="iglive_gift_goal_gift_price">
+        <item quantity="one">%1$d כוכב</item>
+        <item quantity="other">‏%1$d כוכבים</item>
+    </plurals>
+    <plurals name="iglive_leaderboard_facepile_description">
+        <item quantity="one">אדם אחד (%1$s) צופה</item>
+        <item quantity="other">%1$s אנשים צופים</item>
+    </plurals>
+    <plurals name="iglive_presence_text">
+        <item quantity="other">%1$d עוקבים פעילים עכשיו</item>
+    </plurals>
+    <plurals name="impression_count">
+        <item quantity="one">חשיפה אחת</item>
+        <item quantity="other">%1$d חשיפות</item>
+    </plurals>
+    <plurals name="inbox_folder_request_thread_move_dialog_title">
+        <item quantity="one">העברת הודעות מ%1$s אל:</item>
+        <item quantity="other">העברת הודעות מקבוצה אל:</item>
+    </plurals>
+    <plurals name="insights_hidden_products_body">
+        <item quantity="one">המוצר הזה הוסתר כי הוא לא מופיע בתוכן שלך. בפעם הבאה כדאי להוסיף רק את התוכן הנבחר כדי שאנשים יוכלו להקיש עליו ולקנות אותו. %1$s</item>
+        <item quantity="other">מוצרים אלו הוסתרו כי הם לא מופיעים בתוכן שלך. בפעם הבאה כדאי להוסיף רק את המוצרים המוצגים כדי שאנשים יוכלו להקיש עליהם ולקנות אותם. %1$s</item>
+    </plurals>
+    <plurals name="insights_hidden_products_title">
+        <item quantity="one">בדיקת המוצר שהוסתר</item>
+        <item quantity="other">בדיקת מוצרים שהוסתרו</item>
+    </plurals>
+    <plurals name="lead_ad_otp_screen_code_resend_countdown">
+        <item quantity="one">נותרה שנייה אחת עד שאפשר יהיה לשלוח קוד חדש.</item>
+        <item quantity="other">נותרו %1$d עד שאפשר יהיה לשלוח קוד חדש.</item>
+    </plurals>
+    <plurals name="lead_ad_post_submission_otp_screen_code_resend_countdown">
+        <item quantity="one">לא קיבלת קוד? אפשר לבקש לשלוח אותו שוב בעוד שנייה.</item>
+        <item quantity="other">לא קיבלת קוד? אפשר לשלוח אותו שוב בעוד %1$d שניות.</item>
+    </plurals>
+    <plurals name="lead_ad_whatsapp_otp_screen_code_resend_countdown">
+        <item quantity="one">לא קיבלת קוד? אפשר לשלוח אותו שוב בעוד שנייה או לבחור באמצעי אימות אחר.</item>
+        <item quantity="other">לא קיבלת קוד? אפשר לשלוח אותו שוב בעוד %1$d שניות או לבחור אמצעי אימות אחר.</item>
+    </plurals>
+    <plurals name="lead_ads_multi_submit_continue_with_businesses_button">
+        <item quantity="one">להמשיך עם עסק אחד (%1$d)</item>
+        <item quantity="other">להמשיך עם %1$d עסקים</item>
+    </plurals>
+    <plurals name="lead_gen_consumer_form_discard_confirmation_steps_left">
+        <item quantity="one">נותרו עוד %1$d שלבים</item>
+        <item quantity="other">נותרו %1$d שלבים</item>
+    </plurals>
+    <plurals name="like_badge">
+        <item quantity="one">לייק אחד</item>
+        <item quantity="other">%1$d לייקים</item>
+    </plurals>
+    <plurals name="like_count">
+        <item quantity="one">לייק אחד</item>
+        <item quantity="other">%1$d לייקים</item>
+    </plurals>
+    <plurals name="liked_by_x_and_n_others">
+        <item quantity="one">%1$s ו-&lt;font face=sans-serif-medium>אדם נוסף&lt;/font> סימנו לייק</item>
+        <item quantity="other">%1$s ו-&lt;font face=sans-serif-medium>%2$s נוספים&lt;/font> סימנו לייק</item>
+    </plurals>
+    <plurals name="liked_by_x_plus_n">
+        <item quantity="one">לייק של %1$s +1</item>
+        <item quantity="other">לייק של %1$s ועוד %2$s</item>
+    </plurals>
+    <plurals name="liked_by_x_y_and_n_others">
+        <item quantity="one">%1$s, %2$s &lt;font face=sans-serif-medium>ואדם נוסף&lt;/font> סימנו לייק</item>
+        <item quantity="other">%1$s, %2$s ו-&lt;font face=sans-serif-medium>%3$s נוספים&lt;/font> סימנו לייק</item>
+    </plurals>
+    <plurals name="liked_by_x_y_z_and_n_others">
+        <item quantity="one">%1$s, %2$s, %3$s &lt;font face=sans-serif-medium>ואדם נוסף&lt;/font> סימנו לייק</item>
+        <item quantity="other">%1$s, %2$s, %3$s ו-&lt;font face=sans-serif-medium>%4$s נוספים&lt;/font> סימנו לייק</item>
+    </plurals>
+    <plurals name="limits_plus_reminder_day_unit">
+        <item quantity="one">יום</item>
+        <item quantity="other">ימים</item>
+    </plurals>
+    <plurals name="limits_plus_reminder_week_unit">
+        <item quantity="one">שבוע</item>
+        <item quantity="other">שבועות</item>
+    </plurals>
+    <plurals name="limits_plus_when_row_subtext_day">
+        <item quantity="one">בעוד יום</item>
+        <item quantity="other">בעוד %1$d ימים</item>
+    </plurals>
+    <plurals name="limits_plus_when_row_subtext_week">
+        <item quantity="one">בעוד שבוע אחד</item>
+        <item quantity="other">בעוד %1$d שבועות</item>
+    </plurals>
+    <plurals name="live_in_reels_watching_now_social_context">
+        <item quantity="one">צופה אחד עכשיו (%1$s)</item>
+        <item quantity="other">%1$s צופים עכשיו</item>
+    </plurals>
+    <plurals name="live_preview_in_reels_viewer_count_social_context">
+        <item quantity="one">אדם אחד (%1$s) צופה עכשיו</item>
+        <item quantity="other">%1$s אנשים צופים עכשיו</item>
+    </plurals>
+    <plurals name="live_question_like_count">
+        <item quantity="one">לייק אחד</item>
+        <item quantity="other">%1$d לייקים</item>
+    </plurals>
+    <plurals name="live_serp_tile_viewer_description">
+        <item quantity="one">%1$s, צופה אחד (%2$d)</item>
+        <item quantity="other">%1$s, %2$d צופים</item>
+    </plurals>
+    <plurals name="location_list_title">
+        <item quantity="one">מקום %1$d</item>
+        <item quantity="other">%1$d מקומות</item>
+    </plurals>
+    <plurals name="longform_upload_action_share_without_clips">
+        <item quantity="one">לשתף בלי הקליפ</item>
+        <item quantity="other">לשתף בלי הקליפים</item>
+    </plurals>
+    <plurals name="longform_upload_failed_clips_mismatch">
+        <item quantity="other">%1$d קליפים מכילים קטעי צילום שלא מופיעים בסרטון הזה. %2$s</item>
+    </plurals>
+    <plurals name="longform_upload_failed_reels_unavailable">
+        <item quantity="one">‫%1$d סרטון Reels לא נוסף</item>
+        <item quantity="other">‫%1$d סרטוני Reels לא נוספו</item>
+    </plurals>
+    <plurals name="longform_upload_posted_reels_linked">
+        <item quantity="one">סרטון Reels אחד (%1$d) שותף</item>
+        <item quantity="other">‫%1$d סרטוני Reels שותפו</item>
+    </plurals>
+    <plurals name="longform_upload_uploading_video_with_reels">
+        <item quantity="one">המערכת מעלה את הסרטון שלך ו-%1$d סרטון Reels נוסף</item>
+        <item quantity="other">המערכת מעלה את הסרטון שלך ו-%1$d סרטוני Reels</item>
+    </plurals>
+    <plurals name="loot_canvas_item_detail_added_by_friends">
+        <item quantity="one">נוספה על ידי חבר אחד (%1$d)</item>
+        <item quantity="other">נוספה על ידי %1$d חברים</item>
+    </plurals>
+    <plurals name="loot_inventory_added_by_count">
+        <item quantity="one">נוסף על ידי אדם אחד (%1$d)</item>
+        <item quantity="other">נוספה על ידי %1$d אנשים</item>
+    </plurals>
+    <plurals name="madrid_connections_follow_all">
+        <item quantity="other">לעקוב אחרי כולם (%1$d)</item>
+    </plurals>
+    <plurals name="madrid_connections_follow_selected">
+        <item quantity="other">עקוב (%1$d)</item>
+    </plurals>
+    <plurals name="madrid_ig_request_mutual_connections_count">
+        <item quantity="one">חיבור משותף %1$d</item>
+        <item quantity="other">%1$d חיבורים משותפים</item>
+    </plurals>
+    <plurals name="madrid_ig_request_mutual_followers_count">
+        <item quantity="one">%1$d עוקב משותף</item>
+        <item quantity="other">%1$d עוקבים משותפים</item>
+    </plurals>
+    <plurals name="madrid_ig_request_mutual_followers_with_name">
+        <item quantity="one">‫%1$s ועוד %2$d</item>
+        <item quantity="other">‏%1$s ועוד %2$d אנשים</item>
+    </plurals>
+    <plurals name="media_event_sheet_liked_by_count">
+        <item quantity="one">אדם %1$s</item>
+        <item quantity="other">%1$s אנשים</item>
+    </plurals>
+    <plurals name="media_event_sheet_liked_by_username_and_others">
+        <item quantity="one">‏%1$s ואדם אחד (%2$s) נוסף</item>
+        <item quantity="other">‏%1$s ועוד %2$s אנשים</item>
+    </plurals>
+    <plurals name="meta_one_edit_link_time_remaining">
+        <item quantity="one">Meta One · נותרה דקה %1$d לעריכה</item>
+        <item quantity="other">Meta One · נותרו %1$d דקות לעריכה</item>
+    </plurals>
+    <plurals name="meta_one_upgrade_dialog_current_links">
+        <item quantity="one">קישור אחד (%1$d)</item>
+        <item quantity="other">‏%1$d קישורים</item>
+    </plurals>
+    <plurals name="meta_one_upgrade_dialog_more_links">
+        <item quantity="one">עוד %1$d קישור</item>
+        <item quantity="other">עוד %1$d קישורים</item>
+    </plurals>
+    <plurals name="meta_verified_edit_link_time_remaining">
+        <item quantity="one">נותרה דקה %1$d לעריכה</item>
+        <item quantity="other">נותרו %1$d דקות לעריכה</item>
+    </plurals>
+    <plurals name="moonshot_camera_new_instants_count">
+        <item quantity="other">‏%1$d חדשים</item>
+    </plurals>
+    <plurals name="msys_add_friend_banner_subtitle">
+        <item quantity="one">חבר משותף %1$d</item>
+        <item quantity="other">%1$d חברים משותפים</item>
+    </plurals>
+    <plurals name="msys_ds_4xu0wn">
+        <item quantity="one">נשלחה תמונה</item>
+        <item quantity="other">נשלחו %1$d תמונות.</item>
+    </plurals>
+    <plurals name="msys_ds_FqxrU">
+        <item quantity="one">%1$d חבר חדש</item>
+        <item quantity="other">%1$d חברים חדשים</item>
+    </plurals>
+    <plurals name="msys_ds_Tey2G">
+        <item quantity="one">נשלחה תמונה על ידי %1$s</item>
+        <item quantity="other">נשלחו %2$d תמונות על ידי %1$s.</item>
+    </plurals>
+    <plurals name="msys_ds_l81ip">
+        <item quantity="one">שלחת תמונה</item>
+        <item quantity="other">שלחת %1$d תמונות</item>
+    </plurals>
+    <plurals name="msys_ds_lceem">
+        <item quantity="one">תמונה נשלחה על ידי %1$s.</item>
+        <item quantity="other">נשלחו %2$d תמונות על ידי %1$s.</item>
+    </plurals>
+    <plurals name="msys_frx_report_confirmation_title_multiple_participants">
+        <item quantity="one">"לדווח על הצ'אט עם %1$s, עם %2$s ועם אדם %3$d נוסף?"</item>
+        <item quantity="other">"לדווח על הצ'אט עם %1$s, עם %2$s ועם %3$d נוספים?"</item>
+    </plurals>
+    <plurals name="msys_gcu_countdown_banner_duration_in_days">
+        <item quantity="one">בעוד יום %1$d</item>
+        <item quantity="other">בעוד %1$d ימים</item>
+    </plurals>
+    <plurals name="msys_gcu_countdown_banner_duration_in_hours">
+        <item quantity="one">בעוד שעה</item>
+        <item quantity="two">בעוד שעתיים</item>
+        <item quantity="other">בעוד %1$d שעות</item>
+    </plurals>
+    <plurals name="msys_group_invite_unconnected_members_context_line">
+        <item quantity="one">לא התחברת לחבר %1$d בקבוצה</item>
+        <item quantity="other">לא התחברת ל-%1$d חברים בקבוצה</item>
+    </plurals>
+    <plurals name="msys_homebase_authorize_newly_enabled_admin_message">
+        <item quantity="one">"נוצר Homebase לצ'אט הזה על ידי %1$s. %2$d ההודעות הבאות ישותפו עם AI ליצירת אירועים ומשימות."</item>
+        <item quantity="other">"נוצר בסיס לצ'אט הזה על ידי %1$s. %2$d ההודעות הבאות ישותפו עם AI ליצירת אירועים ומשימות."</item>
+    </plurals>
+    <plurals name="msys_homebase_authorize_reauthorized_admin_message">
+        <item quantity="one">"שיתוף ההודעות של Homebase AI להודעה הבאה (%2$d) בצ'אט הזה חודש על ידי %1$s."</item>
+        <item quantity="other">"שיתוף הודעות של Homebase AI בצ'אט הזה חודש על ידי %1$s ל-%2$d ההודעות הבאות."</item>
+    </plurals>
+    <plurals name="msys_homebase_daily_summary_n_months">
+        <item quantity="one">חודש אחד (%1$d)</item>
+        <item quantity="other">%1$d חודשים</item>
+    </plurals>
+    <plurals name="msys_homebase_daily_summary_n_weeks">
+        <item quantity="one">שבוע אחד (%1$d)</item>
+        <item quantity="other">%1$d שבועות</item>
+    </plurals>
+    <plurals name="msys_homebase_local_authorize_newly_enabled_admin_message">
+        <item quantity="other">"יצרת Homebase לצ'אט הזה. %1$d ההודעות הבאות ישותפו עם AI ליצירת אירועים ומשימות."</item>
+    </plurals>
+    <plurals name="msys_homebase_local_authorize_reauthorized_admin_message">
+        <item quantity="other">"חידשת את שיתוף ההודעות של Homebase AI ל-%1$d ההודעות הבאות בצ'אט זה."</item>
+    </plurals>
+    <plurals name="msys_jewel_aggregate_message_request_body">
+        <item quantity="one">יש לך בקשה חדשה להודעה</item>
+        <item quantity="other">יש לך %1$d בקשות חדשות להודעות</item>
+    </plurals>
+    <plurals name="msys_local_user_added_many_participants_to_group">
+        <item quantity="one">הוספת את %1$s ו-%2$d אחרים לקבוצה.</item>
+        <item quantity="other">הוספת לקבוצה את%1$s ו-%2$d נוספים.</item>
+    </plurals>
+    <plurals name="msys_local_user_removed_many_patricipants_from_group">
+        <item quantity="other">הסרת מהקבוצה את %1$s ו-%2$d נוספים.</item>
+    </plurals>
+    <plurals name="msys_lsrtc__call__unnamed_raised_hands">
+        <item quantity="one">%1$d אנשים הרימו יד</item>
+        <item quantity="other">%1$d הרימו יד</item>
+    </plurals>
+    <plurals name="msys_lsrtc__rooms__pending_join_requests">
+        <item quantity="one">אדם אחד (%1$d) בהמתנה להצטרף</item>
+        <item quantity="other">%1$d אנשים רוצים להצטרף</item>
+    </plurals>
+    <plurals name="msys_magic_word_changed_by_theme_multiple">
+        <item quantity="other">%1$d אפקטים של מילים מ-%2$s נוספו %3$s</item>
+    </plurals>
+    <plurals name="msys_magic_word_changed_with_adding_and_removing_by_local_user">
+        <item quantity="one">שינית אפקט של מילה %1$d.</item>
+        <item quantity="other">שינית %1$d אפקטים של מילה.</item>
+    </plurals>
+    <plurals name="msys_magic_word_changed_with_adding_and_removing_by_other_user">
+        <item quantity="one">אפקט מילה %2$d שונה על ידי %1$s.</item>
+        <item quantity="other">%1$s שינה/שינתה %2$d אפקטים של מילים.</item>
+    </plurals>
+    <plurals name="msys_magic_word_changed_with_multiple_adding_by_local_user">
+        <item quantity="other">הגדרת %1$d אפקטים של מילים %2$s</item>
+    </plurals>
+    <plurals name="msys_magic_word_changed_with_multiple_adding_by_other_user">
+        <item quantity="other">%2$d אפקטים של מילים %3$s הוגדרו על ידי %1$s</item>
+    </plurals>
+    <plurals name="msys_magic_word_changed_with_multiple_removing_by_local_user">
+        <item quantity="one">הסרת אפקט של מילה %1$d.</item>
+        <item quantity="other">הסרת %1$d אפקטים של מילים.</item>
+    </plurals>
+    <plurals name="msys_magic_word_changed_with_multiple_removing_by_other_user">
+        <item quantity="one">%1$s הסיר/ה %2$d אפקטים של מילים.</item>
+        <item quantity="other">%2$d אפקטים של מילים הוסרו על ידי %1$s.</item>
+    </plurals>
+    <plurals name="msys_n_days">
+        <item quantity="one">%1$d ימים</item>
+        <item quantity="other">‏%1$d ימים</item>
+    </plurals>
+    <plurals name="msys_n_hours">
+        <item quantity="other">%1$d שעות</item>
+    </plurals>
+    <plurals name="msys_n_minutes">
+        <item quantity="other">%1$d דקות</item>
+    </plurals>
+    <plurals name="msys_n_seconds">
+        <item quantity="other">%1$d שניות</item>
+    </plurals>
+    <plurals name="msys_notification_n_days_ago">
+        <item quantity="one">לפני יום %1$d</item>
+        <item quantity="other">לפני %1$d ימים</item>
+    </plurals>
+    <plurals name="msys_notification_n_hours_ago">
+        <item quantity="one">לפני שעה %1$d</item>
+        <item quantity="other">לפני %1$d שעות</item>
+    </plurals>
+    <plurals name="msys_notification_n_minutes_ago">
+        <item quantity="one">לפני דקה %1$d</item>
+        <item quantity="other">לפני %1$d דקות</item>
+    </plurals>
+    <plurals name="msys_notification_n_seconds_ago">
+        <item quantity="one">לפני שניה %1$d</item>
+        <item quantity="other">לפני %1$d שניות</item>
+    </plurals>
+    <plurals name="msys_participant_added_local_user_and_many_participants_to_group">
+        <item quantity="one">נוספת עם עוד %2$d אחרים על ידי %1$s לקבוצה.</item>
+        <item quantity="other">%1$s הוסיף/הוסיפה לקבוצה אותך ו-%2$d נוספים.</item>
+    </plurals>
+    <plurals name="msys_participant_added_many_other_participants_to_group">
+        <item quantity="one">%2$s ו-%3$d אחרים נוספו על ידי %1$s לקבוצה.</item>
+        <item quantity="other">%1$s הוסיף/הוסיפה לקבוצה את %2$s ו-%3$d נוספים.</item>
+    </plurals>
+    <plurals name="msys_participant_removed_local_user_and_many_users_from_group">
+        <item quantity="one">הוסרת עם עוד %2$d נוספים מהקבוצה על ידי %1$s.</item>
+        <item quantity="other">%1$s הסיר/ה מהקבוצה אותך ו-%2$d נוספים.</item>
+    </plurals>
+    <plurals name="msys_participant_removed_many_other_participants_from_group">
+        <item quantity="one">%1$s הסיר/ה מהקבוצה את %2$s ו-%3$d נוספים.</item>
+        <item quantity="other">%2$s ועוד %3$d נוספים הוסרו מהקבוצה על ידי %1$s.</item>
+    </plurals>
+    <plurals name="msys_people_will_see_chat_history">
+        <item quantity="one">"אדם זה יוכל לראות את היסטוריית הצ'אטים"</item>
+        <item quantity="other">"אנשים אלו יוכלו לראות את היסטוריית הצ'אטים"</item>
+    </plurals>
+    <plurals name="msys_pinned_banner_storytelling_prompt_count">
+        <item quantity="one">פרומפט אחד (%1$d)</item>
+        <item quantity="other">%1$d פרומפטים</item>
+    </plurals>
+    <plurals name="msys_pinned_banner_storytelling_response_count">
+        <item quantity="one">תשובה אחת (%1$d)</item>
+        <item quantity="other">%1$d תשובות</item>
+    </plurals>
+    <plurals name="msys_shared_album_local_user_added_to_album">
+        <item quantity="one">הוספת %1$d פריט אל %2$s.</item>
+        <item quantity="other">הוספת %1$d פריטים אל %2$s.</item>
+    </plurals>
+    <plurals name="msys_shared_album_local_user_removed_album_content">
+        <item quantity="one">הסרת פריט אחד (%1$d) מ%2$s.</item>
+        <item quantity="other">הסרת %1$d פריטים מ%2$s.</item>
+    </plurals>
+    <plurals name="msys_shared_album_participant_added_to_album">
+        <item quantity="one">%2$d פריט נוסף על ידי %1$s אל %3$s.</item>
+        <item quantity="other">%2$d פריטים נוספו על ידי %1$s אל %3$s.</item>
+    </plurals>
+    <plurals name="msys_shared_album_participant_removed_album_content">
+        <item quantity="one">פריט אחד (%1$s) הוסר מ%3$s על ידי %2$d.</item>
+        <item quantity="other">%1$s הסיר/ה %2$d פריטים מהאלבום %3$s.</item>
+    </plurals>
+    <plurals name="msys_unknown_user_add_local_user_and_many_participants_to_group">
+        <item quantity="one">נוספת עם עוד %1$d אחרים לקבוצה.</item>
+        <item quantity="other">הוסיפו לקבוצה אותך ו-%1$d נוספים.</item>
+    </plurals>
+    <plurals name="msys_unknown_user_added_many_participants_to_group">
+        <item quantity="other">%1$s ו-%2$d נוספו לקבוצה.</item>
+    </plurals>
+    <plurals name="msys_unknown_user_removed_local_user_and_many_participants_from_group">
+        <item quantity="one">את/ה ו-%1$d נוספים הוסרתם מהקבוצה.</item>
+        <item quantity="other">הוסרת עם עוד %1$d נוספים מהקבוצה.</item>
+    </plurals>
+    <plurals name="msys_unknown_user_removed_many_participants_from_group">
+        <item quantity="one">%1$s ו-%2$d הוסרו מהקבוצה.</item>
+        <item quantity="other">%1$s ו-%2$d נוספים הוסרו מהקבוצה.</item>
+    </plurals>
+    <plurals name="msys_you_added_people">
+        <item quantity="other">הוספת %1$d אנשים</item>
+    </plurals>
+    <plurals name="msys_you_added_people_with_names">
+        <item quantity="one">הוספת את %1$s, %2$s ועוד אדם אחד</item>
+        <item quantity="other">הוספת את %1$s, %2$s ועוד %3$d אנשים</item>
+    </plurals>
+    <plurals name="msys_you_sent_photos">
+        <item quantity="one">שלחת תמונה.</item>
+        <item quantity="other">שלחת %1$d תמונות.</item>
+    </plurals>
+    <plurals name="multi_author_story_view_count_nux_photo_title_plural">
+        <item quantity="one">התמונה שלך מופיעה בסטורי %1$s ובסטורי אחד נוסף.</item>
+        <item quantity="other">התמונה שלך מופיעה בסטורי %1$s וב-%2$s סטוריז נוספים.</item>
+    </plurals>
+    <plurals name="multi_author_story_view_count_nux_video_title_plural">
+        <item quantity="one">הסרטון שלך מופיע בסטורי %1$s ובסטורי אחד נוסף.</item>
+        <item quantity="other">הסרטון שלך מופיע בסטורי %1$s וב-%2$s סטוריז נוספים.</item>
+    </plurals>
+    <plurals name="multi_effects_with_title_styled">
+        <item quantity="other">&lt;b>%1$s&lt;/b> ו-%3$s אפקטים נוספים</item>
+    </plurals>
+    <plurals name="multi_select_count">
+        <item quantity="one">%1$d נבחרו</item>
+        <item quantity="other">נבחרו %1$d</item>
+    </plurals>
+    <plurals name="multi_select_dialog_delete_channel_title">
+        <item quantity="one">למחוק ערוץ %1$d?</item>
+        <item quantity="other">למחוק %1$d ערוצים?</item>
+    </plurals>
+    <plurals name="multi_select_dialog_delete_chat_title">
+        <item quantity="one">למחוק שיחה אחת (%1$d)?</item>
+        <item quantity="other">"למחוק %1$d צ'אטים?"</item>
+    </plurals>
+    <plurals name="multi_select_footer_button_accept">
+        <item quantity="other">אישור (%1$d)</item>
+    </plurals>
+    <plurals name="multi_select_footer_button_delete">
+        <item quantity="other">מחיקה (%1$d)</item>
+    </plurals>
+    <plurals name="multi_select_footer_button_folder_general">
+        <item quantity="other">כללי (%1$d)</item>
+    </plurals>
+    <plurals name="multi_select_footer_button_folder_primary">
+        <item quantity="other">ראשי (%1$d)</item>
+    </plurals>
+    <plurals name="n_people_follow_p_feedback_row">
+        <item quantity="one">&lt;font face=sans-serif-medium>אדם אחד&lt;/font> עוקב אחרי %1$s</item>
+        <item quantity="other">&lt;font face=sans-serif-medium>%1$s אנשים&lt;/font> עוקבים אחרי %2$s</item>
+    </plurals>
+    <plurals name="new_leads_count">
+        <item quantity="one">קיבלת ליד אחד חדש.</item>
+        <item quantity="other">קיבלת %1$d לידים חדשים.</item>
+    </plurals>
+    <plurals name="new_post_badge">
+        <item quantity="one">פוסט אחד חדש</item>
+        <item quantity="other">פוסטים חדשים</item>
+    </plurals>
+    <plurals name="note_tray_friend_map_entrypoint_nearby_label">
+        <item quantity="other">%1$s + %2$d בקרבת מקום</item>
+    </plurals>
+    <plurals name="note_tray_friend_map_entrypoint_sharing_label">
+        <item quantity="one">%1$s + אדם אחד נוסף</item>
+        <item quantity="other">%1$s + %2$d נוספים</item>
+    </plurals>
+    <plurals name="notes_comments_count_label">
+        <item quantity="one">תגובה אחת (%1$d)</item>
+        <item quantity="other">‏%1$d תגובות</item>
+    </plurals>
+    <plurals name="notes_dsp_self_note_save_count_text">
+        <item quantity="other">נוסף לאפליקציות מוזיקה על ידי %1$d חברים</item>
+    </plurals>
+    <plurals name="notes_poll_response_count_label">
+        <item quantity="one">תגובה אחת (%1$d)</item>
+        <item quantity="other">‫%1$d תגובות</item>
+    </plurals>
+    <plurals name="notes_view_comments_count_label">
+        <item quantity="one">צפייה בתגובה אחת (%1$d)</item>
+        <item quantity="other">צפייה ב-%1$d תגובות</item>
+    </plurals>
+    <plurals name="notification_badge">
+        <item quantity="one">התראה אחת</item>
+        <item quantity="other">%1$d התראות</item>
+    </plurals>
+    <plurals name="num_collections_formatted">
+        <item quantity="one">אוסף מוצרים אחד</item>
+        <item quantity="two">שני אוספים מוצרים</item>
+        <item quantity="other">%1$d אוספים של מוצרים</item>
+    </plurals>
+    <plurals name="num_products_formatted">
+        <item quantity="one">מוצר אחד</item>
+        <item quantity="other">%1$d מוצרים</item>
+    </plurals>
+    <plurals name="number_of_comments">
+        <item quantity="one">%1$s תגובה</item>
+        <item quantity="other">%1$s תגובות</item>
+    </plurals>
+    <plurals name="number_of_likes">
+        <item quantity="one">%1$s לייק</item>
+        <item quantity="other">%1$s לייקים</item>
+    </plurals>
+    <plurals name="number_of_plays">
+        <item quantity="other">%1$s הפעלות</item>
+    </plurals>
+    <plurals name="number_of_posts">
+        <item quantity="other">%1$s פוסטים</item>
+    </plurals>
+    <plurals name="number_of_public_posts">
+        <item quantity="one">%1$s פוסט ציבורי</item>
+        <item quantity="other">%1$s פוסטים ציבוריים</item>
+    </plurals>
+    <plurals name="number_of_reactions">
+        <item quantity="one">לייק או רגש %1$s</item>
+        <item quantity="other">%1$s לייקים ורגשות</item>
+    </plurals>
+    <plurals name="number_of_shares">
+        <item quantity="one">שיתוף אחד (%1$s)</item>
+        <item quantity="other">%1$s שיתופים</item>
+    </plurals>
+    <plurals name="number_of_views">
+        <item quantity="one">צפייה %1$s</item>
+        <item quantity="other">%1$s צפיות</item>
+    </plurals>
+    <plurals name="on_this_day_subtitle">
+        <item quantity="one">היום לפני שנה</item>
+        <item quantity="other">היום לפני %1$d שנים.</item>
+    </plurals>
+    <plurals name="on_x_countries">
+        <item quantity="one">ב-(ארץ אחת)</item>
+        <item quantity="other">ב-(%1$d ארצות)</item>
+    </plurals>
+    <plurals name="our_story_people_count">
+        <item quantity="one">אדם אחד (%1$d)</item>
+        <item quantity="other">%1$d אנשים</item>
+    </plurals>
+    <plurals name="partnered_with_x_and_n_others">
+        <item quantity="one">בשותפות עם %1$s ועם &lt;font face=sans-serif-medium>אדם אחד נוסף&lt;/font></item>
+        <item quantity="other">בשותפות עם %1$s ו-&lt;font face=sans-serif-medium>%2$s נוספים&lt;/font></item>
+    </plurals>
+    <plurals name="pending_group_adds_others_not_added_plurals_toast">
+        <item quantity="one">‏%1$s ועוד משתמש אחד (%2$d) לא נוספו.</item>
+        <item quantity="other">‏%1$s ו-%2$d נוספים לא נוספו.</item>
+    </plurals>
+    <plurals name="pending_promoted_posts">
+        <item quantity="one">יש לך מודעה אחת בהמתנה.</item>
+        <item quantity="other">יש לך %1$d מודעות בהמתנה.</item>
+    </plurals>
+    <plurals name="personal_dictionary_description_too_long_error">
+        <item quantity="one">תיאורים יכולים להכיל עד %1$d תו.</item>
+        <item quantity="other">תיאורים יכולים להכיל עד %1$d תווים.</item>
+    </plurals>
+    <plurals name="personal_dictionary_keyword_limit_error">
+        <item quantity="one">אפשר להוסיף עד %1$d מילה מפתח.</item>
+        <item quantity="other">אפשר להוסיף עד %1$d מילות מפתח.</item>
+    </plurals>
+    <plurals name="personal_dictionary_keyword_too_long_error">
+        <item quantity="one">מילות מפתח יכולות לכלול עד %1$d תו.</item>
+        <item quantity="other">מילות מפתח יכולות לכלול עד %1$d תווים.</item>
+    </plurals>
+    <plurals name="personal_dictionary_keyword_too_short_error">
+        <item quantity="one">מילות מפתח צריכות להיות באורך של %1$d תו לפחות.</item>
+        <item quantity="other">מילות מפתח חייבות להיות באורך של %1$d תווים לפחות.</item>
+    </plurals>
+    <plurals name="plus_n_followers">
+        <item quantity="one">+ עוקב אחד (%1$s)</item>
+        <item quantity="other">+%1$s עוקבים</item>
+    </plurals>
+    <plurals name="pocket_install_sheet_social_context_multiple">
+        <item quantity="other">%1$s ו-%2$d נוספים נמצאים ב-Pocket</item>
+    </plurals>
+    <plurals name="post_live_broadcaster_user_pay_summary_info">
+        <item quantity="one">הרווחת סכום משוער של %1$s מתג אחד.</item>
+        <item quantity="other">הרווחת סכום משוער של %1$s מ-%2$s תגים.</item>
+    </plurals>
+    <plurals name="post_live_viewer_count">
+        <item quantity="one">הסרטון שלך נצפה על ידי %1$s.</item>
+        <item quantity="other">%1$s, %2$s, +%3$d נוספים צפו בסרטון שלך בשידור חי.</item>
+    </plurals>
+    <plurals name="post_live_viewer_user_pay_summary_info">
+        <item quantity="one">קנית תג. רשימת האנשים שקנו תגים תהיה גלויה בפני %1$s.</item>
+        <item quantity="other">קנית %2$d תגים. רשימת האנשים שקנו תגים תהיה גלויה בפני %1$s.</item>
+    </plurals>
+    <plurals name="preferred_languages_add_sheet_add_button">
+        <item quantity="one">צריך להוסיף שפה</item>
+        <item quantity="other">הוספת שפות</item>
+    </plurals>
+    <plurals name="preloads_montage_threads_badge_headline">
+        <item quantity="other">יש %1$d התראות שלא נקראו ב-Threads</item>
+    </plurals>
+    <plurals name="premium_reactions_likes_sheet_header">
+        <item quantity="one">"כולל תגובת אמוג'י פרימיום אחת."</item>
+        <item quantity="other">"כולל %1$s תגובות אמוג'י פרימיום."</item>
+    </plurals>
+    <plurals name="premium_reactions_likes_sheet_header_crossposted">
+        <item quantity="one">"כולל תגובת אמוג'י פרימיום אחת מאינסטגרם, %2$s תגובות אמוג'י מפייסבוק ו-%3$s צפיות משתי האפליקציות."</item>
+        <item quantity="other">"כולל %1$s תגובות אמוג'י פרימיום מאינסטגרם, %2$s תגובות אמוג'י מפייסבוק ו-%3$s צפיות משתי האפליקציות."</item>
+    </plurals>
+    <plurals name="premium_reactions_likes_sheet_header_crossposted_no_fb_reactions">
+        <item quantity="one">כולל רגש פרימיום %1$s ו-%2$s צפיות מפייסבוק.</item>
+        <item quantity="other">כולל %1$s רגשות פרימיום ו-%2$s צפיות מפייסבוק.</item>
+    </plurals>
+    <plurals name="product_tag_relevance_tip_composer_alert">
+        <item quantity="one">יכול להיות שמוצר זה לא יופיע בסרטון ה-Reels שלך. %1$s</item>
+        <item quantity="other">יכול להיות שהמוצרים האלה לא יוצגו בסרטון ה-Reels שלך. %1$s</item>
+    </plurals>
+    <plurals name="product_tag_relevance_tip_composer_alert_enforced">
+        <item quantity="one">המוצר הזה לא יופיע בסרטון ה-Reels שלך. %1$s</item>
+        <item quantity="other">המוצרים האלה לא יוצגו בסרטון ה-Reels שלך. %1$s</item>
+    </plurals>
+    <plurals name="product_tag_relevance_tip_composer_upsell">
+        <item quantity="one">אפשר להוסיף קישור למוצר לסרטון Reels הזה. %1$s</item>
+        <item quantity="other">אפשר להוסיף קישורים למוצר לסרטון Reels הזה. %1$s</item>
+    </plurals>
+    <plurals name="product_tag_relevance_tip_details_footer">
+        <item quantity="one">יש לך עדיין אפשרות לשתף, אבל יכול להיות שהמוצר הזה לא יוצג. נבדוק שוב אחרי ביצוע השינויים.</item>
+        <item quantity="other">יש לך אפשרות לשתף, אבל יכול להיות שהמוצרים האלה לא יוצגו. נבדוק שוב אחרי שיתבצעו שינויים.</item>
+    </plurals>
+    <plurals name="product_tag_relevance_tip_details_footer_enforced">
+        <item quantity="one">יש לך עדיין אפשרות לשתף, אבל המוצר הזה לא יוצג. נבדוק שוב אחרי ביצוע השינויים.</item>
+        <item quantity="other">יש לך עדיין אפשרות לשתף, אבל המוצרים האלה לא יוצגו. נבדוק שוב אחרי ביצוע השינויים.</item>
+    </plurals>
+    <plurals name="product_tag_relevance_tip_details_link_subtitle">
+        <item quantity="one">הקישור למוצר מופיע רק כשהמוצר מופיע בבירור בסרטון שלך.</item>
+        <item quantity="other">קישורים למוצרים מופיעים רק כשהמוצרים מופיעים בבירור בסרטון שלך.</item>
+    </plurals>
+    <plurals name="product_tag_relevance_tip_details_link_title">
+        <item quantity="one">יכול להיות שהקישור למוצר לא יופיע בסרטון ה-Reels הזה</item>
+        <item quantity="other">יכול להיות שקישורים למוצרים לא יוצגו בסרטון ה-Reels הזה</item>
+    </plurals>
+    <plurals name="product_tag_relevance_tip_details_link_title_enforced">
+        <item quantity="one">הקישור למוצר לא יופיע בסרטון ה-Reels הזה</item>
+        <item quantity="other">קישורים למוצרים לא יופיעו בסרטון ה-Reels הזה</item>
+    </plurals>
+    <plurals name="product_tagging_post_product_limit_reached">
+        <item quantity="one">אפשר להוסיף עד מוצר אחד (%1$d). כדי להוסיף מוצר חדש, צריך להסיר מוצר.</item>
+        <item quantity="other">אפשר להוסיף עד %1$d מוצרים. כדי להוסיף מוצר חדש, צריך להסיר מוצר.</item>
+    </plurals>
+    <plurals name="product_tagging_suggested_products">
+        <item quantity="one">הצעה זמינה</item>
+        <item quantity="other">הצעות זמינות</item>
+    </plurals>
+    <plurals name="profile_header_followers_lc">
+        <item quantity="one">עוקב</item>
+        <item quantity="other">עוקבים</item>
+    </plurals>
+    <plurals name="profile_picture_update_text">
+        <item quantity="other">תמונת פרופיל חדשה</item>
+    </plurals>
+    <plurals name="profile_user_list_follower_with_count">
+        <item quantity="one">עוקב אחד (%1$s)</item>
+        <item quantity="other">%1$s עוקבים</item>
+    </plurals>
+    <plurals name="profile_user_list_group_profile_admins_with_count">
+        <item quantity="one">מנהל אחד (%1$s)</item>
+        <item quantity="other">‏%1$s מנהלים</item>
+    </plurals>
+    <plurals name="profile_user_list_group_profile_blocked_with_count">
+        <item quantity="other">‏%1$s נחסמו</item>
+    </plurals>
+    <plurals name="profile_user_list_group_profile_members_with_count">
+        <item quantity="one">חבר אחד (%1$s)</item>
+        <item quantity="other">‏%1$s חברים בקבוצה</item>
+    </plurals>
+    <plurals name="promote_ad_tools_n_ads_overlay">
+        <item quantity="one">מודעה אחת (%1$d)</item>
+        <item quantity="other">‏%1$d מודעות</item>
+    </plurals>
+    <plurals name="prompt_used_by_people">
+        <item quantity="one">&lt;b>%1$s&lt;/b> ועוד אחד&lt;b> הוסיפו לזה</item>
+        <item quantity="other">&lt;b>%1$s&lt;/b> וגם &lt;b>%2$s אחרים&lt;/b> הוסיפו לזה</item>
+    </plurals>
+    <plurals name="quick_snap_archive_delete_confirmation_title">
+        <item quantity="one">למחוק את הצילום המהיר?</item>
+        <item quantity="other">למחוק %1$d צילומים מהירים?</item>
+    </plurals>
+    <plurals name="quick_snap_archive_shared_with_people_count">
+        <item quantity="other">%1$d אנשים</item>
+    </plurals>
+    <plurals name="quick_snap_archive_video_duration_seconds">
+        <item quantity="other">%1$d שניות</item>
+    </plurals>
+    <plurals name="quick_snap_camera_mention_chip_count">
+        <item quantity="one">‫%1$d אנשים</item>
+        <item quantity="other">%1$d אנשים</item>
+    </plurals>
+    <plurals name="quick_snap_camera_mention_limit_toast">
+        <item quantity="one">אפשר לאזכר עד אדם אחד (%1$d)</item>
+        <item quantity="other">אפשר לאזכר עד %1$d אנשים</item>
+    </plurals>
+    <plurals name="quick_snap_corner_stack_arc_text_instants">
+        <item quantity="one">%1$s תשובה מהירה</item>
+        <item quantity="other">%1$s צילומים מהירים</item>
+    </plurals>
+    <plurals name="quick_snap_corner_stack_arc_text_new">
+        <item quantity="other">‏%1$s חדשים</item>
+    </plurals>
+    <plurals name="quick_snap_moods_v2_other_participant_content_description">
+        <item quantity="one">בשימוש של %1$d אדם נוסף</item>
+        <item quantity="other">בשימוש של %1$d אנשים נוספים</item>
+    </plurals>
+    <plurals name="quick_snap_viewer_mention_chip_count">
+        <item quantity="one">‫%1$d אנשים</item>
+        <item quantity="other">%1$d אנשים</item>
+    </plurals>
+    <plurals name="quiz_voter_count_on_surfaces">
+        <item quantity="one">תגובה %1$s · תשובה</item>
+        <item quantity="other">%1$s תגובות · תשובה</item>
+    </plurals>
+    <plurals name="quiz_voter_count_on_surfaces_voted_viewer">
+        <item quantity="one">תגובה %1$s · צפייה</item>
+        <item quantity="other">%1$s תגובות · צפייה</item>
+    </plurals>
+    <plurals name="recipient_picker_close_friends_count">
+        <item quantity="one">אדם אחד</item>
+        <item quantity="other">%1$s אנשים</item>
+    </plurals>
+    <plurals name="reel_dashboard_poll_result_option_tally_label">
+        <item quantity="one">הצבעה ל%1$s</item>
+        <item quantity="other">הצבעות ל%1$s</item>
+    </plurals>
+    <plurals name="reel_dashboard_slider_results_summary">
+        <item quantity="one">אדם אחד השיב. זו התשובה הממוצעת.</item>
+        <item quantity="other">%1$d אנשים השיבו. זו התשובה הממוצעת.</item>
+    </plurals>
+    <plurals name="reel_netego_threads_in_stories_likes">
+        <item quantity="other">%1$s לייקים</item>
+    </plurals>
+    <plurals name="reel_netego_threads_in_stories_replies">
+        <item quantity="other">%1$s תשובות</item>
+    </plurals>
+    <plurals name="reel_products_hidden_snackbar_message">
+        <item quantity="other">%1$d מוצרים מוסתרים כי הם לא מופיעים בסרטון ה-Reels שלך.</item>
+    </plurals>
+    <plurals name="reel_story_digest_header_button_accessibility_label">
+        <item quantity="one">עוד סטורי אחד</item>
+        <item quantity="other">עוד %1$d סטוריז</item>
+    </plurals>
+    <plurals name="reel_story_digest_header_button_label">
+        <item quantity="one">עוד אחד</item>
+        <item quantity="other">עוד %1$d</item>
+    </plurals>
+    <plurals name="reel_story_friend_digest_attribution_label_with_count">
+        <item quantity="one">עוד סטורי אחד</item>
+        <item quantity="other">עוד %1$d סטוריז</item>
+    </plurals>
+    <plurals name="remove_spam_followers_title_plu">
+        <item quantity="one">להסיר עוקב אחד?</item>
+        <item quantity="other">להסיר %1$s עוקבים?</item>
+    </plurals>
+    <plurals name="remove_x_non_recip_followers_confirmation">
+        <item quantity="one">להסיר עוקב אחד?</item>
+        <item quantity="other">להסיר %1$s עוקבים?</item>
+    </plurals>
+    <plurals name="removed_spam_followers_async_title">
+        <item quantity="one">עוקב אחד (%1$s) הוסר</item>
+        <item quantity="other">מתבצעת הסרה של %1$s עוקבים</item>
+    </plurals>
+    <plurals name="removed_spam_followers_sync_title">
+        <item quantity="one">עוקב אחד (%1$s) הוסר.</item>
+        <item quantity="other">הוסרו %1$s עוקבים.</item>
+    </plurals>
+    <plurals name="reposted_by_x_and_n_others">
+        <item quantity="one">פורסם מחדש על ידי %1$s ועוד &lt;font face=sans-serif-medium>אדם אחד&lt;/font></item>
+        <item quantity="other">פורסם מחדש על ידי %1$s ועוד &lt;font face=sans-serif-medium>%2$s אנשים&lt;/font></item>
+    </plurals>
+    <plurals name="reshare_metadata_text">
+        <item quantity="one">‏%1$s שיתוף מחדש</item>
+        <item quantity="other">‏%1$s שיתופים מחדש</item>
+    </plurals>
+    <plurals name="restrict_group_chat_warning_message_user_overflow">
+        <item quantity="other">%1$s, %2$s, ו-%3$d חשבונות אחרים שהגבלת</item>
+    </plurals>
+    <plurals name="rff_message_sender_footer_text">
+        <item quantity="one">שלחת המלצה אחת.</item>
+        <item quantity="other">שלחת %1$d המלצות.</item>
+    </plurals>
+    <plurals name="rff_message_sent_confirmation">
+        <item quantity="one">נשלחה המלצה אחת (%1$d)</item>
+        <item quantity="other">נשלחו %1$d המלצות</item>
+    </plurals>
+    <plurals name="riff_error_not_saved_due_to_max_saved_limit_description">
+        <item quantity="one">אפשר לשמור רק %1$s מדבקות מותאמות אישית</item>
+        <item quantity="other">ניתן לשמור רק %1$s מדבקות מותאמות אישית</item>
+    </plurals>
+    <plurals name="row_comment_combined_crosspost_threads_only">
+        <item quantity="one">צפייה בתשובה אחת (%1$s) ב-Threads</item>
+        <item quantity="other">צפייה ב-%1$s תשובות ב-Threads</item>
+    </plurals>
+    <plurals name="saved_collection_add_collaborator_dialog_title_more_than_two_users_username_text">
+        <item quantity="one">‏%1$s, %2$s ו-%3$d נוספים</item>
+        <item quantity="other">‏‏%1$s, %2$s ו-%3$d נוספים</item>
+    </plurals>
+    <plurals name="search_social_context_new_post">
+        <item quantity="one">פוסט חדש</item>
+        <item quantity="other">פוסטים חדשים</item>
+    </plurals>
+    <plurals name="search_social_context_x_new_post">
+        <item quantity="one">פוסט חדש אחד</item>
+        <item quantity="other">%1$s פוסטים חדשים</item>
+    </plurals>
+    <plurals name="segmented_video_block_blacklist_subtitle">
+        <item quantity="one">סרטון אחד נחסם במספר ארצות.</item>
+        <item quantity="other">%1$d סרטונים נחסמו בארצות מסוימות.</item>
+    </plurals>
+    <plurals name="segmented_video_block_global_subtitle">
+        <item quantity="one">סרטון אחד נחסם.</item>
+        <item quantity="other">%1$d סרטונים נחסמו</item>
+    </plurals>
+    <plurals name="segmented_video_block_whitelist_subtitle">
+        <item quantity="one">סרטון אחד זמין רק בארצות מסוימות</item>
+        <item quantity="other">%1$d סרטונים זמינים רק בארצות מסוימות</item>
+    </plurals>
+    <plurals name="selection_max_reached">
+        <item quantity="one">אפשר לבחור בתגובה אחת בלבד בכל פעם.</item>
+        <item quantity="other">ניתן לבחור %1$d תגובות בלבד בכל פעם.</item>
+    </plurals>
+    <plurals name="series_insights_episode_likes_content_description">
+        <item quantity="one">פרק %1$d, לייק אחד (%2$s)</item>
+        <item quantity="other">פרק %1$d, %2$s לייקים</item>
+    </plurals>
+    <plurals name="series_insights_episode_views_content_description">
+        <item quantity="one">פרק %1$d, ‏%2$s צפיות</item>
+        <item quantity="other">פרק %1$d, %2$s צפיות</item>
+    </plurals>
+    <plurals name="settings_panavision_public_bottom_sheet_follow_request_label">
+        <item quantity="other">כל בקשות המעקב בהמתנה יאושרו אוטומטית, אלא אם יימחקו על ידך כעת. עליך לבדוק %1$s בקשות מעקב בהמתנה.</item>
+    </plurals>
+    <plurals name="sfd_comment_sheet_more_comments">
+        <item quantity="one">תגובה אחת (%1$s) נוספת</item>
+        <item quantity="other">%1$s תגובות נוספות</item>
+    </plurals>
+    <plurals name="share_count_text">
+        <item quantity="one">שיתוף אחד (%1$s)</item>
+        <item quantity="other">%1$s שיתופים</item>
+    </plurals>
+    <plurals name="sharesheet_creator_guidance_bottomsheet_subtitle">
+        <item quantity="one">מצאנו הזדמנות לשפר את סרטון ה-Reels שלך לפני שיתופו באינסטגרם.</item>
+        <item quantity="other">מצאנו %1$d הזדמנויות לשפר את סרטון ה-Reels שלך לפני השיתוף באינסטגרם.</item>
+    </plurals>
+    <plurals name="sharesheet_creator_guidance_bottomsheet_title">
+        <item quantity="one">הצעה לתיקון</item>
+        <item quantity="other">הצעות לתיקונים</item>
+    </plurals>
+    <plurals name="shop_selector_product_count_label">
+        <item quantity="one">מוצר %1$s</item>
+        <item quantity="other">%1$s מוצרים</item>
+    </plurals>
+    <plurals name="shopping_cart_count_content_description">
+        <item quantity="one">פריט אחד בעגלת הקניות</item>
+        <item quantity="other">%1$d פריטים בעגלת הקניות</item>
+    </plurals>
+    <plurals name="short_drama_episode_count">
+        <item quantity="one">פרק אחד (%1$d)</item>
+        <item quantity="other">%1$d פרקים</item>
+    </plurals>
+    <plurals name="short_drama_feed_series_attribution_from_others">
+        <item quantity="other">של %1$s ו-%2$d אנשים נוספים</item>
+    </plurals>
+    <plurals name="short_drama_select_reels_added_episodes">
+        <item quantity="one">נוסף פרק אחד (%1$d) לסדרה.</item>
+        <item quantity="other">נוספו %1$d פרקים לסדרה.</item>
+    </plurals>
+    <plurals name="short_drama_select_reels_remaining_capacity_reached">
+        <item quantity="other">אפשר להוסיף עד %1$d פרקים נוספים לסדרה הזו.</item>
+    </plurals>
+    <plurals name="sidechat_summarize_message">
+        <item quantity="one">תסכם את %1$dההודעה שלי שלא נקראה</item>
+        <item quantity="other">תסכם את %1$d ההודעות שלי שלא נקראו</item>
+    </plurals>
+    <plurals name="spam_follow_requests_subtitle">
+        <item quantity="one">בקשת מעקב אחת (%1$s)</item>
+        <item quantity="other">%1$s בקשות מעקב</item>
+    </plurals>
+    <plurals name="standalone_fundraiser_sticker_social_context">
+        <item quantity="one">‫%1$s תרמו · גויסו %2$s</item>
+        <item quantity="other">%1$s תרמו · גויס סכום של %2$s</item>
+    </plurals>
+    <plurals name="standalone_fundraiser_with_cohost_label">
+        <item quantity="one">&lt;b>%1$s&lt;/b> ו&lt;b>1 other&lt;/b></item>
+        <item quantity="other">&lt;b>%1$s&lt;/b> ו&lt;b>%2$s others&lt;/b></item>
+    </plurals>
+    <plurals name="starts">
+        <item quantity="other">מתחיל ב-%1$s</item>
+    </plurals>
+    <plurals name="starts_in">
+        <item quantity="other">מתחיל בעוד %1$s</item>
+    </plurals>
+    <plurals name="starts_on">
+        <item quantity="other">מתחיל ב-%1$s</item>
+    </plurals>
+    <plurals name="status_task_schedule_interval_hours">
+        <item quantity="one">כל שעה אחת (%1$d)</item>
+        <item quantity="other">כל %1$d שעות</item>
+    </plurals>
+    <plurals name="status_task_schedule_interval_minutes">
+        <item quantity="other">כל %1$d דקות</item>
+    </plurals>
+    <plurals name="status_task_schedule_interval_seconds">
+        <item quantity="other">כל %1$d שניות</item>
+    </plurals>
+    <plurals name="sticker_category_card_previews_description">
+        <item quantity="one">%1$s, מציג תצוגה מקדימה אחת (%2$d)</item>
+        <item quantity="other">%1$s, מציג %2$d תצוגות מקדימות</item>
+    </plurals>
+    <plurals name="sticker_count_limit">
+        <item quantity="one">לא ניתן להוסיף מדבקה זו יותר מפעם אחת לסטורי.</item>
+        <item quantity="other">לא ניתן להוסיף מדבקה זו יותר מ-%1$d פעמים לסטורי</item>
+    </plurals>
+    <plurals name="stories_inapp_notification_title_and_others">
+        <item quantity="one">‏%1$s ועוד משתמש אחד (%2$d)</item>
+        <item quantity="other">‏%1$s ועוד %2$d משתמשים</item>
+    </plurals>
+    <plurals name="story_chaining_midcard_more_authors">
+        <item quantity="one">%1$d נוסף</item>
+        <item quantity="other">%1$d נוספים</item>
+    </plurals>
+    <plurals name="story_count_label">
+        <item quantity="one">%1$d סטורי</item>
+        <item quantity="other">%1$d סטוריז</item>
+    </plurals>
+    <plurals name="story_drafts_confirmation_title">
+        <item quantity="one">למחוק את הטיוטה?</item>
+        <item quantity="other">למחוק טיוטות?</item>
+    </plurals>
+    <plurals name="story_superlike_viewer_text_for_heart_count">
+        <item quantity="one">לב מיוחד אחד (%1$d)</item>
+        <item quantity="other">%1$d לבבות מיוחדים</item>
+    </plurals>
+    <plurals name="suggested_product_pill_subtitle_suggestions">
+        <item quantity="one">הצעה %1$d</item>
+        <item quantity="other">‏%1$d הצעות</item>
+    </plurals>
+    <plurals name="support_unread_messages_count">
+        <item quantity="one">הודעה אחת שלא נקראה</item>
+        <item quantity="other">‏%1$d לא נקראו</item>
+    </plurals>
+    <plurals name="switcher_unpacked_notifs_birthday_reminder_string">
+        <item quantity="one">%1$d תזכורת ליום הולדת</item>
+        <item quantity="other">%1$d תזכורות ליום הולדת</item>
+    </plurals>
+    <plurals name="switcher_unpacked_notifs_birthday_reminder_string_with_extras">
+        <item quantity="one">%1$d תזכורת ליום הולדת ועוד %2$d</item>
+        <item quantity="other">%1$d תזכורות ליום הולדת ועוד %2$d</item>
+    </plurals>
+    <plurals name="switcher_unpacked_notifs_chat_string">
+        <item quantity="one">"צ'אט אחד %1$d"</item>
+        <item quantity="other">"%1$d צ'אטים"</item>
+    </plurals>
+    <plurals name="switcher_unpacked_notifs_chat_string_with_extras">
+        <item quantity="one">"צ'אט אחד %1$d ועוד %2$d נוספים"</item>
+        <item quantity="other">"%1$d צ'אטים ועוד %2$d נוספים"</item>
+    </plurals>
+    <plurals name="switcher_unpacked_notifs_comment_string">
+        <item quantity="one">תגובה אחת (%1$d)</item>
+        <item quantity="other">%1$d תגובות</item>
+    </plurals>
+    <plurals name="switcher_unpacked_notifs_comment_string_with_extras">
+        <item quantity="one">תגובה אחת (%1$d) ועוד %2$d</item>
+        <item quantity="other">%1$d תגובות ועוד %2$d</item>
+    </plurals>
+    <plurals name="switcher_unpacked_notifs_follow_string">
+        <item quantity="one">מעקב אחד (%1$d)</item>
+        <item quantity="other">%1$d מעקבים</item>
+    </plurals>
+    <plurals name="switcher_unpacked_notifs_follow_string_with_extras">
+        <item quantity="one">מעקב אחד (%1$d) ועוד %2$d</item>
+        <item quantity="other">%1$d מעקבים ועוד %2$d</item>
+    </plurals>
+    <plurals name="switcher_unpacked_notifs_friend_request_string">
+        <item quantity="one">בקשת חברות %1$d</item>
+        <item quantity="other">%1$d בקשות חברות</item>
+    </plurals>
+    <plurals name="switcher_unpacked_notifs_friend_request_string_with_extras">
+        <item quantity="one">בקשת חברות %1$d ועוד %2$d</item>
+        <item quantity="other">%1$d בקשות חברות ועוד %2$d</item>
+    </plurals>
+    <plurals name="switcher_unpacked_notifs_friend_update_string">
+        <item quantity="one">עדכון אחד %1$d מחבר</item>
+        <item quantity="other">%1$d עדכונים מחברים</item>
+    </plurals>
+    <plurals name="switcher_unpacked_notifs_friend_update_string_with_extras">
+        <item quantity="one">עדכון אחד %1$d מחבר ועוד %2$d נוספים</item>
+        <item quantity="other">%1$d עדכונים מחברים ועוד %2$d נוספים</item>
+    </plurals>
+    <plurals name="switcher_unpacked_notifs_group_update_string">
+        <item quantity="one">עדכון אחד %1$d מקבוצה</item>
+        <item quantity="other">%1$d עדכונים מקבוצות</item>
+    </plurals>
+    <plurals name="switcher_unpacked_notifs_group_update_string_with_extras">
+        <item quantity="one">עדכון אחד %1$d מקבוצה ועוד %2$d נוספים</item>
+        <item quantity="other">%1$d עדכונים מקבוצות ועוד %2$d נוספים</item>
+    </plurals>
+    <plurals name="switcher_unpacked_notifs_like_string">
+        <item quantity="one">לייק אחד (%1$d)</item>
+        <item quantity="other">%1$d לייקים</item>
+    </plurals>
+    <plurals name="switcher_unpacked_notifs_like_string_with_extras">
+        <item quantity="one">לייק אחד (%1$d) ועוד %2$d</item>
+        <item quantity="other">%1$d לייקים ועוד %2$d</item>
+    </plurals>
+    <plurals name="switcher_unpacked_notifs_reaction_string">
+        <item quantity="one">רגש אחד %1$d</item>
+        <item quantity="other">%1$d רגשות</item>
+    </plurals>
+    <plurals name="switcher_unpacked_notifs_reaction_string_with_extras">
+        <item quantity="one">רגש אחד %1$d ועוד %2$d נוספים</item>
+        <item quantity="other">%1$d רגשות ועוד %2$d נוספים</item>
+    </plurals>
+    <plurals name="tagged_accounts_plural">
+        <item quantity="one">חשבון מתויג:</item>
+        <item quantity="other">חשבונות מתויגים:</item>
+    </plurals>
+    <plurals name="template_eligibility_blocked_many">
+        <item quantity="other">אם משתפים את ה-Reels הזה כתבנית, היא לא תכלול את הכלים הבאים: %1$s, %2$s ועוד %3$d. צריך להסיר אותם ולנסות שוב.</item>
+    </plurals>
+    <plurals name="template_eligibility_unsupported_many">
+        <item quantity="other">חלק מהכלים בסרטון ה-Reels הזה לא נתמכים בתבניות: %1$s, %2$s ועוד %3$d.</item>
+    </plurals>
+    <plurals name="text_format_language_filter_number_of_fonts">
+        <item quantity="one">גופן אחד (%1$d)</item>
+        <item quantity="other">%1$d גופנים</item>
+    </plurals>
+    <plurals name="thread_title_suffix_n_others">
+        <item quantity="one">...ועוד מישהו</item>
+        <item quantity="other">ו-%1$d נוספים</item>
+    </plurals>
+    <plurals name="thread_title_x_and_n_others">
+        <item quantity="one">%1$s ואחד נוסף</item>
+        <item quantity="other">%1$s ו-%2$d נוספים</item>
+    </plurals>
+    <plurals name="thread_title_x_y_and_n_others">
+        <item quantity="one">%1$s, %2$s ואחד נוסף</item>
+        <item quantity="other">%1$s, %2$s ו-%3$s נוספים</item>
+    </plurals>
+    <plurals name="thread_title_x_y_z_and_n_others">
+        <item quantity="one">%1$s, %2$s ואחד נוסף</item>
+        <item quantity="other">%1$s, %2$s, %3$s ו-%4$s נוספים</item>
+    </plurals>
+    <plurals name="timestamp_date_at_time">
+        <item quantity="other">‏%1$s בשעה %2$s</item>
+    </plurals>
+    <plurals name="timestamp_today_at">
+        <item quantity="other">היום בשעה %1$s</item>
+    </plurals>
+    <plurals name="timestamp_tomorrow_at">
+        <item quantity="other">מחר בשעה %1$s</item>
+    </plurals>
+    <plurals name="trending_midcard_participant_count">
+        <item quantity="one">+%1$s סטורי</item>
+        <item quantity="other">מעל %1$s סטוריז</item>
+    </plurals>
+    <plurals name="trending_sheet_story_count">
+        <item quantity="one">סטורי אחד (%1$s)</item>
+        <item quantity="other">‏%1$s סטוריז</item>
+    </plurals>
+    <plurals name="tt_daily_limit_near_body_blocking">
+        <item quantity="one">יש לך עוד %1$d דקה באפליקציה %2$s היום.</item>
+        <item quantity="other">יש לך עוד %1$d דקות באפליקציה %2$s היום.</item>
+    </plurals>
+    <plurals name="tt_daily_limit_request_more_time_minutes">
+        <item quantity="one">בקשת דקה נוספת אחת (%1$d)</item>
+        <item quantity="other">בקשת %1$d דקות נוספות</item>
+    </plurals>
+    <plurals name="tt_duration_hours">
+        <item quantity="one">שעה אחת (‏%1$d)</item>
+        <item quantity="other">‏%1$d שעות</item>
+    </plurals>
+    <plurals name="tt_duration_minutes">
+        <item quantity="one">דקה אחת (%1$d)</item>
+        <item quantity="other">‏%1$d דקות</item>
+    </plurals>
+    <plurals name="tt_night_mode_near_body">
+        <item quantity="one">הגבלות נוספות בשעות הלילה מתחילות בעוד %1$d דקות.</item>
+        <item quantity="other">הגבלות נוספות בשעות הלילה יתחילו בעוד %1$d דקות.</item>
+    </plurals>
+    <plurals name="twinbox_accept_request_dialog_title">
+        <item quantity="one">לאפשר הודעה?</item>
+        <item quantity="other">להרשות הודעות?</item>
+    </plurals>
+    <plurals name="unfollow_flagged_accounts_async_title">
+        <item quantity="one">מבוצע ביטול מעקב אחרי חשבון %1$s</item>
+        <item quantity="other">מבוצע ביטול מעקב אחרי %1$s חשבונות</item>
+    </plurals>
+    <plurals name="unfollow_flagged_accounts_sync_title">
+        <item quantity="other">בוטל המעקב אחרי %1$s חשבונות.</item>
+    </plurals>
+    <plurals name="unfollow_flagged_accounts_title_plu">
+        <item quantity="one">לבטל את המעקב אחרי חשבון %1$s שסומן בדגל?</item>
+        <item quantity="other">לבטל את המעקב אחרי %1$s חשבונות שסומנו בדגל?</item>
+    </plurals>
+    <plurals name="unfollow_x_following_failed">
+        <item quantity="one">בקשתך לבטל את המעקב אחרי משתמש זה נכשלה. יש לנסות שוב מאוחר יותר.</item>
+        <item quantity="other">בקשתך לבטל את המעקב אחרי המשתמשים האלה נכשלה. יש לנסות שוב מאוחר יותר.</item>
+    </plurals>
+    <plurals name="unfollow_x_following_success">
+        <item quantity="one">לבטל את המעקב אחר חשבון אחד</item>
+        <item quantity="other">ביטול מעקב אחרי %1$s חשבונות</item>
+    </plurals>
+    <plurals name="unified_feedback_comments_from_fb">
+        <item quantity="one">תגובה אחת</item>
+        <item quantity="other">%1$s תגובות</item>
+    </plurals>
+    <plurals name="unified_feedback_plays_from_fb">
+        <item quantity="one">הפעלה %1$s</item>
+        <item quantity="other">%1$s הפעלות</item>
+    </plurals>
+    <plurals name="unified_feedback_reactions_from_fb">
+        <item quantity="one">רגש %1$s</item>
+        <item quantity="other">%1$s רגשות</item>
+    </plurals>
+    <plurals name="unified_feedback_views_from_fb">
+        <item quantity="one">צפייה %1$s</item>
+        <item quantity="other">%1$s צפיות</item>
+    </plurals>
+    <plurals name="unseen_like_notification">
+        <item quantity="one">יש לך לייק אחד חדש</item>
+        <item quantity="other">יש לך %1$d לייקים חדשים</item>
+    </plurals>
+    <plurals name="updated_days_ago_label">
+        <item quantity="one">עודכן לפני יום אחד (%1$d)</item>
+        <item quantity="other">העדכון בוצע לפני %1$d ימים</item>
+    </plurals>
+    <plurals name="updated_hours_ago_label">
+        <item quantity="one">העדכון בוצע לפני שעה אחת (%1$d)</item>
+        <item quantity="other">העדכון בוצע לפני %1$d שעות</item>
+    </plurals>
+    <plurals name="updated_mins_ago_label">
+        <item quantity="one">עודכן לפני דקה אחת (%1$d)</item>
+        <item quantity="other">עודכן לפני %1$d דקות</item>
+    </plurals>
+    <plurals name="user_pay_badges_thanks_sticker_list_supporters_title">
+        <item quantity="one">תומך אחד</item>
+        <item quantity="two">שני תומכים</item>
+        <item quantity="other">%1$d תומכים</item>
+    </plurals>
+    <plurals name="user_pay_badges_thanks_sticker_notified_supporters_number">
+        <item quantity="one">תומך אחד עם תג מהסרטון האחרון שלך בשידור חי יקבלו התראה כשהסטורי ישותף. הצגה</item>
+        <item quantity="other">%1$d תומכים עם תג מהסרטון האחרון שלך בשידור חי יקבלו התראה כשהסטורי ישותף. הצגה</item>
+    </plurals>
+    <plurals name="videocall_join_multiple_blocked_user_message">
+        <item quantity="one">השיחה הזו כוללת את החשבונות %1$s, %2$s ועוד חשבון אחד שחסמת.</item>
+        <item quantity="other">השיחה הזו כוללת את החשבונות %1$s, %2$s ועוד %3$d שחסמת.</item>
+    </plurals>
+    <plurals name="view_count">
+        <item quantity="one">צפייה אחת</item>
+        <item quantity="other">%1$d צפיות</item>
+    </plurals>
+    <plurals name="view_x_more_replies">
+        <item quantity="one">הצגת תשובה %1$d נוספת</item>
+        <item quantity="other">הצגת %1$d תשובות נוספות</item>
+    </plurals>
+    <plurals name="view_x_previous_replies">
+        <item quantity="one">הצגת תשובה קודמת %1$d</item>
+        <item quantity="other">הצגת %1$d תשובות קודמות</item>
+    </plurals>
+    <plurals name="voter_count_on_surfaces">
+        <item quantity="one">תגובה אחת · הצבעה</item>
+        <item quantity="other">%1$s תגובות · הצבעה</item>
+    </plurals>
+    <plurals name="voter_count_on_surfaces_voted_viewer">
+        <item quantity="one">תגובה אחת · צפייה</item>
+        <item quantity="other">%1$s תגובות · צפייה</item>
+    </plurals>
+    <plurals name="voters_count">
+        <item quantity="one">תגובה אחת</item>
+        <item quantity="other">%1$s תגובות</item>
+    </plurals>
+    <plurals name="x_and_n_others_follow_p">
+        <item quantity="one">%1$s ו&lt;font face=sans-serif-medium>אדם אחד נוסף&lt;/font> עוקבים אחרי %2$s</item>
+        <item quantity="other">%1$s ו-&lt;font face=sans-serif-medium>%2$s נוספים&lt;/font> עוקבים אחרי %3$s</item>
+    </plurals>
+    <plurals name="x_and_n_others_replied">
+        <item quantity="one">%1$s ו&lt;b>אדם אחד נוסף&lt;/b> השיבו</item>
+        <item quantity="other">%1$s ו-&lt;b>%2$s נוספים&lt;/b> השיבו</item>
+    </plurals>
+    <plurals name="x_and_n_others_replied_with_action">
+        <item quantity="one">%1$s ו&lt;b>אדם אחד נוסף&lt;/b> השיבו · &lt;b>תשובה&lt;/b></item>
+        <item quantity="other">%1$s ו-&lt;b>%2$s נוספים&lt;/b> השיבו · &lt;b>תשובה&lt;/b></item>
+    </plurals>
+    <plurals name="x_and_n_others_voted">
+        <item quantity="one">%1$s &lt;b> ועוד אחד &lt;/b> הצביעו</item>
+        <item quantity="other">%1$s ו-&lt;b>%2$s אחרים&lt;/b> הצביעו</item>
+    </plurals>
+    <plurals name="x_and_n_others_voted_on_surfaces">
+        <item quantity="one">%1$s ועוד &lt;b>אדם נוסף אחד&lt;/b> הצביעו · &lt;b>הצבעה&lt;/b></item>
+        <item quantity="other">%1$s ו&lt;b>%2$s אחרים&lt;/b> הצביעו · &lt;b>להצבעה&lt;/b></item>
+    </plurals>
+    <plurals name="x_and_n_others_voted_on_surfaces_voted_viewer">
+        <item quantity="one">%1$s ו&lt;b>עוד 1&lt;/b> הצביעו · &lt;b> להצגה&lt;/b></item>
+        <item quantity="other">%1$s ו&lt;b>%2$s אחרים&lt;/b> הצביעו · &lt;b>צפייה&lt;/b></item>
+    </plurals>
+    <plurals name="x_brand_partners">
+        <item quantity="one">מותג שותף אחד (%1$d)</item>
+        <item quantity="other">%1$d מותגים שותפים</item>
+    </plurals>
+    <plurals name="x_chats_started">
+        <item quantity="one">"צ'אט אחד התחיל"</item>
+        <item quantity="other">"%1$s צ'אטים התחילו"</item>
+    </plurals>
+    <plurals name="x_comments_deleted">
+        <item quantity="one">התגובה נמחקה.</item>
+        <item quantity="other">%1$d תגובות נמחקו.</item>
+    </plurals>
+    <plurals name="x_days">
+        <item quantity="one">יום %1$s</item>
+        <item quantity="other">%1$s ימים</item>
+    </plurals>
+    <plurals name="x_days_ago">
+        <item quantity="other">לפני %1$s ימים</item>
+    </plurals>
+    <plurals name="x_days_left">
+        <item quantity="one">נותרו %1$s ימים</item>
+        <item quantity="other">נותרו %1$s</item>
+    </plurals>
+    <plurals name="x_hours">
+        <item quantity="other">%1$s שעות</item>
+    </plurals>
+    <plurals name="x_hours_ago">
+        <item quantity="one">לפני שעה</item>
+        <item quantity="two">לפני שעתיים</item>
+        <item quantity="other">לפני %1$s שעות</item>
+    </plurals>
+    <plurals name="x_hours_left">
+        <item quantity="other">נותרו %1$s שעות</item>
+    </plurals>
+    <plurals name="x_locations">
+        <item quantity="one">מיקום אחד (%1$d)</item>
+        <item quantity="other">‏%1$d מיקומים</item>
+    </plurals>
+    <plurals name="x_minutes">
+        <item quantity="one">דקה %1$s</item>
+        <item quantity="other">%1$s דקות</item>
+    </plurals>
+    <plurals name="x_minutes_ago">
+        <item quantity="one">לפני %1$s דקה</item>
+        <item quantity="other">לפני %1$s דקות</item>
+    </plurals>
+    <plurals name="x_minutes_left">
+        <item quantity="other">נותרו %1$s דקות</item>
+    </plurals>
+    <plurals name="x_new_post">
+        <item quantity="one">פוסט אחד חדש</item>
+        <item quantity="other">%1$d פוסטים חדשים</item>
+    </plurals>
+    <plurals name="x_people">
+        <item quantity="one">אדם אחד</item>
+        <item quantity="other">%1$d אנשים</item>
+    </plurals>
+    <plurals name="x_replies_deleted">
+        <item quantity="one">התשובה נמחקה.</item>
+        <item quantity="other">%1$d תשובות נמחקו.</item>
+    </plurals>
+    <plurals name="x_seconds">
+        <item quantity="one">שנייה %1$s</item>
+        <item quantity="other">%1$s שניות</item>
+    </plurals>
+    <plurals name="x_seconds_ago">
+        <item quantity="one">לפני %1$s שנייה</item>
+        <item quantity="other">לפני %1$s שניות</item>
+    </plurals>
+    <plurals name="x_seconds_left">
+        <item quantity="other">נותרו %1$s שניות</item>
+    </plurals>
+    <plurals name="x_selected">
+        <item quantity="one">נבחרה אחת</item>
+        <item quantity="other">%1$d נבחרו</item>
+    </plurals>
+    <plurals name="x_weeks">
+        <item quantity="one">שבוע</item>
+        <item quantity="two">שבועיים</item>
+        <item quantity="other">%1$s שבועות</item>
+    </plurals>
+    <plurals name="x_weeks_ago">
+        <item quantity="one">לפני שבוע</item>
+        <item quantity="two">לפני שבועיים</item>
+        <item quantity="other">לפני %1$s שבועות</item>
+    </plurals>
+    <plurals name="x_weeks_left">
+        <item quantity="other">נותרו %1$s שבועות</item>
+    </plurals>
+    <plurals name="x_y_and_n_others_replied">
+        <item quantity="one">%1$s, %2$s ו&lt;b>אדם אחד נוסף&lt;/b> השיבו</item>
+        <item quantity="other">%1$s, %2$s ו-&lt;b>%3$s נוספים&lt;/b> השיבו</item>
+    </plurals>
+    <plurals name="x_y_and_n_others_replied_with_action">
+        <item quantity="one">%1$s, %2$s ו&lt;b>אדם אחד נוסף&lt;/b> השיבו · &lt;b>תשובה&lt;/b></item>
+        <item quantity="other">%1$s, %2$s ו-&lt;b>%3$s נוספים&lt;/b> השיבו · &lt;b>תשובה&lt;/b></item>
+    </plurals>
+    <plurals name="x_y_and_n_others_voted">
+        <item quantity="one">%1$s, %2$s&lt;b> ועוד אחד &lt;/b> הצביעו</item>
+        <item quantity="other">%1$s, %2$s ו-&lt;b>%3$s אחרים&lt;/b> הצביעו</item>
+    </plurals>
+    <plurals name="x_y_and_n_others_voted_on_surfaces">
+        <item quantity="one">%1$s, %2$s ו&lt;b>עוד 1&lt;/b> הצביעו · &lt;b>להצבעה&lt;/b></item>
+        <item quantity="other">%1$s, %2$s ו&lt;b>%3$s אחרים&lt;/b> הצביעו · &lt;b>להצבעה&lt;/b></item>
+    </plurals>
+    <plurals name="x_y_and_n_others_voted_on_surfaces_voted_viewer">
+        <item quantity="one">%1$s, %2$s ו&lt;b>עוד 1&lt;/b> הצביעו · &lt;b>להצגה&lt;/b></item>
+        <item quantity="other">%1$s, %2$s ו&lt;b>%3$s אחרים&lt;/b> הצביעו · &lt;b>להצגה&lt;/b></item>
+    </plurals>
+    <plurals name="x_y_z_and_n_others_follow_p">
+        <item quantity="one">%1$s, %2$s, %3$s ו&lt;font face=sans-serif-medium>אחד נוסף&lt;/font> עוקבים אחרי %4$s</item>
+        <item quantity="other">%1$s, %2$s, %3$s ו-&lt;font face=sans-serif-medium>%4$s נוספים&lt;/font> עוקבים אחרי %5$s</item>
+    </plurals>
+    <plurals name="xmds_bottom_section_f3_header_text">
+        <item quantity="one">פרופיל אחר</item>
+        <item quantity="other">פרופילים אחרים</item>
+    </plurals>
+    <plurals name="xpost_continuity_post_reply_count_subtitle">
+        <item quantity="one">לפוסט הזה יש %1$s תשובה ב-Threads</item>
+        <item quantity="other">לפוסט הזה יש %1$s תשובות ב-Threads</item>
+    </plurals>
+    <plurals name="xpost_continuity_reel_reply_count_subtitle">
+        <item quantity="one">סרטון ה-Reels הזה קיבל תשובה אחת (%1$s) ב-Threads</item>
+        <item quantity="other">סרטון ה-Reels הזה קיבל %1$s תשובות ב-Threads</item>
+    </plurals>
+    <plurals name="xpost_continuity_reply_count_title">
+        <item quantity="one">צפייה בתשובה %1$s ב-Threads</item>
+        <item quantity="other">צפייה ב-%1$s תשובות ב-Threads</item>
+    </plurals>
+    <plurals name="xpost_continuity_social_proof_others">
+        <item quantity="one">‫%1$s ואדם אחד נוסף השיבו ב-Threads</item>
+        <item quantity="other">%1$s ו-%2$d אנשים נוספים השיבו ב-Threads</item>
+    </plurals>
+    <plurals name="zar_confirm_birthday_label_with_age">
+        <item quantity="one">תאריך לידה (גיל %1$d)</item>
+        <item quantity="other">יום הולדת (%1$d שנים)</item>
+    </plurals>
+    <plurals name="zar_facepile_count_only">
+        <item quantity="one">אדם אחד (%1$d) שבחרת לעקוב אחריו כבר נמצא בפייסבוק.</item>
+        <item quantity="other">‫%1$d אנשים במעקב שלך כבר נמצאים בפייסבוק.</item>
+    </plurals>
+    <plurals name="zar_facepile_names_and_others">
+        <item quantity="one">‫%1$s ועוד %2$d אנשים שבחרת לעקוב אחריהם כבר נמצאים בפייסבוק.</item>
+        <item quantity="other">‫%1$s ועוד %2$d אנשים שבמעקב שלך כבר נמצאים בפייסבוק.</item>
+    </plurals>
+    <plurals name="zari_a11y_post_preview">
+        <item quantity="one">פוסט של %1$s, %2$s, רגש אחד (%3$d)</item>
+        <item quantity="other">פוסט של %1$s, %2$s, %3$d רגשות</item>
+    </plurals>
+</resources>

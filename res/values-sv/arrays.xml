@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="add_comment_for_non_self_hint_variants">
+        <item>Lägg till en kommentar till %1$s</item>
+        <item>Starta konversationen …</item>
+        <item>Vad tycker du om det här?</item>
+    </string-array>
+    <string-array name="add_comment_for_non_self_hint_variants_with_comments">
+        <item>Lägg till en kommentar till %1$s</item>
+        <item>Delta i konversationen ...</item>
+        <item>Vad tycker du om det här?</item>
+    </string-array>
+    <string-array name="comments_sorting_options">
+        <item>Toppkommentarer</item>
+        <item>Senaste först</item>
+    </string-array>
+    <string-array name="exo_controls_playback_speeds">
+        <item>0,25x</item>
+        <item>0,5x</item>
+        <item>0,75x</item>
+        <item>Normal</item>
+        <item>1,25x</item>
+        <item>1,5x</item>
+        <item>2x</item>
+    </string-array>
+    <string-array name="notes_birthday_blocked_words">
+        <item>vila i frid</item>
+        <item>rip</item>
+        <item>ta det lugnt</item>
+        <item>har gått bort</item>
+        <item>i kärt minne</item>
+        <item>lämnat oss för tidigt</item>
+        <item>vila i frid</item>
+        <item>hata</item>
+        <item>suger</item>
+        <item>suger</item>
+        <item>😭</item>
+        <item>🥺</item>
+        <item>😢</item>
+        <item>😥</item>
+        <item>😪</item>
+        <item>😓</item>
+        <item>😔</item>
+        <item>☹️</item>
+        <item>😕</item>
+        <item>🙁</item>
+        <item>😟</item>
+        <item>😞</item>
+        <item>🪦</item>
+        <item>💔</item>
+        <item>🕊</item>
+        <item>🤬</item>
+        <item>😡</item>
+        <item>⚰️</item>
+        <item>⚱</item>
+        <item>❤️‍🩹</item>
+    </string-array>
+    <string-array name="notes_birthday_trigger_words">
+        <item>grattis på födelsedagen</item>
+        <item>grattis på födelsedagen</item>
+        <item>grattis på födelsedagen</item>
+        <item>födelsedagsvibbar</item>
+        <item>önska dig något</item>
+        <item>födelsedagsdrottning</item>
+        <item>födelsedagskung</item>
+        <item>min födelsedag</item>
+        <item>🎂</item>
+        <item>🎁</item>
+        <item>🎈</item>
+        <item>🥳</item>
+        <item>🎉</item>
+    </string-array>
+    <string-array name="quiz_sticker_answer_row_hint_text">
+        <item>Alternativ 1</item>
+        <item>Alternativ 2</item>
+        <item>Alternativ 3</item>
+        <item>Alternativ 4</item>
+    </string-array>
+</resources>

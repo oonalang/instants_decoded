@@ -1,0 +1,427 @@
+.class public abstract LX/0TOL;
+.super Ljava/lang/Object;
+.source ""
+
+
+# static fields
+.field public static final A00:Landroid/view/animation/PathInterpolator;
+
+
+# direct methods
+.method public static constructor <clinit>()V
+    .locals 4
+
+    const/high16 v3, 0x3f800000    # 1.0f
+
+    const v2, 0x3eb851ec    # 0.36f
+
+    const v1, 0x3dcccccd    # 0.1f
+
+    new-instance v0, Landroid/view/animation/PathInterpolator;
+
+    invoke-direct {v0, v1, v3, v2, v3}, Landroid/view/animation/PathInterpolator;-><init>(FFFF)V
+
+    sput-object v0, LX/0TOL;->A00:Landroid/view/animation/PathInterpolator;
+
+    return-void
+.end method
+
+.method public static final A00(Landroidx/recyclerview/widget/RecyclerView;LX/0THM;)I
+    .locals 14
+
+    const/4 v12, 0x0
+
+    iget-object v4, p0, Landroidx/recyclerview/widget/RecyclerView;->A0G:LX/0F9H;
+
+    instance-of v0, v4, LX/0H0O;
+
+    if-eqz v0, :cond_3
+
+    check-cast v4, LX/0H0O;
+
+    const/4 v3, 0x0
+
+    if-eqz v4, :cond_3
+
+    invoke-virtual {p0}, Landroid/view/View;->getMeasuredWidth()I
+
+    move-result v0
+
+    invoke-static {v0}, LX/012U;->A0A(I)I
+
+    move-result v10
+
+    invoke-static {v12, v12}, Landroid/view/View$MeasureSpec;->makeMeasureSpec(II)I
+
+    move-result v11
+
+    new-instance v8, LX/0QKM;
+
+    invoke-direct {v8}, Ljava/lang/Object;-><init>()V
+
+    invoke-virtual {v4}, LX/0F9H;->getItemCount()I
+
+    move-result v2
+
+    const/4 v5, 0x0
+
+    :goto_0
+    if-ge v3, v2, :cond_2
+
+    invoke-virtual {p0, v3}, Landroidx/recyclerview/widget/RecyclerView;->A0f(I)LX/0FVH;
+
+    move-result-object v0
+
+    if-eqz v0, :cond_1
+
+    iget-object v1, v0, LX/0FVH;->A0I:Landroid/view/View;
+
+    if-eqz v1, :cond_1
+
+    invoke-virtual {v1}, Landroid/view/View;->getMeasuredHeight()I
+
+    move-result v0
+
+    if-lez v0, :cond_1
+
+    invoke-virtual {v1}, Landroid/view/View;->getMeasuredHeight()I
+
+    move-result v0
+
+    add-int/2addr v5, v0
+
+    :cond_0
+    :goto_1
+    add-int/lit8 v3, v3, 0x1
+
+    goto :goto_0
+
+    :cond_1
+    iget-object v0, v4, LX/0H0O;->A00:LX/0VxP;
+
+    iget-object v0, v0, LX/0VxP;->A0l:Ljava/util/List;
+
+    invoke-interface {v0, v3}, Ljava/util/List;->get(I)Ljava/lang/Object;
+
+    move-result-object v0
+
+    check-cast v0, LX/0SHi;
+
+    invoke-virtual {v0}, LX/0SHi;->A02()LX/0fzn;
+
+    move-result-object v1
+
+    if-eqz v1, :cond_0
+
+    invoke-interface {v1}, LX/0fzn;->G9P()Z
+
+    move-result v0
+
+    if-eqz v0, :cond_0
+
+    invoke-interface {v1}, LX/0fzn;->Big()LX/0WCB;
+
+    move-result-object v6
+
+    invoke-static {v6, p1}, LX/0T6m;->A01(LX/0WCB;LX/0THM;)LX/0R6b;
+
+    move-result-object v0
+
+    invoke-virtual {v0}, LX/0R6b;->A00()Lcom/facebook/litho/ComponentTree;
+
+    move-result-object v7
+
+    :try_start_0
+    const/4 v9, 0x0
+
+    move v13, v12
+
+    invoke-static/range {v6 .. v13}, Lcom/facebook/litho/ComponentTree;->A02(LX/0WCB;Lcom/facebook/litho/ComponentTree;LX/0QKM;LX/0SFK;IIIZ)V
+
+    iget v0, v8, LX/0QKM;->A00:I
+    :try_end_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+
+    add-int/2addr v5, v0
+
+    invoke-virtual {v7}, Lcom/facebook/litho/ComponentTree;->A0J()V
+
+    goto :goto_1
+
+    :catchall_0
+    move-exception v0
+
+    invoke-virtual {v7}, Lcom/facebook/litho/ComponentTree;->A0J()V
+
+    throw v0
+
+    :cond_2
+    return v5
+
+    :cond_3
+    return v12
+.end method
+
+.method public static final A01(Landroid/view/View;)Landroid/view/View;
+    .locals 5
+
+    invoke-static {p0}, LX/0423;->A10(Ljava/lang/Object;)V
+
+    instance-of v0, p0, Landroid/view/ViewGroup;
+
+    const/4 v4, 0x0
+
+    if-eqz v0, :cond_2
+
+    check-cast p0, Landroid/view/ViewGroup;
+
+    invoke-virtual {p0}, Landroid/view/ViewGroup;->getChildCount()I
+
+    move-result v3
+
+    const/4 v2, 0x0
+
+    :goto_0
+    if-ge v2, v3, :cond_2
+
+    invoke-virtual {p0, v2}, Landroid/view/ViewGroup;->getChildAt(I)Landroid/view/View;
+
+    move-result-object v1
+
+    invoke-virtual {v1}, Landroid/view/View;->getBackground()Landroid/graphics/drawable/Drawable;
+
+    move-result-object v0
+
+    if-nez v0, :cond_0
+
+    instance-of v0, v1, Landroid/view/ViewGroup;
+
+    if-eqz v0, :cond_1
+
+    invoke-static {v1}, LX/0TOL;->A01(Landroid/view/View;)Landroid/view/View;
+
+    move-result-object v1
+
+    if-eqz v1, :cond_1
+
+    :cond_0
+    return-object v1
+
+    :cond_1
+    add-int/lit8 v2, v2, 0x1
+
+    goto :goto_0
+
+    :cond_2
+    return-object v4
+.end method
+
+.method public static final A02(Landroid/view/View;)Landroidx/recyclerview/widget/RecyclerView;
+    .locals 4
+
+    instance-of v0, p0, Landroidx/recyclerview/widget/RecyclerView;
+
+    if-eqz v0, :cond_1
+
+    check-cast p0, Landroidx/recyclerview/widget/RecyclerView;
+
+    :cond_0
+    return-object p0
+
+    :cond_1
+    instance-of v0, p0, Landroid/view/ViewGroup;
+
+    if-eqz v0, :cond_2
+
+    move-object v3, p0
+
+    check-cast v3, Landroid/view/ViewGroup;
+
+    invoke-virtual {v3}, Landroid/view/ViewGroup;->getChildCount()I
+
+    move-result v2
+
+    const/4 v1, 0x0
+
+    :goto_0
+    if-ge v1, v2, :cond_2
+
+    invoke-static {v1, v3}, LX/0423;->A0B(ILandroid/view/ViewGroup;)Landroid/view/View;
+
+    move-result-object v0
+
+    invoke-static {v0}, LX/0TOL;->A02(Landroid/view/View;)Landroidx/recyclerview/widget/RecyclerView;
+
+    move-result-object p0
+
+    if-nez p0, :cond_0
+
+    add-int/lit8 v1, v1, 0x1
+
+    goto :goto_0
+
+    :cond_2
+    const/4 p0, 0x0
+
+    return-object p0
+.end method
+
+.method public static final A03(Landroid/view/View;)LX/0J2T;
+    .locals 4
+
+    instance-of v0, p0, LX/0J2T;
+
+    if-eqz v0, :cond_1
+
+    check-cast p0, LX/0J2T;
+
+    :cond_0
+    return-object p0
+
+    :cond_1
+    invoke-virtual {p0}, Landroid/view/View;->getParent()Landroid/view/ViewParent;
+
+    move-result-object v1
+
+    :goto_0
+    if-eqz v1, :cond_3
+
+    instance-of v0, v1, LX/0J2T;
+
+    if-eqz v0, :cond_2
+
+    move-object p0, v1
+
+    check-cast p0, LX/0J2T;
+
+    return-object p0
+
+    :cond_2
+    invoke-interface {v1}, Landroid/view/ViewParent;->getParent()Landroid/view/ViewParent;
+
+    move-result-object v1
+
+    goto :goto_0
+
+    :cond_3
+    instance-of v0, p0, Landroid/view/ViewGroup;
+
+    if-eqz v0, :cond_4
+
+    move-object v3, p0
+
+    check-cast v3, Landroid/view/ViewGroup;
+
+    invoke-virtual {v3}, Landroid/view/ViewGroup;->getChildCount()I
+
+    move-result v2
+
+    const/4 v1, 0x0
+
+    :goto_1
+    if-ge v1, v2, :cond_4
+
+    invoke-static {v1, v3}, LX/0423;->A0B(ILandroid/view/ViewGroup;)Landroid/view/View;
+
+    move-result-object v0
+
+    invoke-static {v0}, LX/0TOL;->A04(Landroid/view/View;)LX/0J2T;
+
+    move-result-object p0
+
+    if-nez p0, :cond_0
+
+    add-int/lit8 v1, v1, 0x1
+
+    goto :goto_1
+
+    :cond_4
+    const/4 p0, 0x0
+
+    return-object p0
+.end method
+
+.method public static final A04(Landroid/view/View;)LX/0J2T;
+    .locals 4
+
+    instance-of v0, p0, LX/0J2T;
+
+    if-eqz v0, :cond_1
+
+    check-cast p0, LX/0J2T;
+
+    :cond_0
+    return-object p0
+
+    :cond_1
+    instance-of v0, p0, Landroid/view/ViewGroup;
+
+    if-eqz v0, :cond_2
+
+    move-object v3, p0
+
+    check-cast v3, Landroid/view/ViewGroup;
+
+    invoke-virtual {v3}, Landroid/view/ViewGroup;->getChildCount()I
+
+    move-result v2
+
+    const/4 v1, 0x0
+
+    :goto_0
+    if-ge v1, v2, :cond_2
+
+    invoke-static {v1, v3}, LX/0423;->A0B(ILandroid/view/ViewGroup;)Landroid/view/View;
+
+    move-result-object v0
+
+    invoke-static {v0}, LX/0TOL;->A04(Landroid/view/View;)LX/0J2T;
+
+    move-result-object p0
+
+    if-nez p0, :cond_0
+
+    add-int/lit8 v1, v1, 0x1
+
+    goto :goto_0
+
+    :cond_2
+    const/4 p0, 0x0
+
+    return-object p0
+.end method
+
+.method public static final A05(Landroid/view/View;)Lcom/facebook/litho/BaseMountingView;
+    .locals 1
+
+    instance-of v0, p0, Lcom/facebook/litho/BaseMountingView;
+
+    if-nez v0, :cond_1
+
+    invoke-virtual {p0}, Landroid/view/View;->getParent()Landroid/view/ViewParent;
+
+    move-result-object p0
+
+    :goto_0
+    if-eqz p0, :cond_0
+
+    instance-of v0, p0, Lcom/facebook/litho/BaseMountingView;
+
+    if-nez v0, :cond_1
+
+    invoke-interface {p0}, Landroid/view/ViewParent;->getParent()Landroid/view/ViewParent;
+
+    move-result-object p0
+
+    goto :goto_0
+
+    :cond_0
+    const/4 p0, 0x0
+
+    return-object p0
+
+    :cond_1
+    check-cast p0, Lcom/facebook/litho/BaseMountingView;
+
+    return-object p0
+.end method

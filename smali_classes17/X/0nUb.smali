@@ -1,0 +1,116 @@
+.class public final LX/0nUb;
+.super Ljava/lang/Object;
+.source ""
+
+# interfaces
+.implements LX/0caH;
+
+
+# instance fields
+.field public final synthetic A00:LX/0mMD;
+
+.field public final synthetic A01:LX/0WxO;
+
+.field public final synthetic A02:LX/0dL1;
+
+.field public final synthetic A03:Ljava/lang/Long;
+
+.field public final synthetic A04:Ljava/lang/String;
+
+.field public final synthetic A05:Z
+
+.field public final synthetic A06:Z
+
+
+# direct methods
+.method public constructor <init>(LX/0mMD;LX/0WxO;LX/0dL1;Ljava/lang/Long;Ljava/lang/String;ZZ)V
+    .locals 0
+
+    iput-object p1, p0, LX/0nUb;->A00:LX/0mMD;
+
+    iput-object p5, p0, LX/0nUb;->A04:Ljava/lang/String;
+
+    iput-object p2, p0, LX/0nUb;->A01:LX/0WxO;
+
+    iput-object p4, p0, LX/0nUb;->A03:Ljava/lang/Long;
+
+    iput-boolean p6, p0, LX/0nUb;->A05:Z
+
+    iput-object p3, p0, LX/0nUb;->A02:LX/0dL1;
+
+    iput-boolean p7, p0, LX/0nUb;->A06:Z
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final EqJ(LX/0aG5;)V
+    .locals 7
+
+    const-string v1, "Snapshot capture failed, falling back to preview frame"
+
+    const-string v0, "QuickSnapShutter"
+
+    invoke-static {v0, v1, p1}, LX/00Mf;->A0F(Ljava/lang/String;Ljava/lang/String;Ljava/lang/Throwable;)V
+
+    iget-object v0, p0, LX/0nUb;->A00:LX/0mMD;
+
+    iget-object v4, p0, LX/0nUb;->A04:Ljava/lang/String;
+
+    iget-object v1, p0, LX/0nUb;->A01:LX/0WxO;
+
+    iget-object v3, p0, LX/0nUb;->A03:Ljava/lang/Long;
+
+    iget-boolean v5, p0, LX/0nUb;->A05:Z
+
+    iget-object v2, p0, LX/0nUb;->A02:LX/0dL1;
+
+    iget-boolean v6, p0, LX/0nUb;->A06:Z
+
+    invoke-static/range {v0 .. v6}, LX/0mMD;->A05(LX/0mMD;LX/0WxO;LX/0dL1;Ljava/lang/Long;Ljava/lang/String;ZZ)V
+
+    return-void
+.end method
+
+.method public final EqM()V
+    .locals 0
+
+    return-void
+.end method
+
+.method public final EqR(Landroid/graphics/Bitmap;Ljava/lang/String;)V
+    .locals 8
+
+    iget-object v1, p0, LX/0nUb;->A00:LX/0mMD;
+
+    iget-object v0, v1, LX/0mMD;->A0O:Lkotlin/jvm/functions/Function0;
+
+    invoke-interface {v0}, Lkotlin/jvm/functions/Function0;->invoke()Ljava/lang/Object;
+
+    iget-object v5, p0, LX/0nUb;->A04:Ljava/lang/String;
+
+    iget-object v2, p0, LX/0nUb;->A01:LX/0WxO;
+
+    iget-object v4, p0, LX/0nUb;->A03:Ljava/lang/Long;
+
+    iget-boolean v6, p0, LX/0nUb;->A05:Z
+
+    iget-object v3, p0, LX/0nUb;->A02:LX/0dL1;
+
+    iget-boolean v7, p0, LX/0nUb;->A06:Z
+
+    move-object v0, p1
+
+    invoke-static/range {v0 .. v7}, LX/0mMD;->A00(Landroid/graphics/Bitmap;LX/0mMD;LX/0WxO;LX/0dL1;Ljava/lang/Long;Ljava/lang/String;ZZ)V
+
+    return-void
+.end method
+
+.method public final EqX()V
+    .locals 0
+
+    return-void
+.end method

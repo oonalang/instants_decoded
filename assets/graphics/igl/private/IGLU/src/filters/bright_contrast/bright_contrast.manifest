@@ -1,0 +1,10 @@
+{
+  "schemaVersion": 1,
+  "sdkVersion": 1,
+  "identifier": "bright_contrast",
+  "displayName": "Melbourne",
+  "description": "City-name color filter",
+  "iglu": {
+    "legacyId": 640
+  }
+}

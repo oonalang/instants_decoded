@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "sdkVersion": 1,
+  "identifier": "8e1c5cd9-1315-450c-b08b-5a42d49faf38",
+  "displayName": "Light leak gradient C",
+  "description": "[IG Edits] Transition name. A blue light leak sweeps across the frame and hides the cut to the next clip.",
+  "iglu": {
+    "behavior": {
+      "type": "transition",
+      "durationMs": 667,
+      "curve": "linear"
+    },
+    "customization": [
+      {
+        "name": "duration",
+        "default": 0.6666666666666666,
+        "min": 0.1,
+        "max": 5.0,
+        "displayName": "Duration",
+        "displayMethod": "time"
+      }
+    ]
+  },
+  "assets": [
+    {
+      "name": "overlayVideoC.mp4",
+      "assetHash": "2310c902cc1eeb387917dc4a4099aeb58a0f42c236ebaaacc4bb5b561090f131",
+      "hubAssetId": "1136628345495927"
+    }
+  ],
+  "ios": {
+    "previewAsset": {
+      "handle": "AQADjXaZL7GV"
+    }
+  },
+  "android": {
+    "previewAsset": {
+      "key": "4d573868",
+      "handle": "AQAGamqi-1oW",
+      "md5": "a10fdf60f6ec9f33b7f917f19f596d73"
+    }
+  }
+}

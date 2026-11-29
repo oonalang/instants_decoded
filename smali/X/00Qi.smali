@@ -1,0 +1,143 @@
+.class public abstract LX/00Qi;
+.super Ljava/lang/Object;
+.source ""
+
+
+# direct methods
+.method public static A00(Landroid/content/Context;)Landroid/os/BatteryManager;
+    .locals 1
+
+    .line 0
+    const-string v0, "batterymanager"
+
+    .line 1
+    .line 2
+    invoke-virtual {p0, v0}, Landroid/content/Context;->getSystemService(Ljava/lang/String;)Ljava/lang/Object;
+
+    .line 3
+    .line 4
+    .line 5
+    move-result-object v0
+
+    .line 6
+    check-cast v0, Landroid/os/BatteryManager;
+
+    .line 7
+    .line 8
+    return-object v0
+.end method
+
+.method public static A01(Landroid/os/BatteryManager;LX/00Jw;)V
+    .locals 3
+
+    .line 0
+    sget-object v1, LX/00Ik;->A1b:LX/00Hz;
+
+    .line 1
+    .line 2
+    const/4 v0, 0x4
+
+    .line 3
+    invoke-virtual {p0, v0}, Landroid/os/BatteryManager;->getIntProperty(I)I
+
+    .line 4
+    .line 5
+    .line 6
+    move-result v0
+
+    .line 7
+    invoke-virtual {p1, v1, v0}, LX/00Jw;->A01(LX/00Hz;I)V
+
+    .line 8
+    .line 9
+    .line 10
+    sget-object v1, LX/00Ik;->A1c:LX/00Hz;
+
+    .line 11
+    .line 12
+    const/4 v0, 0x1
+
+    .line 13
+    invoke-virtual {p0, v0}, Landroid/os/BatteryManager;->getIntProperty(I)I
+
+    .line 14
+    .line 15
+    .line 16
+    move-result v0
+
+    .line 17
+    invoke-virtual {p1, v1, v0}, LX/00Jw;->A01(LX/00Hz;I)V
+
+    .line 18
+    .line 19
+    .line 20
+    sget-object v1, LX/00Ik;->A1d:LX/00Hz;
+
+    .line 21
+    .line 22
+    const/4 v0, 0x3
+
+    .line 23
+    invoke-virtual {p0, v0}, Landroid/os/BatteryManager;->getIntProperty(I)I
+
+    .line 24
+    .line 25
+    .line 26
+    move-result v0
+
+    .line 27
+    invoke-virtual {p1, v1, v0}, LX/00Jw;->A01(LX/00Hz;I)V
+
+    .line 28
+    .line 29
+    .line 30
+    sget-object v1, LX/00Ik;->A1e:LX/00Hz;
+
+    .line 31
+    .line 32
+    const/4 v0, 0x2
+
+    .line 33
+    invoke-virtual {p0, v0}, Landroid/os/BatteryManager;->getIntProperty(I)I
+
+    .line 34
+    .line 35
+    .line 36
+    move-result v0
+
+    .line 37
+    invoke-virtual {p1, v1, v0}, LX/00Jw;->A01(LX/00Hz;I)V
+
+    .line 38
+    .line 39
+    .line 40
+    sget-object v2, LX/00Ik;->A1f:LX/00Hz;
+
+    .line 41
+    .line 42
+    const/4 v0, 0x5
+
+    .line 43
+    invoke-virtual {p0, v0}, Landroid/os/BatteryManager;->getLongProperty(I)J
+
+    .line 44
+    .line 45
+    .line 46
+    move-result-wide v0
+
+    .line 47
+    invoke-static {v0, v1}, Ljava/lang/Long;->valueOf(J)Ljava/lang/Long;
+
+    .line 48
+    .line 49
+    .line 50
+    move-result-object v0
+
+    .line 51
+    invoke-virtual {p1, v2, v0}, LX/00Jw;->A02(LX/00Hz;Ljava/lang/Long;)V
+
+    .line 52
+    .line 53
+    .line 54
+    return-void
+.end method

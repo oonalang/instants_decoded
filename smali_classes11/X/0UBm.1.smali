@@ -1,0 +1,106 @@
+.class public final LX/0UBm;
+.super Ljava/lang/Object;
+.source ""
+
+# interfaces
+.implements LX/00dR;
+
+
+# instance fields
+.field public A00:LX/0PEr;
+
+.field public A01:Ljava/util/List;
+
+.field public A02:Ljava/util/List;
+
+
+# virtual methods
+.method public final BJU(I)I
+    .locals 1
+
+    iget-object v0, p0, LX/0UBm;->A01:Ljava/util/List;
+
+    invoke-static {v0, p1}, LX/0MTV;->A00(Ljava/util/List;I)I
+
+    move-result v0
+
+    return v0
+.end method
+
+.method public final Cvo(I)Ljava/lang/String;
+    .locals 1
+
+    if-ltz p1, :cond_0
+
+    iget-object v0, p0, LX/0UBm;->A01:Ljava/util/List;
+
+    invoke-interface {v0}, Ljava/util/List;->size()I
+
+    move-result v0
+
+    if-ge p1, v0, :cond_0
+
+    iget-object v0, p0, LX/0UBm;->A01:Ljava/util/List;
+
+    invoke-interface {v0, p1}, Ljava/util/List;->get(I)Ljava/lang/Object;
+
+    move-result-object v0
+
+    check-cast v0, Lcom/instagram/music/common/model/LyricsPhrase;
+
+    iget-object v0, v0, Lcom/instagram/music/common/model/LyricsPhrase;->A01:Ljava/lang/String;
+
+    return-object v0
+
+    :cond_0
+    invoke-static {}, LX/0091;->A0e()Ljava/lang/IllegalStateException;
+
+    move-result-object v0
+
+    throw v0
+.end method
+
+.method public final Cvp()I
+    .locals 1
+
+    iget-object v0, p0, LX/0UBm;->A01:Ljava/util/List;
+
+    invoke-interface {v0}, Ljava/util/List;->size()I
+
+    move-result v0
+
+    return v0
+.end method
+
+.method public final DT9(I)I
+    .locals 1
+
+    if-ltz p1, :cond_0
+
+    iget-object v0, p0, LX/0UBm;->A01:Ljava/util/List;
+
+    invoke-interface {v0}, Ljava/util/List;->size()I
+
+    move-result v0
+
+    if-ge p1, v0, :cond_0
+
+    iget-object v0, p0, LX/0UBm;->A01:Ljava/util/List;
+
+    invoke-interface {v0, p1}, Ljava/util/List;->get(I)Ljava/lang/Object;
+
+    move-result-object v0
+
+    check-cast v0, Lcom/instagram/music/common/model/LyricsPhrase;
+
+    iget v0, v0, Lcom/instagram/music/common/model/LyricsPhrase;->A00:I
+
+    return v0
+
+    :cond_0
+    invoke-static {}, LX/0091;->A0e()Ljava/lang/IllegalStateException;
+
+    move-result-object v0
+
+    throw v0
+.end method

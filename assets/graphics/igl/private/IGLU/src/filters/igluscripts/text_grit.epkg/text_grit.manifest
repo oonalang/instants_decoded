@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1,
+  "sdkVersion": 1,
+  "identifier": "a7eca24d-1151-4244-a3d1-6de47a5568d2",
+  "displayName": "Grit",
+  "description": "[IG Edits] Text effect name. With \"Grit\", the creator can give text a worn, textured look by overlaying an image on the letters.",
+  "iglu": {},
+  "assets" : [
+    {"name" : "grunge.png"}
+  ]
+}

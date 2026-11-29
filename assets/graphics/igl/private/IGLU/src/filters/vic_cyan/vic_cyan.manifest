@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "sdkVersion": 1,
+  "identifier": "87d55eff-af16-4979-b501-2b52844bbe0a",
+  "displayName": "Saudade",
+  "description": "[IG Edits] Color filter name. With \"Saudade\", the creator can apply a cool cyan-teal LUT grade with green-tinted shadows and soft, creamy highlights.",
+  "iglu": {
+    "legacyId": 2309
+  },
+  "attribution": "@vicgaibar",
+  "assets": [
+    {
+      "name": "lut_vic_cyan.png",
+      "assetHash": "1bc4e1be5dd1e77fb9a09b4bd9bf3bcdeef09bf09d43df9524dbd47809161af8",
+      "hubAssetId": "1596587188404969"
+    }
+  ]
+}

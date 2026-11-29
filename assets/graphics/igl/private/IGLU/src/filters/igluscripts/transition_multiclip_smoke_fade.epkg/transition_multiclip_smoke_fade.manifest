@@ -1,0 +1,36 @@
+{
+  "schemaVersion": 1,
+  "sdkVersion": 1,
+  "identifier": "a98ac6ae-bec3-45a2-ba23-617f9e4978c4",
+  "displayName": "Smoke fade",
+  "description": "[IG Edits] Transition name. Procedural smoke gradually reveals the incoming clip without an external texture.",
+  "iglu": {
+    "behavior": {
+      "type": "transition",
+      "durationMs": 1683,
+      "curve": "linear"
+    },
+    "customization": [
+      {
+        "name": "duration",
+        "default": 1.6833333333333333,
+        "min": 0.1,
+        "max": 5,
+        "displayName": "Duration",
+        "displayMethod": "time"
+      }
+    ]
+  },
+  "ios": {
+    "previewAsset": {
+      "handle": "AQAFOPKknbVy"
+    }
+  },
+  "android": {
+    "previewAsset": {
+      "key": "49f712fa",
+      "handle": "AQAJNbxAaue-",
+      "md5": "77b96b60703386936d2bc8749d27a78c"
+    }
+  }
+}

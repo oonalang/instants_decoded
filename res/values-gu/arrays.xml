@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="add_comment_for_non_self_hint_variants">
+        <item>%1$s માટે કોમેન્ટ ઉમેરો</item>
+        <item>વાતચીત શરૂ કરો…</item>
+        <item>આ અંગે તમે શું વિચારો છે?</item>
+    </string-array>
+    <string-array name="add_comment_for_non_self_hint_variants_with_comments">
+        <item>%1$s માટે કોમેન્ટ ઉમેરો</item>
+        <item>વાતચીતમાં જોડાઓ...</item>
+        <item>આ અંગે તમે શું વિચારો છે?</item>
+    </string-array>
+    <string-array name="comments_sorting_options">
+        <item>સંબંધિત ટિપ્પણીઓ</item>
+        <item>પહેલાં નવીનતમ</item>
+    </string-array>
+    <string-array name="exo_controls_playback_speeds">
+        <item>0.25x</item>
+        <item>0.5x</item>
+        <item>0.75x</item>
+        <item>સામાન્ય</item>
+        <item>1.25x</item>
+        <item>1.5x</item>
+        <item>2x</item>
+    </string-array>
+    <string-array name="notes_birthday_blocked_words">
+        <item>તેમની આત્માને શાંતિ મળે</item>
+        <item>rip</item>
+        <item>શાંતિ મળે</item>
+        <item>નિધન થયું</item>
+        <item>પ્રેમાળ યાદમાં</item>
+        <item>તેણે દુનિયાને બહુ જલ્દી અલવિદા કહી દીધું</item>
+        <item>આત્માને શાંતિ મળે</item>
+        <item>દ્વેષ, વેર</item>
+        <item>નિરાશાજનક</item>
+        <item>બેકાર</item>
+        <item>😭</item>
+        <item>🥺</item>
+        <item>😢</item>
+        <item>😥</item>
+        <item>😪</item>
+        <item>😓</item>
+        <item>😔</item>
+        <item>☹️</item>
+        <item>😕</item>
+        <item>🙁</item>
+        <item>😟</item>
+        <item>😞</item>
+        <item>🪦</item>
+        <item>💔</item>
+        <item>🕊</item>
+        <item>🤬</item>
+        <item>😡</item>
+        <item>⚰️</item>
+        <item>⚱</item>
+        <item>❤️‍🩹</item>
+    </string-array>
+    <string-array name="notes_birthday_trigger_words">
+        <item>જન્મદિવસની શુભેચ્છાઓ</item>
+        <item>જન્મદિવસની શુભેચ્છાઓ</item>
+        <item>જન્મદિવસની શુભેચ્છાઓ</item>
+        <item>જન્મદિવસની વાઇબ</item>
+        <item>તમારી કોઈ ઈચ્છા માગો</item>
+        <item>બર્થડે ક્વિન</item>
+        <item>બર્થડે કિંગ</item>
+        <item>મારો જન્મદિવસ</item>
+        <item>🎂</item>
+        <item>🎁</item>
+        <item>🎈</item>
+        <item>🥳</item>
+        <item>🎉</item>
+    </string-array>
+    <string-array name="quiz_sticker_answer_row_hint_text">
+        <item>વિકલ્પ 1</item>
+        <item>વિકલ્પ 2</item>
+        <item>વિકલ્પ 3</item>
+        <item>વિકલ્પ 4</item>
+    </string-array>
+</resources>

@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="add_comment_for_non_self_hint_variants">
+        <item>Bình luận cho %1$s</item>
+        <item>Bắt đầu trò chuyện…</item>
+        <item>Bạn nghĩ gì về nội dung này?</item>
+    </string-array>
+    <string-array name="add_comment_for_non_self_hint_variants_with_comments">
+        <item>Bình luận cho %1$s</item>
+        <item>Tham gia cuộc trò chuyện…</item>
+        <item>Bạn nghĩ gì về nội dung này?</item>
+    </string-array>
+    <string-array name="comments_sorting_options">
+        <item>Bình luận liên quan nhất</item>
+        <item>Mới nhất trước</item>
+    </string-array>
+    <string-array name="exo_controls_playback_speeds">
+        <item>0,25x</item>
+        <item>0,5x</item>
+        <item>0,75x</item>
+        <item>Bình thường</item>
+        <item>1,25x</item>
+        <item>1,5x</item>
+        <item>2x</item>
+    </string-array>
+    <string-array name="notes_birthday_blocked_words">
+        <item>an nghỉ</item>
+        <item>yên nghỉ</item>
+        <item>an nghỉ</item>
+        <item>đã qua đời, đã mất, đã ra đi mãi mãi</item>
+        <item>kỷ niệm đong đầy yêu thương</item>
+        <item>ra đi quá sớm</item>
+        <item>yên nghỉ</item>
+        <item>thù ghét</item>
+        <item>tệ thật</item>
+        <item>tệ thật</item>
+        <item>😭</item>
+        <item>🥺</item>
+        <item>😢</item>
+        <item>😥</item>
+        <item>😪</item>
+        <item>😓</item>
+        <item>😔</item>
+        <item>☹️</item>
+        <item>😕</item>
+        <item>🙁</item>
+        <item>😟</item>
+        <item>😞</item>
+        <item>🪦</item>
+        <item>💔</item>
+        <item>🕊</item>
+        <item>🤬</item>
+        <item>😡</item>
+        <item>⚰️</item>
+        <item>⚱</item>
+        <item>❤️‍🩹</item>
+    </string-array>
+    <string-array name="notes_birthday_trigger_words">
+        <item>chúc mừng sinh nhật</item>
+        <item>chúc mừng sinh nhật</item>
+        <item>cmsn</item>
+        <item>không khí sinh nhật</item>
+        <item>bạn ước gì đi</item>
+        <item>sinh nhật vui vẻ</item>
+        <item>sinh nhật vui vẻ</item>
+        <item>sinh nhật của tôi</item>
+        <item>🎂</item>
+        <item>🎁</item>
+        <item>🎈</item>
+        <item>🥳</item>
+        <item>🎉</item>
+    </string-array>
+    <string-array name="quiz_sticker_answer_row_hint_text">
+        <item>Tùy chọn 1</item>
+        <item>Tùy chọn 2</item>
+        <item>Tùy chọn 3</item>
+        <item>Tùy chọn 4</item>
+    </string-array>
+</resources>

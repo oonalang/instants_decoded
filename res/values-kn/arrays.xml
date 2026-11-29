@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="add_comment_for_non_self_hint_variants">
+        <item>%1$s ರವರಿಗೆ ಕಾಮೆಂಟ್ ಸೇರಿಸಿ</item>
+        <item>ಸಂಭಾಷಣೆಯನ್ನು ಪ್ರಾರಂಭಿಸಿ...</item>
+        <item>ಇದರ ಬಗ್ಗೆ ನಿಮ್ಮ ಅಭಿಪ್ರಾಯವೇನು?</item>
+    </string-array>
+    <string-array name="add_comment_for_non_self_hint_variants_with_comments">
+        <item>%1$s ರವರಿಗೆ ಕಾಮೆಂಟ್ ಸೇರಿಸಿ</item>
+        <item>ಸಂವಾದಕ್ಕೆ ಸೇರಿ...</item>
+        <item>ಇದರ ಬಗ್ಗೆ ನಿಮ್ಮ ಅಭಿಪ್ರಾಯವೇನು?</item>
+    </string-array>
+    <string-array name="comments_sorting_options">
+        <item>ಪ್ರಮುಖ ಕಾಮೆಂಟ್‌ಗಳು</item>
+        <item>ಹೊಸದು ಮೊದಲು</item>
+    </string-array>
+    <string-array name="exo_controls_playback_speeds">
+        <item>0.25 ಪಟ್ಟು</item>
+        <item>0.5 ಪಟ್ಟು</item>
+        <item>0.75 ಪಟ್ಟು</item>
+        <item>ಸಾಮಾನ್ಯ</item>
+        <item>1.25 ಪಟ್ಟು</item>
+        <item>1.5 ಪಟ್ಟು</item>
+        <item>2 ಪಟ್ಟು</item>
+    </string-array>
+    <string-array name="notes_birthday_blocked_words">
+        <item>ಆತ್ಮಕ್ಕೆ ಶಾಂತಿ ದೊರಕಲಿ</item>
+        <item>ರಿಪ್</item>
+        <item>ವಿಶ್ರಾಂತಿ ಪಡೆಯಿರಿ</item>
+        <item>ಹಾದು ಹೋಗಿದೆ</item>
+        <item>ಪ್ರೀತಿಯ ನೆನಪಿಗಾಗಿ</item>
+        <item>ಬೇಗನೇ ಹೋಯಿತು</item>
+        <item>ಸ್ವರ್ಗದಲ್ಲಿ ವಿಶ್ರಾಂತಿ</item>
+        <item>ದ್ವೇಷ</item>
+        <item>ಅಸಹ್ಯಕರ</item>
+        <item>ಸಕ್</item>
+        <item>😭</item>
+        <item>🥺</item>
+        <item>😢</item>
+        <item>😥</item>
+        <item>😪</item>
+        <item>😓</item>
+        <item>😔</item>
+        <item>☹️</item>
+        <item>😕</item>
+        <item>🙁</item>
+        <item>😟</item>
+        <item>😞</item>
+        <item>🪦</item>
+        <item>💔</item>
+        <item>🕊</item>
+        <item>🤬</item>
+        <item>😡</item>
+        <item>⚰️</item>
+        <item>⚱</item>
+        <item>❤️‍🩹</item>
+    </string-array>
+    <string-array name="notes_birthday_trigger_words">
+        <item>ಜನ್ಮದಿನದ ಶುಭಾಶಯಗಳು</item>
+        <item>ಜನ್ಮದಿನದ ಶುಭಾಶಯ</item>
+        <item>ಹುಟ್ಟುಹಬ್ಬದ ಶುಭಾಶಯಗಳು</item>
+        <item>ಜನ್ಮದಿನದ ವೈಬ್ಸ್</item>
+        <item>ಹಾರೈಸಿ</item>
+        <item>ಜನ್ಮದಿನದ ರಾಣಿ</item>
+        <item>ಜನ್ಮದಿನದ ರಾಜ</item>
+        <item>ನನ್ನ ಜನ್ಮದಿನ</item>
+        <item>🎂</item>
+        <item>🎁</item>
+        <item>🎈</item>
+        <item>🥳</item>
+        <item>🎉</item>
+    </string-array>
+    <string-array name="quiz_sticker_answer_row_hint_text">
+        <item>ಆಯ್ಕೆ 1</item>
+        <item>ಆಯ್ಕೆ 2</item>
+        <item>ಆಯ್ಕೆ 3</item>
+        <item>ಆಯ್ಕೆ 4</item>
+    </string-array>
+    <string-array name="quiz_sticker_answer_row_options">
+        <item>ಎ</item>
+        <item>ಬಿ</item>
+        <item>ಸಿ</item>
+        <item>ಡಿ</item>
+    </string-array>
+</resources>

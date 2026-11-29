@@ -1,0 +1,36 @@
+{
+  "schemaVersion": 1,
+  "sdkVersion": 1,
+  "identifier": "a8c7043c-0a35-4635-927e-f2f2012dc802",
+  "displayName": "Blinds horizontal",
+  "description": "[IG Edits] Transition name. With \"Blinds horizontal\", the next clip slides in as horizontal blinds over the current one.",
+  "iglu": {
+    "behavior": {
+      "type": "transition",
+      "durationMs": 700,
+      "curve": "linear"
+    },
+    "customization": [
+      {
+        "name": "duration",
+        "default": 0.7,
+        "min": 0.1,
+        "max": 5.0,
+        "displayName": "Duration",
+        "displayMethod": "time"
+      }
+    ]
+  },
+  "ios": {
+    "previewAsset": {
+      "handle": "AQAGmFUjt1zB"
+    }
+  },
+  "android": {
+    "previewAsset": {
+      "key": "da182dd6",
+      "handle": "AQAIcsA8ND_i",
+      "md5": "32906eee4a78bad92627b72de224a53a"
+    }
+  }
+}

@@ -1,0 +1,75 @@
+.class public final LX/0UDj;
+.super Ljava/lang/Object;
+.source ""
+
+# interfaces
+.implements LX/0LqE;
+
+
+# instance fields
+.field public final synthetic A00:LX/0ULk;
+
+.field public final synthetic A01:LX/0OCt;
+
+.field public final synthetic A02:LX/0Roc;
+
+.field public final synthetic A03:Ljava/lang/String;
+
+
+# direct methods
+.method public constructor <init>(LX/0ULk;LX/0OCt;LX/0Roc;Ljava/lang/String;)V
+    .locals 0
+
+    iput-object p2, p0, LX/0UDj;->A01:LX/0OCt;
+
+    iput-object p3, p0, LX/0UDj;->A02:LX/0Roc;
+
+    iput-object p4, p0, LX/0UDj;->A03:Ljava/lang/String;
+
+    iput-object p1, p0, LX/0UDj;->A00:LX/0ULk;
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final FqY(Lcom/instagram/model/shopping/ProductVariantDimension;Ljava/lang/String;)V
+    .locals 5
+
+    iget-object v0, p0, LX/0UDj;->A01:LX/0OCt;
+
+    invoke-virtual {v0, p1, p2}, LX/0OCt;->A01(Lcom/instagram/model/shopping/ProductVariantDimension;Ljava/lang/String;)V
+
+    iget-object v4, p0, LX/0UDj;->A02:LX/0Roc;
+
+    iget-object v3, p0, LX/0UDj;->A03:Ljava/lang/String;
+
+    iget-object v2, v0, LX/0OCt;->A03:Ljava/util/Map;
+
+    invoke-static {v0}, LX/0OCt;->A00(LX/0OCt;)Lcom/instagram/user/model/Product;
+
+    move-result-object v1
+
+    iget-object v0, v0, LX/0OCt;->A02:Ljava/util/List;
+
+    invoke-static {v2, v1, v0}, LX/001K;->A1H(Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;)V
+
+    invoke-virtual {v4, v1, v3}, LX/0Roc;->A00(Lcom/instagram/user/model/Product;Ljava/lang/String;)V
+
+    iget-object v2, p0, LX/0UDj;->A00:LX/0ULk;
+
+    const/4 v1, 0x0
+
+    iget-object v0, v2, LX/0ULk;->A03:LX/0li1;
+
+    if-eqz v0, :cond_0
+
+    invoke-virtual {v0}, LX/0li1;->A09()V
+
+    iput-object v1, v2, LX/0ULk;->A03:LX/0li1;
+
+    :cond_0
+    return-void
+.end method

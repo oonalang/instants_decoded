@@ -1,0 +1,2208 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="add_mentioned_users_success_message">
+        <item quantity="one">Προστέθηκε η ονομαστική αναφορά.</item>
+        <item quantity="other">Προστέθηκαν ονομαστικές αναφορές.</item>
+    </plurals>
+    <plurals name="agent_permission_requested_time_days">
+        <item quantity="one">%1$d ημ. πριν</item>
+        <item quantity="other">%1$dημ. πριν</item>
+    </plurals>
+    <plurals name="agent_permission_requested_time_hours">
+        <item quantity="other">%1$d ώρ. πριν</item>
+    </plurals>
+    <plurals name="agent_permission_requested_time_minutes">
+        <item quantity="other">%1$d λ. πριν</item>
+    </plurals>
+    <plurals name="ai_character_memory_settings_delete_confirmation_body">
+        <item quantity="one">Το αρχικό σας μήνυμα θα παραμείνει στη συνομιλία, στην οποία η οντότητα τεχνητής νοημοσύνης μπορεί να συνεχίσει να ανατρέχει.</item>
+        <item quantity="other">Το αρχικά σας μηνύματα θα παραμείνουν στη συνομιλία, στην οποία ο χαρακτήρας τεχνητής νοημοσύνης μπορεί να συνεχίσει να ανατρέχει.</item>
+    </plurals>
+    <plurals name="ai_chat_messages_count_text">
+        <item quantity="one">1 μήνυμα</item>
+        <item quantity="other">%1$s μηνύματα</item>
+    </plurals>
+    <plurals name="ai_home_chats_count">
+        <item quantity="one">%1$s μήνυμα</item>
+        <item quantity="other">%1$s μηνύματα</item>
+    </plurals>
+    <plurals name="ai_memory_settings_delete_confirmation_body">
+        <item quantity="one">Το αρχικό σας μήνυμα στη συνομιλία, όπου το Meta AI μπορεί να εξακολουθεί να αναφέρεται.</item>
+        <item quantity="other">Τα αρχικά σας μηνύματα θα παραμείνουν στη συνομιλία, στα οποία το Meta AI μπορεί να εξακολουθεί να αναφέρεται.</item>
+    </plurals>
+    <plurals name="ai_restyle_preset_usage_count_with_effect_label">
+        <item quantity="one">Εφέ • Χρησιμοποιήθηκε σε %1$s ιστορία</item>
+        <item quantity="other">Εφέ • Χρησιμοποιήθηκε σε %1$s ιστορίες</item>
+    </plurals>
+    <plurals name="ai_restyle_preset_usage_count_without_effect_label">
+        <item quantity="one">Χρησιμοποιήθηκε σε %1$s ιστορία</item>
+        <item quantity="other">Χρησιμοποιήθηκε σε %1$s ιστορίες</item>
+    </plurals>
+    <plurals name="ai_subscription_multiple_delete_popup_title">
+        <item quantity="one">Διαγραφή 1 ενημέρωσης;</item>
+        <item quantity="other">Διαγραφή %1$d ενημερώσεων;</item>
+    </plurals>
+    <plurals name="alt_text_popup_description">
+        <item quantity="one">Περιγράψτε τη φωτογραφία σας για άτομα με προβλήματα όρασης.</item>
+        <item quantity="other">Περιγράψτε τις φωτογραφίες σας για άτομα με προβλήματα όρασης.</item>
+    </plurals>
+    <plurals name="anonymous_comments_message">
+        <item quantity="one">Δείτε 1 σχόλιο στην {original_post}.</item>
+        <item quantity="other">Δείτε %1$d σχόλια στην {original_post}.</item>
+    </plurals>
+    <plurals name="anonymous_likers_message">
+        <item quantity="one">Δείτε 1 \"Μου αρέσει!\" στην {original_post}.</item>
+        <item quantity="other">Δείτε %1$d \"Μου αρέσει!\" στην {original_post}.</item>
+    </plurals>
+    <plurals name="approve_x_comments_dialog_body">
+        <item quantity="one">Επιλέξατε 1 σχόλιο. Αν εγκρίνετε μια απάντηση, το αρχικό σχόλιο θα είναι επίσης εγκεκριμένο.</item>
+        <item quantity="other">Επιλέξατε %1$d σχόλια. Αν εγκρίνετε μια απάντηση, το αρχικό σχόλιο θα είναι επίσης εγκεκριμένο.</item>
+    </plurals>
+    <plurals name="approve_x_comments_dialog_primary_button">
+        <item quantity="one">Έγκριση σχολίου</item>
+        <item quantity="other">Έγκριση σχολίων</item>
+    </plurals>
+    <plurals name="approve_x_comments_dialog_title">
+        <item quantity="one">Έγκριση 1 σχολίου;</item>
+        <item quantity="other">Έγκριση %1$d σχολίων;</item>
+    </plurals>
+    <plurals name="approve_x_replies_dialog_title">
+        <item quantity="one">Έγκριση αυτής της απάντησης;</item>
+        <item quantity="other">Έγκριση αυτών των απαντήσεων;</item>
+    </plurals>
+    <plurals name="attachment_card_hosted_by">
+        <item quantity="one">Διοργανωτής: %1$s</item>
+        <item quantity="other">Διοργανωτές: %1$s</item>
+    </plurals>
+    <plurals name="attachment_card_hosted_by_x_y_and_n_others">
+        <item quantity="one">Διοργανωτές: %1$s, %2$s και 1 ακόμη</item>
+        <item quantity="other">Διοργανωτές: %1$s, %2$s και %3$d ακόμη</item>
+    </plurals>
+    <plurals name="attribution_story_template_plural_label">
+        <item quantity="one">%1$s ιστορία</item>
+        <item quantity="other">%1$s ιστορίες</item>
+    </plurals>
+    <plurals name="audience_picker_members_section_title">
+        <item quantity="one">1 άτομο</item>
+        <item quantity="other">%1$d άτομα</item>
+    </plurals>
+    <plurals name="audio_mix_attribution_abbreviated">
+        <item quantity="one">%1$s και άλλο %2$d</item>
+        <item quantity="other">%1$s και άλλα %2$d</item>
+    </plurals>
+    <plurals name="audio_replace_sheet_headline">
+        <item quantity="one">Ένα ηχητικό κομμάτι στο reel σας δεν είναι πλέον διαθέσιμο.</item>
+        <item quantity="other">Ηχητικά κομμάτια στο reel σας δεν είναι πλέον διαθέσιμα.</item>
+    </plurals>
+    <plurals name="average_time_spent_hours">
+        <item quantity="one">%1$d ώρα</item>
+        <item quantity="other">%1$d ώρες</item>
+    </plurals>
+    <plurals name="average_time_spent_minutes">
+        <item quantity="one">%1$d λεπτό</item>
+        <item quantity="other">%1$d λεπτά</item>
+    </plurals>
+    <plurals name="ayt_clips_gallery_max_selection_header">
+        <item quantity="one">Επιλέξτε 1 φωτογραφία ή βίντεο</item>
+        <item quantity="other">Επιλέξτε%1$d φωτογραφίες ή βίντεο</item>
+    </plurals>
+    <plurals name="barcelona_community_cards_answers_this_week">
+        <item quantity="one">%1$s νέα κάρτα ·</item>
+        <item quantity="other">%1$s νέες κάρτες ·</item>
+    </plurals>
+    <plurals name="barcelona_community_cards_member_count_footer">
+        <item quantity="one">%1$s · %2$s μέλος</item>
+        <item quantity="other">%1$s · %2$s μέλη</item>
+    </plurals>
+    <plurals name="barcelona_expand_replies">
+        <item quantity="one">%1$s απάντηση</item>
+        <item quantity="other">%1$s απαντήσεις</item>
+    </plurals>
+    <plurals name="barcelona_live_chat_card_joined_count">
+        <item quantity="one">%1$d άτομο συνδέθηκε</item>
+        <item quantity="other">%1$d άτομα συνδέθηκαν</item>
+    </plurals>
+    <plurals name="barcelona_magic_word_recs_reply_label">
+        <item quantity="one">Η πρόταση προστέθηκε</item>
+        <item quantity="other">Προστέθηκαν προτάσεις</item>
+    </plurals>
+    <plurals name="barcelona_magic_word_recs_summary">
+        <item quantity="one">%1$d πρόταση σε απαντήσεις:</item>
+        <item quantity="other">%1$d προτάσεις σε απαντήσεις:</item>
+    </plurals>
+    <plurals name="barcelona_poll_vote_row_text">
+        <item quantity="one">%1$d ψήφος</item>
+        <item quantity="other">%1$d ψήφοι</item>
+    </plurals>
+    <plurals name="barcelona_post_like_count">
+        <item quantity="other">Αρέσει σε %1$s</item>
+    </plurals>
+    <plurals name="barcelona_search_topic_recent_post_count_label">
+        <item quantity="one">%1$s πρόσφατη δημοσίευση</item>
+        <item quantity="other">%1$s πρόσφατες δημοσιεύσεις</item>
+    </plurals>
+    <plurals name="barcelona_serp_topic_members_label">
+        <item quantity="one">%1$s μέλος</item>
+        <item quantity="other">%1$s μέλη</item>
+    </plurals>
+    <plurals name="basel_bottom_sheet_social_context_text_multiple_users">
+        <item quantity="other">Ο χρήστης &lt;b>%1$s&lt;/b> και %2$s ακόμη χρησιμοποιούν το Edits</item>
+    </plurals>
+    <plurals name="basel_trimming_screen_time_ruler_second_label">
+        <item quantity="other">%1$d δευτ.</item>
+    </plurals>
+    <plurals name="basketball_score_card_points">
+        <item quantity="one">Πόντος</item>
+        <item quantity="other">Πόντοι</item>
+    </plurals>
+    <plurals name="batch_follow_request_confirmation">
+        <item quantity="one">Επιβεβαιώθηκε %1$s αίτημα ακολούθησης.</item>
+        <item quantity="other">Επιβεβαιώθηκαν %1$s αιτήματα ακολούθησης.</item>
+    </plurals>
+    <plurals name="batch_follow_request_deleted_confirmation">
+        <item quantity="one">Διαγράφηκε %1$s αίτημα ακολούθησης.</item>
+        <item quantity="other">%1$s αιτήματα ακολούθησης διαγράφηκαν.</item>
+    </plurals>
+    <plurals name="batch_fr_confirmation_failed">
+        <item quantity="one">Το αίτημα ακολούθησης δεν επιβεβαιώθηκε. Δοκιμάστε ξανά αργότερα.</item>
+        <item quantity="other">Τα αιτήματα ακολούθησης δεν επιβεβαιώθηκαν. Δοκιμάστε ξανά αργότερα.</item>
+    </plurals>
+    <plurals name="batch_fr_deletion_completed">
+        <item quantity="one">Διαγράφηκε 1 αίτημα ακολούθησης.</item>
+        <item quantity="other">Διαγράφηκαν %1$s αιτήματα ακολούθησης.</item>
+    </plurals>
+    <plurals name="batch_fr_deletion_failed">
+        <item quantity="one">Το αίτημα ακολούθησης δεν διαγράφηκε. Δοκιμάστε ξανά αργότερα.</item>
+        <item quantity="other">Τα αιτήματα ακολούθησης δεν διαγράφηκαν. Δοκιμάστε ξανά αργότερα.</item>
+    </plurals>
+    <plurals name="batch_fr_deletion_in_progress">
+        <item quantity="one">Γίνεται διαγραφή 1 αιτήματος ακολούθησης. Αυτό ίσως διαρκέσει μερικά λεπτά.</item>
+        <item quantity="other">Γίνεται διαγραφή %1$s αιτημάτων ακολούθησης. Αυτό μπορεί να διαρκέσει μερικά λεπτά.</item>
+    </plurals>
+    <plurals name="batch_non_recip_follow_failed">
+        <item quantity="one">Το αίτημά σας να ακολουθήσετε κι εσείς αυτόν τον χρήστη απέτυχε. Προσπαθήστε ξανά αργότερα.</item>
+        <item quantity="other">Το αίτημά σας να ακολουθήσετε κι εσείς αυτούς τους χρήστες απέτυχε. Προσπαθήστε ξανά αργότερα.</item>
+    </plurals>
+    <plurals name="batch_non_recip_remove_failed">
+        <item quantity="one">Το αίτημά σας να αφαιρέσετε αυτόν τον ακόλουθο απέτυχε. Προσπαθήστε ξανά αργότερα.</item>
+        <item quantity="other">Το αίτημά σας να αφαιρέσετε αυτούς τους ακόλουθους απέτυχε. Προσπαθήστε ξανά αργότερα.</item>
+    </plurals>
+    <plurals name="batch_non_recip_remove_success">
+        <item quantity="one">Αφαιρέθηκε 1 ακόλουθος</item>
+        <item quantity="other">Αφαιρέθηκαν %1$s ακόλουθοι</item>
+    </plurals>
+    <plurals name="blend_midcard_recommended_for_x_and_n_others">
+        <item quantity="one">για τον χρήστη %1$s και &lt;font face=sans-serif-medium>1 ακόμη&lt;/font></item>
+        <item quantity="other">για τον χρήστη %1$s και &lt;font face=sans-serif-medium>%2$s ακόμη&lt;/font></item>
+    </plurals>
+    <plurals name="blend_participants_x_y_z_and_n_others">
+        <item quantity="one">&lt;b>%1$s, οι χρήστες %2$s, %3$s&lt;/b> και &lt;b>1 ακόμη &lt;/b> συνδεθήκατε σε αυτό το blend.</item>
+        <item quantity="other">&lt;b>%1$s, οι χρήστες %2$s, %3$s&lt;/b> και &lt;b>%4$s ακόμα&lt;/b> συνδεθήκατε σε αυτή τη μίξη.</item>
+    </plurals>
+    <plurals name="blend_recommended_for_x_and_n_others">
+        <item quantity="one">Προτείνεται για τον χρήστη %1$s και &lt;font face=sans-serif-medium>1 ακόμη&lt;/font></item>
+        <item quantity="other">Προτείνεται για τον χρήστη %1$s και &lt;font face=sans-serif-medium>%2$s ακόμη&lt;/font></item>
+    </plurals>
+    <plurals name="blend_recommended_for_x_y_and_n_others">
+        <item quantity="one">Προτείνεται για τους χρήστες %1$s, %2$s και &lt;font face=sans-serif-medium>1 ακόμη&lt;/font></item>
+        <item quantity="other">Προτείνεται για τους %1$s, %2$s και &lt;font face=sans-serif-medium>%3$s ακόμη&lt;/font></item>
+    </plurals>
+    <plurals name="blend_recommended_for_x_y_z_and_n_others">
+        <item quantity="one">Προτείνεται για τους χρήστες %1$s, %2$s, %3$s και &lt;font face=sans-serif-medium>1 ακόμη&lt;/font></item>
+        <item quantity="other">Προτείνεται για τους %1$s, %2$s, %3$s και &lt;font face=sans-serif-medium>%4$s ακόμη&lt;/font></item>
+    </plurals>
+    <plurals name="block_x_accounts_dialog_body">
+        <item quantity="one">Επιλέξατε 1 λογαριασμό. Δεν θα μπορεί να βρει το προφίλ, τις δημοσιεύσεις ή την ιστορία σας στο Instagram.</item>
+        <item quantity="other">Επιλέξατε %1$d λογαριασμούς. Δεν θα μπορούν να βρουν το προφίλ, τις δημοσιεύσεις ή την ιστορία σας στο Instagram.</item>
+    </plurals>
+    <plurals name="block_x_accounts_dialog_primary_button">
+        <item quantity="one">Μπλοκάρισμα λογαριασμού</item>
+        <item quantity="other">Μπλοκάρισμα λογαριασμών</item>
+    </plurals>
+    <plurals name="block_x_accounts_dialog_title">
+        <item quantity="one">Μπλοκάρισμα 1 λογαριασμού;</item>
+        <item quantity="other">Μπλοκάρισμα %1$d λογαριασμών;</item>
+    </plurals>
+    <plurals name="bloom_saved_reels_count">
+        <item quantity="other">%1$d reel</item>
+    </plurals>
+    <plurals name="bottom_sheet_music_note_save_count">
+        <item quantity="one">%1$d άτομο πρόσθεσε αυτό το τραγούδι στο Spotify</item>
+        <item quantity="other">%1$d άτομα πρόσθεσαν αυτό το τραγούδι στο Spotify</item>
+    </plurals>
+    <plurals name="bottom_sheet_spotify_note_save_count">
+        <item quantity="one">%1$d άτομο πρόσθεσε τραγούδια από τη σημείωσή σας στο Spotify</item>
+        <item quantity="other">%1$d άτομα πρόσθεσαν τραγούδια από τη σημείωσή σας στο Spotify</item>
+    </plurals>
+    <plurals name="bugreporter_error_not_enough_characters">
+        <item quantity="one">Εισαγάγετε μια περιγραφή με τουλάχιστον %1$d χαρακτήρα</item>
+        <item quantity="other">Εισαγάγετε μια περιγραφή με τουλάχιστον %1$d χαρακτήρες</item>
+    </plurals>
+    <plurals name="bugreporter_error_not_enough_words">
+        <item quantity="one">Εισαγάγετε μια περιγραφή που περιέχει τουλάχιστον %1$d λέξη</item>
+        <item quantity="other">Εισαγάγετε μια περιγραφή που περιέχει τουλάχιστον %1$d λέξεις</item>
+    </plurals>
+    <plurals name="bulk_block_confirmation_toast">
+        <item quantity="one">Ο λογαριασμός μπλοκαρίστηκε</item>
+        <item quantity="other">Οι λογαριασμοί μπλοκαρίστηκαν</item>
+    </plurals>
+    <plurals name="carrera_review_interests_add_topics_button">
+        <item quantity="one">Προσθήκη %1$d θέματος</item>
+        <item quantity="other">Προσθήκη %1$d θεμάτων</item>
+    </plurals>
+    <plurals name="ccp_feed_comments_feedback_for_consumers">
+        <item quantity="one">%1$s σχόλιο από το Facebook</item>
+        <item quantity="other">%1$s σχόλια από το Facebook</item>
+    </plurals>
+    <plurals name="ccp_feed_comments_feedback_for_producers">
+        <item quantity="one">Δείτε %1$s σχόλιο από το Facebook</item>
+        <item quantity="other">Δείτε %1$s σχόλια από το Facebook</item>
+    </plurals>
+    <plurals name="ccp_feed_likes_and_reaction_feedback_for_consumers">
+        <item quantity="one">%1$s αντίδραση από το Facebook</item>
+        <item quantity="other">%1$s αντιδράσεις από το Facebook</item>
+    </plurals>
+    <plurals name="ccp_feed_likes_and_reaction_feedback_for_producers">
+        <item quantity="one">Δείτε %1$s αντίδραση από το Facebook</item>
+        <item quantity="other">Δείτε %1$s αντιδράσεις από το Facebook</item>
+    </plurals>
+    <plurals name="channel_label">
+        <item quantity="one">Κανάλι</item>
+        <item quantity="other">Κανάλια</item>
+    </plurals>
+    <plurals name="channel_performance_recommended_actions_weekly_goal_completed_subtitle">
+        <item quantity="one">Ολοκληρώσατε τα πάντα αυτήν την εβδομάδα. Επιστρέψτε σε %1$s ημέρα για νέες προτεινόμενες ενέργειες.</item>
+        <item quantity="other">Ολοκληρώσατε τα πάντα αυτήν την εβδομάδα. Επιστρέψτε σε %1$s ημέρες για νέες προτεινόμενες ενέργειες.</item>
+    </plurals>
+    <plurals name="channels_context_line">
+        <item quantity="one">%1$s • %2$s μέλος</item>
+        <item quantity="other">%1$s • %2$s μέλη</item>
+    </plurals>
+    <plurals name="channels_context_line_without_type">
+        <item quantity="one">%1$s μέλος</item>
+        <item quantity="other">%1$s μέλη</item>
+    </plurals>
+    <plurals name="chat_badge">
+        <item quantity="one">1 συνομιλία</item>
+        <item quantity="other">%1$d συνομιλίες</item>
+    </plurals>
+    <plurals name="clips_follow_prompt_followed_by_others_you_know">
+        <item quantity="one">Ακολουθείται από &lt;font face=sans-serif-medium>%1$s ακόμη&lt;/font> άτομο που γνωρίζετε</item>
+        <item quantity="other">Ακολουθείται από &lt;font face=sans-serif-medium>%1$s ακόμη&lt;/font> άτομα που γνωρίζετε</item>
+    </plurals>
+    <plurals name="clips_follow_prompt_mutuals">
+        <item quantity="one">%1$s κοινοί</item>
+        <item quantity="other">%1$s κοινοί</item>
+    </plurals>
+    <plurals name="clips_hidden_products_attribution_text">
+        <item quantity="other">%1$d προϊόντα είναι κρυμμένα</item>
+    </plurals>
+    <plurals name="clips_only_preloading_suggested_fix">
+        <item quantity="one">1 προτεινόμενη επιδιόρθωση</item>
+        <item quantity="other">%1$d προτεινόμενες επιδιορθώσεις</item>
+    </plurals>
+    <plurals name="clips_question_sticker_response_count_text">
+        <item quantity="one">%1$d απάντηση</item>
+        <item quantity="other">%1$d απαντήσεις</item>
+    </plurals>
+    <plurals name="clips_reshare_series_episode_count">
+        <item quantity="one">%1$d επεισόδιο</item>
+        <item quantity="other">%1$d επεισόδια</item>
+    </plurals>
+    <plurals name="clips_snippets_attribution_label">
+        <item quantity="one">Στοιχεία από τον χρήστη {username1}</item>
+        <item quantity="other">Στοιχεία από τον χρήστη {username1} και {count} ακόμη</item>
+    </plurals>
+    <plurals name="clips_timeline_auto_mix_clips_remaining">
+        <item quantity="one">Απομένει %1$s κλιπ</item>
+        <item quantity="other">Απομένουν %1$s κλιπ</item>
+    </plurals>
+    <plurals name="clips_timeline_auto_mix_completed_toast">
+        <item quantity="one">Ο ήχος ενημερώθηκε σε %1$d κλιπ</item>
+        <item quantity="other">Ενημερώθηκε ο ήχος σε %1$d κλιπ</item>
+    </plurals>
+    <plurals name="clips_timeline_auto_mix_sheet_adjust_volume">
+        <item quantity="other">Προσαρμογή έντασης ήχου σε %1$d κλιπ</item>
+    </plurals>
+    <plurals name="clips_timeline_auto_mix_sheet_remove_noise">
+        <item quantity="other">Αφαίρεση θορύβου σε %1$d κλιπ</item>
+    </plurals>
+    <plurals name="clips_timeline_block_pick_count_msg">
+        <item quantity="one">Διαλέξτε %1$d προϊόν για να χρησιμοποιήσετε αυτόν τον συνδυασμό</item>
+        <item quantity="other">Διαλέξτε %1$d προϊόντα για να χρησιμοποιήσετε αυτόν τον συνδυασμό</item>
+    </plurals>
+    <plurals name="clips_timeline_bottomsheet_suggested_fix">
+        <item quantity="one">%1$s προτεινόμενη διόρθωση</item>
+        <item quantity="other">%1$s προτεινόμενες διορθώσεις</item>
+    </plurals>
+    <plurals name="clips_watch_full_video_view_count">
+        <item quantity="one">%1$s προβολή</item>
+        <item quantity="other">%1$s προβολές</item>
+    </plurals>
+    <plurals name="collaborators_and_n_others">
+        <item quantity="other">και &lt;b>%1$s %2$sακόμη&lt;/b></item>
+    </plurals>
+    <plurals name="collaborators_w_and_n_others">
+        <item quantity="other">Ο χρήστης %1$s και &lt;b>%2$s %3$sακόμη&lt;/b></item>
+    </plurals>
+    <plurals name="collection_post_count">
+        <item quantity="one">1 δημοσίευση</item>
+        <item quantity="other">%1$d δημοσιεύσεις</item>
+    </plurals>
+    <plurals name="comment_badge">
+        <item quantity="one">1 σχόλιο</item>
+        <item quantity="other">%1$d σχόλια</item>
+    </plurals>
+    <plurals name="comment_prompt_interactive_cta_reply_count">
+        <item quantity="one">%1$s απάντηση</item>
+        <item quantity="other">%1$s απαντήσεις</item>
+    </plurals>
+    <plurals name="comment_prompt_reply_count">
+        <item quantity="one">Απάντηση · %1$s απάντηση</item>
+        <item quantity="other">Απάντηση · %1$s απαντήσεις</item>
+    </plurals>
+    <plurals name="commented_by_x_and_n_others">
+        <item quantity="one">Ο χρήστης %1$s και &lt;b>1 ακόμη&lt;/b> σχολίασαν</item>
+        <item quantity="other">Ο χρήστης %1$s και &lt;b>%2$s ακόμη&lt;/b> σχολίασαν</item>
+    </plurals>
+    <plurals name="commented_by_x_y_z_and_n_others">
+        <item quantity="one">Οι %1$s, %2$s, %3$s και &lt;b>1 ακόμη&lt;/b> σχολίασαν</item>
+        <item quantity="other">Οι %1$s, %2$s, %3$s και &lt;b>%4$s ακόμη&lt;/b> σχολίασαν</item>
+    </plurals>
+    <plurals name="commerce_page_free_returns_within_days">
+        <item quantity="one">&lt;b>Δωρεάν επιστροφή&lt;/b> εντός %1$d ημέρας</item>
+        <item quantity="other">&lt;b>Δωρεάν επιστροφή&lt;/b> εντός %1$d ημερών</item>
+    </plurals>
+    <plurals name="commerce_page_grid_tile_color_count">
+        <item quantity="one">%1$d χρώμα</item>
+        <item quantity="other">%1$d χρώματα</item>
+    </plurals>
+    <plurals name="commerce_page_merchant_follower_count">
+        <item quantity="one">· %1$s ακόλουθος</item>
+        <item quantity="other">· %1$s ακόλουθοι</item>
+    </plurals>
+    <plurals name="commerce_page_promo_ends_in_days">
+        <item quantity="one">Λήγει σε %1$d ημέρα</item>
+        <item quantity="other">Λήγει σε %1$d ημέρες</item>
+    </plurals>
+    <plurals name="commerce_page_reviews_count">
+        <item quantity="one">%1$d κριτική</item>
+        <item quantity="other">%1$d κριτικές</item>
+    </plurals>
+    <plurals name="commerce_page_reviews_star_count">
+        <item quantity="one">%1$d αστέρι</item>
+        <item quantity="other">%1$d αστέρια</item>
+    </plurals>
+    <plurals name="commerce_page_seller_follower_count">
+        <item quantity="one">%1$s ακόλουθος</item>
+        <item quantity="other">%1$s ακόλουθοι</item>
+    </plurals>
+    <plurals name="countdown_sticker_day">
+        <item quantity="one">ημέρα</item>
+        <item quantity="other">ημέρες</item>
+    </plurals>
+    <plurals name="countdown_sticker_hour">
+        <item quantity="one">ώρα</item>
+        <item quantity="other">ώρες</item>
+    </plurals>
+    <plurals name="countdown_sticker_minute">
+        <item quantity="one">λεπτό</item>
+        <item quantity="other">λεπτά</item>
+    </plurals>
+    <plurals name="countdown_sticker_month">
+        <item quantity="one">μήνας</item>
+        <item quantity="other">μήνες</item>
+    </plurals>
+    <plurals name="countdown_sticker_second">
+        <item quantity="one">δευτερόλεπτο</item>
+        <item quantity="other">δευτερόλεπτα</item>
+    </plurals>
+    <plurals name="countdown_timer_days_remaining">
+        <item quantity="one">Λήγει σε %1$d ημέρα</item>
+        <item quantity="other">Λήγει σε %1$d ημέρες</item>
+    </plurals>
+    <plurals name="cutout_anything_sticker_not_saved_due_to_max_saved_limit_description">
+        <item quantity="one">Μπορείτε να αποθηκεύσετε μόνο %1$s προσαρμοσμένο αυτοκόλλητο</item>
+        <item quantity="other">Μπορείτε να αποθηκεύσετε μόνο %1$s προσαρμοσμένα αυτοκόλλητα</item>
+    </plurals>
+    <plurals name="cutouts_multi_attribution_sheet_option">
+        <item quantity="one">Προβολή αυτοκόλλητου cutout</item>
+        <item quantity="other">Προβολή αυτοκόλλητων cutout</item>
+    </plurals>
+    <plurals name="desktop_browser_tasks_count">
+        <item quantity="one">%1$d εργασία προγράμματος περιήγησης</item>
+        <item quantity="other">%1$d εργασίες προγράμματος περιήγησης</item>
+    </plurals>
+    <plurals name="dialog_user_bulk_unblocked_title">
+        <item quantity="one">%1$d λογαριασμός ξεμπλοκαρίστηκε</item>
+        <item quantity="other">%1$d λογαριασμοί ξεμπλοκαρίστηκαν</item>
+    </plurals>
+    <plurals name="direct_activity_indicator_seen_by_count">
+        <item quantity="other">Προβλήθηκε από %1$s</item>
+    </plurals>
+    <plurals name="direct_add_member_dialog_message_without_all">
+        <item quantity="one">Ο χρήστης %1$s θα βλέπει τα προηγούμενα μηνύματα αυτής της συζήτησης.</item>
+        <item quantity="other">Θα βλέπει τα προηγούμενα μηνύματα αυτής της συζήτησης.</item>
+    </plurals>
+    <plurals name="direct_blocked_users_in_channel_title">
+        <item quantity="one">Κάποιος που έχετε μπλοκάρει είναι σε αυτό το κανάλι</item>
+        <item quantity="other">%1$d λογαριασμοί που έχετε μπλοκάρει είναι σε αυτό το κανάλι</item>
+    </plurals>
+    <plurals name="direct_blocked_users_in_community_chat_title">
+        <item quantity="one">Κάποιος που έχετε μπλοκάρει είναι σε αυτή τη συνομιλία</item>
+        <item quantity="other">%1$d λογαριασμοί που έχετε μπλοκάρει είναι σε αυτή τη συνομιλία</item>
+    </plurals>
+    <plurals name="direct_blocked_users_in_group_title">
+        <item quantity="one">Κάποιος που έχετε μπλοκάρει είναι σε αυτή τη συνομιλία</item>
+        <item quantity="other">%1$d λογαριασμοί που έχετε μπλοκάρει είναι σε αυτή τη συνομιλία</item>
+    </plurals>
+    <plurals name="direct_broadcast_chats_max_collaborators_message">
+        <item quantity="one">Μπορείτε να έχετε μόνο %1$d συνεργάτη κάθε φορά σε ένα κανάλι.</item>
+        <item quantity="other">Μπορείτε να έχετε έως %1$d συνεργάτες σε ένα κανάλι κάθε φορά.</item>
+    </plurals>
+    <plurals name="direct_community_chat_join_requests">
+        <item quantity="one">Αίτημα σύνδεσης στη συνομιλία (%1$s)</item>
+        <item quantity="other">Αιτήματα σύνδεσης στη συνομιλία (%1$s)</item>
+    </plurals>
+    <plurals name="direct_community_chat_sticker_subtitle">
+        <item quantity="one">Συνομιλία κοινότητας • %1$s μέλος</item>
+        <item quantity="other">Συνομιλία κοινότητας • %1$s μέλη</item>
+    </plurals>
+    <plurals name="direct_community_chat_waitlist">
+        <item quantity="other">Λίστα αναμονής (%1$s)</item>
+    </plurals>
+    <plurals name="direct_cutout_stickers_deletion_dialog_message">
+        <item quantity="one">Τυχόν reel και ιστορίες που δημιούργησαν άλλα άτομα με αυτό το αυτοκόλλητο θα διαγραφούν. Τα reel και οι ιστορίες που δημιουργήσατε δεν θα διαγραφούν, αλλά δεν θα έχετε πλέον δυνατότητα πρόσβασης ή χρήσης αυτού του αυτοκόλλητου.</item>
+        <item quantity="other">Τυχόν reel και ιστορίες που δημιούργησαν άλλα άτομα με αυτά τα αυτοκόλλητα θα διαγραφούν. Τα reel και οι ιστορίες που δημιουργήσατε δεν θα διαγραφούν, αλλά δεν θα έχετε πλέον δυνατότητα πρόσβασης ή χρήσης αυτών των αυτοκόλλητων.</item>
+    </plurals>
+    <plurals name="direct_cutout_stickers_deletion_dialog_title">
+        <item quantity="one">Διαγραφή αυτοκόλλητου;</item>
+        <item quantity="other">Διαγραφή %1$d αυτοκόλλητων;</item>
+    </plurals>
+    <plurals name="direct_cutout_stickers_deletion_failed">
+        <item quantity="one">Δεν ήταν δυνατή η διαγραφή %1$d αυτοκόλλητου. Δοκιμάστε ξανά.</item>
+        <item quantity="other">Δεν ήταν δυνατή η διαγραφή %1$d αυτοκόλλητων. Δοκιμάστε ξανά.</item>
+    </plurals>
+    <plurals name="direct_delete_message_toast">
+        <item quantity="one">%1$d μήνυμα διαγράφηκε για εσάς.</item>
+        <item quantity="other">%1$d μηνύματα διαγράφηκαν για εσάς.</item>
+    </plurals>
+    <plurals name="direct_digest_is_active_x_hours_ago">
+        <item quantity="one">Ενεργός/ή πριν από 1 ώρα</item>
+        <item quantity="other">Ενεργός/ή πριν από %1$d ώρες</item>
+    </plurals>
+    <plurals name="direct_digest_is_active_x_mins_ago">
+        <item quantity="one">Ενεργός/ή πριν από 1 λεπτό</item>
+        <item quantity="other">Ενεργός/ή πριν από %1$d λεπ.</item>
+    </plurals>
+    <plurals name="direct_faq_import_bottom_button_footer">
+        <item quantity="one">Επιλέξτε έως 1 ερώτηση</item>
+        <item quantity="other">Επιλέξτε έως %1$d ερωτήσεις</item>
+    </plurals>
+    <plurals name="direct_faq_import_max_limit_reached_message">
+        <item quantity="one">Δεν μπορείτε να εισαγάγετε περισσότερες από 1 ερωτήσεις</item>
+        <item quantity="other">Δεν μπορείτε να εισαγάγετε πάνω από %1$d ερωτήσεις</item>
+    </plurals>
+    <plurals name="direct_feature_limits_blocked_composer_title_days">
+        <item quantity="one">Δεν μπορείτε να στείλετε μηνύματα για %1$s ημέρα</item>
+        <item quantity="other">Δεν μπορείτε να στείλετε μηνύματα για %1$s ημέρες</item>
+    </plurals>
+    <plurals name="direct_feature_limits_blocked_composer_title_hours">
+        <item quantity="one">Δεν μπορείτε να στείλετε μηνύματα για %1$s ώρα</item>
+        <item quantity="other">Δεν μπορείτε να στείλετε μηνύματα για %1$s ώρες</item>
+    </plurals>
+    <plurals name="direct_fragment_broadcast_chats_members_subtitle">
+        <item quantity="one">%1$s μέλος</item>
+        <item quantity="other">%1$s μέλη</item>
+    </plurals>
+    <plurals name="direct_frequently_asked_questions_headline_in_feed">
+        <item quantity="one">Συχνή ερώτηση</item>
+        <item quantity="other">Συχνές ερωτήσεις</item>
+    </plurals>
+    <plurals name="direct_inbox_discovery_channels_custom_snippet_social_context">
+        <item quantity="one">Συμμετέχει ο χρήστης %1$s + 1 μέλος</item>
+        <item quantity="other">Συμμετέχει ο χρήστης %1$s + %2$s μέλη</item>
+    </plurals>
+    <plurals name="direct_max_recipients_reached_body">
+        <item quantity="other">Ο συνολικός αριθμός ατόμων που μπορούν να αποτελούν μια ομάδα είναι %1$s. Περιορίστε τον αριθμό των ατόμων στα %1$s, συμπεριλαμβανομένου του εαυτού σας για να ολοκληρώσετε τη δημιουργία αυτής της ομάδας.</item>
+    </plurals>
+    <plurals name="direct_media_composer_send_button_description">
+        <item quantity="one">Αποστολή</item>
+        <item quantity="other">Αποστολή %1$s</item>
+    </plurals>
+    <plurals name="direct_message_pending_secondary_title">
+        <item quantity="one">Λήγει σε %1$s ημέρα</item>
+        <item quantity="other">Λήγει σε %1$s ημέρες</item>
+    </plurals>
+    <plurals name="direct_messages">
+        <item quantity="one">1 μήνυμα</item>
+        <item quantity="other">%1$d μηνύματα</item>
+    </plurals>
+    <plurals name="direct_notification_summary_more_messages">
+        <item quantity="one">%1$d ακόμη μήνυμα</item>
+        <item quantity="other">%1$d ακόμη μηνύματα</item>
+    </plurals>
+    <plurals name="direct_pending_group_messages_banner_expired">
+        <item quantity="one">Ο χρήστης %1$s αφαιρέθηκε επειδή δεν σας ακολούθησε εντός 7 ημερών από την προσθήκη του.</item>
+        <item quantity="other">Οι χρήστες %1$s αφαιρέθηκαν επειδή δεν σας ακολούθησαν εντός 7 ημερών από την προσθήκη τους.</item>
+    </plurals>
+    <plurals name="direct_pending_group_messages_banner_pending">
+        <item quantity="one">Ο χρήστης %1$s είναι σε εκκρεμότητα. Θα αφαιρεθεί σε 7 ημέρες, αν δεν σας ακολουθήσει. Ίσως βοηθήσει να τον ακολουθήσετε εσείς.</item>
+        <item quantity="other">Οι χρήστες %1$s είναι σε εκκρεμότητα. Θα αφαιρεθούν σε 7 ημέρες, αν δεν σας ακολουθήσουν. Ίσως βοηθήσει να τους ακολουθήσετε εσείς.</item>
+    </plurals>
+    <plurals name="direct_pending_requests_action_bar">
+        <item quantity="one">%1$d αίτημα</item>
+        <item quantity="other">%1$d αιτήματα</item>
+    </plurals>
+    <plurals name="direct_permissions_choice_delete_revamp_bottom_sheet_body">
+        <item quantity="one">Επίσης, μπορείτε να κρύβετε τα νέα μηνύματα σε αυτή τη συνομιλία στέλνοντάς τα αυτόματα στον φάκελο κρυφών αιτημάτων.</item>
+        <item quantity="other">Επίσης, μπορείτε να κρύβετε τα νέα μηνύματα σε αυτές τις συνομιλίες στέλνοντάς τα αυτόματα στον φάκελο κρυφών αιτημάτων.</item>
+    </plurals>
+    <plurals name="direct_permissions_choice_delete_revamp_bottom_sheet_body_spam">
+        <item quantity="one">Επίσης, μπορείτε να κρύβετε τα νέα μηνύματα σε αυτή τη συνομιλία στέλνοντάς τα αυτόματα στον φάκελο σπαμ.</item>
+        <item quantity="other">Επίσης, μπορείτε να κρύβετε τα νέα μηνύματα σε αυτές τις συνομιλίες στέλνοντάς τα αυτόματα στον φάκελο σπαμ.</item>
+    </plurals>
+    <plurals name="direct_permissions_choice_delete_revamp_bottom_sheet_title">
+        <item quantity="one">Διαγραφή αιτήματος μηνύματος;</item>
+        <item quantity="other">Να διαγραφούν τα αιτήματα μηνυμάτων;</item>
+    </plurals>
+    <plurals name="direct_permissions_choice_delete_x_chats">
+        <item quantity="one">Να γίνει μόνιμη διαγραφή της συνομιλίας;</item>
+        <item quantity="other">Οριστική διαγραφή %1$d συνομιλιών;</item>
+    </plurals>
+    <plurals name="direct_permissions_inviter_follower_count_with_string_parameter">
+        <item quantity="one">1 ακόλουθος</item>
+        <item quantity="other">%1$s ακόλουθοι</item>
+    </plurals>
+    <plurals name="direct_poll_message_total_votes_text">
+        <item quantity="one">%1$s ψήφος</item>
+        <item quantity="other">%1$s ψήφοι</item>
+    </plurals>
+    <plurals name="direct_scheduled_message_bar_header">
+        <item quantity="one">%1$d προγραμματισμένο μήνυμα</item>
+        <item quantity="other">%1$d προγραμματισμένα μηνύματα</item>
+    </plurals>
+    <plurals name="direct_search_see_all_threads">
+        <item quantity="other">Προβολή όλων %1$d</item>
+    </plurals>
+    <plurals name="direct_thread_agents_requests_title">
+        <item quantity="other">Αιτήματα συμμετοχής Muses (%1$d)</item>
+    </plurals>
+    <plurals name="direct_thread_agents_section_title">
+        <item quantity="other">Εκπρόσωποι Muse (%1$d)</item>
+    </plurals>
+    <plurals name="direct_thread_n_new_messages">
+        <item quantity="one">1 νέο μήνυμα</item>
+        <item quantity="other">%1$d νέα μηνύματα</item>
+    </plurals>
+    <plurals name="direct_thread_n_unwatched_reels">
+        <item quantity="one">1 reel που δεν έχει προβληθεί</item>
+        <item quantity="other">%1$d reel που δεν έχουν προβληθεί</item>
+    </plurals>
+    <plurals name="direct_threads">
+        <item quantity="one">1 συνομιλία</item>
+        <item quantity="other">%1$d συνομιλίες</item>
+    </plurals>
+    <plurals name="direct_welcome_message_edit_character_limit_reached_error">
+        <item quantity="one">Το μήνυμα καλωσορίσματος έχει όριο 1 χαρακτήρα.</item>
+        <item quantity="other">Το μήνυμα καλωσορίσματος έχει όριο %1$d χαρακτήρων.</item>
+    </plurals>
+    <plurals name="distribution_chart_views_text">
+        <item quantity="one">%1$s προβολή</item>
+        <item quantity="other">%1$s προβολές</item>
+    </plurals>
+    <plurals name="dmm_after_viewed_action_log_turn_on_message_expiration_duration_days_for_after_send_messages">
+        <item quantity="one">Τα νέα μηνύματα θα εξαφανίζονται %1$d ημέρα μετά την αποστολή τους.</item>
+        <item quantity="other">Τα νέα μηνύματα θα εξαφανίζονται %1$d ημέρες μετά την αποστολή τους.</item>
+    </plurals>
+    <plurals name="dmm_after_viewed_action_log_turn_on_message_expiration_duration_days_for_after_viewed_messages">
+        <item quantity="one">Τα νέα μηνύματα και οι αντιδράσεις θα εξαφανίζονται %1$d ημέρα αφού τα δουν όλοι.</item>
+        <item quantity="other">Τα νέα μηνύματα και οι αντιδράσεις θα εξαφανίζονται %1$d ημέρες αφού τα δουν όλοι.</item>
+    </plurals>
+    <plurals name="dmm_after_viewed_action_log_turn_on_message_expiration_duration_hours_for_after_send_messages">
+        <item quantity="one">Τα νέα μηνύματα θα εξαφανίζονται %1$d ώρα μετά την αποστολή τους.</item>
+        <item quantity="other">Τα νέα μηνύματα θα εξαφανίζονται %1$d ώρες μετά την αποστολή τους.</item>
+    </plurals>
+    <plurals name="dmm_after_viewed_action_log_turn_on_message_expiration_duration_hours_for_after_viewed_messages">
+        <item quantity="one">Τα νέα μηνύματα και οι αντιδράσεις θα εξαφανίζονται %1$d ώρα αφού τα δουν όλοι.</item>
+        <item quantity="other">Τα νέα μηνύματα και οι αντιδράσεις θα εξαφανίζονται %1$d ώρες αφού τα δουν όλοι.</item>
+    </plurals>
+    <plurals name="dmm_after_viewed_action_log_turn_on_message_expiration_duration_minutes_for_after_send_messages">
+        <item quantity="one">Τα νέα μηνύματα θα εξαφανίζονται %1$d λεπτό μετά την αποστολή τους.</item>
+        <item quantity="other">Τα νέα μηνύματα θα εξαφανίζονται %1$d λεπτά μετά την αποστολή τους.</item>
+    </plurals>
+    <plurals name="dmm_after_viewed_action_log_turn_on_message_expiration_duration_minutes_for_after_viewed_messages">
+        <item quantity="one">Τα νέα μηνύματα και οι αντιδράσεις θα εξαφανίζονται %1$d λεπτό αφού τα δουν όλοι.</item>
+        <item quantity="other">Τα νέα μηνύματα και οι αντιδράσεις θα εξαφανίζονται %1$d λεπτά αφού τα δουν όλοι.</item>
+    </plurals>
+    <plurals name="dmm_after_viewed_action_log_turn_on_message_expiration_duration_seconds_for_after_send_messages">
+        <item quantity="one">Τα νέα μηνύματα θα εξαφανίζονται %1$d δευτερόλεπτο μετά την αποστολή τους.</item>
+        <item quantity="other">Τα νέα μηνύματα θα εξαφανίζονται %1$d δευτερόλεπτα μετά την αποστολή τους.</item>
+    </plurals>
+    <plurals name="dmm_after_viewed_action_log_turn_on_message_expiration_duration_seconds_for_after_viewed_messages">
+        <item quantity="one">Τα νέα μηνύματα και οι αντιδράσεις θα εξαφανίζονται %1$d δευτερόλεπτο αφού τα δουν όλοι.</item>
+        <item quantity="other">Τα νέα μηνύματα και οι αντιδράσεις θα εξαφανίζονται %1$d δευτερόλεπτα αφού τα δουν όλοι.</item>
+    </plurals>
+    <plurals name="ends_in">
+        <item quantity="one">Λήγει:%1$s</item>
+        <item quantity="other">Λήγει: %1$s</item>
+    </plurals>
+    <plurals name="ends_on">
+        <item quantity="other">Λήγει στις %1$s</item>
+    </plurals>
+    <plurals name="event_join_requests_banner_body">
+        <item quantity="one">%1$d αίτημα συμμετοχής σε αυτή την ομαδική συνομιλία.</item>
+        <item quantity="other">%1$d αιτήματα συμμετοχής σε αυτή την ομαδική συνομιλία.</item>
+    </plurals>
+    <plurals name="exo_controls_fastforward_by_amount_description">
+        <item quantity="one">Γρήγορη προώθηση κατά %d δευτερόλεπτο</item>
+        <item quantity="other">Γρήγορη προώθηση κατά %d δευτερόλεπτα</item>
+    </plurals>
+    <plurals name="exo_controls_rewind_by_amount_description">
+        <item quantity="one">Μετάβαση προς τα πίσω κατά %d δευτερόλεπτο</item>
+        <item quantity="other">Μετάβαση προς τα πίσω κατά %d δευτερόλεπτα</item>
+    </plurals>
+    <plurals name="feed_products_hidden_row">
+        <item quantity="one">%1$d προϊόν κρύφτηκε από αυτή τη δημοσίευση</item>
+        <item quantity="other">%1$d προϊόντα κρύφτηκαν από αυτή τη δημοσίευση</item>
+    </plurals>
+    <plurals name="feed_shopping_pill_shop_products">
+        <item quantity="one">Αγορά προϊόντος</item>
+        <item quantity="other">Αγορά προϊόντων</item>
+    </plurals>
+    <plurals name="find_similar_detected_products">
+        <item quantity="one">Εντοπίστηκε %1$d προϊόν</item>
+        <item quantity="other">Εντοπίστηκαν %1$d προϊόντα</item>
+    </plurals>
+    <plurals name="follow_badge">
+        <item quantity="one">1 ακόλουθος</item>
+        <item quantity="other">Ακολουθούν %1$d</item>
+    </plurals>
+    <plurals name="follow_count">
+        <item quantity="one">1 ακόλουθος</item>
+        <item quantity="other">Ακολουθούν %1$d</item>
+    </plurals>
+    <plurals name="followed_by_x_and_n_others">
+        <item quantity="one">Ακολουθείται από τον χρήστη %1$s και &lt;font face=sans-serif-medium>1 ακόμη&lt;/font></item>
+        <item quantity="other">Ακολουθείται από τον χρήστη %1$s και &lt;font face=sans-serif-medium>%2$s ακόμη&lt;/font></item>
+    </plurals>
+    <plurals name="followed_by_x_plus_n">
+        <item quantity="one">Ακολουθείται από τον χρήστη %1$s και 1 ακόμη</item>
+        <item quantity="other">Ακολουθείται από τον χρήστη %1$s και %2$s ακόμη</item>
+    </plurals>
+    <plurals name="followed_by_x_plus_n_others">
+        <item quantity="one">Ακολουθείται από τον χρήστη %1$s&lt;font face=sans-serif-medium> +1 ακόμη&lt;/font></item>
+        <item quantity="other">Ακολουθείται από τον χρήστη %1$s&lt;font face=sans-serif-medium> +%2$s ακόμη&lt;/font></item>
+    </plurals>
+    <plurals name="followed_by_x_y_and_n_others">
+        <item quantity="one">Ακολουθείται από τους χρήστες %1$s, %2$s και &lt;font face=sans-serif-medium>1 ακόμη&lt;/font></item>
+        <item quantity="other">Ακολουθείται από %1$s, %2$s και &lt;font face=sans-serif-medium>%3$s ακόμη&lt;/font></item>
+    </plurals>
+    <plurals name="followed_by_x_y_z_and_n_others">
+        <item quantity="one">Ακολουθείται από τους %1$s, %2$s, %3$s και &lt;font face=sans-serif-medium>1 ακόμη &lt;/font></item>
+        <item quantity="other">Ακολουθείται από τους %1$s, %2$s, %3$s και &lt;font face=sans-serif-medium>%4$s ακόμη&lt;/font></item>
+    </plurals>
+    <plurals name="followers_with_count">
+        <item quantity="one">%1$s ακόλουθος</item>
+        <item quantity="other">%1$s ακόλουθοι</item>
+    </plurals>
+    <plurals name="following_tab_limited_list_footer_text">
+        <item quantity="other">Και &lt;b>%1$s ακόμη&lt;/b></item>
+    </plurals>
+    <plurals name="friend_apps_instants_new_count">
+        <item quantity="one">%1$d νέο</item>
+        <item quantity="other">%1$d νέες</item>
+    </plurals>
+    <plurals name="friend_apps_notes_new_count">
+        <item quantity="other">%1$d νέες</item>
+    </plurals>
+    <plurals name="friend_map_event_liked_by_formatted_count">
+        <item quantity="other">Αρέσει σε %1$s</item>
+    </plurals>
+    <plurals name="friend_map_event_liked_by_username_and_others">
+        <item quantity="other">Αρέσει στον χρήστη %1$s και %2$s ακόμη</item>
+    </plurals>
+    <plurals name="full_screen_reel_reshare_attribution_others_label">
+        <item quantity="other">%1$s και %2$d ακόμη</item>
+    </plurals>
+    <plurals name="gallery_formats_picker_edit_selection_n_photos">
+        <item quantity="one">%1$d φωτογραφία</item>
+        <item quantity="other">%1$d φωτογραφίες</item>
+    </plurals>
+    <plurals name="gallery_formats_picker_edit_selection_n_photos_one_video">
+        <item quantity="one">%1$d φωτογραφία και 1 βίντεο</item>
+        <item quantity="other">%1$d φωτογραφίες και 1 βίντεο</item>
+    </plurals>
+    <plurals name="gallery_formats_picker_edit_selection_n_videos">
+        <item quantity="other">%1$d βίντεο</item>
+    </plurals>
+    <plurals name="gallery_formats_picker_edit_selection_one_photo_n_videos">
+        <item quantity="other">1 φωτογραφία και %1$d βίντεο</item>
+    </plurals>
+    <plurals name="gallery_reframe_replace_x_clips">
+        <item quantity="other">Αντικατάσταση %1$d κλιπ</item>
+    </plurals>
+    <plurals name="gallery_unplayable_media_some_left_message">
+        <item quantity="one">Δεν είναι δυνατή η επεξεργασία %1$d βίντεο σε αυτή τη συσκευή και αφαιρέθηκε. Τα άλλα στοιχεία σας θα προστεθούν.</item>
+        <item quantity="other">Δεν είναι δυνατή η επεξεργασία %1$d βίντεο σε αυτή τη συσκευή και αφαιρέθηκαν. Τα άλλα στοιχεία σας θα προστεθούν.</item>
+    </plurals>
+    <plurals name="game_hub_catalog_play_count">
+        <item quantity="one">%1$s προβολές</item>
+        <item quantity="other">%1$s προβολές</item>
+    </plurals>
+    <plurals name="game_hub_high_score">
+        <item quantity="one">Υψηλότερη βαθμολογία: %1$s πόντος</item>
+        <item quantity="other">Υψηλότερη βαθμολογία: %1$s πόντοι</item>
+    </plurals>
+    <plurals name="granted_extension_time_hours">
+        <item quantity="one">%1$d ώρα ακόμη</item>
+        <item quantity="other">%1$d ώρες ακόμη</item>
+    </plurals>
+    <plurals name="granted_extension_time_minutes">
+        <item quantity="one">%1$d λεπτό ακόμη</item>
+        <item quantity="other">%1$d λεπτά ακόμη</item>
+    </plurals>
+    <plurals name="grid_carousel_n_photos_one_video">
+        <item quantity="one">%1$d φωτογραφία και 1 βίντεο από τον χρήστη %2$s στη σειρά %3$d, στήλη %4$d</item>
+        <item quantity="other">%1$d φωτογραφίες και 1 βίντεο από τον χρήστη %2$s στη σειρά %3$d, στήλη %4$d</item>
+    </plurals>
+    <plurals name="grid_carousel_one_photo_n_videos">
+        <item quantity="other">1 φωτογραφία και %1$d βίντεο από τον χρήστη %2$s στη σειρά %3$d, στήλη %4$d</item>
+    </plurals>
+    <plurals name="group_follower_heading">
+        <item quantity="one">1 ακόλουθος</item>
+        <item quantity="other">%1$s ακόλουθοι</item>
+    </plurals>
+    <plurals name="group_link_preview_subscribers">
+        <item quantity="one">%1$d συνδρομητής</item>
+        <item quantity="other">%1$d συνδρομητές</item>
+    </plurals>
+    <plurals name="hall_pass_followers_count">
+        <item quantity="one">1 ακόλουθος</item>
+        <item quantity="other">%1$d ακόλουθοι</item>
+    </plurals>
+    <plurals name="hatch_agent_permission_checkout_expires_in_hours">
+        <item quantity="one">Λήγει σε %1$d ώρα</item>
+        <item quantity="other">Λήγει σε %1$d ώρες</item>
+    </plurals>
+    <plurals name="hatch_agent_permission_checkout_expires_in_minutes">
+        <item quantity="one">Λήγει σε %1$d λεπτό</item>
+        <item quantity="other">Λήγει σε %1$d λεπτά</item>
+    </plurals>
+    <plurals name="hatch_agent_permission_composer_review">
+        <item quantity="one">Μια εργασία χρειάζεται έλεγχο</item>
+        <item quantity="other">%1$d εργασίες χρειάζονται έλεγχο</item>
+    </plurals>
+    <plurals name="hatch_agent_permission_flight_passenger_count">
+        <item quantity="one">%1$d επιβάτης</item>
+        <item quantity="other">%1$d επιβάτες</item>
+    </plurals>
+    <plurals name="hatch_agent_permission_pending_card_text">
+        <item quantity="one">%1$d εργασία χρειάζεται έλεγχο</item>
+        <item quantity="other">%1$d εργασίες χρειάζονται έλεγχο</item>
+    </plurals>
+    <plurals name="hatch_agent_permission_shopify_item_count">
+        <item quantity="one">%1$d προϊόν</item>
+        <item quantity="other">%1$d προϊόντα</item>
+    </plurals>
+    <plurals name="hatch_chat_inbox_unread">
+        <item quantity="one">%1$d μη αναγνωσμένο μήνυμα</item>
+        <item quantity="other">%1$d μη αναγνωσμένα μηνύματα</item>
+    </plurals>
+    <plurals name="hatch_connector_catalog_custom_count">
+        <item quantity="one">%1$d σύνδεση</item>
+        <item quantity="other">%1$d συνδέσεις</item>
+    </plurals>
+    <plurals name="hatch_facepile_one_friend_and_others">
+        <item quantity="other">Ο χρήστης %1$s και %2$d ακόμη χρησιμοποιούν το Muse.</item>
+    </plurals>
+    <plurals name="hatch_facepile_three_friends_and_others">
+        <item quantity="other">Οι %1$s, %2$s, %3$s και %4$d ακόμη χρησιμοποιούν το Muse.</item>
+    </plurals>
+    <plurals name="hatch_facepile_two_friends_and_others">
+        <item quantity="other">Οι %1$s, %2$s και %3$d ακόμη χρησιμοποιούν το Muse.</item>
+    </plurals>
+    <plurals name="hatch_flight_details_carry_on_bags">
+        <item quantity="one">%1$d χειραποσκευή</item>
+        <item quantity="other">%1$d χειραποσκευές</item>
+    </plurals>
+    <plurals name="hatch_flight_details_checked_bags">
+        <item quantity="one">%1$d παραδοτέα αποσκευή</item>
+        <item quantity="other">%1$d παραδοτέες αποσκευές</item>
+    </plurals>
+    <plurals name="hatch_flight_stops">
+        <item quantity="one">%1$d στάση</item>
+        <item quantity="other">%1$d στάσεις</item>
+    </plurals>
+    <plurals name="hatch_generic_list_flight_stops">
+        <item quantity="one">%1$d στάση</item>
+        <item quantity="other">%1$d στάσεις</item>
+    </plurals>
+    <plurals name="hatch_image_options_multi_selection_message">
+        <item quantity="one">Επιλογή %1$s</item>
+        <item quantity="other">Επιλογές %1$s</item>
+    </plurals>
+    <plurals name="hatch_image_options_use_images">
+        <item quantity="one">Χρήση %1$d εικόνας</item>
+        <item quantity="other">Χρήση %1$d εικόνων</item>
+    </plurals>
+    <plurals name="hatch_pdp_returns_free_for_days">
+        <item quantity="one">Δωρεάν επιστροφή εντός %1$d ημέρας</item>
+        <item quantity="other">Δωρεάν επιστροφή εντός %1$d ημερών</item>
+    </plurals>
+    <plurals name="hatch_pdp_returns_window">
+        <item quantity="other">Επιστροφές %1$d ημερών</item>
+    </plurals>
+    <plurals name="hatch_permission_expiry_hours">
+        <item quantity="one">Η προσωρινή κάρτα λήγει σε %1$d ώρα</item>
+        <item quantity="other">Η προσωρινή κάρτα λήγει σε %1$d ώρες</item>
+    </plurals>
+    <plurals name="hatch_product_items_count">
+        <item quantity="one">%1$d προϊόν</item>
+        <item quantity="other">%1$d προϊόντα</item>
+    </plurals>
+    <plurals name="hatch_shopping_cart_item_count">
+        <item quantity="one">%1$d προϊόν</item>
+        <item quantity="other">%1$d προϊόντα</item>
+    </plurals>
+    <plurals name="highlight_unseen_count">
+        <item quantity="one">1 νέο highlight</item>
+        <item quantity="other">%1$d νέα highlight</item>
+    </plurals>
+    <plurals name="highlight_update_text">
+        <item quantity="other">Προστέθηκε στα highlights</item>
+    </plurals>
+    <plurals name="horizontal_notification_text">
+        <item quantity="one">%1$d ειδοποίηση</item>
+        <item quantity="other">%1$d ειδοποιήσεις</item>
+    </plurals>
+    <plurals name="igd_inbox_thread_batch_deletion_snack_bar_message">
+        <item quantity="one">Η συνομιλία διαγράφηκε.</item>
+        <item quantity="other">Οι συνομιλίες διαγράφηκαν.</item>
+    </plurals>
+    <plurals name="igds_carousel_dot_position">
+        <item quantity="other">Σελίδα %1$d από %2$d</item>
+    </plurals>
+    <plurals name="iglive_audience_mode_close_friends_edit_option_close_friends_added">
+        <item quantity="one">%1$d άτομο</item>
+        <item quantity="other">%1$d άτομα</item>
+    </plurals>
+    <plurals name="iglive_chain_preview_main_text_with_guest">
+        <item quantity="one">Ο χρήστης %1$s και 1 ακόμη κάνουν live μετάδοση</item>
+        <item quantity="other">Ο χρήστης %1$s και %2$d ακόμη κάνουν live μετάδοση</item>
+    </plurals>
+    <plurals name="iglive_chain_preview_whos_watching_text">
+        <item quantity="one">%1$d άτομο παρακολουθεί</item>
+        <item quantity="other">%1$d άτομα παρακολουθούν</item>
+    </plurals>
+    <plurals name="iglive_gift_goal_gift_price">
+        <item quantity="one">%1$d αστέρι</item>
+        <item quantity="other">%1$d αστέρια</item>
+    </plurals>
+    <plurals name="iglive_leaderboard_facepile_description">
+        <item quantity="one">%1$s άτομο παρακολουθεί</item>
+        <item quantity="other">%1$s άτομα παρακολουθούν</item>
+    </plurals>
+    <plurals name="iglive_presence_text">
+        <item quantity="one">%1$d ενεργός ακόλουθος τώρα</item>
+        <item quantity="other">%1$d ενεργοί ακόλουθοι τώρα</item>
+    </plurals>
+    <plurals name="impression_count">
+        <item quantity="one">1 εμφάνιση</item>
+        <item quantity="other">%1$d εμφανίσεις</item>
+    </plurals>
+    <plurals name="inbox_folder_request_thread_move_dialog_title">
+        <item quantity="one">Μετακίνηση μηνυμάτων από %1$s στον φάκελο:</item>
+        <item quantity="other">Μετακίνηση μηνυμάτων από την ομάδα στον φάκελο:</item>
+    </plurals>
+    <plurals name="insights_hidden_products_body">
+        <item quantity="one">Αυτό το προϊόν αποκρύφτηκε επειδή δεν εμφανίζεται στο περιεχόμενό σας. Την επόμενη φορά, προσθέστε μόνο τα προϊόντα που προβάλετε, ώστε οι χρήστες να μπορούν να πατούν για να τα αγοράσουν. %1$s</item>
+        <item quantity="other">Αυτά τα προϊόντα αποκρύφτηκαν επειδή δεν εμφανίζονται στο περιεχόμενό σας. Την επόμενη φορά, προσθέστε μόνο τα προϊόντα που προβάλετε, ώστε οι χρήστες να μπορούν να πατούν για να τα αγοράσουν. %1$s</item>
+    </plurals>
+    <plurals name="insights_hidden_products_title">
+        <item quantity="one">Έλεγχος προϊόντος που αποκρύφτηκε</item>
+        <item quantity="other">Έλεγχος προϊόντων που αποκρύφτηκαν</item>
+    </plurals>
+    <plurals name="lead_ad_otp_screen_code_resend_countdown">
+        <item quantity="one">Μπορεί να σταλεί νέος κωδικός σε 1 δευτερόλεπτο.</item>
+        <item quantity="other">Μπορεί να σταλεί νέος κωδικός σε %1$d δευτερόλεπτα.</item>
+    </plurals>
+    <plurals name="lead_ad_post_submission_otp_screen_code_resend_countdown">
+        <item quantity="one">Δεν λάβατε κωδικό; Μπορείτε να τον ξαναστείλετε μετά από 1 δευτερόλεπτο.</item>
+        <item quantity="other">Δεν λάβατε κωδικό; Μπορείτε να τον ξαναστείλετε μετά από %1$d δευτερόλεπτα.</item>
+    </plurals>
+    <plurals name="lead_ad_whatsapp_otp_screen_code_resend_countdown">
+        <item quantity="one">Δεν λάβατε κωδικό; Μπορείτε να τον ξαναστείλετε μετά από 1 δευτερόλεπτο ή να επιλέξετε άλλη μέθοδο επαλήθευσης.</item>
+        <item quantity="other">Δεν λάβατε κωδικό; Μπορείτε να τον ξαναστείλετε μετά από %1$d δευτερόλεπτα ή να επιλέξετε άλλη μέθοδο επαλήθευσης.</item>
+    </plurals>
+    <plurals name="lead_ads_multi_submit_continue_with_businesses_button">
+        <item quantity="one">Συνέχεια με %1$d επιχείρηση</item>
+        <item quantity="other">Συνέχεια με %1$d επιχειρήσεις</item>
+    </plurals>
+    <plurals name="lead_gen_consumer_form_discard_confirmation_steps_left">
+        <item quantity="one">%1$d βήμα ακόμη για την ολοκλήρωση</item>
+        <item quantity="other">%1$d βήματα ακόμη για την ολοκλήρωση</item>
+    </plurals>
+    <plurals name="like_badge">
+        <item quantity="one">Αρέσει σε 1</item>
+        <item quantity="other">Αρέσει σε %1$d</item>
+    </plurals>
+    <plurals name="like_count">
+        <item quantity="one">1 \"Μου αρέσει!\"</item>
+        <item quantity="other">%1$d \"Μου αρέσει!\"</item>
+    </plurals>
+    <plurals name="liked_by_x_and_n_others">
+        <item quantity="one">Αρέσει στον χρήστη %1$s και &lt;font face=sans-serif-medium>1 ακόμη άτομο&lt;/font></item>
+        <item quantity="other">Αρέσει στον χρήστη %1$s και &lt;font face=sans-serif-medium>%2$sακόμη άτομα&lt;/font></item>
+    </plurals>
+    <plurals name="liked_by_x_plus_n">
+        <item quantity="one">Αρέσει στον χρήστη %1$s και 1 ακόμη</item>
+        <item quantity="other">Αρέσει στον χρήστη %1$s και %2$s ακόμη</item>
+    </plurals>
+    <plurals name="liked_by_x_y_and_n_others">
+        <item quantity="one">Αρέσει στους %1$s, %2$s και &lt;font face=sans-serif-medium>1 ακόμη άτομο&lt;/font></item>
+        <item quantity="other">Αρέσει στους %1$s, %2$s και &lt;font face=sans-serif-medium>%3$sακόμη άτομα&lt;/font></item>
+    </plurals>
+    <plurals name="liked_by_x_y_z_and_n_others">
+        <item quantity="one">Αρέσει στους %1$s, %2$s, %3$s και &lt;font face=sans-serif-medium>1 ακόμη άτομο&lt;/font></item>
+        <item quantity="other">Αρέσει στους %1$s, %2$s, %3$s και &lt;font face=sans-serif-medium>%4$sακόμη άτομα&lt;/font></item>
+    </plurals>
+    <plurals name="limits_plus_reminder_day_unit">
+        <item quantity="one">ημέρα</item>
+        <item quantity="other">ημέρες</item>
+    </plurals>
+    <plurals name="limits_plus_reminder_week_unit">
+        <item quantity="one">εβδομάδα</item>
+        <item quantity="other">εβδομάδες</item>
+    </plurals>
+    <plurals name="limits_plus_when_row_subtext_day">
+        <item quantity="one">Σε 1 ημέρα</item>
+        <item quantity="other">Σε %1$d ημέρες</item>
+    </plurals>
+    <plurals name="limits_plus_when_row_subtext_week">
+        <item quantity="one">Σε 1 εβδομάδα</item>
+        <item quantity="other">Σε %1$d εβδομάδες</item>
+    </plurals>
+    <plurals name="live_in_reels_watching_now_social_context">
+        <item quantity="other">Παρακολουθούν τώρα: %1$s</item>
+    </plurals>
+    <plurals name="live_preview_in_reels_viewer_count_social_context">
+        <item quantity="one">%1$s άτομο παρακολουθεί τώρα</item>
+        <item quantity="other">%1$s άτομα παρακολουθούν τώρα</item>
+    </plurals>
+    <plurals name="live_question_like_count">
+        <item quantity="one">1 \"Μου αρέσει!\"</item>
+        <item quantity="other">Αρέσει σε %1$d</item>
+    </plurals>
+    <plurals name="live_serp_tile_viewer_description">
+        <item quantity="one">%1$s, %2$d θεατής</item>
+        <item quantity="other">%1$s, %2$d θεατές</item>
+    </plurals>
+    <plurals name="location_list_title">
+        <item quantity="one">%1$d τοποθεσία</item>
+        <item quantity="other">%1$d τοποθεσίες</item>
+    </plurals>
+    <plurals name="longform_upload_action_share_without_clips">
+        <item quantity="one">Share without it</item>
+        <item quantity="other">Κοινοποίηση χωρίς αυτά</item>
+    </plurals>
+    <plurals name="longform_upload_failed_reels_unavailable">
+        <item quantity="other">Δεν ήταν δυνατή η προσθήκη %1$d reel</item>
+    </plurals>
+    <plurals name="longform_upload_posted_reels_linked">
+        <item quantity="one">Κοινοποιήθηκε %1$d reel</item>
+        <item quantity="other">Κοινοποιήθηκαν %1$d reel</item>
+    </plurals>
+    <plurals name="longform_upload_uploading_video_with_reels">
+        <item quantity="other">Ανέβασμα του βίντεό σας και %1$d reel</item>
+    </plurals>
+    <plurals name="loot_canvas_item_detail_added_by_friends">
+        <item quantity="one">Προστέθηκε από %1$d φίλο</item>
+        <item quantity="other">Προστέθηκε από %1$d φίλους</item>
+    </plurals>
+    <plurals name="loot_inventory_added_by_count">
+        <item quantity="one">Προστέθηκε από %1$d άτομο</item>
+        <item quantity="other">Προστέθηκε από %1$d άτομα</item>
+    </plurals>
+    <plurals name="madrid_connections_follow_all">
+        <item quantity="other">Ακολουθήστε τους όλους (%1$d)</item>
+    </plurals>
+    <plurals name="madrid_connections_follow_selected">
+        <item quantity="other">Ακολουθήστε (%1$d)</item>
+    </plurals>
+    <plurals name="madrid_ig_request_mutual_connections_count">
+        <item quantity="one">%1$d κοινή σύνδεση</item>
+        <item quantity="other">%1$d κοινές συνδέσεις</item>
+    </plurals>
+    <plurals name="madrid_ig_request_mutual_followers_count">
+        <item quantity="one">%1$d κοινός ακόλουθος</item>
+        <item quantity="other">%1$d κοινοί ακόλουθοι</item>
+    </plurals>
+    <plurals name="madrid_ig_request_mutual_followers_with_name">
+        <item quantity="other">%1$s και %2$d ακόμη</item>
+    </plurals>
+    <plurals name="media_event_sheet_liked_by_count">
+        <item quantity="one">%1$s άτομο</item>
+        <item quantity="other">%1$s άτομα</item>
+    </plurals>
+    <plurals name="media_event_sheet_liked_by_username_and_others">
+        <item quantity="other">%1$s και %2$s ακόμη</item>
+    </plurals>
+    <plurals name="meta_one_edit_link_time_remaining">
+        <item quantity="other">Meta One · Απομένουν %1$d λεπτά για την επεξεργασία</item>
+    </plurals>
+    <plurals name="meta_one_upgrade_dialog_current_links">
+        <item quantity="one">%1$d σύνδεσμος</item>
+        <item quantity="other">%1$d σύνδεσμοι</item>
+    </plurals>
+    <plurals name="meta_one_upgrade_dialog_more_links">
+        <item quantity="one">%1$d ακόμη σύνδεσμος</item>
+        <item quantity="other">%1$d ακόμη σύνδεσμοι</item>
+    </plurals>
+    <plurals name="meta_verified_edit_link_time_remaining">
+        <item quantity="one">Απομένει/ουν %1$d λεπ. για την επεξεργασία</item>
+        <item quantity="other">Απομένουν %1$d λεπτά για την επεξεργασία</item>
+    </plurals>
+    <plurals name="moonshot_camera_new_instants_count">
+        <item quantity="other">%1$d νέο</item>
+    </plurals>
+    <plurals name="msys_add_friend_banner_subtitle">
+        <item quantity="one">%1$d κοινός φίλος</item>
+        <item quantity="other">%1$d κοινοί φίλοι</item>
+    </plurals>
+    <plurals name="msys_ds_4xu0wn">
+        <item quantity="one">Έστειλε μια φωτογραφία</item>
+        <item quantity="other">Έστειλε %1$d φωτογραφίες.</item>
+    </plurals>
+    <plurals name="msys_ds_FqxrU">
+        <item quantity="one">%1$d νέος φίλος</item>
+        <item quantity="other">%1$d νέοι φίλοι</item>
+    </plurals>
+    <plurals name="msys_ds_Tey2G">
+        <item quantity="one">Ο χρήστης %1$s έστειλε μια φωτογραφία</item>
+        <item quantity="other">Ο χρήστης %1$s έστειλε %2$d φωτογραφίες</item>
+    </plurals>
+    <plurals name="msys_ds_l81ip">
+        <item quantity="one">Στείλατε μια φωτογραφία</item>
+        <item quantity="other">Στείλατε %1$d φωτογραφίες</item>
+    </plurals>
+    <plurals name="msys_ds_lceem">
+        <item quantity="one">Ο χρήστης %1$s έστειλε μια φωτογραφία.</item>
+        <item quantity="other">Ο χρήστης %1$s έστειλε %2$d φωτογραφίες.</item>
+    </plurals>
+    <plurals name="msys_frx_report_confirmation_title_multiple_participants">
+        <item quantity="other">Αναφορά συνομιλίας με τους %1$s, %2$s και %3$d ακόμη;</item>
+    </plurals>
+    <plurals name="msys_gcu_countdown_banner_duration_in_days">
+        <item quantity="one">σε %1$d ημέρα</item>
+        <item quantity="other">σε %1$d ημέρες</item>
+    </plurals>
+    <plurals name="msys_gcu_countdown_banner_duration_in_hours">
+        <item quantity="one">σε %1$d ώρα</item>
+        <item quantity="other">σε %1$d ώρες</item>
+    </plurals>
+    <plurals name="msys_group_invite_unconnected_members_context_line">
+        <item quantity="one">Δεν έχετε συνδεθεί με %1$d μέλος</item>
+        <item quantity="other">Δεν έχετε συνδεθεί με %1$d μέλη</item>
+    </plurals>
+    <plurals name="msys_homebase_authorize_newly_enabled_admin_message">
+        <item quantity="one">Ο χρήστης %1$s δημιούργησε ένα Homebase για αυτή τη συνομιλία. Το επόμενο %2$d μήνυμα θα κοινοποιηθεί στην τεχνητή νοημοσύνη για τη δημιουργία συμβάντων και εργασιών.</item>
+        <item quantity="other">Ο χρήστης %1$s δημιούργησε ένα Homebase για αυτή τη συνομιλία. Τα επόμενα %2$d μηνύματα θα κοινοποιηθούν στην τεχνητή νοημοσύνη για τη δημιουργία συμβάντων και εργασιών.</item>
+    </plurals>
+    <plurals name="msys_homebase_authorize_reauthorized_admin_message">
+        <item quantity="other">Ο χρήστης %1$s συνέχισε την κοινοποίηση μηνυμάτων τεχνητής νοημοσύνης Homebase για τα επόμενα %2$d μηνύματα σε αυτή τη συνομιλία.</item>
+    </plurals>
+    <plurals name="msys_homebase_daily_summary_n_months">
+        <item quantity="one">%1$d μήνας</item>
+        <item quantity="other">%1$d μήνες</item>
+    </plurals>
+    <plurals name="msys_homebase_daily_summary_n_weeks">
+        <item quantity="one">%1$d εβδομάδα</item>
+        <item quantity="other">%1$d εβδομάδες</item>
+    </plurals>
+    <plurals name="msys_homebase_local_authorize_newly_enabled_admin_message">
+        <item quantity="one">Δημιουργήσατε ένα Homebase για αυτή τη συνομιλία. Το επόμενο %1$d μήνυμα θα κοινοποιηθεί στην τεχνητή νοημοσύνη για τη δημιουργία συμβάντων και εργασιών.</item>
+        <item quantity="other">Δημιουργήσατε ένα Homebase για αυτή τη συνομιλία. Τα επόμενα %1$d μηνύματα θα κοινοποιηθούν στην τεχνητή νοημοσύνη για τη δημιουργία συμβάντων και εργασιών.</item>
+    </plurals>
+    <plurals name="msys_homebase_local_authorize_reauthorized_admin_message">
+        <item quantity="other">Συνεχίσατε την κοινοποίηση μηνυμάτων τεχνητής νοημοσύνης Homebase για τα επόμενα %1$d μηνύματα σε αυτή τη συνομιλία.</item>
+    </plurals>
+    <plurals name="msys_jewel_aggregate_message_request_body">
+        <item quantity="one">Έχετε ένα νέο αίτημα μηνύματος</item>
+        <item quantity="other">Έχετε %1$d νέα αιτήματα μηνυμάτων</item>
+    </plurals>
+    <plurals name="msys_local_user_added_many_participants_to_group">
+        <item quantity="one">Προσθέσατε τον χρήστη %1$s και %2$d ακόμα στην ομάδα.</item>
+        <item quantity="other">Προσθέσατε τον χρήστη %1$s και άλλους %2$d στην ομάδα.</item>
+    </plurals>
+    <plurals name="msys_local_user_removed_many_patricipants_from_group">
+        <item quantity="one">Αφαιρέσατε τον χρήστη %1$s και άλλον %2$d από την ομάδα.</item>
+        <item quantity="other">Αφαιρέσατε τον χρήστη %1$s και άλλους %2$d από την ομάδα.</item>
+    </plurals>
+    <plurals name="msys_lsrtc__call__unnamed_raised_hands">
+        <item quantity="one">%1$d με σηκωμένα χέρια</item>
+        <item quantity="other">%1$d άτομα σήκωσαν το χέρι τους</item>
+    </plurals>
+    <plurals name="msys_lsrtc__rooms__pending_join_requests">
+        <item quantity="one">%1$d άτομο περιμένει να συνδεθεί</item>
+        <item quantity="other">άτομα%1$d χρήστες περιμένουν να συνδεθούν</item>
+    </plurals>
+    <plurals name="msys_magic_word_changed_by_theme_multiple">
+        <item quantity="other">Προστέθηκαν %1$d εφέ κειμένου από το θέμα \"%2$s\" %3$s</item>
+    </plurals>
+    <plurals name="msys_magic_word_changed_with_adding_and_removing_by_local_user">
+        <item quantity="other">Αλλάξατε %1$d εφέ κειμένου.</item>
+    </plurals>
+    <plurals name="msys_magic_word_changed_with_adding_and_removing_by_other_user">
+        <item quantity="other">Ο χρήστης %1$s άλλαξε %2$d εφέ κειμένου.</item>
+    </plurals>
+    <plurals name="msys_magic_word_changed_with_multiple_adding_by_local_user">
+        <item quantity="other">Ορίσατε %1$d εφέ κειμένου %2$s</item>
+    </plurals>
+    <plurals name="msys_magic_word_changed_with_multiple_adding_by_other_user">
+        <item quantity="other">Ο χρήστης %1$s όρισε %2$d εφέ κειμένου %3$s</item>
+    </plurals>
+    <plurals name="msys_magic_word_changed_with_multiple_removing_by_local_user">
+        <item quantity="other">Αφαιρέσατε %1$d εφέ κειμένου.</item>
+    </plurals>
+    <plurals name="msys_magic_word_changed_with_multiple_removing_by_other_user">
+        <item quantity="other">Ο χρήστης %1$s αφαίρεσε %2$d εφέ κειμένου.</item>
+    </plurals>
+    <plurals name="msys_n_days">
+        <item quantity="one">%1$d ημέρα</item>
+        <item quantity="other">%1$d ημέρες</item>
+    </plurals>
+    <plurals name="msys_n_hours">
+        <item quantity="one">%1$d ώρα</item>
+        <item quantity="other">%1$d ώρες</item>
+    </plurals>
+    <plurals name="msys_n_minutes">
+        <item quantity="one">%1$d λεπτό</item>
+        <item quantity="other">%1$d λεπτά</item>
+    </plurals>
+    <plurals name="msys_n_seconds">
+        <item quantity="one">%1$d δευτερόλεπτο</item>
+        <item quantity="other">%1$d δευτερόλεπτα</item>
+    </plurals>
+    <plurals name="msys_notification_n_days_ago">
+        <item quantity="one">%1$d ημέρα πριν</item>
+        <item quantity="other">%1$d ημέρες πριν</item>
+    </plurals>
+    <plurals name="msys_notification_n_hours_ago">
+        <item quantity="one">%1$d ώρα πριν</item>
+        <item quantity="other">%1$d ώρες πριν</item>
+    </plurals>
+    <plurals name="msys_notification_n_minutes_ago">
+        <item quantity="one">%1$d λεπτό πριν</item>
+        <item quantity="other">%1$d λεπτά πριν</item>
+    </plurals>
+    <plurals name="msys_notification_n_seconds_ago">
+        <item quantity="one">%1$d δευτερόλεπτο πριν</item>
+        <item quantity="other">%1$d δευτερόλεπτα πριν</item>
+    </plurals>
+    <plurals name="msys_participant_added_local_user_and_many_participants_to_group">
+        <item quantity="one">Ο χρήστης %1$s πρόσθεσε εσάς και %2$d ακόμα στην ομάδα.</item>
+        <item quantity="other">Ο χρήστης %1$s πρόσθεσε εσάς και άλλους %2$d στην ομάδα.</item>
+    </plurals>
+    <plurals name="msys_participant_added_many_other_participants_to_group">
+        <item quantity="one">Ο χρήστης %1$s πρόσθεσε τον χρήστη %2$s και %3$d ακόμα στην ομάδα.</item>
+        <item quantity="other">Ο χρήστης %1$s πρόσθεσε τον χρήστη %2$s και άλλους %3$d στην ομάδα.</item>
+    </plurals>
+    <plurals name="msys_participant_removed_local_user_and_many_users_from_group">
+        <item quantity="other">Ο χρήστης %1$s αφαίρεσε εσάς και %2$d ακόμη άτομα από την ομάδα.</item>
+    </plurals>
+    <plurals name="msys_participant_removed_many_other_participants_from_group">
+        <item quantity="one">Ο χρήστης %1$s αφαίρεσε τον χρήστη %2$s και άλλον %3$d από την ομάδα.</item>
+        <item quantity="other">Ο χρήστης %1$s αφαίρεσε τον χρήστη %2$s και %3$d ακόμα από την ομάδα.</item>
+    </plurals>
+    <plurals name="msys_people_will_see_chat_history">
+        <item quantity="one">Αυτό το άτομο θα μπορεί να δει το ιστορικό της συνομιλίας</item>
+        <item quantity="other">Αυτά τα άτομα θα μπορούν να δουν το ιστορικό της συνομιλίας</item>
+    </plurals>
+    <plurals name="msys_pinned_banner_storytelling_prompt_count">
+        <item quantity="one">%1$d προτροπή</item>
+        <item quantity="other">%1$d προτροπές</item>
+    </plurals>
+    <plurals name="msys_pinned_banner_storytelling_response_count">
+        <item quantity="one">%1$d απάντηση</item>
+        <item quantity="other">%1$d απαντήσεις</item>
+    </plurals>
+    <plurals name="msys_shared_album_local_user_added_to_album">
+        <item quantity="one">Προσθέσατε %1$d στοιχείο στο άλμπουμ %2$s.</item>
+        <item quantity="other">Προσθέσατε %1$d στοιχεία στο άλμπουμ %2$s.</item>
+    </plurals>
+    <plurals name="msys_shared_album_local_user_removed_album_content">
+        <item quantity="one">Αφαιρέσατε %1$d στοιχείο από το άλμπουμ %2$s.</item>
+        <item quantity="other">Αφαιρέσατε %1$d στοιχεία από το άλμπουμ %2$s.</item>
+    </plurals>
+    <plurals name="msys_shared_album_participant_added_to_album">
+        <item quantity="one">Ο χρήστης %1$s πρόσθεσε %2$d στοιχείο στο άλμπουμ %3$s.</item>
+        <item quantity="other">Ο χρήστης %1$s πρόσθεσε %2$d στοιχεία στο άλμπουμ %3$s.</item>
+    </plurals>
+    <plurals name="msys_shared_album_participant_removed_album_content">
+        <item quantity="one">Ο χρήστης %1$s αφαίρεσε %2$d στοιχείο από το άλμπουμ %3$s.</item>
+        <item quantity="other">Ο χρήστης %1$s αφαίρεσε %2$d στοιχεία από το άλμπουμ %3$s.</item>
+    </plurals>
+    <plurals name="msys_unknown_user_add_local_user_and_many_participants_to_group">
+        <item quantity="one">Εσείς και %1$d ακόμα άτομα προστεθήκατε στην ομάδα.</item>
+        <item quantity="other">Εσείς και %1$d ακόμη άτομα προστεθήκατε στην ομάδα.</item>
+    </plurals>
+    <plurals name="msys_unknown_user_added_many_participants_to_group">
+        <item quantity="one">Ο χρήστης %1$s και άλλος %2$d προστέθηκαν στην ομάδα.</item>
+        <item quantity="other">Ο χρήστης %1$s και άλλοι %2$d προστέθηκαν στην ομάδα.</item>
+    </plurals>
+    <plurals name="msys_unknown_user_removed_local_user_and_many_participants_from_group">
+        <item quantity="one">Εσείς και %1$d ακόμη άτομο αφαιρεθήκατε από την ομάδα.</item>
+        <item quantity="other">Εσείς και %1$d ακόμη άτομα αφαιρεθήκατε από την ομάδα.</item>
+    </plurals>
+    <plurals name="msys_unknown_user_removed_many_participants_from_group">
+        <item quantity="one">Ο χρήστης %1$s και άλλος %2$d αφαιρέθηκαν από την ομάδα.</item>
+        <item quantity="other">Ο χρήστης %1$s και %2$d ακόμα αφαιρέθηκαν από την ομάδα.</item>
+    </plurals>
+    <plurals name="msys_you_added_people">
+        <item quantity="one">Προσθέσατε %1$d άτομο</item>
+        <item quantity="other">Προσθέσατε %1$d άτομα</item>
+    </plurals>
+    <plurals name="msys_you_added_people_with_names">
+        <item quantity="one">Προσθέσατε τους %1$s, %2$s και 1 ακόμη άτομο</item>
+        <item quantity="other">Προσθέσατε τους %1$s, %2$s και %3$d ακόμη άτομα</item>
+    </plurals>
+    <plurals name="msys_you_sent_photos">
+        <item quantity="one">Στείλατε μια φωτογραφία.</item>
+        <item quantity="other">Στείλατε %1$d φωτογραφίες.</item>
+    </plurals>
+    <plurals name="multi_author_story_view_count_nux_photo_title_plural">
+        <item quantity="one">Η φωτογραφία σας περιλαμβάνεται στην ιστορία \"%1$s\" και μία ακόμη.</item>
+        <item quantity="other">Η φωτογραφία σας περιλαμβάνεται στην ιστορία \"%1$s\" και σε %2$s ακόμη.</item>
+    </plurals>
+    <plurals name="multi_author_story_view_count_nux_video_title_plural">
+        <item quantity="one">Το βίντεό σας περιλαμβάνεται στην ιστορία \"%1$s\" και μία ακόμη.</item>
+        <item quantity="other">Το βίντεό σας περιλαμβάνεται στην ιστορία \"%1$s\" και σε %2$s ακόμη.</item>
+    </plurals>
+    <plurals name="multi_effects_with_title_styled">
+        <item quantity="one">&lt;b>%1$s&lt;/b> και %3$s ακόμα εφέ</item>
+        <item quantity="other">&lt;b>%1$s&lt;/b> και %3$s ακόμη εφέ</item>
+    </plurals>
+    <plurals name="multi_select_count">
+        <item quantity="other">Έχουν επιλεγεί %1$d</item>
+    </plurals>
+    <plurals name="multi_select_dialog_delete_channel_title">
+        <item quantity="one">Διαγραφή %1$d καναλιού;</item>
+        <item quantity="other">Διαγραφή %1$d καναλιών;</item>
+    </plurals>
+    <plurals name="multi_select_dialog_delete_chat_title">
+        <item quantity="one">Διαγραφή %1$d συνομιλίας;</item>
+        <item quantity="other">Διαγραφή %1$d συνομιλιών;</item>
+    </plurals>
+    <plurals name="multi_select_footer_button_accept">
+        <item quantity="other">Αποδοχή (%1$d)</item>
+    </plurals>
+    <plurals name="multi_select_footer_button_delete">
+        <item quantity="other">Διαγραφή (%1$d)</item>
+    </plurals>
+    <plurals name="multi_select_footer_button_folder_general">
+        <item quantity="other">Γενικά (%1$d)</item>
+    </plurals>
+    <plurals name="multi_select_footer_button_folder_primary">
+        <item quantity="other">Κύρια (%1$d)</item>
+    </plurals>
+    <plurals name="n_people_follow_p_feedback_row">
+        <item quantity="one">&lt;font face=sans-serif-medium>1 άτομο&lt;/font> ακολουθεί τον χρήστη %1$s</item>
+        <item quantity="other">&lt;font face=sans-serif-medium>%1$s άτομα&lt;/font> ακολουθούν τον χρήστη %2$s</item>
+    </plurals>
+    <plurals name="new_leads_count">
+        <item quantity="one">Λάβατε 1 νέο υποψήφιο πελάτη.</item>
+        <item quantity="other">Λάβατε %1$d νέους υποψήφιους πελάτες.</item>
+    </plurals>
+    <plurals name="new_post_badge">
+        <item quantity="one">1 νέα δημοσίευση</item>
+        <item quantity="other">Νέες δημοσιεύσεις</item>
+    </plurals>
+    <plurals name="note_tray_friend_map_entrypoint_nearby_label">
+        <item quantity="one">%1$s + %2$d κοντά σας</item>
+        <item quantity="other">%1$s και %2$d κοντά</item>
+    </plurals>
+    <plurals name="note_tray_friend_map_entrypoint_sharing_label">
+        <item quantity="one">%1$s + 1 ακόμη</item>
+        <item quantity="other">%1$s και %2$d ακόμη</item>
+    </plurals>
+    <plurals name="notes_comments_count_label">
+        <item quantity="one">%1$d σχόλιο</item>
+        <item quantity="other">%1$d σχόλια</item>
+    </plurals>
+    <plurals name="notes_dsp_self_note_save_count_text">
+        <item quantity="one">Προστέθηκε σε εφαρμογές μουσικής από %1$d φίλο</item>
+        <item quantity="other">Προστέθηκε σε εφαρμογές μουσικής από %1$d φίλους</item>
+    </plurals>
+    <plurals name="notes_poll_response_count_label">
+        <item quantity="one">%1$d απάντηση</item>
+        <item quantity="other">%1$d απαντήσεις</item>
+    </plurals>
+    <plurals name="notes_view_comments_count_label">
+        <item quantity="one">Προβολή %1$d σχολίου</item>
+        <item quantity="other">Δείτε %1$d σχόλια</item>
+    </plurals>
+    <plurals name="notification_badge">
+        <item quantity="one">1 ειδοποίηση</item>
+        <item quantity="other">%1$d ειδοποιήσεις</item>
+    </plurals>
+    <plurals name="num_collections_formatted">
+        <item quantity="one">1 συλλογή προϊόντων</item>
+        <item quantity="other">%1$d συλλογές προϊόντων</item>
+    </plurals>
+    <plurals name="num_products_formatted">
+        <item quantity="one">1 προϊόν</item>
+        <item quantity="other">%1$d προϊόντα</item>
+    </plurals>
+    <plurals name="number_of_comments">
+        <item quantity="one">%1$s σχόλιο</item>
+        <item quantity="other">%1$s σχόλια</item>
+    </plurals>
+    <plurals name="number_of_likes">
+        <item quantity="other">Αρέσει σε %1$s</item>
+    </plurals>
+    <plurals name="number_of_plays">
+        <item quantity="other">%1$s προβολές</item>
+    </plurals>
+    <plurals name="number_of_posts">
+        <item quantity="one">%1$s δημοσίευση</item>
+        <item quantity="other">%1$s δημοσιεύσεις</item>
+    </plurals>
+    <plurals name="number_of_public_posts">
+        <item quantity="one">%1$s δημόσια ανάρτηση</item>
+        <item quantity="other">%1$s δημόσιες αναρτήσεις</item>
+    </plurals>
+    <plurals name="number_of_reactions">
+        <item quantity="one">%1$s \"Μου αρέσει!\" ή αντίδραση</item>
+        <item quantity="other">%1$s \"Μου αρέσει!\" και αντιδράσεις</item>
+    </plurals>
+    <plurals name="number_of_shares">
+        <item quantity="one">%1$s κοινοποίηση</item>
+        <item quantity="other">%1$s κοινοποιήσεις</item>
+    </plurals>
+    <plurals name="number_of_views">
+        <item quantity="one">%1$s προβολή</item>
+        <item quantity="other">%1$s προβολές</item>
+    </plurals>
+    <plurals name="on_this_day_subtitle">
+        <item quantity="one">Σαν σήμερα, 1 χρόνο πριν.</item>
+        <item quantity="other">Σαν σήμερα, %1$d χρόνια πριν.</item>
+    </plurals>
+    <plurals name="on_x_countries">
+        <item quantity="one">Ενεργοποιημένο (1 χώρα)</item>
+        <item quantity="other">Ενεργοποιημένο (%1$d χώρες)</item>
+    </plurals>
+    <plurals name="our_story_people_count">
+        <item quantity="one">%1$d άτομο</item>
+        <item quantity="other">%1$d άτομα</item>
+    </plurals>
+    <plurals name="partnered_with_x_and_n_others">
+        <item quantity="one">Συνεργασία με τον χρήστη %1$s και &lt;font face=sans-serif-medium>1 ακόμη&lt;/font></item>
+        <item quantity="other">Συνεργασία με τον χρήστη %1$s και &lt;font face=sans-serif-medium>%2$s ακόμη&lt;/font></item>
+    </plurals>
+    <plurals name="pending_group_adds_others_not_added_plurals_toast">
+        <item quantity="other">Ο χρήστης %1$s και %2$d ακόμη δεν προστέθηκαν.</item>
+    </plurals>
+    <plurals name="pending_promoted_posts">
+        <item quantity="one">Έχετε 1 διαφήμιση σε εκκρεμότητα.</item>
+        <item quantity="other">Εκκρεμούν %1$d διαφημίσεις.</item>
+    </plurals>
+    <plurals name="personal_dictionary_description_too_long_error">
+        <item quantity="one">Οι περιγραφές μπορούν να περιέχουν έως %1$d χαρακτήρα.</item>
+        <item quantity="other">Οι περιγραφές μπορούν να περιέχουν έως %1$d χαρακτήρες.</item>
+    </plurals>
+    <plurals name="personal_dictionary_keyword_limit_error">
+        <item quantity="one">Μπορείτε να προσθέσετε έως %1$d λέξη-κλειδί.</item>
+        <item quantity="other">Μπορείτε να προσθέσετε έως %1$d λέξεις-κλειδιά.</item>
+    </plurals>
+    <plurals name="personal_dictionary_keyword_too_long_error">
+        <item quantity="one">Οι λέξεις-κλειδιά μπορούν να περιέχουν έως %1$d χαρακτήρα.</item>
+        <item quantity="other">Οι λέξεις-κλειδιά μπορούν να περιέχουν έως %1$d χαρακτήρες.</item>
+    </plurals>
+    <plurals name="personal_dictionary_keyword_too_short_error">
+        <item quantity="one">Οι λέξεις-κλειδιά πρέπει να περιέχουν τουλάχιστον %1$d χαρακτήρα.</item>
+        <item quantity="other">Οι λέξεις-κλειδιά πρέπει να περιέχουν τουλάχιστον %1$d χαρακτήρες.</item>
+    </plurals>
+    <plurals name="plus_n_followers">
+        <item quantity="one">+%1$s ακόλουθος</item>
+        <item quantity="other">+%1$s ακόλουθοι</item>
+    </plurals>
+    <plurals name="pocket_install_sheet_social_context_multiple">
+        <item quantity="other">Ο χρήστης %1$s και %2$d ακόμη είναι στο Pocket</item>
+    </plurals>
+    <plurals name="post_live_broadcaster_user_pay_summary_info">
+        <item quantity="one">Κερδίσατε %1$s περίπου από 1 σήμα.</item>
+        <item quantity="other">Κερδίσατε περίπου %1$s από %2$s αγορές σημάτων.</item>
+    </plurals>
+    <plurals name="post_live_viewer_count">
+        <item quantity="one">Ο χρήστης %1$s είδε το live βίντεό σας.</item>
+        <item quantity="other">Οι %1$s, %2$s και %3$d ακόμη είδα το live βίντεό σας.</item>
+    </plurals>
+    <plurals name="post_live_viewer_user_pay_summary_info">
+        <item quantity="one">Αγοράσατε ένα σήμα. Ο χρήστης %1$s θα βλέπει μια λίστα με όλα τα άτομα που έχουν αγοράσει σήματα.</item>
+        <item quantity="other">Αγοράσατε %2$d σήματα. Ο χρήστης %1$s θα βλέπει μια λίστα με όλα τα άτομα που έχουν αγοράσει σήματα.</item>
+    </plurals>
+    <plurals name="preferred_languages_add_sheet_add_button">
+        <item quantity="one">Προσθήκη γλώσσας</item>
+        <item quantity="other">Προσθήκη γλωσσών</item>
+    </plurals>
+    <plurals name="preloads_montage_threads_badge_headline">
+        <item quantity="one">Έχετε %1$d μη αναγνωσμένη ειδοποίηση στο Threads</item>
+        <item quantity="other">Έχετε %1$d μη αναγνωσμένες ειδοποιήσεις στο Threads</item>
+    </plurals>
+    <plurals name="premium_reactions_likes_sheet_header">
+        <item quantity="one">Περιλαμβάνει 1 premium αντίδραση.</item>
+        <item quantity="other">Περιλαμβάνει %1$s premium αντιδράσεις.</item>
+    </plurals>
+    <plurals name="premium_reactions_likes_sheet_header_crossposted">
+        <item quantity="one">Περιλαμβάνει 1 premium αντίδραση από το Instagram, %2$s αντιδράσεις από το Facebook και %3$s προβολές και από τις δύο εφαρμογές.</item>
+        <item quantity="other">Περιλαμβάνει %1$s premium αντιδράσεις από το Instagram, %2$s αντιδράσεις από το Facebook και %3$s προβολές και από τις δύο εφαρμογές.</item>
+    </plurals>
+    <plurals name="premium_reactions_likes_sheet_header_crossposted_no_fb_reactions">
+        <item quantity="one">Περιλαμβάνει %1$s premium αντίδραση και %2$s προβολές από το Facebook.</item>
+        <item quantity="other">Περιλαμβάνει %1$s premium αντιδράσεις και %2$s προβολές από το Facebook.</item>
+    </plurals>
+    <plurals name="product_tag_relevance_tip_composer_alert">
+        <item quantity="one">Αυτό το προϊόν μπορεί να μην εμφανίζεται στο reel σας. %1$s</item>
+        <item quantity="other">Αυτά τα προϊόντα μπορεί να μην εμφανίζονται στο reel σας. %1$s</item>
+    </plurals>
+    <plurals name="product_tag_relevance_tip_composer_alert_enforced">
+        <item quantity="one">Αυτό το προϊόν δεν θα εμφανίζεται στο reel σας. %1$s</item>
+        <item quantity="other">Αυτά τα προϊόντα δεν θα εμφανίζονται στο reel σας. %1$s</item>
+    </plurals>
+    <plurals name="product_tag_relevance_tip_composer_upsell">
+        <item quantity="one">Ξεκλειδώστε έναν σύνδεσμο προϊόντος σε αυτό το reel. %1$s</item>
+        <item quantity="other">Ξεκλειδώστε συνδέσμους προϊόντων σε αυτό το reel. %1$s</item>
+    </plurals>
+    <plurals name="product_tag_relevance_tip_details_footer">
+        <item quantity="one">Μπορείτε να κάνετε κοινοποίηση, αλλά αυτό το προϊόν μπορεί να μην εμφανίζεται. Θα ελέγξουμε ξανά όταν κάνετε αλλαγές.</item>
+        <item quantity="other">Μπορείτε να κάνετε κοινοποίηση, αλλά αυτά τα προϊόντα μπορεί να μην εμφανίζονται. Θα τα ελέγξουμε ξανά όταν κάνετε αλλαγές.</item>
+    </plurals>
+    <plurals name="product_tag_relevance_tip_details_footer_enforced">
+        <item quantity="one">Μπορείτε να κάνετε κοινοποίηση, αλλά αυτό το προϊόν δεν θα εμφανίζεται. Θα το ελέγξουμε ξανά όταν κάνετε αλλαγές.</item>
+        <item quantity="other">Μπορείτε να κάνετε κοινοποίηση, αλλά αυτά τα προϊόντα δεν θα εμφανίζονται. Θα τα ελέγξουμε ξανά όταν κάνετε αλλαγές.</item>
+    </plurals>
+    <plurals name="product_tag_relevance_tip_details_link_subtitle">
+        <item quantity="one">Ο σύνδεσμος προϊόντος εμφανίζεται μόνο όταν το προϊόν φαίνεται καθαρά στο βίντεό σας.</item>
+        <item quantity="other">Οι σύνδεσμοι προϊόντων εμφανίζονται μόνο όταν τα προϊόντα εμφανίζονται καθαρά στο βίντεό σας.</item>
+    </plurals>
+    <plurals name="product_tag_relevance_tip_details_link_title">
+        <item quantity="one">Ο σύνδεσμος προϊόντος μπορεί να μην εμφανίζεται σε αυτό το reel</item>
+        <item quantity="other">Οι σύνδεσμοι προϊόντων μπορεί να μην εμφανίζονται σε αυτό το reel</item>
+    </plurals>
+    <plurals name="product_tag_relevance_tip_details_link_title_enforced">
+        <item quantity="one">Ο σύνδεσμος προϊόντος δεν θα εμφανίζεται σε αυτό το reel</item>
+        <item quantity="other">Οι σύνδεσμοι προϊόντων δεν θα εμφανίζονται σε αυτό το reel</item>
+    </plurals>
+    <plurals name="product_tagging_post_product_limit_reached">
+        <item quantity="one">Μπορείτε να προσθέσετε μόνο έως %1$d προϊόν. Αφαιρέστε ένα προϊόν για να προσθέσετε ένα νέο.</item>
+        <item quantity="other">Μπορείτε να προσθέσετε μόνο έως %1$d προϊόντα. Αφαιρέστε ένα προϊόν για να προσθέσετε ένα νέο.</item>
+    </plurals>
+    <plurals name="product_tagging_suggested_products">
+        <item quantity="one">Υπάρχει διαθέσιμη πρόταση</item>
+        <item quantity="other">Υπάρχουν διαθέσιμες προτάσεις</item>
+    </plurals>
+    <plurals name="profile_header_followers_lc">
+        <item quantity="one">ακόλουθος</item>
+        <item quantity="other">ακόλουθοι</item>
+    </plurals>
+    <plurals name="profile_picture_update_text">
+        <item quantity="other">Νέα εικόνα προφίλ</item>
+    </plurals>
+    <plurals name="profile_user_list_follower_with_count">
+        <item quantity="one">%1$s ακόλουθος</item>
+        <item quantity="other">%1$s ακόλουθοι</item>
+    </plurals>
+    <plurals name="profile_user_list_group_profile_admins_with_count">
+        <item quantity="one">%1$s διαχειριστής</item>
+        <item quantity="other">%1$s διαχειριστές</item>
+    </plurals>
+    <plurals name="profile_user_list_group_profile_blocked_with_count">
+        <item quantity="other">%1$s μπλοκαρισμένοι</item>
+    </plurals>
+    <plurals name="profile_user_list_group_profile_members_with_count">
+        <item quantity="one">%1$s μέλος</item>
+        <item quantity="other">%1$s μέλη</item>
+    </plurals>
+    <plurals name="promote_ad_tools_n_ads_overlay">
+        <item quantity="one">%1$d διαφήμιση</item>
+        <item quantity="other">%1$d διαφημίσεις</item>
+    </plurals>
+    <plurals name="prompt_used_by_people">
+        <item quantity="one">Ο χρήστης &lt;b>%1$s&lt;/b> και &lt;b>1 ακόμη&lt;/b> πρόσθεσαν κάτι σε αυτό</item>
+        <item quantity="other">Ο χρήστης&lt;b>%1$s&lt;/b> και &lt;b>%2$s ακόμη&lt;/b> πρόσθεσαν κάτι σε αυτό</item>
+    </plurals>
+    <plurals name="quick_snap_archive_delete_confirmation_title">
+        <item quantity="one">Διαγραφή γρήγορης λήψης;</item>
+        <item quantity="other">Διαγραφή %1$d γρήγορων λήψεων;</item>
+    </plurals>
+    <plurals name="quick_snap_archive_shared_with_people_count">
+        <item quantity="one">%1$d άτομο</item>
+        <item quantity="other">%1$d άτομα</item>
+    </plurals>
+    <plurals name="quick_snap_archive_video_duration_seconds">
+        <item quantity="other">%1$d δευτ.</item>
+    </plurals>
+    <plurals name="quick_snap_camera_mention_chip_count">
+        <item quantity="one">%1$d άτομο</item>
+        <item quantity="other">%1$d άτομα</item>
+    </plurals>
+    <plurals name="quick_snap_camera_mention_limit_toast">
+        <item quantity="one">Μπορείτε να αναφέρετε ονομαστικά έως %1$d άτομο</item>
+        <item quantity="other">Μπορείτε να αναφέρετε ονομαστικά έως %1$d άτομα</item>
+    </plurals>
+    <plurals name="quick_snap_corner_stack_arc_text_instants">
+        <item quantity="one">%1$s ΓΡΗΓΟΡΕΣ ΛΗΨΕΙΣ</item>
+        <item quantity="other">%1$s INSTANTS</item>
+    </plurals>
+    <plurals name="quick_snap_corner_stack_arc_text_new">
+        <item quantity="one">%1$s ΝΕΕΣ</item>
+        <item quantity="other">%1$s ΝΕΑ</item>
+    </plurals>
+    <plurals name="quick_snap_moods_v2_other_participant_content_description">
+        <item quantity="one">Χρησιμοποιείται από %1$d ακόμη άτομο</item>
+        <item quantity="other">Χρησιμοποιείται από %1$d ακόμη άτομα</item>
+    </plurals>
+    <plurals name="quick_snap_viewer_mention_chip_count">
+        <item quantity="one">%1$d άτομο</item>
+        <item quantity="other">%1$d άτομα</item>
+    </plurals>
+    <plurals name="quiz_voter_count_on_surfaces">
+        <item quantity="one">%1$s απάντηση · Απαντήστε</item>
+        <item quantity="other">%1$s απαντήσεις · Απάντηση</item>
+    </plurals>
+    <plurals name="quiz_voter_count_on_surfaces_voted_viewer">
+        <item quantity="one">%1$s απάντηση · Προβολή</item>
+        <item quantity="other">%1$s απαντήσεις · Προβολή</item>
+    </plurals>
+    <plurals name="recipient_picker_close_friends_count">
+        <item quantity="one">1 άτομο</item>
+        <item quantity="other">%1$s άτομα</item>
+    </plurals>
+    <plurals name="reel_dashboard_poll_result_option_tally_label">
+        <item quantity="one">ψήφος για %1$s</item>
+        <item quantity="other">ψήφοι για %1$s</item>
+    </plurals>
+    <plurals name="reel_dashboard_slider_results_summary">
+        <item quantity="one">Απάντησε 1 άτομο. Αυτή είναι η μέση απάντηση.</item>
+        <item quantity="other">Απάντησαν %1$d άτομα. Αυτή είναι η μέση απάντηση.</item>
+    </plurals>
+    <plurals name="reel_netego_threads_in_stories_likes">
+        <item quantity="other">%1$s \"Μου αρέσει!\"</item>
+    </plurals>
+    <plurals name="reel_netego_threads_in_stories_replies">
+        <item quantity="one">%1$s απάντηση</item>
+        <item quantity="other">%1$s απαντήσεις</item>
+    </plurals>
+    <plurals name="reel_products_hidden_snackbar_message">
+        <item quantity="one">%1$d προϊόν είναι κρυμμένο επειδή δεν εμφανίζεται στο reel σας.</item>
+        <item quantity="other">%1$d προϊόντα είναι κρυμμένα επειδή δεν εμφανίζονται στο reel σας.</item>
+    </plurals>
+    <plurals name="reel_story_digest_header_button_accessibility_label">
+        <item quantity="one">1 ακόμη ιστορία</item>
+        <item quantity="other">%1$d ακόμη ιστορίες</item>
+    </plurals>
+    <plurals name="reel_story_digest_header_button_label">
+        <item quantity="one">1 ακόμη</item>
+        <item quantity="other">%1$d ακόμη</item>
+    </plurals>
+    <plurals name="reel_story_friend_digest_attribution_label_with_count">
+        <item quantity="one">1 ακόμη ιστορία</item>
+        <item quantity="other">%1$d ακόμη ιστορίες</item>
+    </plurals>
+    <plurals name="remove_spam_followers_title_plu">
+        <item quantity="one">Αφαίρεση 1 ακόλουθου;</item>
+        <item quantity="other">Αφαίρεση %1$s ακόλουθων;</item>
+    </plurals>
+    <plurals name="remove_x_non_recip_followers_confirmation">
+        <item quantity="one">Αφαίρεση 1 ακόλουθου;</item>
+        <item quantity="other">Αφαίρεση %1$s ακόλουθων;</item>
+    </plurals>
+    <plurals name="removed_spam_followers_async_title">
+        <item quantity="one">Γίνεται αφαίρεση %1$s ακόλουθου</item>
+        <item quantity="other">Αφαιρούνται %1$s ακόλουθοι</item>
+    </plurals>
+    <plurals name="removed_spam_followers_sync_title">
+        <item quantity="one">Αφαιρέθηκε %1$s ακόλουθος.</item>
+        <item quantity="other">Αφαιρέθηκαν %1$s ακόλουθοι.</item>
+    </plurals>
+    <plurals name="reposted_by_x_and_n_others">
+        <item quantity="one">Αναδημοσιεύτηκε από τον χρήστη %1$s και &lt;font face=sans-serif-medium>1 ακόμη&lt;/font></item>
+        <item quantity="other">Αναδημοσιεύτηκε από τον χρήστη %1$s και &lt;font face=sans-serif-medium>%2$s ακόμη&lt;/font></item>
+    </plurals>
+    <plurals name="reshare_metadata_text">
+        <item quantity="one">%1$s ανακοινοποίηση</item>
+        <item quantity="other">%1$s ανακοινοποιήσεις</item>
+    </plurals>
+    <plurals name="restrict_group_chat_warning_message_user_overflow">
+        <item quantity="one">%1$s, %2$s και %3$d άλλος λογαριασμός που περιορίσατε</item>
+        <item quantity="other">%1$s, %2$s και %3$d άλλοι λογαριασμοί που περιορίσατε</item>
+    </plurals>
+    <plurals name="rff_message_sender_footer_text">
+        <item quantity="one">Στείλατε 1 πρόταση.</item>
+        <item quantity="other">Στείλατε %1$d προτάσεις.</item>
+    </plurals>
+    <plurals name="rff_message_sent_confirmation">
+        <item quantity="one">Στάλθηκε %1$d πρόταση.</item>
+        <item quantity="other">Στάλθηκαν %1$d προτάσεις.</item>
+    </plurals>
+    <plurals name="riff_error_not_saved_due_to_max_saved_limit_description">
+        <item quantity="one">Μπορείτε να αποθηκεύσετε μόνο %1$s προσαρμοσμένο αυτοκόλλητο</item>
+        <item quantity="other">Μπορείτε να αποθηκεύσετε μόνο %1$s προσαρμοσμένα αυτοκόλλητα</item>
+    </plurals>
+    <plurals name="row_comment_combined_crosspost_threads_only">
+        <item quantity="one">Δείτε %1$s απάντηση στο Threads</item>
+        <item quantity="other">Δείτε %1$s απαντήσεις στο Threads</item>
+    </plurals>
+    <plurals name="saved_collection_add_collaborator_dialog_title_more_than_two_users_username_text">
+        <item quantity="other">%1$s, %2$s και %3$d ακόμη</item>
+    </plurals>
+    <plurals name="search_social_context_new_post">
+        <item quantity="one">Νέα δημοσίευση</item>
+        <item quantity="other">Νέες δημοσιεύσεις</item>
+    </plurals>
+    <plurals name="search_social_context_x_new_post">
+        <item quantity="one">1 νέα δημοσίευση</item>
+        <item quantity="other">%1$s νέες δημοσιεύσεις</item>
+    </plurals>
+    <plurals name="segmented_video_block_blacklist_subtitle">
+        <item quantity="one">1 βίντεο μπλοκαρίστηκε σε ορισμένες χώρες.</item>
+        <item quantity="other">%1$d βίντεο μπλοκαρίστηκαν σε ορισμένες χώρες.</item>
+    </plurals>
+    <plurals name="segmented_video_block_global_subtitle">
+        <item quantity="one">1 βίντεο μπλοκαρίστηκε.</item>
+        <item quantity="other">%1$d βίντεο μπλοκαρίστηκαν</item>
+    </plurals>
+    <plurals name="segmented_video_block_whitelist_subtitle">
+        <item quantity="one">1 βίντεο είναι διαθέσιμο μόνο σε ορισμένες χώρες.</item>
+        <item quantity="other">%1$d βίντεο είναι διαθέσιμα μόνο σε ορισμένες χώρες.</item>
+    </plurals>
+    <plurals name="selection_max_reached">
+        <item quantity="one">Μπορείτε να επιλέξετε μόνο ένα σχόλιο κάθε φορά.</item>
+        <item quantity="other">Μπορείτε να επιλέξετε μόνο %1$d σχόλια κάθε φορά.</item>
+    </plurals>
+    <plurals name="series_insights_episode_likes_content_description">
+        <item quantity="other">Επεισόδιο %1$d, %2$s \"Μου αρέσει!\"</item>
+    </plurals>
+    <plurals name="series_insights_episode_views_content_description">
+        <item quantity="one">Επεισόδιο %1$d, %2$s προβολή</item>
+        <item quantity="other">Επεισόδιο %1$d, %2$s προβολές</item>
+    </plurals>
+    <plurals name="settings_panavision_public_bottom_sheet_follow_request_label">
+        <item quantity="one">Όλα τα αιτήματα ακολούθησης που εκκρεμούν θα εγκριθούν αυτόματα εκτός αν τα διαγράψετε τώρα. Ελέγξτε %1$s εκκρεμές αίτημα ακολούθησης.</item>
+        <item quantity="other">Όλα τα αιτήματα ακολούθησης που εκκρεμούν θα εγκριθούν αυτόματα εκτός αν τα διαγράψετε τώρα. Ελέγξτε %1$s εκκρεμή αιτήματα ακολούθησης.</item>
+    </plurals>
+    <plurals name="sfd_comment_sheet_more_comments">
+        <item quantity="one">%1$s ακόμη σχόλιο</item>
+        <item quantity="other">%1$s ακόμη σχόλια</item>
+    </plurals>
+    <plurals name="share_count_text">
+        <item quantity="one">%1$s κοινοποίηση</item>
+        <item quantity="other">%1$s κοινοποιήσεις</item>
+    </plurals>
+    <plurals name="sharesheet_creator_guidance_bottomsheet_subtitle">
+        <item quantity="one">Βρήκαμε μια ευκαιρία βελτίωσης του reel σας πριν το κοινοποιήσετε στο Instagram.</item>
+        <item quantity="other">Βρήκαμε %1$d ευκαιρίες βελτίωσης του reel σας πριν το κοινοποιήσετε στο Instagram.</item>
+    </plurals>
+    <plurals name="sharesheet_creator_guidance_bottomsheet_title">
+        <item quantity="one">Προτεινόμενη επιδιόρθωση</item>
+        <item quantity="other">Προτεινόμενες επιδιορθώσεις</item>
+    </plurals>
+    <plurals name="shop_selector_product_count_label">
+        <item quantity="one">%1$s προϊόν</item>
+        <item quantity="other">%1$s προϊόντα</item>
+    </plurals>
+    <plurals name="shopping_cart_count_content_description">
+        <item quantity="one">1 προϊόν στο καλάθι αγορών σας</item>
+        <item quantity="other">%1$d προϊόντα στο καλάθι αγορών σας</item>
+    </plurals>
+    <plurals name="short_drama_episode_count">
+        <item quantity="one">%1$d επεισόδιο</item>
+        <item quantity="other">%1$d επεισόδια</item>
+    </plurals>
+    <plurals name="short_drama_feed_series_attribution_from_others">
+        <item quantity="other">Από τον χρήστη %1$s και %2$d ακόμη</item>
+    </plurals>
+    <plurals name="short_drama_select_reels_added_episodes">
+        <item quantity="one">Προστέθηκε %1$d επεισόδιο στη σειρά.</item>
+        <item quantity="other">Προστέθηκαν %1$d επεισόδια στη σειρά.</item>
+    </plurals>
+    <plurals name="short_drama_select_reels_remaining_capacity_reached">
+        <item quantity="one">Μπορείτε να προσθέσετε μόνο έως %1$d ακόμη επεισόδιο σε αυτή τη σειρά.</item>
+        <item quantity="other">Μπορείτε να προσθέσετε μόνο έως %1$d ακόμη επεισόδια σε αυτή τη σειρά.</item>
+    </plurals>
+    <plurals name="sidechat_summarize_message">
+        <item quantity="one">Συνόψισε %1$d μη αναγνωσμένο μήνυμα</item>
+        <item quantity="other">Συνόψισε %1$d μη αναγνωσμένα μηνύματα</item>
+    </plurals>
+    <plurals name="spam_follow_requests_subtitle">
+        <item quantity="one">%1$s αίτημα ακολούθησης</item>
+        <item quantity="other">%1$s αιτήματα ακολούθησης</item>
+    </plurals>
+    <plurals name="standalone_fundraiser_sticker_social_context">
+        <item quantity="other">Έκαναν δωρεά %1$s άτομα · Συγκεντρώθηκαν %2$s</item>
+    </plurals>
+    <plurals name="standalone_fundraiser_with_cohost_label">
+        <item quantity="one">&lt;b>%1$s&lt;/b> και &lt;b>1 other&lt;/b></item>
+        <item quantity="other">&lt;b>%1$s&lt;/b> και &lt;b>%2$s others&lt;/b></item>
+    </plurals>
+    <plurals name="starts">
+        <item quantity="other">Έναρξη: %1$s</item>
+    </plurals>
+    <plurals name="starts_in">
+        <item quantity="other">Έναρξη σε %1$s</item>
+    </plurals>
+    <plurals name="starts_on">
+        <item quantity="other">Έναρξη: %1$s</item>
+    </plurals>
+    <plurals name="status_task_schedule_interval_hours">
+        <item quantity="one">Κάθε %1$d ώρα</item>
+        <item quantity="other">Κάθε %1$d ώρες</item>
+    </plurals>
+    <plurals name="status_task_schedule_interval_minutes">
+        <item quantity="one">Κάθε %1$d λεπτό</item>
+        <item quantity="other">Κάθε %1$d λεπτά</item>
+    </plurals>
+    <plurals name="status_task_schedule_interval_seconds">
+        <item quantity="one">Κάθε %1$d δευτερόλεπτο</item>
+        <item quantity="other">Κάθε %1$d δευτερόλεπτα</item>
+    </plurals>
+    <plurals name="sticker_category_card_previews_description">
+        <item quantity="one">%1$s, εμφανίζεται %2$d προεπισκόπηση</item>
+        <item quantity="other">%1$s, εμφανίζονται %2$d προεπισκοπήσεις</item>
+    </plurals>
+    <plurals name="sticker_count_limit">
+        <item quantity="one">Δεν μπορείτε να προσθέσετε αυτό το αυτοκόλλητο πάνω από μία φορά σε κάθε ιστορία.</item>
+        <item quantity="other">Δεν μπορείτε να προσθέσετε αυτό το αυτοκόλλητο πάνω από %1$d φορές σε κάθε ιστορία</item>
+    </plurals>
+    <plurals name="stories_inapp_notification_title_and_others">
+        <item quantity="other">%1$s και %2$d ακόμη</item>
+    </plurals>
+    <plurals name="story_chaining_midcard_more_authors">
+        <item quantity="one">%1$d ακόμη</item>
+        <item quantity="other">%1$d άλλοι</item>
+    </plurals>
+    <plurals name="story_count_label">
+        <item quantity="one">%1$d ιστορία</item>
+        <item quantity="other">%1$d ιστορίες</item>
+    </plurals>
+    <plurals name="story_drafts_confirmation_title">
+        <item quantity="one">Διαγραφή προσχεδίου;</item>
+        <item quantity="other">Διαγραφή προσχεδίων;</item>
+    </plurals>
+    <plurals name="story_superlike_viewer_text_for_heart_count">
+        <item quantity="one">%1$d σούπερ καρδιά</item>
+        <item quantity="other">%1$d σούπερ καρδιές</item>
+    </plurals>
+    <plurals name="suggested_product_pill_subtitle_suggestions">
+        <item quantity="one">%1$d πρόταση</item>
+        <item quantity="other">%1$d προτάσεις</item>
+    </plurals>
+    <plurals name="support_unread_messages_count">
+        <item quantity="one">1 μη αναγνωσμένο</item>
+        <item quantity="other">%1$d μη αναγνωσμένα</item>
+    </plurals>
+    <plurals name="switcher_unpacked_notifs_birthday_reminder_string">
+        <item quantity="one">%1$d υπενθύμιση γενεθλίων</item>
+        <item quantity="other">%1$d υπενθυμίσεις γενεθλίων</item>
+    </plurals>
+    <plurals name="switcher_unpacked_notifs_birthday_reminder_string_with_extras">
+        <item quantity="one">%1$d υπενθύμιση γενεθλίων και %2$d ακόμη</item>
+        <item quantity="other">%1$d υπενθυμίσεις γενεθλίων και %2$d ακόμη</item>
+    </plurals>
+    <plurals name="switcher_unpacked_notifs_chat_string">
+        <item quantity="one">%1$d συνομιλία</item>
+        <item quantity="other">%1$d συνομιλίες</item>
+    </plurals>
+    <plurals name="switcher_unpacked_notifs_chat_string_with_extras">
+        <item quantity="one">%1$d συνομιλία και %2$d ακόμη</item>
+        <item quantity="other">%1$d συνομιλίες και %2$d ακόμη</item>
+    </plurals>
+    <plurals name="switcher_unpacked_notifs_comment_string">
+        <item quantity="one">%1$d σχόλιο</item>
+        <item quantity="other">%1$d σχόλια</item>
+    </plurals>
+    <plurals name="switcher_unpacked_notifs_comment_string_with_extras">
+        <item quantity="one">%1$d σχόλιο και %2$d ακόμα</item>
+        <item quantity="other">%1$d σχόλια και %2$d ακόμα</item>
+    </plurals>
+    <plurals name="switcher_unpacked_notifs_follow_string">
+        <item quantity="one">%1$d ακόλουθος</item>
+        <item quantity="other">%1$d ακόλουθοι</item>
+    </plurals>
+    <plurals name="switcher_unpacked_notifs_follow_string_with_extras">
+        <item quantity="one">%1$d ακόλουθος και %2$d ακόμα</item>
+        <item quantity="other">%1$d ακόλουθοι και %2$d ακόμα</item>
+    </plurals>
+    <plurals name="switcher_unpacked_notifs_friend_request_string">
+        <item quantity="one">%1$d αίτημα φιλίας</item>
+        <item quantity="other">%1$d αιτήματα φιλίας</item>
+    </plurals>
+    <plurals name="switcher_unpacked_notifs_friend_request_string_with_extras">
+        <item quantity="one">%1$d αίτημα φιλίας και %2$d ακόμη</item>
+        <item quantity="other">%1$d αιτήματα φιλίας και %2$d ακόμη</item>
+    </plurals>
+    <plurals name="switcher_unpacked_notifs_friend_update_string">
+        <item quantity="one">%1$d ενημέρωση φίλων</item>
+        <item quantity="other">%1$d ενημερώσεις φίλων</item>
+    </plurals>
+    <plurals name="switcher_unpacked_notifs_friend_update_string_with_extras">
+        <item quantity="one">%1$d ενημέρωση φίλων και %2$d ακόμη</item>
+        <item quantity="other">%1$d ενημερώσεις φίλων και %2$d ακόμη</item>
+    </plurals>
+    <plurals name="switcher_unpacked_notifs_group_update_string">
+        <item quantity="one">%1$d ενημέρωση ομάδων</item>
+        <item quantity="other">%1$d ενημερώσεις ομάδων</item>
+    </plurals>
+    <plurals name="switcher_unpacked_notifs_group_update_string_with_extras">
+        <item quantity="one">%1$d ενημέρωση ομάδων και %2$d ακόμη</item>
+        <item quantity="other">%1$d ενημερώσεις ομάδων και %2$d ακόμη</item>
+    </plurals>
+    <plurals name="switcher_unpacked_notifs_like_string">
+        <item quantity="other">%1$d μου αρέσει</item>
+    </plurals>
+    <plurals name="switcher_unpacked_notifs_like_string_with_extras">
+        <item quantity="other">%1$d μου αρέσει και %2$d ακόμα</item>
+    </plurals>
+    <plurals name="switcher_unpacked_notifs_reaction_string">
+        <item quantity="one">%1$d αντίδραση</item>
+        <item quantity="other">%1$d αντιδράσεις</item>
+    </plurals>
+    <plurals name="switcher_unpacked_notifs_reaction_string_with_extras">
+        <item quantity="one">%1$d αντίδραση και %2$d ακόμη</item>
+        <item quantity="other">%1$d αντιδράσεις και %2$d ακόμη</item>
+    </plurals>
+    <plurals name="tagged_accounts_plural">
+        <item quantity="one">λογαριασμός που έχει προστεθεί με ετικέτα:</item>
+        <item quantity="other">λογαριασμοί που έχουν προστεθεί με ετικέτα:</item>
+    </plurals>
+    <plurals name="template_eligibility_blocked_many">
+        <item quantity="other">Ορισμένα εργαλεία σε αυτό το reel δεν υποστηρίζονται στα πρότυπα: %1$s, %2$s και %3$d ακόμη. Αφαιρέστε τα και προσπαθήστε ξανά.</item>
+    </plurals>
+    <plurals name="template_eligibility_unsupported_many">
+        <item quantity="other">Ορισμένα εργαλεία σε αυτό το reel δεν υποστηρίζονται στα πρότυπα: %1$s, %2$s και %3$d ακόμη.</item>
+    </plurals>
+    <plurals name="text_format_language_filter_number_of_fonts">
+        <item quantity="one">%1$d γραμματοσειρά</item>
+        <item quantity="other">%1$d γραμματοσειρές</item>
+    </plurals>
+    <plurals name="thread_title_suffix_n_others">
+        <item quantity="one">… και 1 ακόμη</item>
+        <item quantity="other">… και %1$d ακόμη</item>
+    </plurals>
+    <plurals name="thread_title_x_and_n_others">
+        <item quantity="one">Ο χρήστης %1$s και 1 ακόμη</item>
+        <item quantity="other">Ο χρήστης %1$s και %2$d ακόμη</item>
+    </plurals>
+    <plurals name="thread_title_x_y_and_n_others">
+        <item quantity="one">%1$s, %2$s και 1 ακόμη</item>
+        <item quantity="other">%1$s, %2$s και %3$s ακόμη</item>
+    </plurals>
+    <plurals name="thread_title_x_y_z_and_n_others">
+        <item quantity="one">%1$s, %2$s και 1 ακόμη</item>
+        <item quantity="other">%1$s, %2$s, %3$s και %4$s ακόμη</item>
+    </plurals>
+    <plurals name="timestamp_date_at_time">
+        <item quantity="other">%1$s στις %2$s</item>
+    </plurals>
+    <plurals name="timestamp_today_at">
+        <item quantity="other">σήμερα στις %1$s</item>
+    </plurals>
+    <plurals name="timestamp_tomorrow_at">
+        <item quantity="other">αύριο στις %1$s</item>
+    </plurals>
+    <plurals name="trending_midcard_participant_count">
+        <item quantity="one">+%1$s ιστορία</item>
+        <item quantity="other">+%1$s ιστορίες</item>
+    </plurals>
+    <plurals name="trending_sheet_story_count">
+        <item quantity="one">%1$s ιστορία</item>
+        <item quantity="other">%1$s ιστορίες</item>
+    </plurals>
+    <plurals name="tt_daily_limit_near_body_blocking">
+        <item quantity="one">Έχεις ακόμη %1$d λεπτό στο %2$s σήμερα.</item>
+        <item quantity="other">Έχεις ακόμη %1$d λεπτά στο %2$s σήμερα.</item>
+    </plurals>
+    <plurals name="tt_daily_limit_request_more_time_minutes">
+        <item quantity="one">Αίτημα για %1$d ακόμη λεπτά</item>
+        <item quantity="other">Αίτημα στον χρήστη %1$d για περισσότερα λεπτά</item>
+    </plurals>
+    <plurals name="tt_duration_hours">
+        <item quantity="one">%1$d ώρα</item>
+        <item quantity="other">%1$d ώρες</item>
+    </plurals>
+    <plurals name="tt_duration_minutes">
+        <item quantity="one">%1$d λεπτό</item>
+        <item quantity="other">%1$d λεπτά</item>
+    </plurals>
+    <plurals name="tt_night_mode_near_body">
+        <item quantity="one">Θα τεθούν σε ισχύ πρόσθετοι περιορισμοί κατά τις νυχτερινές ώρες σε %1$d λεπτό.</item>
+        <item quantity="other">Θα τεθούν σε ισχύ πρόσθετοι περιορισμοί κατά τις νυχτερινές ώρες σε %1$d λεπτά.</item>
+    </plurals>
+    <plurals name="twinbox_accept_request_dialog_title">
+        <item quantity="one">Αποδοχή μηνύματος;</item>
+        <item quantity="other">Να επιτρέπονται τα μηνύματα;</item>
+    </plurals>
+    <plurals name="unfollow_flagged_accounts_async_title">
+        <item quantity="one">Διακοπή ακολούθησης %1$s λογαριασμού</item>
+        <item quantity="other">Διακοπή ακολούθησης %1$s λογαριασμών</item>
+    </plurals>
+    <plurals name="unfollow_flagged_accounts_sync_title">
+        <item quantity="other">Σταματήσατε να ακολουθείτε %1$s λογαριασμούς.</item>
+    </plurals>
+    <plurals name="unfollow_flagged_accounts_title_plu">
+        <item quantity="one">Διακοπή ακολούθησης %1$s επισημασμένου λογαριασμού;</item>
+        <item quantity="other">Διακοπή ακολούθησης %1$s επισημασμένων λογαριασμών;</item>
+    </plurals>
+    <plurals name="unfollow_x_following_failed">
+        <item quantity="one">Το αίτημά σας για κατάργηση ακολουθίας αυτού του χρήστη απέτυχε. Προσπαθήστε ξανά αργότερα.</item>
+        <item quantity="other">Το αίτημά σας για να σταματήσετε να ακολουθείτε αυτούς τους χρήστες απέτυχε. Δοκιμάστε ξανά αργότερα.</item>
+    </plurals>
+    <plurals name="unfollow_x_following_success">
+        <item quantity="one">Σταματήσατε να ακολουθείτε 1 λογαριασμό</item>
+        <item quantity="other">Έγινε κατάργηση ακολουθίας σε %1$s λογαριασμούς</item>
+    </plurals>
+    <plurals name="unified_feedback_comments_from_fb">
+        <item quantity="one">%1$s σχόλιο</item>
+        <item quantity="other">%1$s σχόλια</item>
+    </plurals>
+    <plurals name="unified_feedback_plays_from_fb">
+        <item quantity="one">%1$s αναπαραγωγή</item>
+        <item quantity="other">%1$s αναπαραγωγές</item>
+    </plurals>
+    <plurals name="unified_feedback_reactions_from_fb">
+        <item quantity="one">%1$s αντίδραση</item>
+        <item quantity="other">%1$s αντιδράσεις</item>
+    </plurals>
+    <plurals name="unified_feedback_views_from_fb">
+        <item quantity="one">%1$s προβολή</item>
+        <item quantity="other">%1$s προβολές</item>
+    </plurals>
+    <plurals name="unseen_like_notification">
+        <item quantity="one">Έχετε 1 νέο \"Μου αρέσει!\"</item>
+        <item quantity="other">Έχετε %1$d νέα \"Μου αρέσει!\"</item>
+    </plurals>
+    <plurals name="updated_days_ago_label">
+        <item quantity="one">Ενημερώθηκε πριν από %1$d ημέρα</item>
+        <item quantity="other">Ενημερώθηκε πριν από %1$d ημέρες</item>
+    </plurals>
+    <plurals name="updated_hours_ago_label">
+        <item quantity="one">Ενημερώθηκε πριν από %1$d ώρα</item>
+        <item quantity="other">Ενημερώθηκε πριν από %1$d ώρες</item>
+    </plurals>
+    <plurals name="updated_mins_ago_label">
+        <item quantity="one">Ενημερώθηκε πριν από %1$d λεπτό</item>
+        <item quantity="other">Ενημερώθηκε πριν από %1$d λεπτά</item>
+    </plurals>
+    <plurals name="user_pay_badges_thanks_sticker_list_supporters_title">
+        <item quantity="one">1 υποστηρικτής</item>
+        <item quantity="other">%1$d υποστηρικτές</item>
+    </plurals>
+    <plurals name="user_pay_badges_thanks_sticker_notified_supporters_number">
+        <item quantity="one">1 υποστηρικτής με σήματα από το πιο πρόσφατο live βίντεό σας θα ειδοποιηθεί όταν κοινοποιήσετε αυτή την ιστορία. Δείτε</item>
+        <item quantity="other">%1$d υποστηρικτές με σήματα από το πιο πρόσφατο live βίντεό σας θα ειδοποιηθούν όταν κοινοποιήσετε αυτή την ιστορία. Δείτε</item>
+    </plurals>
+    <plurals name="videocall_join_multiple_blocked_user_message">
+        <item quantity="one">Αυτή η κλήση περιλαμβάνει τους χρήστες %1$s, %2$s και 1 ακόμη που έχετε μπλοκάρει.</item>
+        <item quantity="other">Αυτή η κλήση περιλαμβάνει τους χρήστες %1$s, %2$s και %3$d ακόμη που έχετε μπλοκάρει.</item>
+    </plurals>
+    <plurals name="view_count">
+        <item quantity="one">1 προβολή</item>
+        <item quantity="other">%1$d προβολές</item>
+    </plurals>
+    <plurals name="view_x_more_replies">
+        <item quantity="one">Δείτε %1$d ακόμη απάντηση</item>
+        <item quantity="other">Δείτε %1$d ακόμη απαντήσεις</item>
+    </plurals>
+    <plurals name="view_x_previous_replies">
+        <item quantity="one">Δείτε τη %1$d προηγούμενη απάντηση</item>
+        <item quantity="other">Δείτε %1$d προηγούμενες απαντήσεις</item>
+    </plurals>
+    <plurals name="voter_count_on_surfaces">
+        <item quantity="one">%1$s απάντηση · Ψήφος</item>
+        <item quantity="other">%1$s απαντήσεις · Ψήφος</item>
+    </plurals>
+    <plurals name="voter_count_on_surfaces_voted_viewer">
+        <item quantity="one">%1$s απάντηση · Προβολή</item>
+        <item quantity="other">%1$s απαντήσεις · Προβολή</item>
+    </plurals>
+    <plurals name="voters_count">
+        <item quantity="one">%1$s απάντηση</item>
+        <item quantity="other">%1$s απαντήσεις</item>
+    </plurals>
+    <plurals name="x_and_n_others_follow_p">
+        <item quantity="one">Ο χρήστης %1$s και &lt;font face=sans-serif-medium>1 ακόμη&lt;/font> ακολουθούν τον χρήστη %2$s</item>
+        <item quantity="other">Ο χρήστης %1$s και &lt;font face=sans-serif-medium>%2$s ακόμη&lt;/font> ακολουθούν τον χρήστη %3$s</item>
+    </plurals>
+    <plurals name="x_and_n_others_replied">
+        <item quantity="one">Ο χρήστης %1$s και &lt;b>1 ακόμη&lt;/b> απάντησαν</item>
+        <item quantity="other">Ο χρήστης %1$s και &lt;b>%2$s ακόμη&lt;/b> απάντησαν</item>
+    </plurals>
+    <plurals name="x_and_n_others_replied_with_action">
+        <item quantity="one">Ο χρήστης %1$s και &lt;b>1 ακόμη&lt;/b> απάντησαν · &lt;b>Απαντήστε&lt;/b></item>
+        <item quantity="other">Ο χρήστης %1$s και &lt;b>%2$s ακόμη&lt;/b> απάντησαν · &lt;b>Απαντήστε&lt;/b></item>
+    </plurals>
+    <plurals name="x_and_n_others_voted">
+        <item quantity="one">Ο χρήστης %1$s και &lt;b>1 ακόμη&lt;/b> ψήφισαν</item>
+        <item quantity="other">Ο χρήστης %1$s και &lt;b>%2$s ακόμη&lt;/b> ψήφισαν</item>
+    </plurals>
+    <plurals name="x_and_n_others_voted_on_surfaces">
+        <item quantity="one">Ο χρήστης %1$s και &lt;b>1 ακόμη &lt;/b> ψήφισαν · &lt;b>Ψηφίστε&lt;/b></item>
+        <item quantity="other">Ο χρήστης %1$s και &lt;b>%2$s ακόμη&lt;/b> ψήφισαν · &lt;b>Ψηφίστε&lt;/b></item>
+    </plurals>
+    <plurals name="x_and_n_others_voted_on_surfaces_voted_viewer">
+        <item quantity="one">Ο χρήστης %1$s και &lt;b>1 ακόμη&lt;/b> ψήφισαν · &lt;b>Προβολή&lt;/b></item>
+        <item quantity="other">Ο χρήστης %1$s και &lt;b>%2$s ακόμη &lt;/b> ψήφισαν · &lt;b>Ψηφίστε&lt;/b></item>
+    </plurals>
+    <plurals name="x_brand_partners">
+        <item quantity="one">%1$d συνεργάτης επωνυμίας</item>
+        <item quantity="other">%1$d συνεργάτες επωνυμίας</item>
+    </plurals>
+    <plurals name="x_chats_started">
+        <item quantity="one">1 συνομιλία ξεκίνησε</item>
+        <item quantity="other">%1$s συνομιλίες ξεκίνησαν</item>
+    </plurals>
+    <plurals name="x_comments_deleted">
+        <item quantity="one">Το σχόλιο διαγράφηκε.</item>
+        <item quantity="other">Διαγράφηκαν %1$d σχόλια.</item>
+    </plurals>
+    <plurals name="x_days">
+        <item quantity="one">%1$s μέρα</item>
+        <item quantity="other">%1$s μέρες</item>
+    </plurals>
+    <plurals name="x_days_ago">
+        <item quantity="one">%1$s ημέρα πριν</item>
+        <item quantity="other">%1$s ημέρες πριν</item>
+    </plurals>
+    <plurals name="x_days_left">
+        <item quantity="one">Απομένει %1$s ημέρα</item>
+        <item quantity="other">Απομένουν %1$s ημέρες</item>
+    </plurals>
+    <plurals name="x_hours">
+        <item quantity="one">%1$s ώρα</item>
+        <item quantity="other">%1$s ώρες</item>
+    </plurals>
+    <plurals name="x_hours_ago">
+        <item quantity="one">%1$s ώρα πριν</item>
+        <item quantity="other">%1$s ώρες πριν</item>
+    </plurals>
+    <plurals name="x_hours_left">
+        <item quantity="one">Απομένει %1$s ώρα</item>
+        <item quantity="other">Απομένουν %1$s ώρες</item>
+    </plurals>
+    <plurals name="x_locations">
+        <item quantity="one">%1$d τοποθεσία</item>
+        <item quantity="other">%1$d τοποθεσίες</item>
+    </plurals>
+    <plurals name="x_minutes">
+        <item quantity="one">%1$s λεπτό</item>
+        <item quantity="other">%1$s λεπτά</item>
+    </plurals>
+    <plurals name="x_minutes_ago">
+        <item quantity="one">%1$s λεπτό πριν</item>
+        <item quantity="other">%1$s λεπτά πριν</item>
+    </plurals>
+    <plurals name="x_minutes_left">
+        <item quantity="one">Απομένει %1$s λεπτό</item>
+        <item quantity="other">Απομένουν %1$s λεπτά</item>
+    </plurals>
+    <plurals name="x_new_post">
+        <item quantity="one">1 νέα δημοσίευση</item>
+        <item quantity="other">%1$d νέες δημοσιεύσεις</item>
+    </plurals>
+    <plurals name="x_people">
+        <item quantity="one">1 άτομο</item>
+        <item quantity="other">%1$d άτομα</item>
+    </plurals>
+    <plurals name="x_replies_deleted">
+        <item quantity="one">Η απάντηση διαγράφηκε.</item>
+        <item quantity="other">Διαγράφηκαν %1$d απαντήσεις.</item>
+    </plurals>
+    <plurals name="x_seconds">
+        <item quantity="one">%1$s δευτερόλεπτο</item>
+        <item quantity="other">%1$s δευτερόλεπτα</item>
+    </plurals>
+    <plurals name="x_seconds_ago">
+        <item quantity="one">%1$s δευτερόλεπτο πριν</item>
+        <item quantity="other">%1$s δευτερόλεπτα πριν</item>
+    </plurals>
+    <plurals name="x_seconds_left">
+        <item quantity="one">Απομένει %1$s δευτερόλεπτο</item>
+        <item quantity="other">Απομένουν %1$s δευτερόλεπτα</item>
+    </plurals>
+    <plurals name="x_selected">
+        <item quantity="one">1 επιλεγμένο</item>
+        <item quantity="other">%1$d επιλεγμένα</item>
+    </plurals>
+    <plurals name="x_weeks">
+        <item quantity="one">%1$s εβδομάδα</item>
+        <item quantity="other">%1$s εβδομάδες</item>
+    </plurals>
+    <plurals name="x_weeks_ago">
+        <item quantity="one">%1$s εβδομάδα πριν</item>
+        <item quantity="other">%1$s εβδομάδες πριν</item>
+    </plurals>
+    <plurals name="x_weeks_left">
+        <item quantity="one">Απομένει %1$s εβδομάδα</item>
+        <item quantity="other">Απομένουν %1$s εβδομάδες</item>
+    </plurals>
+    <plurals name="x_y_and_n_others_replied">
+        <item quantity="one">Οι %1$s, %2$s και &lt;b>1 ακόμη&lt;/b> απάντησαν</item>
+        <item quantity="other">Οι %1$s, %2$s και &lt;b>%3$s ακόμη&lt;/b> απάντησαν</item>
+    </plurals>
+    <plurals name="x_y_and_n_others_replied_with_action">
+        <item quantity="one">Οι %1$s, %2$s και &lt;b>1 ακόμη&lt;/b> απάντησαν · &lt;b>Απαντήστε&lt;/b></item>
+        <item quantity="other">Οι %1$s, %2$s και &lt;b>%3$s ακόμη&lt;/b> απάντησαν · &lt;b>Απαντήστε&lt;/b></item>
+    </plurals>
+    <plurals name="x_y_and_n_others_voted">
+        <item quantity="one">Οι%1$s, %2$s και &lt;b>1 ακόμη&lt;/b> ψήφισαν</item>
+        <item quantity="other">Οι %1$s, %2$s και &lt;b>%3$s ακόμη&lt;/b> ψήφισαν</item>
+    </plurals>
+    <plurals name="x_y_and_n_others_voted_on_surfaces">
+        <item quantity="one">Οι %1$s, %2$s και &lt;b>1 ακόμη&lt;/b> ψήφισαν · &lt;b>Ψηφίστε&lt;/b></item>
+        <item quantity="other">Οι %1$s, %2$s και &lt;b>%3$s ακόμη&lt;/b> ψήφισαν · &lt;b>Ψηφίστε&lt;/b></item>
+    </plurals>
+    <plurals name="x_y_and_n_others_voted_on_surfaces_voted_viewer">
+        <item quantity="one">Οι %1$s, %2$s και &lt;b>1 ακόμη&lt;/b> ψήφισαν · &lt;b>Προβολή&lt;/b></item>
+        <item quantity="other">Οι %1$s, %2$s και &lt;b>%3$s ακόμη&lt;/b> ψήφισαν · &lt;b>Προβολή&lt;/b></item>
+    </plurals>
+    <plurals name="x_y_z_and_n_others_follow_p">
+        <item quantity="one">Οι %1$s, %2$s, %3$s και &lt;font face=sans-serif-medium>1 ακόμη&lt;/font> ακολουθούν τον χρήστη %4$s</item>
+        <item quantity="other">Οι %1$s, %2$s, %3$s και &lt;font face=sans-serif-medium>%4$s ακόμη&lt;/font> ακολουθούν τον χρήστη %5$s</item>
+    </plurals>
+    <plurals name="xmds_bottom_section_f3_header_text">
+        <item quantity="one">Άλλο προφίλ</item>
+        <item quantity="other">Άλλα προφίλ</item>
+    </plurals>
+    <plurals name="xpost_continuity_post_reply_count_subtitle">
+        <item quantity="one">Αυτή η δημοσίευση έχει %1$s απάντηση στο Threads</item>
+        <item quantity="other">Αυτή η δημοσίευση έχει %1$s απαντήσεις στο Threads</item>
+    </plurals>
+    <plurals name="xpost_continuity_reel_reply_count_subtitle">
+        <item quantity="one">Αυτό το reel έχει %1$s απάντηση στο Threads</item>
+        <item quantity="other">Αυτό το reel έχει %1$s απαντήσεις στο Threads</item>
+    </plurals>
+    <plurals name="xpost_continuity_reply_count_title">
+        <item quantity="one">Δείτε %1$s απάντηση στο Threads</item>
+        <item quantity="other">Δείτε %1$s απαντήσεις στο Threads</item>
+    </plurals>
+    <plurals name="xpost_continuity_social_proof_others">
+        <item quantity="one">Ο χρήστης %1$s και 1 ακόμη απάντησαν στο Threads</item>
+        <item quantity="other">Ο χρήστης %1$s και %2$d ακόμη απάντησαν στο Threads</item>
+    </plurals>
+    <plurals name="zar_confirm_birthday_label_with_age">
+        <item quantity="other">Ημερομηνία γέννησης (%1$d ετών)</item>
+    </plurals>
+    <plurals name="zar_facepile_count_only">
+        <item quantity="one">%1$d άτομο που ακολουθείτε είναι ήδη στο Facebook.</item>
+        <item quantity="other">%1$d άτομα που ακολουθείτε χρησιμοποιούν ήδη το Facebook.</item>
+    </plurals>
+    <plurals name="zar_facepile_names_and_others">
+        <item quantity="one">Οι %1$s και %2$d ακόμη που ακολουθείτε είναι ήδη στο Facebook.</item>
+        <item quantity="other">Οι %1$s και %2$d ακόμη άτομα που ακολουθείτε είναι ήδη στο Facebook.</item>
+    </plurals>
+    <plurals name="zari_a11y_post_preview">
+        <item quantity="one">Δημοσίευση από %1$s, %2$s, %3$d αντίδραση</item>
+        <item quantity="other">Δημοσίευση από %1$s, %2$s, %3$d αντιδράσεις</item>
+    </plurals>
+</resources>

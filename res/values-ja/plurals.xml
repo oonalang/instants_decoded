@@ -1,0 +1,1730 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="add_mentioned_users_success_message">
+        <item quantity="other">メンションを追加しました。</item>
+    </plurals>
+    <plurals name="agent_permission_requested_time_days">
+        <item quantity="other">%1$d日前</item>
+    </plurals>
+    <plurals name="agent_permission_requested_time_hours">
+        <item quantity="other">%1$d時間前</item>
+    </plurals>
+    <plurals name="agent_permission_requested_time_minutes">
+        <item quantity="other">%1$d分前</item>
+    </plurals>
+    <plurals name="ai_character_memory_settings_delete_confirmation_body">
+        <item quantity="other">あなたの元のメッセージはチャットに残り、引き続きAIが参照する可能性があります。</item>
+    </plurals>
+    <plurals name="ai_chat_messages_count_text">
+        <item quantity="other">メッセージ%1$s件</item>
+    </plurals>
+    <plurals name="ai_home_chats_count">
+        <item quantity="other">メッセージ%1$s件</item>
+    </plurals>
+    <plurals name="ai_memory_settings_delete_confirmation_body">
+        <item quantity="other">あなたの元のメッセージはチャットに残り、引き続きMeta AIが参照する可能性があります。</item>
+    </plurals>
+    <plurals name="ai_restyle_preset_usage_count_with_effect_label">
+        <item quantity="other">エフェクト • ストーリーズ%1$s件で使用</item>
+    </plurals>
+    <plurals name="ai_restyle_preset_usage_count_without_effect_label">
+        <item quantity="other">ストーリーズ%1$s件で使用</item>
+    </plurals>
+    <plurals name="ai_subscription_multiple_delete_popup_title">
+        <item quantity="other">アップデート%1$d件を削除しますか？</item>
+    </plurals>
+    <plurals name="alt_text_popup_description">
+        <item quantity="other">視覚障がいのある人に写真の内容を説明します。</item>
+    </plurals>
+    <plurals name="anonymous_comments_message">
+        <item quantity="other">{original_post}のコメント%1$d件を見る</item>
+    </plurals>
+    <plurals name="anonymous_likers_message">
+        <item quantity="other">{original_post}のいいね！%1$d件を見る</item>
+    </plurals>
+    <plurals name="approve_x_comments_dialog_body">
+        <item quantity="other">%1$d件のコメントを選択しました。返信を承認すると、元のコメントも承認されます。</item>
+    </plurals>
+    <plurals name="approve_x_comments_dialog_primary_button">
+        <item quantity="other">コメントを承認</item>
+    </plurals>
+    <plurals name="approve_x_comments_dialog_title">
+        <item quantity="other">%1$d件のコメントを承認しますか？</item>
+    </plurals>
+    <plurals name="approve_x_replies_dialog_title">
+        <item quantity="other">これらの返信を承認しますか？</item>
+    </plurals>
+    <plurals name="attachment_card_hosted_by">
+        <item quantity="other">主催者: %1$s</item>
+    </plurals>
+    <plurals name="attachment_card_hosted_by_x_y_and_n_others">
+        <item quantity="other">主催者: %1$sさん、%2$sさん、他%3$d人</item>
+    </plurals>
+    <plurals name="attribution_story_template_plural_label">
+        <item quantity="other">ストーリーズ%1$s件</item>
+    </plurals>
+    <plurals name="audience_picker_members_section_title">
+        <item quantity="other">%1$d人</item>
+    </plurals>
+    <plurals name="audio_mix_attribution_abbreviated">
+        <item quantity="other">%1$s、他%2$d件</item>
+    </plurals>
+    <plurals name="audio_replace_sheet_headline">
+        <item quantity="other">あなたのリール動画の音源トラックは利用できなくなりました。</item>
+    </plurals>
+    <plurals name="average_time_spent_hours">
+        <item quantity="other">%1$d時間</item>
+    </plurals>
+    <plurals name="average_time_spent_minutes">
+        <item quantity="other">%1$d分</item>
+    </plurals>
+    <plurals name="ayt_clips_gallery_max_selection_header">
+        <item quantity="other">写真または動画を%1$d件選択</item>
+    </plurals>
+    <plurals name="barcelona_community_cards_answers_this_week">
+        <item quantity="other">新しいカード%1$s件 ·</item>
+    </plurals>
+    <plurals name="barcelona_community_cards_member_count_footer">
+        <item quantity="other">%1$s・メンバー%2$s人</item>
+    </plurals>
+    <plurals name="barcelona_expand_replies">
+        <item quantity="other">返信%1$s件</item>
+    </plurals>
+    <plurals name="barcelona_live_chat_card_joined_count">
+        <item quantity="other">%1$d人が参加</item>
+    </plurals>
+    <plurals name="barcelona_magic_word_recs_reply_label">
+        <item quantity="other">おすすめが追加されました</item>
+    </plurals>
+    <plurals name="barcelona_magic_word_recs_summary">
+        <item quantity="other">返信に含まれるおすすめ%1$d件:</item>
+    </plurals>
+    <plurals name="barcelona_poll_vote_row_text">
+        <item quantity="other">%1$d票</item>
+    </plurals>
+    <plurals name="barcelona_post_like_count">
+        <item quantity="other">いいね！%1$s件</item>
+    </plurals>
+    <plurals name="barcelona_search_topic_recent_post_count_label">
+        <item quantity="other">最近の投稿%1$s件</item>
+    </plurals>
+    <plurals name="barcelona_serp_topic_members_label">
+        <item quantity="other">メンバー%1$s人</item>
+    </plurals>
+    <plurals name="basel_bottom_sheet_social_context_text_multiple_users">
+        <item quantity="other">&lt;b>%1$s&lt;/b>、他%2$s人がEditsを利用しています</item>
+    </plurals>
+    <plurals name="basel_trimming_screen_time_ruler_second_label">
+        <item quantity="other">%1$d秒</item>
+    </plurals>
+    <plurals name="basketball_score_card_points">
+        <item quantity="other">ポイント</item>
+    </plurals>
+    <plurals name="batch_follow_request_confirmation">
+        <item quantity="other">フォローリクエスト%1$s件が承認されました。</item>
+    </plurals>
+    <plurals name="batch_follow_request_deleted_confirmation">
+        <item quantity="other">フォローリクエスト%1$s件が削除されました。</item>
+    </plurals>
+    <plurals name="batch_fr_confirmation_failed">
+        <item quantity="other">フォローリクエストを承認できませんでした。後ほどもう一度実行してください。</item>
+    </plurals>
+    <plurals name="batch_fr_deletion_completed">
+        <item quantity="other">フォローリクエスト%1$s件を削除しました。</item>
+    </plurals>
+    <plurals name="batch_fr_deletion_failed">
+        <item quantity="other">フォローリクエストを削除できませんでした。後ほどもう一度実行してください。</item>
+    </plurals>
+    <plurals name="batch_fr_deletion_in_progress">
+        <item quantity="other">フォローリクエスト%1$s件を削除中です。しばらくお待ちください。</item>
+    </plurals>
+    <plurals name="batch_non_recip_follow_failed">
+        <item quantity="other">これらのユーザーのフォローバックリクエストを送信できませんでした。後ほどもう一度実行してください。</item>
+    </plurals>
+    <plurals name="batch_non_recip_remove_failed">
+        <item quantity="other">これらのフォロワーの削除リクエストを送信できませんでした。後ほどもう一度実行してください。</item>
+    </plurals>
+    <plurals name="batch_non_recip_remove_success">
+        <item quantity="other">フォロワー%1$s人を削除しました</item>
+    </plurals>
+    <plurals name="blend_midcard_recommended_for_x_and_n_others">
+        <item quantity="other">%1$s、&lt;font face=sans-serif-medium>他%2$s人&lt;/font></item>
+    </plurals>
+    <plurals name="blend_participants_x_y_z_and_n_others">
+        <item quantity="other">&lt;b>%1$s、%2$s、%3$s&lt;/b>、&lt;b>他%4$s人&lt;/b>がこのブレンドに参加しました。</item>
+    </plurals>
+    <plurals name="blend_recommended_for_x_and_n_others">
+        <item quantity="other">%1$s、&lt;font face=sans-serif-medium>他%2$s人&lt;/font>におすすめ</item>
+    </plurals>
+    <plurals name="blend_recommended_for_x_y_and_n_others">
+        <item quantity="other">%1$s、%2$s、&lt;font face=sans-serif-medium>他%3$s人&lt;/font>におすすめ</item>
+    </plurals>
+    <plurals name="blend_recommended_for_x_y_z_and_n_others">
+        <item quantity="other">%1$s、%2$s、%3$s、&lt;font face=sans-serif-medium>他%4$s人&lt;/font>におすすめ</item>
+    </plurals>
+    <plurals name="block_x_accounts_dialog_body">
+        <item quantity="other">%1$d件のアカウントを選択しました。ブロックした人は、Instagramであなたのプロフィールや投稿、ストーリーズを見られなくなります。</item>
+    </plurals>
+    <plurals name="block_x_accounts_dialog_primary_button">
+        <item quantity="other">アカウントをブロック</item>
+    </plurals>
+    <plurals name="block_x_accounts_dialog_title">
+        <item quantity="other">%1$d件のアカウントをブロックしますか？</item>
+    </plurals>
+    <plurals name="bloom_saved_reels_count">
+        <item quantity="other">リール動画%1$d件</item>
+    </plurals>
+    <plurals name="bottom_sheet_music_note_save_count">
+        <item quantity="other">%1$d人がこの曲をSpotifyに追加しました</item>
+    </plurals>
+    <plurals name="bottom_sheet_spotify_note_save_count">
+        <item quantity="other">%1$d人があなたのノートの曲をSpotifyに追加しました</item>
+    </plurals>
+    <plurals name="bugreporter_error_not_enough_characters">
+        <item quantity="other">説明は%1$d文字以上にしてください</item>
+    </plurals>
+    <plurals name="bugreporter_error_not_enough_words">
+        <item quantity="other">%1$d語以上の説明を入力してください</item>
+    </plurals>
+    <plurals name="bulk_block_confirmation_toast">
+        <item quantity="other">アカウントがブロックされました</item>
+    </plurals>
+    <plurals name="carrera_review_interests_add_topics_button">
+        <item quantity="other">トピック%1$d件を追加</item>
+    </plurals>
+    <plurals name="ccp_feed_comments_feedback_for_consumers">
+        <item quantity="other">Facebookからのコメント%1$s件</item>
+    </plurals>
+    <plurals name="ccp_feed_comments_feedback_for_producers">
+        <item quantity="other">Facebookからのコメント%1$s件を見る</item>
+    </plurals>
+    <plurals name="ccp_feed_likes_and_reaction_feedback_for_consumers">
+        <item quantity="other">Facebookからのリアクション%1$s件</item>
+    </plurals>
+    <plurals name="ccp_feed_likes_and_reaction_feedback_for_producers">
+        <item quantity="other">Facebookでのリアクション%1$s件を見る</item>
+    </plurals>
+    <plurals name="channel_label">
+        <item quantity="other">チャンネル</item>
+    </plurals>
+    <plurals name="channel_performance_recommended_actions_weekly_goal_completed_subtitle">
+        <item quantity="other">今週の目標をすべて完了しました。%1$s日後に新しい推奨アクションをご確認ください。</item>
+    </plurals>
+    <plurals name="channels_context_line">
+        <item quantity="other">%1$s • メンバー%2$s人</item>
+    </plurals>
+    <plurals name="channels_context_line_without_type">
+        <item quantity="other">メンバー%1$s人</item>
+    </plurals>
+    <plurals name="chat_badge">
+        <item quantity="other">チャット%1$d件</item>
+    </plurals>
+    <plurals name="clips_follow_prompt_followed_by_others_you_know">
+        <item quantity="other">フォロワー: &lt;font face=sans-serif-medium>他%1$s人&lt;/font>(知り合い)</item>
+    </plurals>
+    <plurals name="clips_follow_prompt_mutuals">
+        <item quantity="other">共通のフォロワー%1$s人</item>
+    </plurals>
+    <plurals name="clips_hidden_products_attribution_text">
+        <item quantity="other">商品%1$d件が非表示</item>
+    </plurals>
+    <plurals name="clips_only_preloading_suggested_fix">
+        <item quantity="other">推奨される修正%1$d件</item>
+    </plurals>
+    <plurals name="clips_question_sticker_response_count_text">
+        <item quantity="other">返答%1$d件</item>
+    </plurals>
+    <plurals name="clips_reshare_series_episode_count">
+        <item quantity="other">エピソード%1$d件</item>
+    </plurals>
+    <plurals name="clips_snippets_attribution_label">
+        <item quantity="other">{username1}、他{count}人の要素</item>
+    </plurals>
+    <plurals name="clips_timeline_auto_mix_clips_remaining">
+        <item quantity="other">残り%1$s件のクリップ</item>
+    </plurals>
+    <plurals name="clips_timeline_auto_mix_completed_toast">
+        <item quantity="other">%1$d件のクリップの音源が更新されました</item>
+    </plurals>
+    <plurals name="clips_timeline_auto_mix_sheet_adjust_volume">
+        <item quantity="other">クリップ%1$d件の音量を調整</item>
+    </plurals>
+    <plurals name="clips_timeline_auto_mix_sheet_remove_noise">
+        <item quantity="other">クリップ%1$d件のノイズを削除</item>
+    </plurals>
+    <plurals name="clips_timeline_block_pick_count_msg">
+        <item quantity="other">このコンボを使用するには、アイテム%1$d件を選択してください</item>
+    </plurals>
+    <plurals name="clips_timeline_bottomsheet_suggested_fix">
+        <item quantity="other">推奨される修正%1$s件</item>
+    </plurals>
+    <plurals name="clips_watch_full_video_view_count">
+        <item quantity="other">再生%1$s回</item>
+    </plurals>
+    <plurals name="collaborators_and_n_others">
+        <item quantity="other">他&lt;b>%1$s%2$s人&lt;/b></item>
+    </plurals>
+    <plurals name="collaborators_w_and_n_others">
+        <item quantity="other">%1$sと&lt;b>他%2$s %3$s人&lt;/b></item>
+    </plurals>
+    <plurals name="collection_post_count">
+        <item quantity="other">投稿%1$d件</item>
+    </plurals>
+    <plurals name="comment_badge">
+        <item quantity="other">コメント%1$d件</item>
+    </plurals>
+    <plurals name="comment_prompt_interactive_cta_reply_count">
+        <item quantity="other">返信%1$s件</item>
+    </plurals>
+    <plurals name="comment_prompt_reply_count">
+        <item quantity="other">返信 · %1$s件</item>
+    </plurals>
+    <plurals name="commented_by_x_and_n_others">
+        <item quantity="other">%1$s、&lt;b>他%2$s人&lt;/b>がコメントしました</item>
+    </plurals>
+    <plurals name="commented_by_x_y_z_and_n_others">
+        <item quantity="other">%1$s、%2$s、%3$s、&lt;b>他%4$s人&lt;/b>がコメントしました</item>
+    </plurals>
+    <plurals name="commerce_page_free_returns_within_days">
+        <item quantity="other">%1$d日間&lt;b>返品無料&lt;/b></item>
+    </plurals>
+    <plurals name="commerce_page_grid_tile_color_count">
+        <item quantity="other">%1$d色</item>
+    </plurals>
+    <plurals name="commerce_page_merchant_follower_count">
+        <item quantity="other">· フォロワー%1$s人</item>
+    </plurals>
+    <plurals name="commerce_page_promo_ends_in_days">
+        <item quantity="other">%1$d日後に終了</item>
+    </plurals>
+    <plurals name="commerce_page_reviews_count">
+        <item quantity="other">レビュー%1$d件</item>
+    </plurals>
+    <plurals name="commerce_page_reviews_star_count">
+        <item quantity="other">%1$dつ星</item>
+    </plurals>
+    <plurals name="commerce_page_seller_follower_count">
+        <item quantity="other">フォロワー%1$s人</item>
+    </plurals>
+    <plurals name="countdown_sticker_day">
+        <item quantity="other">日</item>
+    </plurals>
+    <plurals name="countdown_sticker_hour">
+        <item quantity="other">時間</item>
+    </plurals>
+    <plurals name="countdown_sticker_minute">
+        <item quantity="other">分</item>
+    </plurals>
+    <plurals name="countdown_sticker_month">
+        <item quantity="other">か月</item>
+    </plurals>
+    <plurals name="countdown_sticker_second">
+        <item quantity="other">秒</item>
+    </plurals>
+    <plurals name="countdown_timer_days_remaining">
+        <item quantity="other">あと%1$d日で終了</item>
+    </plurals>
+    <plurals name="cutout_anything_sticker_not_saved_due_to_max_saved_limit_description">
+        <item quantity="other">保存できるカスタムスタンプの上限は%1$s件です</item>
+    </plurals>
+    <plurals name="cutouts_multi_attribution_sheet_option">
+        <item quantity="other">切り抜きスタンプを見る</item>
+    </plurals>
+    <plurals name="desktop_browser_tasks_count">
+        <item quantity="other">ブラウザータスク%1$d件</item>
+    </plurals>
+    <plurals name="dialog_user_bulk_unblocked_title">
+        <item quantity="other">%1$d件のアカウントのブロックが解除されました</item>
+    </plurals>
+    <plurals name="direct_activity_indicator_seen_by_count">
+        <item quantity="other">閲覧者: %1$s人</item>
+    </plurals>
+    <plurals name="direct_add_member_dialog_message_without_all">
+        <item quantity="other">このスレッドのこれまでのメッセージが相手に表示されます。</item>
+    </plurals>
+    <plurals name="direct_blocked_users_in_channel_title">
+        <item quantity="other">あなたがブロックした%1$d件のアカウントがこのチャンネルに参加しています</item>
+    </plurals>
+    <plurals name="direct_blocked_users_in_community_chat_title">
+        <item quantity="other">このチャットにはあなたがブロックした%1$d件のアカウントが含まれています</item>
+    </plurals>
+    <plurals name="direct_blocked_users_in_group_title">
+        <item quantity="other">このチャットにはあなたがブロックした%1$d件のアカウントが含まれています</item>
+    </plurals>
+    <plurals name="direct_broadcast_chats_max_collaborators_message">
+        <item quantity="other">1件のチャンネルに同時に参加できる共同投稿者は、%1$d人までです。</item>
+    </plurals>
+    <plurals name="direct_community_chat_join_requests">
+        <item quantity="other">チャットへの参加リクエスト(%1$s件)</item>
+    </plurals>
+    <plurals name="direct_community_chat_sticker_subtitle">
+        <item quantity="other">コミュニティチャット • メンバー%1$s人</item>
+    </plurals>
+    <plurals name="direct_community_chat_waitlist">
+        <item quantity="other">待機リスト(%1$s件)</item>
+    </plurals>
+    <plurals name="direct_cutout_stickers_deletion_dialog_message">
+        <item quantity="other">他の人がこれらのスタンプを使って作成したリール動画とストーリーズは削除されます。あなたが作成したリール動画とストーリーズは削除されませんが、再度これらのスタンプにアクセスしたり利用したりすることはできなくなります。</item>
+    </plurals>
+    <plurals name="direct_cutout_stickers_deletion_dialog_title">
+        <item quantity="other">スタンプ%1$d件を削除しますか？</item>
+    </plurals>
+    <plurals name="direct_cutout_stickers_deletion_failed">
+        <item quantity="other">%1$d件のスタンプを削除できませんでした。もう一度実行してください。</item>
+    </plurals>
+    <plurals name="direct_delete_message_toast">
+        <item quantity="other">メッセージ%1$d件が削除されました。</item>
+    </plurals>
+    <plurals name="direct_digest_is_active_x_hours_ago">
+        <item quantity="other">%1$d時間前にオンライン</item>
+    </plurals>
+    <plurals name="direct_digest_is_active_x_mins_ago">
+        <item quantity="other">%1$d分前にオンライン</item>
+    </plurals>
+    <plurals name="direct_faq_import_bottom_button_footer">
+        <item quantity="other">最大%1$d件の質問を選択</item>
+    </plurals>
+    <plurals name="direct_faq_import_max_limit_reached_message">
+        <item quantity="other">インポートできる質問は%1$d件までです</item>
+    </plurals>
+    <plurals name="direct_feature_limits_blocked_composer_title_days">
+        <item quantity="other">%1$s日間メッセージを送信できません</item>
+    </plurals>
+    <plurals name="direct_feature_limits_blocked_composer_title_hours">
+        <item quantity="other">%1$s時間メッセージを送信できません</item>
+    </plurals>
+    <plurals name="direct_fragment_broadcast_chats_members_subtitle">
+        <item quantity="other">メンバー%1$s人</item>
+    </plurals>
+    <plurals name="direct_frequently_asked_questions_headline_in_feed">
+        <item quantity="other">よくある質問</item>
+    </plurals>
+    <plurals name="direct_inbox_discovery_channels_custom_snippet_social_context">
+        <item quantity="other">%1$sとメンバー%2$s人が参加</item>
+    </plurals>
+    <plurals name="direct_max_recipients_reached_body">
+        <item quantity="other">グループに参加できる人数は合計で%1$s人です。このグループの作成を完了するには、あなたを含めて人数を%1$s人までに制限してください。</item>
+    </plurals>
+    <plurals name="direct_media_composer_send_button_description">
+        <item quantity="other">%1$s件送信</item>
+    </plurals>
+    <plurals name="direct_members_with_count_in_community_chat">
+        <item quantity="other">Members (%1$s人)</item>
+    </plurals>
+    <plurals name="direct_message_pending_secondary_title">
+        <item quantity="other">有効期限: %1$s日</item>
+    </plurals>
+    <plurals name="direct_messages">
+        <item quantity="other">メッセージ%1$d件</item>
+    </plurals>
+    <plurals name="direct_notification_summary_more_messages">
+        <item quantity="other">他メッセージ%1$d件</item>
+    </plurals>
+    <plurals name="direct_pending_group_messages_banner_expired">
+        <item quantity="other">%1$sは、追加されてから7日以内にあなたをフォローしなかったため、削除されました。</item>
+    </plurals>
+    <plurals name="direct_pending_group_messages_banner_pending">
+        <item quantity="other">%1$sは承認待ちです。あなたをフォローしなければ、7日後に削除されます。相手をフォローしてみると良いかもしれません。</item>
+    </plurals>
+    <plurals name="direct_pending_requests_action_bar">
+        <item quantity="other">リクエスト%1$d件</item>
+    </plurals>
+    <plurals name="direct_permissions_choice_delete_revamp_bottom_sheet_body">
+        <item quantity="other">メッセージを非表示のリクエストのフォルダーに自動的に送信することで、これらチャットの新しいメッセージを非表示にすることもできます。</item>
+    </plurals>
+    <plurals name="direct_permissions_choice_delete_revamp_bottom_sheet_body_spam">
+        <item quantity="other">メッセージをスパムフォルダーに自動的に送信することで、これらのチャットの新しいメッセージを非表示にすることもできます。</item>
+    </plurals>
+    <plurals name="direct_permissions_choice_delete_revamp_bottom_sheet_title">
+        <item quantity="other">メッセージリクエストを削除しますか？</item>
+    </plurals>
+    <plurals name="direct_permissions_choice_delete_x_chats">
+        <item quantity="other">チャット%1$d件を完全に削除しますか？</item>
+    </plurals>
+    <plurals name="direct_permissions_inviter_follower_count_with_string_parameter">
+        <item quantity="other">フォロワー%1$s人</item>
+    </plurals>
+    <plurals name="direct_poll_message_total_votes_text">
+        <item quantity="other">%1$s票</item>
+    </plurals>
+    <plurals name="direct_scheduled_message_bar_header">
+        <item quantity="other">日時指定されたメッセージ%1$d件</item>
+    </plurals>
+    <plurals name="direct_search_see_all_threads">
+        <item quantity="other">すべて見る(%1$d件)</item>
+    </plurals>
+    <plurals name="direct_thread_agents_requests_title">
+        <item quantity="other">Museへの参加リクエスト(%1$d件)</item>
+    </plurals>
+    <plurals name="direct_thread_agents_section_title">
+        <item quantity="other">Museエージェント(%1$d件)</item>
+    </plurals>
+    <plurals name="direct_thread_n_new_messages">
+        <item quantity="other">%1$d件の新着メッセージ</item>
+    </plurals>
+    <plurals name="direct_thread_n_unwatched_reels">
+        <item quantity="other">未視聴のリール動画%1$d件</item>
+    </plurals>
+    <plurals name="direct_threads">
+        <item quantity="other">チャット%1$d件</item>
+    </plurals>
+    <plurals name="direct_welcome_message_edit_character_limit_reached_error">
+        <item quantity="other">ウェルカムメッセージは%1$d文字までです。</item>
+    </plurals>
+    <plurals name="distribution_chart_views_text">
+        <item quantity="other">ビュー%1$s件</item>
+    </plurals>
+    <plurals name="dmm_after_viewed_action_log_turn_on_message_expiration_duration_days_for_after_send_messages">
+        <item quantity="other">新しいメッセージは送信されてから%1$d日後に消えます。</item>
+    </plurals>
+    <plurals name="dmm_after_viewed_action_log_turn_on_message_expiration_duration_days_for_after_viewed_messages">
+        <item quantity="other">新しいメッセージとリアクションは全員が見てから%1$d日後に消えます。</item>
+    </plurals>
+    <plurals name="dmm_after_viewed_action_log_turn_on_message_expiration_duration_hours_for_after_send_messages">
+        <item quantity="other">新しいメッセージは送信されてから%1$d時間後に消えます。</item>
+    </plurals>
+    <plurals name="dmm_after_viewed_action_log_turn_on_message_expiration_duration_hours_for_after_viewed_messages">
+        <item quantity="other">新しいメッセージとリアクションは全員が見てから%1$d時間後に消えます。</item>
+    </plurals>
+    <plurals name="dmm_after_viewed_action_log_turn_on_message_expiration_duration_minutes_for_after_send_messages">
+        <item quantity="other">新しいメッセージは送信されてから%1$d分後に消えます。</item>
+    </plurals>
+    <plurals name="dmm_after_viewed_action_log_turn_on_message_expiration_duration_minutes_for_after_viewed_messages">
+        <item quantity="other">新しいメッセージとリアクションは全員が見てから%1$d分後に消えます。</item>
+    </plurals>
+    <plurals name="dmm_after_viewed_action_log_turn_on_message_expiration_duration_seconds_for_after_send_messages">
+        <item quantity="other">新しいメッセージは送信されてから%1$d秒後に消えます。</item>
+    </plurals>
+    <plurals name="dmm_after_viewed_action_log_turn_on_message_expiration_duration_seconds_for_after_viewed_messages">
+        <item quantity="other">新しいメッセージとリアクションは全員が見てから%1$d秒後に消えます。</item>
+    </plurals>
+    <plurals name="ends_in">
+        <item quantity="other">%1$s後に終了</item>
+    </plurals>
+    <plurals name="ends_on">
+        <item quantity="other">%1$sに終了</item>
+    </plurals>
+    <plurals name="event_join_requests_banner_body">
+        <item quantity="other">このグループチャットへの参加リクエストが%1$d件あります。</item>
+    </plurals>
+    <plurals name="exo_controls_fastforward_by_amount_description">
+        <item quantity="one">%d 秒早送り</item>
+        <item quantity="other">%d 秒早送り</item>
+    </plurals>
+    <plurals name="exo_controls_rewind_by_amount_description">
+        <item quantity="one">%d 秒巻き戻し</item>
+        <item quantity="other">%d 秒巻き戻し</item>
+    </plurals>
+    <plurals name="feed_products_hidden_row">
+        <item quantity="other">%1$d件の商品がこの投稿で非表示</item>
+    </plurals>
+    <plurals name="feed_shopping_pill_shop_products">
+        <item quantity="other">商品を購入</item>
+    </plurals>
+    <plurals name="find_similar_detected_products">
+        <item quantity="other">商品%1$d件が検出されました</item>
+    </plurals>
+    <plurals name="follow_badge">
+        <item quantity="other">フォロワー%1$d人</item>
+    </plurals>
+    <plurals name="follow_count">
+        <item quantity="other">フォロワー%1$d人</item>
+    </plurals>
+    <plurals name="followed_by_x_and_n_others">
+        <item quantity="other">フォロワー: %1$s、&lt;font face=sans-serif-medium>他%2$s人&lt;/font></item>
+    </plurals>
+    <plurals name="followed_by_x_plus_n">
+        <item quantity="other">フォロワー: %1$s、他%2$s人</item>
+    </plurals>
+    <plurals name="followed_by_x_plus_n_others">
+        <item quantity="other">フォロワー: %1$sさん、&lt;font face=sans-serif-medium>他 +%2$s人&lt;/font></item>
+    </plurals>
+    <plurals name="followed_by_x_y_and_n_others">
+        <item quantity="other">フォロワー: %1$s、%2$s、&lt;font face=sans-serif-medium>他%3$s人&lt;/font></item>
+    </plurals>
+    <plurals name="followed_by_x_y_z_and_n_others">
+        <item quantity="other">フォロワー: %1$s、%2$s、%3$s、&lt;font face=sans-serif-medium>他%4$s人&lt;/font></item>
+    </plurals>
+    <plurals name="followers_with_count">
+        <item quantity="other">フォロワー%1$s人</item>
+    </plurals>
+    <plurals name="following_tab_limited_list_footer_text">
+        <item quantity="other">他&lt;b>%1$s件&lt;/b></item>
+    </plurals>
+    <plurals name="friend_apps_instants_new_count">
+        <item quantity="other">新規%1$d件</item>
+    </plurals>
+    <plurals name="friend_apps_notes_new_count">
+        <item quantity="other">新規%1$d件</item>
+    </plurals>
+    <plurals name="friend_map_event_liked_by_formatted_count">
+        <item quantity="other">%1$s人が「いいね！」しました</item>
+    </plurals>
+    <plurals name="friend_map_event_liked_by_username_and_others">
+        <item quantity="other">%1$s、他%2$s人が「いいね！」しました</item>
+    </plurals>
+    <plurals name="full_screen_reel_reshare_attribution_others_label">
+        <item quantity="other">%1$s、他%2$d人</item>
+    </plurals>
+    <plurals name="gallery_formats_picker_edit_selection_n_photos">
+        <item quantity="other">写真%1$d件</item>
+    </plurals>
+    <plurals name="gallery_formats_picker_edit_selection_n_photos_one_video">
+        <item quantity="other">写真%1$d件、動画1件</item>
+    </plurals>
+    <plurals name="gallery_formats_picker_edit_selection_n_videos">
+        <item quantity="other">動画%1$d件</item>
+    </plurals>
+    <plurals name="gallery_formats_picker_edit_selection_one_photo_n_videos">
+        <item quantity="other">写真1件、動画%1$d件</item>
+    </plurals>
+    <plurals name="gallery_reframe_replace_x_clips">
+        <item quantity="other">クリップ%1$d件を差し替え</item>
+    </plurals>
+    <plurals name="gallery_unplayable_media_some_left_message">
+        <item quantity="other">このデバイスでは編集できないため、%1$d件の動画が削除されました。他のアイテムはそのまま追加されます。</item>
+    </plurals>
+    <plurals name="game_hub_catalog_play_count">
+        <item quantity="other">再生%1$s回</item>
+    </plurals>
+    <plurals name="game_hub_high_score">
+        <item quantity="other">ハイスコア: %1$sポイント</item>
+    </plurals>
+    <plurals name="granted_extension_time_hours">
+        <item quantity="other">あと%1$d時間</item>
+    </plurals>
+    <plurals name="granted_extension_time_minutes">
+        <item quantity="other">%1$d分延長</item>
+    </plurals>
+    <plurals name="grid_carousel_n_photos_one_video">
+        <item quantity="other">%2$sの写真%1$d件、動画1件 ― %3$d行、%4$d列</item>
+    </plurals>
+    <plurals name="grid_carousel_one_photo_n_videos">
+        <item quantity="other">%2$sの写真1件、動画%1$d件 ― %3$d行、%4$d列</item>
+    </plurals>
+    <plurals name="group_follower_heading">
+        <item quantity="other">フォロワー%1$s人</item>
+    </plurals>
+    <plurals name="group_link_preview_subscribers">
+        <item quantity="other">サブスクリプション登録者%1$d人</item>
+    </plurals>
+    <plurals name="hall_pass_followers_count">
+        <item quantity="other">フォロワー%1$d人</item>
+    </plurals>
+    <plurals name="hatch_agent_permission_checkout_expires_in_hours">
+        <item quantity="other">有効期限: %1$d時間</item>
+    </plurals>
+    <plurals name="hatch_agent_permission_checkout_expires_in_minutes">
+        <item quantity="other">有効期限: %1$d分</item>
+    </plurals>
+    <plurals name="hatch_agent_permission_composer_review">
+        <item quantity="other">確認が必要なタスク%1$d件</item>
+    </plurals>
+    <plurals name="hatch_agent_permission_flight_passenger_count">
+        <item quantity="other">乗客%1$d人</item>
+    </plurals>
+    <plurals name="hatch_agent_permission_pending_card_text">
+        <item quantity="other">確認が必要なタスク%1$d件</item>
+    </plurals>
+    <plurals name="hatch_agent_permission_shopify_item_count">
+        <item quantity="other">アイテム%1$d件</item>
+    </plurals>
+    <plurals name="hatch_chat_inbox_unread">
+        <item quantity="other">未読メッセージ%1$d件</item>
+    </plurals>
+    <plurals name="hatch_connector_catalog_custom_count">
+        <item quantity="other">コネクター%1$d件</item>
+    </plurals>
+    <plurals name="hatch_facepile_one_friend_and_others">
+        <item quantity="other">%1$s、他%2$d人がMuseを利用しています。</item>
+    </plurals>
+    <plurals name="hatch_facepile_three_friends_and_others">
+        <item quantity="other">%1$s、%2$s、%3$s、他%4$d人がMuseを利用しています。</item>
+    </plurals>
+    <plurals name="hatch_facepile_two_friends_and_others">
+        <item quantity="other">%1$s、%2$s、他%3$d人がMuseを利用しています。</item>
+    </plurals>
+    <plurals name="hatch_flight_details_carry_on_bags">
+        <item quantity="other">機内持ち込み手荷物%1$d個</item>
+    </plurals>
+    <plurals name="hatch_flight_details_checked_bags">
+        <item quantity="other">預け入れ荷物%1$d個</item>
+    </plurals>
+    <plurals name="hatch_flight_stops">
+        <item quantity="other">%1$d回の乗り継ぎ</item>
+    </plurals>
+    <plurals name="hatch_generic_list_flight_stops">
+        <item quantity="other">経由地%1$dか所</item>
+    </plurals>
+    <plurals name="hatch_image_options_multi_selection_message">
+        <item quantity="other">選択肢%1$s</item>
+    </plurals>
+    <plurals name="hatch_image_options_use_images">
+        <item quantity="other">画像%1$d件を使用</item>
+    </plurals>
+    <plurals name="hatch_pdp_returns_free_for_days">
+        <item quantity="other">%1$d日間返品無料</item>
+    </plurals>
+    <plurals name="hatch_pdp_returns_window">
+        <item quantity="other">%1$d日間返品可能</item>
+    </plurals>
+    <plurals name="hatch_permission_expiry_hours">
+        <item quantity="other">一時カードの有効期限は%1$d時間後です</item>
+    </plurals>
+    <plurals name="hatch_product_items_count">
+        <item quantity="other">%1$d件のアイテム</item>
+    </plurals>
+    <plurals name="hatch_shopping_cart_item_count">
+        <item quantity="other">アイテム%1$d件</item>
+    </plurals>
+    <plurals name="highlight_unseen_count">
+        <item quantity="other">新しいハイライト%1$d件</item>
+    </plurals>
+    <plurals name="highlight_update_text">
+        <item quantity="other">ハイライトに追加されました</item>
+    </plurals>
+    <plurals name="horizontal_notification_text">
+        <item quantity="other">お知らせ%1$d件</item>
+    </plurals>
+    <plurals name="igd_inbox_thread_batch_deletion_snack_bar_message">
+        <item quantity="other">チャットが削除されました。</item>
+    </plurals>
+    <plurals name="igds_carousel_dot_position">
+        <item quantity="other">%1$d/%2$dページ</item>
+    </plurals>
+    <plurals name="iglive_audience_mode_close_friends_edit_option_close_friends_added">
+        <item quantity="other">%1$d人</item>
+    </plurals>
+    <plurals name="iglive_chain_preview_main_text_with_guest">
+        <item quantity="other">%1$sと他%2$d人がライブ配信中です</item>
+    </plurals>
+    <plurals name="iglive_chain_preview_whos_watching_text">
+        <item quantity="other">%1$d人が視聴中です</item>
+    </plurals>
+    <plurals name="iglive_gift_goal_gift_price">
+        <item quantity="other">スター%1$d個</item>
+    </plurals>
+    <plurals name="iglive_leaderboard_facepile_description">
+        <item quantity="other">%1$s人が視聴中</item>
+    </plurals>
+    <plurals name="iglive_presence_text">
+        <item quantity="other">フォロワー%1$d人がオンライン中</item>
+    </plurals>
+    <plurals name="impression_count">
+        <item quantity="other">インプレッション%1$d件</item>
+    </plurals>
+    <plurals name="inbox_folder_request_thread_move_dialog_title">
+        <item quantity="other">グループからのメッセージの移動先:</item>
+    </plurals>
+    <plurals name="insights_hidden_products_body">
+        <item quantity="other">これらの商品はあなたのコンテンツに表示されないため、非表示になりました。次回は、紹介する商品のみを追加してください。そうすれば、利用者がタップして購入できるようになります。%1$s</item>
+    </plurals>
+    <plurals name="insights_hidden_products_title">
+        <item quantity="other">非表示になっている商品をご確認ください</item>
+    </plurals>
+    <plurals name="lead_ad_otp_screen_code_resend_countdown">
+        <item quantity="other">%1$d秒後に新しいコードを送信できます。</item>
+    </plurals>
+    <plurals name="lead_ad_post_submission_otp_screen_code_resend_countdown">
+        <item quantity="other">コードが届かない場合は、%1$d秒後に再送信できます。</item>
+    </plurals>
+    <plurals name="lead_ad_whatsapp_otp_screen_code_resend_countdown">
+        <item quantity="other">コードが届かない場合は、%1$d秒後に再送信するか、別の認証方法を選択することができます。</item>
+    </plurals>
+    <plurals name="lead_ads_multi_submit_continue_with_businesses_button">
+        <item quantity="other">ビジネス%1$d件で続ける</item>
+    </plurals>
+    <plurals name="lead_gen_consumer_form_discard_confirmation_steps_left">
+        <item quantity="other">あと%1$dステップで完了です</item>
+    </plurals>
+    <plurals name="like_badge">
+        <item quantity="other">いいね！%1$d件</item>
+    </plurals>
+    <plurals name="like_count">
+        <item quantity="other">いいね！%1$d件</item>
+    </plurals>
+    <plurals name="liked_by_x_and_n_others">
+        <item quantity="other">%1$s、&lt;font face=sans-serif-medium>他%2$s人&lt;/font>が「いいね！」しました</item>
+    </plurals>
+    <plurals name="liked_by_x_plus_n">
+        <item quantity="other">%1$s、他%2$s人が「いいね！」しました</item>
+    </plurals>
+    <plurals name="liked_by_x_y_and_n_others">
+        <item quantity="other">%1$s、%2$s、&lt;font face=sans-serif-medium>他%3$s人&lt;/font>が「いいね！」しました</item>
+    </plurals>
+    <plurals name="liked_by_x_y_z_and_n_others">
+        <item quantity="other">%1$s、%2$s、%3$s、&lt;font face=sans-serif-medium>他%4$s人&lt;/font>が「いいね！」しました</item>
+    </plurals>
+    <plurals name="limits_plus_reminder_day_unit">
+        <item quantity="other">日</item>
+    </plurals>
+    <plurals name="limits_plus_reminder_week_unit">
+        <item quantity="other">週</item>
+    </plurals>
+    <plurals name="limits_plus_when_row_subtext_day">
+        <item quantity="other">%1$d日後</item>
+    </plurals>
+    <plurals name="limits_plus_when_row_subtext_week">
+        <item quantity="other">%1$d週間後</item>
+    </plurals>
+    <plurals name="live_in_reels_watching_now_social_context">
+        <item quantity="other">%1$s人が視聴中</item>
+    </plurals>
+    <plurals name="live_preview_in_reels_viewer_count_social_context">
+        <item quantity="other">%1$s人が視聴中です</item>
+    </plurals>
+    <plurals name="live_question_like_count">
+        <item quantity="other">いいね！%1$d件</item>
+    </plurals>
+    <plurals name="live_serp_tile_viewer_description">
+        <item quantity="other">%1$s、視聴者%2$d人</item>
+    </plurals>
+    <plurals name="location_list_title">
+        <item quantity="other">場所%1$d件</item>
+    </plurals>
+    <plurals name="longform_upload_action_share_without_clips">
+        <item quantity="other">リンクされたクリップなしでシェア</item>
+    </plurals>
+    <plurals name="longform_upload_failed_clips_mismatch">
+        <item quantity="other">クリップ%1$d件に、この動画にない映像が含まれています。%2$s</item>
+    </plurals>
+    <plurals name="longform_upload_failed_reels_unavailable">
+        <item quantity="other">リール動画%1$d件を追加できませんでした</item>
+    </plurals>
+    <plurals name="longform_upload_posted_reels_linked">
+        <item quantity="other">リール動画%1$d件がシェアされました</item>
+    </plurals>
+    <plurals name="longform_upload_uploading_video_with_reels">
+        <item quantity="other">動画と%1$d件のリール動画をアップロード中</item>
+    </plurals>
+    <plurals name="loot_canvas_item_detail_added_by_friends">
+        <item quantity="other">友達%1$d人が追加しました</item>
+    </plurals>
+    <plurals name="loot_inventory_added_by_count">
+        <item quantity="other">%1$d人が追加しました</item>
+    </plurals>
+    <plurals name="madrid_connections_follow_all">
+        <item quantity="other">すべてフォロー(%1$d人)</item>
+    </plurals>
+    <plurals name="madrid_connections_follow_selected">
+        <item quantity="other">フォロー(%1$d件)</item>
+    </plurals>
+    <plurals name="madrid_ig_request_mutual_connections_count">
+        <item quantity="other">共通のつながり%1$d人</item>
+    </plurals>
+    <plurals name="madrid_ig_request_mutual_followers_count">
+        <item quantity="other">%1$d人の共通フォロワー</item>
+    </plurals>
+    <plurals name="madrid_ig_request_mutual_followers_with_name">
+        <item quantity="other">%1$s、他%2$d人</item>
+    </plurals>
+    <plurals name="media_event_sheet_liked_by_count">
+        <item quantity="other">%1$s人</item>
+    </plurals>
+    <plurals name="media_event_sheet_liked_by_username_and_others">
+        <item quantity="other">%1$s、他%2$s人</item>
+    </plurals>
+    <plurals name="meta_one_edit_link_time_remaining">
+        <item quantity="other">Meta One · 編集期限まであと%1$d分</item>
+    </plurals>
+    <plurals name="meta_one_upgrade_dialog_current_links">
+        <item quantity="other">リンク%1$d件</item>
+    </plurals>
+    <plurals name="meta_one_upgrade_dialog_more_links">
+        <item quantity="other">他%1$d件のリンク</item>
+    </plurals>
+    <plurals name="meta_verified_edit_link_time_remaining">
+        <item quantity="other">編集期限まであと%1$d分</item>
+    </plurals>
+    <plurals name="moonshot_camera_new_instants_count">
+        <item quantity="other">新規%1$d件</item>
+    </plurals>
+    <plurals name="msys_add_friend_banner_subtitle">
+        <item quantity="other">共通の友達%1$d人</item>
+    </plurals>
+    <plurals name="msys_ds_4xu0wn">
+        <item quantity="other">写真%1$d件を送信しました。</item>
+    </plurals>
+    <plurals name="msys_ds_FqxrU">
+        <item quantity="other">新しい友達%1$d人</item>
+    </plurals>
+    <plurals name="msys_ds_Tey2G">
+        <item quantity="other">%1$sが写真%2$d件を送信しました</item>
+    </plurals>
+    <plurals name="msys_ds_l81ip">
+        <item quantity="other">写真%1$d枚を送信しました</item>
+    </plurals>
+    <plurals name="msys_ds_lceem">
+        <item quantity="other">%1$sさんが写真%2$d枚を送信しました。</item>
+    </plurals>
+    <plurals name="msys_frx_report_confirmation_title_multiple_participants">
+        <item quantity="other">%1$sさん、%2$sさん、他%3$d人とのチャットを報告しますか？</item>
+    </plurals>
+    <plurals name="msys_gcu_countdown_banner_duration_in_days">
+        <item quantity="other">%1$d日後</item>
+    </plurals>
+    <plurals name="msys_gcu_countdown_banner_duration_in_hours">
+        <item quantity="other">%1$d時間後</item>
+    </plurals>
+    <plurals name="msys_group_invite_unconnected_members_context_line">
+        <item quantity="other">メンバー%1$d人とつながっていません</item>
+    </plurals>
+    <plurals name="msys_homebase_authorize_newly_enabled_admin_message">
+        <item quantity="other">%1$sさんがこのチャットのホームベースを作成しました。次の%2$d件のメッセージは、イベントやタスクを作成するためにAIと共有されます。</item>
+    </plurals>
+    <plurals name="msys_homebase_authorize_reauthorized_admin_message">
+        <item quantity="other">%1$sさんが、このチャットの今後%2$d件のメッセージについてHomebase AIのメッセージ共有を再開しました。</item>
+    </plurals>
+    <plurals name="msys_homebase_daily_summary_n_months">
+        <item quantity="other">%1$dか月</item>
+    </plurals>
+    <plurals name="msys_homebase_daily_summary_n_weeks">
+        <item quantity="other">%1$d週間</item>
+    </plurals>
+    <plurals name="msys_homebase_local_authorize_newly_enabled_admin_message">
+        <item quantity="other">このチャットのホームベースを作成しました。次の%1$d件のメッセージは、イベントやタスクを作成するためにAIと共有されます。</item>
+    </plurals>
+    <plurals name="msys_homebase_local_authorize_reauthorized_admin_message">
+        <item quantity="other">このチャットの今後%1$d件のメッセージについてHomebase AIのメッセージ共有を再開しました。</item>
+    </plurals>
+    <plurals name="msys_jewel_aggregate_message_request_body">
+        <item quantity="other">新しいメッセージリクエストが%1$d件あります</item>
+    </plurals>
+    <plurals name="msys_local_user_added_many_participants_to_group">
+        <item quantity="other">%1$sさん、他%2$d人をグループに追加しました。</item>
+    </plurals>
+    <plurals name="msys_local_user_removed_many_patricipants_from_group">
+        <item quantity="other">%1$sさんと他%2$d人をグループから削除しました。</item>
+    </plurals>
+    <plurals name="msys_lsrtc__call__unnamed_raised_hands">
+        <item quantity="other">%1$d人が挙手</item>
+    </plurals>
+    <plurals name="msys_lsrtc__rooms__pending_join_requests">
+        <item quantity="other">%1$d人が参加待ちです</item>
+    </plurals>
+    <plurals name="msys_magic_word_changed_by_theme_multiple">
+        <item quantity="other">%2$sのワードエフェクト%1$d件が追加されました%3$s</item>
+    </plurals>
+    <plurals name="msys_magic_word_changed_with_adding_and_removing_by_local_user">
+        <item quantity="other">ワードエフェクト%1$d件を変更しました。</item>
+    </plurals>
+    <plurals name="msys_magic_word_changed_with_adding_and_removing_by_other_user">
+        <item quantity="other">%1$sさんがワードエフェクト%2$d件を変更しました。</item>
+    </plurals>
+    <plurals name="msys_magic_word_changed_with_multiple_adding_by_local_user">
+        <item quantity="other">ワードエフェクト%2$s%1$d件を設定しました</item>
+    </plurals>
+    <plurals name="msys_magic_word_changed_with_multiple_adding_by_other_user">
+        <item quantity="other">%1$sさんがワードエフェクト%3$sを%2$d件設定しました</item>
+    </plurals>
+    <plurals name="msys_magic_word_changed_with_multiple_removing_by_local_user">
+        <item quantity="other">ワードエフェクト%1$d件を削除しました。</item>
+    </plurals>
+    <plurals name="msys_magic_word_changed_with_multiple_removing_by_other_user">
+        <item quantity="other">%1$sさんがワードエフェクト%2$d件を削除しました。</item>
+    </plurals>
+    <plurals name="msys_n_days">
+        <item quantity="other">%1$d日</item>
+    </plurals>
+    <plurals name="msys_n_hours">
+        <item quantity="other">%1$d時間</item>
+    </plurals>
+    <plurals name="msys_n_minutes">
+        <item quantity="other">%1$d分</item>
+    </plurals>
+    <plurals name="msys_n_seconds">
+        <item quantity="other">%1$d秒</item>
+    </plurals>
+    <plurals name="msys_notification_n_days_ago">
+        <item quantity="other">%1$d日前</item>
+    </plurals>
+    <plurals name="msys_notification_n_hours_ago">
+        <item quantity="other">%1$d時間前</item>
+    </plurals>
+    <plurals name="msys_notification_n_minutes_ago">
+        <item quantity="other">%1$d分前</item>
+    </plurals>
+    <plurals name="msys_notification_n_seconds_ago">
+        <item quantity="other">%1$d秒前</item>
+    </plurals>
+    <plurals name="msys_participant_added_local_user_and_many_participants_to_group">
+        <item quantity="other">%1$sさんがあなたと他%2$d人をグループに追加しました。</item>
+    </plurals>
+    <plurals name="msys_participant_added_many_other_participants_to_group">
+        <item quantity="other">%1$sさんが%2$sさんと他%3$d人をグループに追加しました。</item>
+    </plurals>
+    <plurals name="msys_participant_removed_local_user_and_many_users_from_group">
+        <item quantity="other">%1$sさんがあなたと他%2$d人をグループから削除しました。</item>
+    </plurals>
+    <plurals name="msys_participant_removed_many_other_participants_from_group">
+        <item quantity="other">%1$sさんが%2$sさんと他%3$d人をグループから削除しました。</item>
+    </plurals>
+    <plurals name="msys_people_will_see_chat_history">
+        <item quantity="other">これらのメンバーはチャット履歴を表示できるようになります</item>
+    </plurals>
+    <plurals name="msys_pinned_banner_storytelling_prompt_count">
+        <item quantity="other">プロンプト%1$d件</item>
+    </plurals>
+    <plurals name="msys_pinned_banner_storytelling_response_count">
+        <item quantity="other">回答%1$d件</item>
+    </plurals>
+    <plurals name="msys_shared_album_local_user_added_to_album">
+        <item quantity="other">アイテム%1$d件を%2$sに追加しました。</item>
+    </plurals>
+    <plurals name="msys_shared_album_local_user_removed_album_content">
+        <item quantity="other">%2$sからアイテム%1$d件を削除しました。</item>
+    </plurals>
+    <plurals name="msys_shared_album_participant_added_to_album">
+        <item quantity="other">%1$sさんがアイテム%2$d件を%3$sに追加しました。</item>
+    </plurals>
+    <plurals name="msys_shared_album_participant_removed_album_content">
+        <item quantity="other">%1$sさんが%3$sからアイテム%2$d件を削除しました。</item>
+    </plurals>
+    <plurals name="msys_unknown_user_add_local_user_and_many_participants_to_group">
+        <item quantity="other">あなたと他%1$d人がグループに追加されました。</item>
+    </plurals>
+    <plurals name="msys_unknown_user_added_many_participants_to_group">
+        <item quantity="other">%1$sさんと他%2$d人がグループに追加されました。</item>
+    </plurals>
+    <plurals name="msys_unknown_user_removed_local_user_and_many_participants_from_group">
+        <item quantity="other">あなたと他%1$d人がグループから削除されました。</item>
+    </plurals>
+    <plurals name="msys_unknown_user_removed_many_participants_from_group">
+        <item quantity="other">%1$sさんと他%2$d人がグループから削除されました。</item>
+    </plurals>
+    <plurals name="msys_you_added_people">
+        <item quantity="other">%1$d人を追加しました</item>
+    </plurals>
+    <plurals name="msys_you_added_people_with_names">
+        <item quantity="other">%1$sさん、%2$sさん、他%3$d人を追加しました</item>
+    </plurals>
+    <plurals name="msys_you_sent_photos">
+        <item quantity="other">写真%1$d枚を送信しました。</item>
+    </plurals>
+    <plurals name="multi_author_story_view_count_nux_photo_title_plural">
+        <item quantity="other">あなたの写真は%1$sのストーリーズと他%2$s件に追加されています。</item>
+    </plurals>
+    <plurals name="multi_author_story_view_count_nux_video_title_plural">
+        <item quantity="other">あなたの動画は%1$sのストーリーズと他%2$s件に追加されています。</item>
+    </plurals>
+    <plurals name="multi_effects_with_title_styled">
+        <item quantity="other">&lt;b>%1$s&lt;/b>と他%3$s件のエフェクト</item>
+    </plurals>
+    <plurals name="multi_select_count">
+        <item quantity="other">%1$d件選択済み</item>
+    </plurals>
+    <plurals name="multi_select_dialog_delete_channel_title">
+        <item quantity="other">チャンネル%1$d件を削除しますか？</item>
+    </plurals>
+    <plurals name="multi_select_dialog_delete_chat_title">
+        <item quantity="other">チャット%1$d件を削除しますか？</item>
+    </plurals>
+    <plurals name="multi_select_footer_button_accept">
+        <item quantity="other">承認する(%1$d件)</item>
+    </plurals>
+    <plurals name="multi_select_footer_button_delete">
+        <item quantity="other">削除(%1$d件)</item>
+    </plurals>
+    <plurals name="multi_select_footer_button_folder_general">
+        <item quantity="other">一般(%1$d件)</item>
+    </plurals>
+    <plurals name="multi_select_footer_button_folder_primary">
+        <item quantity="other">メイン(%1$d件)</item>
+    </plurals>
+    <plurals name="n_people_follow_p_feedback_row">
+        <item quantity="other">&lt;font face=sans-serif-medium>%1$s人&lt;/font>が%2$sさんをフォローしています</item>
+    </plurals>
+    <plurals name="name_with_count">
+        <item quantity="other">%1$s、他%2$d件</item>
+    </plurals>
+    <plurals name="new_leads_count">
+        <item quantity="other">新しいリードが%1$d件あります。</item>
+    </plurals>
+    <plurals name="new_post_badge">
+        <item quantity="other">新規投稿</item>
+    </plurals>
+    <plurals name="note_tray_friend_map_entrypoint_nearby_label">
+        <item quantity="other">%1$s、他%2$d人が近くにいます</item>
+    </plurals>
+    <plurals name="note_tray_friend_map_entrypoint_sharing_label">
+        <item quantity="other">%1$s、他%2$d人</item>
+    </plurals>
+    <plurals name="notes_comments_count_label">
+        <item quantity="other">コメント%1$d件</item>
+    </plurals>
+    <plurals name="notes_dsp_self_note_save_count_text">
+        <item quantity="other">友達%1$d人が音楽アプリに追加しました</item>
+    </plurals>
+    <plurals name="notes_poll_response_count_label">
+        <item quantity="other">回答%1$d件</item>
+    </plurals>
+    <plurals name="notes_view_comments_count_label">
+        <item quantity="other">コメント%1$d件を見る</item>
+    </plurals>
+    <plurals name="notification_badge">
+        <item quantity="other">お知らせ%1$d件</item>
+    </plurals>
+    <plurals name="num_collections_formatted">
+        <item quantity="other">商品コレクション%1$d件</item>
+    </plurals>
+    <plurals name="num_products_formatted">
+        <item quantity="other">商品%1$d件</item>
+    </plurals>
+    <plurals name="number_of_comments">
+        <item quantity="other">コメント%1$s件</item>
+    </plurals>
+    <plurals name="number_of_likes">
+        <item quantity="other">「いいね！」%1$s件</item>
+    </plurals>
+    <plurals name="number_of_plays">
+        <item quantity="other">再生%1$s回</item>
+    </plurals>
+    <plurals name="number_of_posts">
+        <item quantity="other">投稿%1$s件</item>
+    </plurals>
+    <plurals name="number_of_public_posts">
+        <item quantity="other">公開投稿%1$s件</item>
+    </plurals>
+    <plurals name="number_of_reactions">
+        <item quantity="other">「いいね！」、リアクション%1$s件</item>
+    </plurals>
+    <plurals name="number_of_shares">
+        <item quantity="other">シェア%1$s件</item>
+    </plurals>
+    <plurals name="number_of_views">
+        <item quantity="other">再生%1$s回</item>
+    </plurals>
+    <plurals name="on_this_day_subtitle">
+        <item quantity="other">%1$d年前の今日。</item>
+    </plurals>
+    <plurals name="on_x_countries">
+        <item quantity="other">オン(%1$dか国)</item>
+    </plurals>
+    <plurals name="our_story_people_count">
+        <item quantity="other">%1$d人</item>
+    </plurals>
+    <plurals name="partnered_with_x_and_n_others">
+        <item quantity="other">パートナー: %1$s、&lt;font face=sans-serif-medium>他%2$s人&lt;/font></item>
+    </plurals>
+    <plurals name="pending_group_adds_others_not_added_plurals_toast">
+        <item quantity="other">%1$s、他%2$d人は追加されませんでした。</item>
+    </plurals>
+    <plurals name="pending_promoted_posts">
+        <item quantity="other">承認待ちの広告が%1$d件あります。</item>
+    </plurals>
+    <plurals name="personal_dictionary_description_too_long_error">
+        <item quantity="other">説明は最大%1$d文字まで入力できます。</item>
+    </plurals>
+    <plurals name="personal_dictionary_keyword_limit_error">
+        <item quantity="other">追加できるのは%1$d件のキーワードです。</item>
+    </plurals>
+    <plurals name="personal_dictionary_keyword_too_long_error">
+        <item quantity="other">キーワードは最大%1$d文字まで入力できます。</item>
+    </plurals>
+    <plurals name="personal_dictionary_keyword_too_short_error">
+        <item quantity="other">キーワードは%1$d文字以上にしてください。</item>
+    </plurals>
+    <plurals name="plus_n_followers">
+        <item quantity="other">+フォロワー%1$s人</item>
+    </plurals>
+    <plurals name="pocket_install_sheet_social_context_multiple">
+        <item quantity="other">%1$s、他%2$d人がPocketを利用中です</item>
+    </plurals>
+    <plurals name="post_live_broadcaster_user_pay_summary_info">
+        <item quantity="other">%2$s件のバッジから推定%1$sの収益を獲得しました。</item>
+    </plurals>
+    <plurals name="post_live_viewer_count">
+        <item quantity="other">%1$s、%2$s、他%3$d人があなたのライブ動画を見ました。</item>
+    </plurals>
+    <plurals name="post_live_viewer_user_pay_summary_info">
+        <item quantity="other">あなたはバッジを%2$d件購入しました。%1$sにはバッジを購入した人全員のリストが表示されます。</item>
+    </plurals>
+    <plurals name="preferred_languages_add_sheet_add_button">
+        <item quantity="other">言語を追加</item>
+    </plurals>
+    <plurals name="preloads_montage_threads_badge_headline">
+        <item quantity="other">Threadsに未読のお知らせが%1$d件あります</item>
+    </plurals>
+    <plurals name="premium_reactions_likes_sheet_header">
+        <item quantity="other">プレミアムリアクション%1$s件が含まれます。</item>
+    </plurals>
+    <plurals name="premium_reactions_likes_sheet_header_crossposted">
+        <item quantity="other">Instagramからのプレミアムリアクション%1$s件、Facebookからのリアクション%2$s件、両アプリからの閲覧%3$s件が含まれます。</item>
+    </plurals>
+    <plurals name="premium_reactions_likes_sheet_header_crossposted_no_fb_reactions">
+        <item quantity="other">プレミアムリアクション%1$s件とFacebookからの閲覧%2$s件が含まれます。</item>
+    </plurals>
+    <plurals name="product_tag_relevance_tip_composer_alert">
+        <item quantity="other">これらの製品はリール動画に表示されない可能性があります。%1$s</item>
+    </plurals>
+    <plurals name="product_tag_relevance_tip_composer_alert_enforced">
+        <item quantity="other">これらの製品はリール動画に表示されません。%1$s</item>
+    </plurals>
+    <plurals name="product_tag_relevance_tip_composer_upsell">
+        <item quantity="other">このリール動画の商品リンクをアンロックしよう。%1$s</item>
+    </plurals>
+    <plurals name="product_tag_relevance_tip_details_footer">
+        <item quantity="other">引き続きシェアできますが、これらの商品は表示されない可能性があります。変更を加えた場合、再度チェックされます。</item>
+    </plurals>
+    <plurals name="product_tag_relevance_tip_details_footer_enforced">
+        <item quantity="other">シェアすることはできますが、これらの商品は表示されません。変更を加えた場合、再度確認が行われます。</item>
+    </plurals>
+    <plurals name="product_tag_relevance_tip_details_link_subtitle">
+        <item quantity="other">商品リンクは、動画内で商品が明確に表示されている場合にのみ表示されます。</item>
+    </plurals>
+    <plurals name="product_tag_relevance_tip_details_link_title">
+        <item quantity="other">商品リンクがこのリール動画に表示されない可能性があります</item>
+    </plurals>
+    <plurals name="product_tag_relevance_tip_details_link_title_enforced">
+        <item quantity="other">このリール動画には商品リンクが表示されません</item>
+    </plurals>
+    <plurals name="product_tagging_post_product_limit_reached">
+        <item quantity="other">追加できる商品は%1$d件までです。新しい商品を追加するには、商品を1件削除してください。</item>
+    </plurals>
+    <plurals name="product_tagging_suggested_products">
+        <item quantity="other">おすすめがあります</item>
+    </plurals>
+    <plurals name="profile_header_followers_lc">
+        <item quantity="other">フォロワー</item>
+    </plurals>
+    <plurals name="profile_picture_update_text">
+        <item quantity="other">新しいプロフィール写真</item>
+    </plurals>
+    <plurals name="profile_user_list_follower_with_count">
+        <item quantity="other">フォロワー%1$s人</item>
+    </plurals>
+    <plurals name="profile_user_list_group_profile_admins_with_count">
+        <item quantity="other">管理者%1$s人</item>
+    </plurals>
+    <plurals name="profile_user_list_group_profile_blocked_with_count">
+        <item quantity="other">ブロック済み%1$s人</item>
+    </plurals>
+    <plurals name="profile_user_list_group_profile_members_with_count">
+        <item quantity="other">メンバー%1$s人</item>
+    </plurals>
+    <plurals name="promote_ad_tools_n_ads_overlay">
+        <item quantity="other">広告%1$d件</item>
+    </plurals>
+    <plurals name="prompt_used_by_people">
+        <item quantity="other">&lt;b>%1$s&lt;/b>、&lt;b>他%2$s人&lt;/b>が追加されました</item>
+    </plurals>
+    <plurals name="quick_snap_archive_delete_confirmation_title">
+        <item quantity="other">インスタント%1$d件を削除しますか？</item>
+    </plurals>
+    <plurals name="quick_snap_archive_shared_with_people_count">
+        <item quantity="other">%1$d人</item>
+    </plurals>
+    <plurals name="quick_snap_archive_video_duration_seconds">
+        <item quantity="other">%1$d秒</item>
+    </plurals>
+    <plurals name="quick_snap_camera_mention_chip_count">
+        <item quantity="other">%1$d人</item>
+    </plurals>
+    <plurals name="quick_snap_camera_mention_limit_toast">
+        <item quantity="other">最大%1$d人までメンションできます</item>
+    </plurals>
+    <plurals name="quick_snap_corner_stack_arc_text_instants">
+        <item quantity="other">インスタント%1$s件</item>
+    </plurals>
+    <plurals name="quick_snap_corner_stack_arc_text_new">
+        <item quantity="other">新規%1$s件</item>
+    </plurals>
+    <plurals name="quick_snap_moods_v2_other_participant_content_description">
+        <item quantity="other">他%1$d人が使用しました</item>
+    </plurals>
+    <plurals name="quick_snap_viewer_mention_chip_count">
+        <item quantity="other">%1$d人</item>
+    </plurals>
+    <plurals name="quiz_voter_count_on_surfaces">
+        <item quantity="other">%1$s件の返答 · 回答</item>
+    </plurals>
+    <plurals name="quiz_voter_count_on_surfaces_voted_viewer">
+        <item quantity="other">%1$s件の返答 · 表示</item>
+    </plurals>
+    <plurals name="recipient_picker_close_friends_count">
+        <item quantity="other">%1$s人</item>
+    </plurals>
+    <plurals name="reel_dashboard_poll_result_option_tally_label">
+        <item quantity="other">「%1$s」への投票数</item>
+    </plurals>
+    <plurals name="reel_dashboard_slider_results_summary">
+        <item quantity="other">%1$d人が回答しました。平均的な回答はこちらです。</item>
+    </plurals>
+    <plurals name="reel_netego_threads_in_stories_likes">
+        <item quantity="other">いいね！%1$s件</item>
+    </plurals>
+    <plurals name="reel_netego_threads_in_stories_replies">
+        <item quantity="other">返信%1$s件</item>
+    </plurals>
+    <plurals name="reel_products_hidden_snackbar_message">
+        <item quantity="other">%1$d件の商品がリール動画に表示されていないため、非表示になっています。</item>
+    </plurals>
+    <plurals name="reel_story_digest_header_button_accessibility_label">
+        <item quantity="other">他%1$d件のストーリーズ</item>
+    </plurals>
+    <plurals name="reel_story_digest_header_button_label">
+        <item quantity="other">他%1$d件</item>
+    </plurals>
+    <plurals name="reel_story_friend_digest_attribution_label_with_count">
+        <item quantity="other">他%1$d件のストーリーズ</item>
+    </plurals>
+    <plurals name="remove_spam_followers_title_plu">
+        <item quantity="other">フォロワー%1$s人を削除しますか？</item>
+    </plurals>
+    <plurals name="remove_x_non_recip_followers_confirmation">
+        <item quantity="other">フォロワー%1$s人を削除しますか？</item>
+    </plurals>
+    <plurals name="removed_spam_followers_async_title">
+        <item quantity="other">フォロワー%1$s人が削除されます</item>
+    </plurals>
+    <plurals name="removed_spam_followers_sync_title">
+        <item quantity="other">フォロワー%1$s人を削除しました。</item>
+    </plurals>
+    <plurals name="reposted_by_x_and_n_others">
+        <item quantity="other">%1$s、&lt;font face=sans-serif-medium>他%2$s人&lt;/font>が再投稿しました</item>
+    </plurals>
+    <plurals name="reshare_metadata_text">
+        <item quantity="other">再シェア%1$s件</item>
+    </plurals>
+    <plurals name="restrict_group_chat_warning_message_user_overflow">
+        <item quantity="other">あなたが制限した%1$s、%2$s、他%3$d件のアカウント</item>
+    </plurals>
+    <plurals name="rff_message_sender_footer_text">
+        <item quantity="other">おすすめ%1$d件を送信しました。</item>
+    </plurals>
+    <plurals name="rff_message_sent_confirmation">
+        <item quantity="other">おすすめ%1$d件が送信されました。</item>
+    </plurals>
+    <plurals name="riff_error_not_saved_due_to_max_saved_limit_description">
+        <item quantity="other">保存できるカスタムスタンプの上限は%1$s件です</item>
+    </plurals>
+    <plurals name="row_comment_combined_crosspost_threads_only">
+        <item quantity="other">Threadsでの返信%1$s件を見る</item>
+    </plurals>
+    <plurals name="saved_collection_add_collaborator_dialog_title_more_than_two_users_username_text">
+        <item quantity="other">%1$s、%2$s、他%3$d人</item>
+    </plurals>
+    <plurals name="search_social_context_new_post">
+        <item quantity="other">新規投稿</item>
+    </plurals>
+    <plurals name="search_social_context_x_new_post">
+        <item quantity="other">新規投稿%1$s件</item>
+    </plurals>
+    <plurals name="segmented_video_block_blacklist_subtitle">
+        <item quantity="other">一部の国で動画%1$d件がブロックされました</item>
+    </plurals>
+    <plurals name="segmented_video_block_global_subtitle">
+        <item quantity="other">動画%1$d件がブロックされました</item>
+    </plurals>
+    <plurals name="segmented_video_block_whitelist_subtitle">
+        <item quantity="other">一部の国では%1$d件の動画のみ表示されます</item>
+    </plurals>
+    <plurals name="selection_max_reached">
+        <item quantity="other">一度に選択できるコメントは%1$d件までです。</item>
+    </plurals>
+    <plurals name="series_insights_episode_likes_content_description">
+        <item quantity="other">エピソード%1$d、「いいね！」%2$s件</item>
+    </plurals>
+    <plurals name="series_insights_episode_views_content_description">
+        <item quantity="other">エピソード%1$d、再生%2$s回</item>
+    </plurals>
+    <plurals name="settings_panavision_public_bottom_sheet_follow_request_label">
+        <item quantity="other">すべての承認待ちのフォローリクエストは、あなたが今削除しない限り、自動的に承認されます。承認待ちのフォローリクエスト%1$s件をご確認ください。</item>
+    </plurals>
+    <plurals name="sfd_comment_sheet_more_comments">
+        <item quantity="other">他%1$s件のコメント</item>
+    </plurals>
+    <plurals name="share_count_text">
+        <item quantity="other">シェア%1$s件</item>
+    </plurals>
+    <plurals name="sharesheet_creator_guidance_bottomsheet_subtitle">
+        <item quantity="other">Instagramでシェアする前にリール動画を改善するための推奨事項が%1$d件見つかりました。</item>
+    </plurals>
+    <plurals name="sharesheet_creator_guidance_bottomsheet_title">
+        <item quantity="other">推奨される修正</item>
+    </plurals>
+    <plurals name="shop_selector_product_count_label">
+        <item quantity="other">商品%1$s件</item>
+    </plurals>
+    <plurals name="shopping_cart_count_content_description">
+        <item quantity="other">カートに%1$d点商品が入っています</item>
+    </plurals>
+    <plurals name="short_drama_episode_count">
+        <item quantity="other">エピソード%1$d件</item>
+    </plurals>
+    <plurals name="short_drama_feed_series_attribution_from_others">
+        <item quantity="other">%1$sと他%2$d人から</item>
+    </plurals>
+    <plurals name="short_drama_select_reels_added_episodes">
+        <item quantity="other">エピソード%1$d件をシリーズに追加しました。</item>
+    </plurals>
+    <plurals name="short_drama_select_reels_remaining_capacity_reached">
+        <item quantity="other">このシリーズに追加できるエピソードはあと%1$d件です。</item>
+    </plurals>
+    <plurals name="sidechat_summarize_message">
+        <item quantity="other">未読のメッセージ%1$d件を要約して</item>
+    </plurals>
+    <plurals name="spam_follow_requests_subtitle">
+        <item quantity="other">フォローリクエスト%1$s件</item>
+    </plurals>
+    <plurals name="standalone_fundraiser_sticker_social_context">
+        <item quantity="other">寄付者%1$s人・寄付金額: %2$s</item>
+    </plurals>
+    <plurals name="standalone_fundraiser_with_cohost_label">
+        <item quantity="other">&lt;b>%1$s&lt;/b>、他&lt;b>%2$s others&lt;/b>人</item>
+    </plurals>
+    <plurals name="starts">
+        <item quantity="other">%1$sに開始</item>
+    </plurals>
+    <plurals name="starts_in">
+        <item quantity="other">%1$s後に開始</item>
+    </plurals>
+    <plurals name="starts_on">
+        <item quantity="other">%1$sに開始</item>
+    </plurals>
+    <plurals name="status_task_schedule_interval_hours">
+        <item quantity="other">%1$d時間ごと</item>
+    </plurals>
+    <plurals name="status_task_schedule_interval_minutes">
+        <item quantity="other">%1$d分ごと</item>
+    </plurals>
+    <plurals name="status_task_schedule_interval_seconds">
+        <item quantity="other">%1$d秒ごと</item>
+    </plurals>
+    <plurals name="sticker_category_card_previews_description">
+        <item quantity="other">%1$s、プレビュー%2$d件を表示中</item>
+    </plurals>
+    <plurals name="sticker_count_limit">
+        <item quantity="other">このスタンプを1件のストーリーズに追加できるのは%1$d回までです。</item>
+    </plurals>
+    <plurals name="stories_inapp_notification_title_and_others">
+        <item quantity="other">%1$s、他%2$d人</item>
+    </plurals>
+    <plurals name="story_chaining_midcard_more_authors">
+        <item quantity="other">他%1$d人</item>
+    </plurals>
+    <plurals name="story_count_label">
+        <item quantity="other">ストーリーズ%1$d件</item>
+    </plurals>
+    <plurals name="story_drafts_confirmation_title">
+        <item quantity="other">下書きを削除しますか？</item>
+    </plurals>
+    <plurals name="story_superlike_viewer_text_for_heart_count">
+        <item quantity="other">スーパーハート%1$d件</item>
+    </plurals>
+    <plurals name="suggested_product_pill_subtitle_suggestions">
+        <item quantity="other">おすすめ%1$d件</item>
+    </plurals>
+    <plurals name="support_unread_messages_count">
+        <item quantity="other">未読%1$d件</item>
+    </plurals>
+    <plurals name="switcher_unpacked_notifs_birthday_reminder_string">
+        <item quantity="other">誕生日のリマインダー%1$d件</item>
+    </plurals>
+    <plurals name="switcher_unpacked_notifs_birthday_reminder_string_with_extras">
+        <item quantity="other">誕生日のリマインダー%1$d件、他%2$d件</item>
+    </plurals>
+    <plurals name="switcher_unpacked_notifs_chat_string">
+        <item quantity="other">チャット%1$d件</item>
+    </plurals>
+    <plurals name="switcher_unpacked_notifs_chat_string_with_extras">
+        <item quantity="other">チャット%1$d件、他%2$d件</item>
+    </plurals>
+    <plurals name="switcher_unpacked_notifs_comment_string">
+        <item quantity="other">コメント%1$d件</item>
+    </plurals>
+    <plurals name="switcher_unpacked_notifs_comment_string_with_extras">
+        <item quantity="other">コメント%1$d件、他%2$d件</item>
+    </plurals>
+    <plurals name="switcher_unpacked_notifs_follow_string">
+        <item quantity="other">フォロー%1$d件</item>
+    </plurals>
+    <plurals name="switcher_unpacked_notifs_follow_string_with_extras">
+        <item quantity="other">フォロー%1$d件、他%2$d件</item>
+    </plurals>
+    <plurals name="switcher_unpacked_notifs_friend_request_string">
+        <item quantity="other">友達リクエスト%1$d件</item>
+    </plurals>
+    <plurals name="switcher_unpacked_notifs_friend_request_string_with_extras">
+        <item quantity="other">友達リクエスト%1$d件、他%2$d件</item>
+    </plurals>
+    <plurals name="switcher_unpacked_notifs_friend_update_string">
+        <item quantity="other">友達のアップデート%1$d件</item>
+    </plurals>
+    <plurals name="switcher_unpacked_notifs_friend_update_string_with_extras">
+        <item quantity="other">友達のアップデート%1$d件、他%2$d件</item>
+    </plurals>
+    <plurals name="switcher_unpacked_notifs_group_update_string">
+        <item quantity="other">グループのアップデート%1$d件</item>
+    </plurals>
+    <plurals name="switcher_unpacked_notifs_group_update_string_with_extras">
+        <item quantity="other">グループのアップデート%1$d件、他%2$d件</item>
+    </plurals>
+    <plurals name="switcher_unpacked_notifs_like_string">
+        <item quantity="other">「いいね！」%1$d件</item>
+    </plurals>
+    <plurals name="switcher_unpacked_notifs_like_string_with_extras">
+        <item quantity="other">「いいね！」%1$d件、他%2$d件</item>
+    </plurals>
+    <plurals name="switcher_unpacked_notifs_reaction_string">
+        <item quantity="other">リアクション%1$d件</item>
+    </plurals>
+    <plurals name="switcher_unpacked_notifs_reaction_string_with_extras">
+        <item quantity="other">リアクション%1$d件、他%2$d件</item>
+    </plurals>
+    <plurals name="tagged_accounts_plural">
+        <item quantity="other">タグ付けされたアカウント:</item>
+    </plurals>
+    <plurals name="template_eligibility_blocked_many">
+        <item quantity="other">このリール動画のツールの一部はテンプレートでサポートされていません: %1$s、%2$s、他%3$d件。削除してからもう一度実行してください。</item>
+    </plurals>
+    <plurals name="template_eligibility_unsupported_many">
+        <item quantity="other">このリール動画のツールの一部はテンプレートでサポートされていません: %1$s、%2$s、他%3$d件。</item>
+    </plurals>
+    <plurals name="text_format_language_filter_number_of_fonts">
+        <item quantity="other">フォント%1$d件</item>
+    </plurals>
+    <plurals name="thread_title_suffix_n_others">
+        <item quantity="other">…他%1$d人</item>
+    </plurals>
+    <plurals name="thread_title_x_and_n_others">
+        <item quantity="other">%1$s、他%2$d人</item>
+    </plurals>
+    <plurals name="thread_title_x_y_and_n_others">
+        <item quantity="other">%1$s、%2$s、他%3$s人</item>
+    </plurals>
+    <plurals name="thread_title_x_y_z_and_n_others">
+        <item quantity="other">%1$s、%2$s、%3$s、他%4$s人</item>
+    </plurals>
+    <plurals name="timestamp_date_at_time">
+        <item quantity="other">%1$s %2$s</item>
+    </plurals>
+    <plurals name="timestamp_today_at">
+        <item quantity="other">今日%1$s</item>
+    </plurals>
+    <plurals name="timestamp_tomorrow_at">
+        <item quantity="other">明日%1$s</item>
+    </plurals>
+    <plurals name="trending_midcard_participant_count">
+        <item quantity="other">ストーリーズ%1$s件以上</item>
+    </plurals>
+    <plurals name="trending_sheet_story_count">
+        <item quantity="other">ストーリーズ%1$s件</item>
+    </plurals>
+    <plurals name="tt_daily_limit_near_body_blocking">
+        <item quantity="other">今日はあと%1$d分%2$sを利用できます。</item>
+    </plurals>
+    <plurals name="tt_daily_limit_request_more_time_minutes">
+        <item quantity="other">%1$d分間の延長をリクエスト</item>
+    </plurals>
+    <plurals name="tt_duration_hours">
+        <item quantity="other">%1$d時間</item>
+    </plurals>
+    <plurals name="tt_duration_minutes">
+        <item quantity="other">%1$d分</item>
+    </plurals>
+    <plurals name="tt_night_mode_near_body">
+        <item quantity="other">%1$d分後に、夜遅くの追加制限が開始されます。</item>
+    </plurals>
+    <plurals name="twinbox_accept_request_dialog_title">
+        <item quantity="other">メッセージを許可しますか?</item>
+    </plurals>
+    <plurals name="unfollow_flagged_accounts_async_title">
+        <item quantity="other">アカウント%1$s件のフォローをやめています</item>
+    </plurals>
+    <plurals name="unfollow_flagged_accounts_sync_title">
+        <item quantity="other">アカウント%1$s件のフォローをやめました。</item>
+    </plurals>
+    <plurals name="unfollow_flagged_accounts_title_plu">
+        <item quantity="other">フラグされたアカウント%1$s件のフォローをやめますか？</item>
+    </plurals>
+    <plurals name="unfollow_x_following_failed">
+        <item quantity="other">これらのユーザーのフォローをやめるリクエストを完了できませんでした。後ほどもう一度実行してください。</item>
+    </plurals>
+    <plurals name="unfollow_x_following_success">
+        <item quantity="other">アカウント%1$s件のフォローをやめました</item>
+    </plurals>
+    <plurals name="unified_feedback_comments_from_fb">
+        <item quantity="other">コメント%1$s件</item>
+    </plurals>
+    <plurals name="unified_feedback_plays_from_fb">
+        <item quantity="other">再生%1$s回</item>
+    </plurals>
+    <plurals name="unified_feedback_reactions_from_fb">
+        <item quantity="other">リアクション%1$s件</item>
+    </plurals>
+    <plurals name="unified_feedback_views_from_fb">
+        <item quantity="other">閲覧%1$s回</item>
+    </plurals>
+    <plurals name="unseen_like_notification">
+        <item quantity="other">新しい「いいね！」が%1$d件あります</item>
+    </plurals>
+    <plurals name="updated_days_ago_label">
+        <item quantity="other">%1$d日前にアップデート済み</item>
+    </plurals>
+    <plurals name="updated_hours_ago_label">
+        <item quantity="other">%1$d時間前にアップデート済み</item>
+    </plurals>
+    <plurals name="updated_mins_ago_label">
+        <item quantity="other">%1$d分前に変更されました</item>
+    </plurals>
+    <plurals name="user_pay_badges_thanks_sticker_list_supporters_title">
+        <item quantity="other">サポーター%1$d人</item>
+    </plurals>
+    <plurals name="user_pay_badges_thanks_sticker_notified_supporters_number">
+        <item quantity="other">このストーリーズをシェアすると、一番最近のライブ動画のバッジサポーター%1$d人にお知らせが送信されます。見る</item>
+    </plurals>
+    <plurals name="videocall_join_multiple_blocked_user_message">
+        <item quantity="other">この通話には、あなたがブロックした%1$s、%2$s、他%3$d人が含まれています。</item>
+    </plurals>
+    <plurals name="view_count">
+        <item quantity="other">ビュー%1$d件</item>
+    </plurals>
+    <plurals name="view_x_more_replies">
+        <item quantity="other">他%1$d件の返信を見る</item>
+    </plurals>
+    <plurals name="view_x_previous_replies">
+        <item quantity="other">過去の返信%1$d件を表示</item>
+    </plurals>
+    <plurals name="voter_count_on_surfaces">
+        <item quantity="other">回答%1$s件 · 投票</item>
+    </plurals>
+    <plurals name="voter_count_on_surfaces_voted_viewer">
+        <item quantity="other">回答%1$s件・表示</item>
+    </plurals>
+    <plurals name="voters_count">
+        <item quantity="other">回答%1$s件</item>
+    </plurals>
+    <plurals name="x_and_n_others_follow_p">
+        <item quantity="other">%1$sさん、&lt;font face=sans-serif-medium>他%2$s人&lt;/font>が%3$sさんをフォローしています</item>
+    </plurals>
+    <plurals name="x_and_n_others_replied">
+        <item quantity="other">%1$s、&lt;b>他%2$s人&lt;/b>が返信しました</item>
+    </plurals>
+    <plurals name="x_and_n_others_replied_with_action">
+        <item quantity="other">%1$s、&lt;b>他%2$s人&lt;/b>が返信しました · &lt;b>返信&lt;/b></item>
+    </plurals>
+    <plurals name="x_and_n_others_voted">
+        <item quantity="other">%1$s、&lt;b>他%2$s人&lt;/b>が投票しました</item>
+    </plurals>
+    <plurals name="x_and_n_others_voted_on_surfaces">
+        <item quantity="other">%1$s、&lt;b>他%2$s人&lt;/b>が投票しました · &lt;b>投票する&lt;/b></item>
+    </plurals>
+    <plurals name="x_and_n_others_voted_on_surfaces_voted_viewer">
+        <item quantity="other">%1$s、&lt;b>他%2$s人&lt;/b>が投票しました · &lt;b>見る&lt;/b></item>
+    </plurals>
+    <plurals name="x_brand_partners">
+        <item quantity="other">ブランドパートナー%1$d件</item>
+    </plurals>
+    <plurals name="x_chats_started">
+        <item quantity="other">チャット%1$s件が開始されました</item>
+    </plurals>
+    <plurals name="x_comments_deleted">
+        <item quantity="other">コメント%1$d件が削除されました。</item>
+    </plurals>
+    <plurals name="x_days">
+        <item quantity="other">%1$s日</item>
+    </plurals>
+    <plurals name="x_days_ago">
+        <item quantity="other">%1$s日前</item>
+    </plurals>
+    <plurals name="x_days_left">
+        <item quantity="other">残り%1$s日</item>
+    </plurals>
+    <plurals name="x_hours">
+        <item quantity="other">%1$s時間</item>
+    </plurals>
+    <plurals name="x_hours_ago">
+        <item quantity="other">%1$s時間前</item>
+    </plurals>
+    <plurals name="x_hours_left">
+        <item quantity="other">残り%1$s時間</item>
+    </plurals>
+    <plurals name="x_locations">
+        <item quantity="other">所在地%1$d件</item>
+    </plurals>
+    <plurals name="x_minutes">
+        <item quantity="other">%1$s分</item>
+    </plurals>
+    <plurals name="x_minutes_ago">
+        <item quantity="other">%1$s分前</item>
+    </plurals>
+    <plurals name="x_minutes_left">
+        <item quantity="other">残り%1$s分</item>
+    </plurals>
+    <plurals name="x_new_post">
+        <item quantity="other">新規投稿%1$d件</item>
+    </plurals>
+    <plurals name="x_people">
+        <item quantity="other">%1$d人</item>
+    </plurals>
+    <plurals name="x_replies_deleted">
+        <item quantity="other">返信%1$d件が削除されました。</item>
+    </plurals>
+    <plurals name="x_seconds">
+        <item quantity="other">%1$s秒</item>
+    </plurals>
+    <plurals name="x_seconds_ago">
+        <item quantity="other">%1$s秒前</item>
+    </plurals>
+    <plurals name="x_seconds_left">
+        <item quantity="other">残り%1$s秒</item>
+    </plurals>
+    <plurals name="x_selected">
+        <item quantity="other">選択済み%1$d件</item>
+    </plurals>
+    <plurals name="x_weeks">
+        <item quantity="other">%1$s週間</item>
+    </plurals>
+    <plurals name="x_weeks_ago">
+        <item quantity="other">%1$s週間前</item>
+    </plurals>
+    <plurals name="x_weeks_left">
+        <item quantity="other">残り%1$s週</item>
+    </plurals>
+    <plurals name="x_y_and_n_others_replied">
+        <item quantity="other">%1$s、%2$s、&lt;b>他%3$s人&lt;/b>が返信しました</item>
+    </plurals>
+    <plurals name="x_y_and_n_others_replied_with_action">
+        <item quantity="other">%1$s、%2$s、&lt;b>他%3$s人&lt;/b>が返信しました · &lt;b>返信&lt;/b></item>
+    </plurals>
+    <plurals name="x_y_and_n_others_voted">
+        <item quantity="other">%1$s、%2$s、&lt;b>他%3$s人&lt;/b>が投票しました</item>
+    </plurals>
+    <plurals name="x_y_and_n_others_voted_on_surfaces">
+        <item quantity="other">%1$s、%2$s、&lt;b>他%3$s人&lt;/b>が投票しました · &lt;b>投票する&lt;/b></item>
+    </plurals>
+    <plurals name="x_y_and_n_others_voted_on_surfaces_voted_viewer">
+        <item quantity="other">%1$s、%2$s、&lt;b>他%3$s人&lt;/b>が投票しました · &lt;b>見る&lt;/b></item>
+    </plurals>
+    <plurals name="x_y_z_and_n_others_follow_p">
+        <item quantity="other">%1$sさん、%2$sさん、%3$sさん、&lt;font face=sans-serif-medium>他%4$s人&lt;/font>が%5$sさんをフォローしています</item>
+    </plurals>
+    <plurals name="xmds_bottom_section_f3_header_text">
+        <item quantity="other">他のプロフィール</item>
+    </plurals>
+    <plurals name="xpost_continuity_post_reply_count_subtitle">
+        <item quantity="other">この投稿には、Threadsで返信が%1$s件あります</item>
+    </plurals>
+    <plurals name="xpost_continuity_reel_reply_count_subtitle">
+        <item quantity="other">このリール動画には、Threadsで返信が%1$s件あります</item>
+    </plurals>
+    <plurals name="xpost_continuity_reply_count_title">
+        <item quantity="other">Threadsでの返信%1$s件を見る</item>
+    </plurals>
+    <plurals name="xpost_continuity_social_proof_others">
+        <item quantity="other">%1$s、他%2$d人がThreadsで返信しました</item>
+    </plurals>
+    <plurals name="zar_confirm_birthday_label_with_age">
+        <item quantity="other">誕生日(%1$d歳)</item>
+    </plurals>
+    <plurals name="zar_facepile_count_only">
+        <item quantity="other">フォローしている%1$d人がすでにFacebookを利用しています。</item>
+    </plurals>
+    <plurals name="zar_facepile_names_and_others">
+        <item quantity="other">フォローしている%1$s、他%2$d人がすでにFacebookを利用しています。</item>
+    </plurals>
+    <plurals name="zari_a11y_post_preview">
+        <item quantity="other">%1$sさんからの投稿、%2$s、リアクション%3$d件</item>
+    </plurals>
+</resources>

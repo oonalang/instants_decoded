@@ -1,0 +1,1933 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="add_mentioned_users_success_message">
+        <item quantity="one">Bahsetme eklendi.</item>
+        <item quantity="other">Bahsetmeler eklendi.</item>
+    </plurals>
+    <plurals name="agent_permission_requested_time_days">
+        <item quantity="other">%1$dg önce</item>
+    </plurals>
+    <plurals name="agent_permission_requested_time_hours">
+        <item quantity="other">%1$ds önce</item>
+    </plurals>
+    <plurals name="agent_permission_requested_time_minutes">
+        <item quantity="other">%1$ddk önce</item>
+    </plurals>
+    <plurals name="ai_character_memory_settings_delete_confirmation_body">
+        <item quantity="one">Orijinal mesajın sohbette kalmaya devam edecek. Yani yapay zeka, mesajını referans olarak kullanmaya devam edebilir.</item>
+        <item quantity="other">Orijinal mesajların sohbette kalmaya devam edecek. Yani yapay zeka, mesajını referans olarak kullanmaya devam edebilir.</item>
+    </plurals>
+    <plurals name="ai_chat_messages_count_text">
+        <item quantity="one">1 Mesaj</item>
+        <item quantity="other">%1$s Mesaj</item>
+    </plurals>
+    <plurals name="ai_home_chats_count">
+        <item quantity="other">%1$s mesaj</item>
+    </plurals>
+    <plurals name="ai_memory_settings_delete_confirmation_body">
+        <item quantity="one">Orijinal mesajın sohbette kalmaya devam edecek. Yani Meta AI, mesajını referans olarak kullanmaya devam edebilir.</item>
+        <item quantity="other">Orijinal mesajların sohbette kalmaya devam edecek. Yani Meta AI, mesajını referans olarak kullanmaya devam edebilir.</item>
+    </plurals>
+    <plurals name="ai_restyle_preset_usage_count_with_effect_label">
+        <item quantity="other">Efekt • %1$s hikayede kullanıldı</item>
+    </plurals>
+    <plurals name="ai_restyle_preset_usage_count_without_effect_label">
+        <item quantity="other">%1$s hikayede kullanıldı</item>
+    </plurals>
+    <plurals name="ai_subscription_multiple_delete_popup_title">
+        <item quantity="one">1 güncelleme silinsin mi?</item>
+        <item quantity="other">%1$d güncelleme silinsin mi?</item>
+    </plurals>
+    <plurals name="alt_text_popup_description">
+        <item quantity="one">Görme bozukluğu olan kişilere fotoğrafını açıkla.</item>
+        <item quantity="other">Görme bozukluğu olan kişilere fotoğraflarını açıkla.</item>
+    </plurals>
+    <plurals name="anonymous_comments_message">
+        <item quantity="one">{original_post}deki 1 yorumu gör.</item>
+        <item quantity="other">{original_post}deki %1$d yorumu gör.</item>
+    </plurals>
+    <plurals name="anonymous_likers_message">
+        <item quantity="one">{original_post}deki 1 beğenmeyi gör.</item>
+        <item quantity="other">{original_post}deki %1$d beğenmeyi gör.</item>
+    </plurals>
+    <plurals name="approve_x_comments_dialog_body">
+        <item quantity="one">1 yorum seçtin. Bir yanıtı onaylarsan asıl yorum da onaylanır.</item>
+        <item quantity="other">%1$d yorum seçtin. Bir yanıtı onaylarsan, asıl yorum da onaylanır.</item>
+    </plurals>
+    <plurals name="approve_x_comments_dialog_primary_button">
+        <item quantity="one">Yorumu Onayla</item>
+        <item quantity="other">Yorumları Onayla</item>
+    </plurals>
+    <plurals name="approve_x_comments_dialog_title">
+        <item quantity="one">1 Yorumu Onayla?</item>
+        <item quantity="other">%1$d Yorumu Onayla?</item>
+    </plurals>
+    <plurals name="approve_x_replies_dialog_title">
+        <item quantity="one">Bu yanıt onaylansın mı?</item>
+        <item quantity="other">Bu yanıtlar onaylansın mı?</item>
+    </plurals>
+    <plurals name="attachment_card_hosted_by">
+        <item quantity="other">Düzenleyen: %1$s</item>
+    </plurals>
+    <plurals name="attachment_card_hosted_by_x_y_and_n_others">
+        <item quantity="one">Düzenleyen: %1$s, %2$s ve diğer 1 kişi</item>
+        <item quantity="other">Düzenleyen: %1$s, %2$s ve diğer %3$d kişi</item>
+    </plurals>
+    <plurals name="attribution_story_template_plural_label">
+        <item quantity="other">%1$s hikaye</item>
+    </plurals>
+    <plurals name="audience_picker_members_section_title">
+        <item quantity="one">1 Kişi</item>
+        <item quantity="other">%1$d Kişi</item>
+    </plurals>
+    <plurals name="audio_mix_attribution_abbreviated">
+        <item quantity="one">%1$s ve diğer %2$d kişi</item>
+        <item quantity="other">%1$s ve %2$d diğer kişi</item>
+    </plurals>
+    <plurals name="audio_replace_sheet_headline">
+        <item quantity="one">Reels videondaki bir ses parçası artık kullanılamıyor.</item>
+        <item quantity="other">Reels videondaki ses parçaları artık kullanılamıyor.</item>
+    </plurals>
+    <plurals name="average_time_spent_hours">
+        <item quantity="other">%1$d saat</item>
+    </plurals>
+    <plurals name="average_time_spent_minutes">
+        <item quantity="other">%1$d dakika</item>
+    </plurals>
+    <plurals name="ayt_clips_gallery_max_selection_header">
+        <item quantity="one">1 fotoğraf veya video seç</item>
+        <item quantity="other">%1$d fotoğraf veya video seç</item>
+    </plurals>
+    <plurals name="barcelona_community_cards_answers_this_week">
+        <item quantity="other">%1$s yeni kart ·</item>
+    </plurals>
+    <plurals name="barcelona_community_cards_member_count_footer">
+        <item quantity="other">%1$s · %2$s üye</item>
+    </plurals>
+    <plurals name="barcelona_expand_replies">
+        <item quantity="other">%1$s yanıt</item>
+    </plurals>
+    <plurals name="barcelona_live_chat_card_joined_count">
+        <item quantity="other">%1$d kişi katıldı</item>
+    </plurals>
+    <plurals name="barcelona_magic_word_recs_reply_label">
+        <item quantity="one">Tavsiye eklendi</item>
+        <item quantity="other">Tavsiyeler eklendi</item>
+    </plurals>
+    <plurals name="barcelona_magic_word_recs_summary">
+        <item quantity="other">Yanıtlarda %1$d tavsiye:</item>
+    </plurals>
+    <plurals name="barcelona_poll_vote_row_text">
+        <item quantity="other">%1$d oy</item>
+    </plurals>
+    <plurals name="barcelona_post_like_count">
+        <item quantity="other">%1$s beğenme</item>
+    </plurals>
+    <plurals name="barcelona_search_topic_recent_post_count_label">
+        <item quantity="other">Yakınlarda %1$s gönderi</item>
+    </plurals>
+    <plurals name="barcelona_serp_topic_members_label">
+        <item quantity="other">%1$s üye</item>
+    </plurals>
+    <plurals name="basel_bottom_sheet_social_context_text_multiple_users">
+        <item quantity="other">"&lt;b>%1$s&lt;/b> ve %2$s diğer kişi Edits'te"</item>
+    </plurals>
+    <plurals name="basel_trimming_screen_time_ruler_second_label">
+        <item quantity="other">%1$d sn</item>
+    </plurals>
+    <plurals name="basketball_score_card_points">
+        <item quantity="other">Puan</item>
+    </plurals>
+    <plurals name="batch_follow_request_confirmation">
+        <item quantity="other">%1$s takip isteği onaylandı.</item>
+    </plurals>
+    <plurals name="batch_follow_request_deleted_confirmation">
+        <item quantity="other">%1$s takip isteği silindi.</item>
+    </plurals>
+    <plurals name="batch_fr_confirmation_failed">
+        <item quantity="one">Takip isteğin şu anda onaylanamadı. Daha sonra tekrar dene.</item>
+        <item quantity="other">Takip isteklerin şu anda onaylanamadı. Daha sonra tekrar dene.</item>
+    </plurals>
+    <plurals name="batch_fr_deletion_completed">
+        <item quantity="one">1 takip isteği silindi.</item>
+        <item quantity="other">%1$s takip isteği silindi.</item>
+    </plurals>
+    <plurals name="batch_fr_deletion_failed">
+        <item quantity="one">Takip isteğin şu anda silinemedi. Daha sonra tekrar dene.</item>
+        <item quantity="other">Takip isteklerin şu anda silinemedi. Daha sonra tekrar dene.</item>
+    </plurals>
+    <plurals name="batch_fr_deletion_in_progress">
+        <item quantity="one">1 takip isteği siliniyor. Bu biraz zaman alabilir.</item>
+        <item quantity="other">%1$s takip isteği siliniyor. Bu biraz zaman alabilir.</item>
+    </plurals>
+    <plurals name="batch_non_recip_follow_failed">
+        <item quantity="one">Bu kullanıcıyı takip etme isteğin yerine getirilemedi. Daha sonra tekrar dene.</item>
+        <item quantity="other">Bu kullanıcıları takip etme isteğin yerine getirilemedi. Daha sonra tekrar dene.</item>
+    </plurals>
+    <plurals name="batch_non_recip_remove_failed">
+        <item quantity="one">Bu kullanıcıyı kaldırma isteğin yerine getirilemedi. Daha sonra tekrar dene.</item>
+        <item quantity="other">Bu kullanıcıları kaldırma isteğin yerine getirilemedi. Daha sonra tekrar dene.</item>
+    </plurals>
+    <plurals name="batch_non_recip_remove_success">
+        <item quantity="one">1 takipçi kaldırıldı</item>
+        <item quantity="other">%1$s takipçi kaldırıldı</item>
+    </plurals>
+    <plurals name="blend_midcard_recommended_for_x_and_n_others">
+        <item quantity="one">%1$s ve &lt;font face=sans-serif-medium>1 diğer kişi&lt;/font> için</item>
+        <item quantity="other">%1$s ve &lt;font face=sans-serif-medium>%2$s diğer kişi&lt;/font> için</item>
+    </plurals>
+    <plurals name="blend_participants_x_y_z_and_n_others">
+        <item quantity="one">&lt;b>%1$s, %2$s, %3$s&lt;/b> ve &lt;b>1 diğer kişi&lt;/b> bu derlemeye katıldı.</item>
+        <item quantity="other">&lt;b>%1$s, %2$s, %3$s&lt;/b> ve &lt;b>%4$s diğer kişi&lt;/b> bu derlemeye katıldı.</item>
+    </plurals>
+    <plurals name="blend_recommended_for_x_and_n_others">
+        <item quantity="one">%1$s ve &lt;font face=sans-serif-medium>1 diğer kişi&lt;/font> için öneriliyor</item>
+        <item quantity="other">%1$s ve &lt;font face=sans-serif-medium>%2$s diğer kişi&lt;/font> için öneriliyor</item>
+    </plurals>
+    <plurals name="blend_recommended_for_x_y_and_n_others">
+        <item quantity="one">%1$s, %2$s ve &lt;font face=sans-serif-medium>1 diğer kişi&lt;/font> için öneriliyor</item>
+        <item quantity="other">%1$s, %2$s ve &lt;font face=sans-serif-medium>%3$s diğer kişi&lt;/font> için öneriliyor</item>
+    </plurals>
+    <plurals name="blend_recommended_for_x_y_z_and_n_others">
+        <item quantity="one">%1$s, %2$s, %3$s ve &lt;font face=sans-serif-medium>1 diğer kişi&lt;/font> için öneriliyor</item>
+        <item quantity="other">%1$s, %2$s, %3$s ve &lt;font face=sans-serif-medium>%4$s diğer kişi&lt;/font> için öneriliyor</item>
+    </plurals>
+    <plurals name="block_x_accounts_dialog_body">
+        <item quantity="one">"1 hesap seçtin. Bu hesap Instagram'da profilini, gönderilerini veya hikayeni bulamayacak."</item>
+        <item quantity="other">"%1$d hesap seçtin. Bu hesaplar Instagram'da profilini, gönderilerini veya hikayeni bulamayacak."</item>
+    </plurals>
+    <plurals name="block_x_accounts_dialog_primary_button">
+        <item quantity="one">Hesabı Engelle</item>
+        <item quantity="other">Hesapları Engelle</item>
+    </plurals>
+    <plurals name="block_x_accounts_dialog_title">
+        <item quantity="one">1 Hesabı Engelle?</item>
+        <item quantity="other">%1$d Hesabı Engelle?</item>
+    </plurals>
+    <plurals name="bloom_saved_reels_count">
+        <item quantity="other">%1$d Reels videosu</item>
+    </plurals>
+    <plurals name="bottom_sheet_music_note_save_count">
+        <item quantity="other">"%1$d kişi bu şarkıyı Spotify'a ekledi"</item>
+    </plurals>
+    <plurals name="bottom_sheet_spotify_note_save_count">
+        <item quantity="other">"%1$d kişi notundaki şarkıları Spotify'a ekledi"</item>
+    </plurals>
+    <plurals name="bugreporter_error_not_enough_characters">
+        <item quantity="other">En az %1$d karakter içeren bir açıklama gir</item>
+    </plurals>
+    <plurals name="bugreporter_error_not_enough_words">
+        <item quantity="other">Lütfen en az %1$d sözcük içeren bir açıklama gir</item>
+    </plurals>
+    <plurals name="bulk_block_confirmation_toast">
+        <item quantity="one">Hesap engellendi</item>
+        <item quantity="other">Hesaplar engellendi</item>
+    </plurals>
+    <plurals name="carrera_review_interests_add_topics_button">
+        <item quantity="other">%1$d konu ekle</item>
+    </plurals>
+    <plurals name="ccp_feed_comments_feedback_for_consumers">
+        <item quantity="other">"Facebook'tan %1$s yorum"</item>
+    </plurals>
+    <plurals name="ccp_feed_comments_feedback_for_producers">
+        <item quantity="one">"Facebook'tan %1$s yorumu görün"</item>
+        <item quantity="other">"Facebook'tan %1$s yorumu gör"</item>
+    </plurals>
+    <plurals name="ccp_feed_likes_and_reaction_feedback_for_consumers">
+        <item quantity="other">"Facebook'tan %1$s ifade"</item>
+    </plurals>
+    <plurals name="ccp_feed_likes_and_reaction_feedback_for_producers">
+        <item quantity="one">"Facebook'taki %1$s ifadeyi gör"</item>
+        <item quantity="other">"Facebook'taki %1$s ifadeyi görün"</item>
+    </plurals>
+    <plurals name="channel_label">
+        <item quantity="one">Kanal</item>
+        <item quantity="other">Kanallar</item>
+    </plurals>
+    <plurals name="channel_performance_recommended_actions_weekly_goal_completed_subtitle">
+        <item quantity="other">Bu hafta her şeyi tamamladın. Önerilen yeni işlemler için %1$s gün sonra tekrar gel.</item>
+    </plurals>
+    <plurals name="channels_context_line">
+        <item quantity="other">%1$s • %2$s üye</item>
+    </plurals>
+    <plurals name="channels_context_line_without_type">
+        <item quantity="other">%1$s üye</item>
+    </plurals>
+    <plurals name="chat_badge">
+        <item quantity="one">1 sohbet</item>
+        <item quantity="other">%1$d sohbet</item>
+    </plurals>
+    <plurals name="clips_follow_prompt_followed_by_others_you_know">
+        <item quantity="other">Tanıdığın &lt;font face=sans-serif-medium>%1$s diğer kişi&lt;/font> takip ediyor</item>
+    </plurals>
+    <plurals name="clips_follow_prompt_mutuals">
+        <item quantity="other">%1$s ortak takipçi</item>
+    </plurals>
+    <plurals name="clips_hidden_products_attribution_text">
+        <item quantity="other">%1$d ürün gizlendi</item>
+    </plurals>
+    <plurals name="clips_only_preloading_suggested_fix">
+        <item quantity="one">1 önerilen düzeltme</item>
+        <item quantity="other">%1$dönerilen düzeltme</item>
+    </plurals>
+    <plurals name="clips_question_sticker_response_count_text">
+        <item quantity="other">%1$d yanıt</item>
+    </plurals>
+    <plurals name="clips_reshare_series_episode_count">
+        <item quantity="other">%1$d bölüm</item>
+    </plurals>
+    <plurals name="clips_snippets_attribution_label">
+        <item quantity="one">{username1} tarafından oluşturulan öğeler</item>
+        <item quantity="other">{username1} ve {count} diğer kişiden öğeler</item>
+    </plurals>
+    <plurals name="clips_timeline_auto_mix_clips_remaining">
+        <item quantity="other">%1$s klip kaldı</item>
+    </plurals>
+    <plurals name="clips_timeline_auto_mix_completed_toast">
+        <item quantity="other">%1$d klipte ses güncellendi</item>
+    </plurals>
+    <plurals name="clips_timeline_auto_mix_sheet_adjust_volume">
+        <item quantity="other">%1$d klipte ses düzeyini ayarla</item>
+    </plurals>
+    <plurals name="clips_timeline_auto_mix_sheet_remove_noise">
+        <item quantity="other">%1$d klipte gürültüyü gider</item>
+    </plurals>
+    <plurals name="clips_timeline_block_pick_count_msg">
+        <item quantity="other">Bu kombinasyonu kullanmak için %1$d içerik seç</item>
+    </plurals>
+    <plurals name="clips_timeline_bottomsheet_suggested_fix">
+        <item quantity="other">%1$s önerilen düzeltme</item>
+    </plurals>
+    <plurals name="clips_watch_full_video_view_count">
+        <item quantity="other">%1$s görüntüleme</item>
+    </plurals>
+    <plurals name="collaborators_and_n_others">
+        <item quantity="other">ve &lt;b>%1$s %2$sdiğer kişi&lt;/b></item>
+    </plurals>
+    <plurals name="collaborators_w_and_n_others">
+        <item quantity="other">%1$s ve &lt;b>%2$s %3$sdiğer&lt;/b></item>
+    </plurals>
+    <plurals name="collection_post_count">
+        <item quantity="one">1 gönderi</item>
+        <item quantity="other">%1$d gönderi</item>
+    </plurals>
+    <plurals name="comment_badge">
+        <item quantity="one">1 Yorum</item>
+        <item quantity="other">%1$d Yorum</item>
+    </plurals>
+    <plurals name="comment_prompt_interactive_cta_reply_count">
+        <item quantity="other">%1$s yanıt</item>
+    </plurals>
+    <plurals name="comment_prompt_reply_count">
+        <item quantity="other">Yanıtla · %1$s yanıt</item>
+    </plurals>
+    <plurals name="commented_by_x_and_n_others">
+        <item quantity="one">%1$s ve &lt;b>1 diğer kişi&lt;/b> yorum yaptı</item>
+        <item quantity="other">%1$s ve &lt;b>%2$s diğer kişi&lt;/b> yorum yaptı</item>
+    </plurals>
+    <plurals name="commented_by_x_y_z_and_n_others">
+        <item quantity="one">%1$s, %2$s, %3$s ve &lt;b>1 diğer kişi&lt;/b> yorum yaptı</item>
+        <item quantity="other">%1$s, %2$s, %3$s ve &lt;b>%4$s diğer kişi&lt;/b> yorum yaptı</item>
+    </plurals>
+    <plurals name="commerce_page_free_returns_within_days">
+        <item quantity="other">%1$d gün içinde &lt;b>ücretsiz iade&lt;/b></item>
+    </plurals>
+    <plurals name="commerce_page_grid_tile_color_count">
+        <item quantity="other">%1$d renk</item>
+    </plurals>
+    <plurals name="commerce_page_merchant_follower_count">
+        <item quantity="other">· %1$s takipçi</item>
+    </plurals>
+    <plurals name="commerce_page_promo_ends_in_days">
+        <item quantity="other">%1$d gün içinde bitiyor</item>
+    </plurals>
+    <plurals name="commerce_page_reviews_count">
+        <item quantity="other">%1$d değerlendirme</item>
+    </plurals>
+    <plurals name="commerce_page_reviews_star_count">
+        <item quantity="other">%1$d yıldız</item>
+    </plurals>
+    <plurals name="commerce_page_seller_follower_count">
+        <item quantity="other">%1$s takipçi</item>
+    </plurals>
+    <plurals name="countdown_sticker_day">
+        <item quantity="other">gün</item>
+    </plurals>
+    <plurals name="countdown_sticker_hour">
+        <item quantity="other">saat</item>
+    </plurals>
+    <plurals name="countdown_sticker_minute">
+        <item quantity="other">dakika</item>
+    </plurals>
+    <plurals name="countdown_sticker_month">
+        <item quantity="other">ay</item>
+    </plurals>
+    <plurals name="countdown_sticker_second">
+        <item quantity="other">saniye</item>
+    </plurals>
+    <plurals name="countdown_timer_days_remaining">
+        <item quantity="other">%1$d gün içinde sona eriyor</item>
+    </plurals>
+    <plurals name="cutout_anything_sticker_not_saved_due_to_max_saved_limit_description">
+        <item quantity="other">En fazla %1$s özel çıkartma kaydedebilirsin</item>
+    </plurals>
+    <plurals name="cutouts_multi_attribution_sheet_option">
+        <item quantity="one">Kesim çıkartmasını gör</item>
+        <item quantity="other">Kesim çıkartmalarını gör</item>
+    </plurals>
+    <plurals name="desktop_browser_tasks_count">
+        <item quantity="other">%1$d tarayıcı görevi</item>
+    </plurals>
+    <plurals name="dialog_user_bulk_unblocked_title">
+        <item quantity="other">%1$d hesabın engellemesi kaldırıldı</item>
+    </plurals>
+    <plurals name="direct_activity_indicator_seen_by_count">
+        <item quantity="other">%1$s kişi gördü</item>
+    </plurals>
+    <plurals name="direct_add_member_dialog_message_without_all">
+        <item quantity="one">%1$s bu konuşmadaki önceki mesajları görecek.</item>
+        <item quantity="other">Bu konuşmadaki önceki mesajları göreceklerdir.</item>
+    </plurals>
+    <plurals name="direct_blocked_users_in_channel_title">
+        <item quantity="one">Engellediğin biri bu kanalda</item>
+        <item quantity="other">Engellediğin %1$d hesap bu kanalda</item>
+    </plurals>
+    <plurals name="direct_blocked_users_in_community_chat_title">
+        <item quantity="one">Engellediğin biri bu sohbette</item>
+        <item quantity="other">Engellediğin %1$d hesap bu sohbette</item>
+    </plurals>
+    <plurals name="direct_blocked_users_in_group_title">
+        <item quantity="one">Engellediğin biri bu sohbette</item>
+        <item quantity="other">Engellediğin %1$d hesap bu sohbette</item>
+    </plurals>
+    <plurals name="direct_broadcast_chats_max_collaborators_message">
+        <item quantity="one">Bir kanalda aynı anda en fazla %1$d katkıda bulunan olabilir.</item>
+        <item quantity="other">Bir kanalda aynı anda sadece %1$d katkıda bulunan olabilir.</item>
+    </plurals>
+    <plurals name="direct_community_chat_join_requests">
+        <item quantity="one">Sohbete katılma isteği gönder (%1$s)</item>
+        <item quantity="other">Sohbete katılma istekleri (%1$s)</item>
+    </plurals>
+    <plurals name="direct_community_chat_sticker_subtitle">
+        <item quantity="other">Topluluk sohbeti • %1$s üye</item>
+    </plurals>
+    <plurals name="direct_community_chat_waitlist">
+        <item quantity="other">Bekleme Listesi (%1$s)</item>
+    </plurals>
+    <plurals name="direct_cutout_stickers_deletion_dialog_message">
+        <item quantity="one">Başkalarının bu çıkartmayla oluşturduğu tüm Reels videoları ve hikayeler silinecek. Oluşturduğun Reels videoları ve hikayeler silinmeyecek ama bu çıkartmaya bir daha erişemeyecek ve çıkartmayı kullanamayacaksın.</item>
+        <item quantity="other">Başkalarının bu çıkartmalarla oluşturduğu tüm Reels videoları ve hikayeler silinecek. Senin oluşturduğun Reels videoları ve hikayeler silinmeyecek ama bu çıkartmalara bir daha erişemeyecek ve kullanamayacaksın.</item>
+    </plurals>
+    <plurals name="direct_cutout_stickers_deletion_dialog_title">
+        <item quantity="one">Çıkartma silinsin mi?</item>
+        <item quantity="other">%1$d çıkartma silinsin mi?</item>
+    </plurals>
+    <plurals name="direct_cutout_stickers_deletion_failed">
+        <item quantity="other">%1$d çıkartma silinemedi. Tekrar dene.</item>
+    </plurals>
+    <plurals name="direct_delete_message_toast">
+        <item quantity="other">%1$d mesaj senin için silindi.</item>
+    </plurals>
+    <plurals name="direct_digest_is_active_x_hours_ago">
+        <item quantity="one">1s önce aktifti</item>
+        <item quantity="other">%1$ds önce aktifti</item>
+    </plurals>
+    <plurals name="direct_digest_is_active_x_mins_ago">
+        <item quantity="one">1d önce aktifti</item>
+        <item quantity="other">%1$dd önce aktifti</item>
+    </plurals>
+    <plurals name="direct_faq_import_bottom_button_footer">
+        <item quantity="one">En fazla 1 soru seç</item>
+        <item quantity="other">En fazla %1$d soru seç</item>
+    </plurals>
+    <plurals name="direct_faq_import_max_limit_reached_message">
+        <item quantity="one">"1'den fazla soru aktaramazsın"</item>
+        <item quantity="other">En fazla %1$d soru aktarabilirsin</item>
+    </plurals>
+    <plurals name="direct_feature_limits_blocked_composer_title_days">
+        <item quantity="other">%1$s Gün Boyunca Mesaj Gönderemezsin</item>
+    </plurals>
+    <plurals name="direct_feature_limits_blocked_composer_title_hours">
+        <item quantity="other">%1$s Saat Boyunca Mesaj Gönderemezsin</item>
+    </plurals>
+    <plurals name="direct_fragment_broadcast_chats_members_subtitle">
+        <item quantity="other">%1$s üye</item>
+    </plurals>
+    <plurals name="direct_frequently_asked_questions_headline_in_feed">
+        <item quantity="one">Sıkça sorulan soru</item>
+        <item quantity="other">Sıkça sorulan sorular</item>
+    </plurals>
+    <plurals name="direct_inbox_discovery_channels_custom_snippet_social_context">
+        <item quantity="one">%1$s ve 1 diğer üye katıldı</item>
+        <item quantity="other">%1$s ve %2$s üye katıldı</item>
+    </plurals>
+    <plurals name="direct_max_recipients_reached_body">
+        <item quantity="other">Bir gruba katılabilecek toplam kişi sayısı %1$s. Bu grubu kurmayı tamamlamak için lütfen kendin dahil kişi sayısını %1$s ile sınırlandır.</item>
+    </plurals>
+    <plurals name="direct_media_composer_send_button_description">
+        <item quantity="one">Gönder</item>
+        <item quantity="other">Gönder (%1$s)</item>
+    </plurals>
+    <plurals name="direct_message_pending_secondary_title">
+        <item quantity="other">Süresi %1$s gün sonra dolacak</item>
+    </plurals>
+    <plurals name="direct_messages">
+        <item quantity="one">1 mesaj</item>
+        <item quantity="other">%1$d mesaj</item>
+    </plurals>
+    <plurals name="direct_notification_summary_more_messages">
+        <item quantity="other">%1$d mesaj daha</item>
+    </plurals>
+    <plurals name="direct_pending_group_messages_banner_expired">
+        <item quantity="one">%1$s eklendikten sonraki 7 gün içinde sizi takip etmediği için çıkarıldı.</item>
+        <item quantity="other">%1$s eklendikten sonraki 7 gün içinde sizi takip etmedikleri için çıkarıldı.</item>
+    </plurals>
+    <plurals name="direct_pending_group_messages_banner_pending">
+        <item quantity="other">%1$s beklemede. Sizi takip etmezse 7 gün içinde çıkarılacak. Kendisini takip etmeniz iyi olabilir.</item>
+    </plurals>
+    <plurals name="direct_pending_requests_action_bar">
+        <item quantity="other">%1$d istek</item>
+    </plurals>
+    <plurals name="direct_permissions_choice_delete_revamp_bottom_sheet_body">
+        <item quantity="one">Ayrıca bu sohbetteki yeni mesajları otomatik olarak gizlenen istekler klasörüne göndererek de gizleyebilirsin.</item>
+        <item quantity="other">Ayrıca bu sohbetlerdeki yeni mesajları otomatik olarak gizlenen istekler klasörüne göndererek de gizleyebilirsin.</item>
+    </plurals>
+    <plurals name="direct_permissions_choice_delete_revamp_bottom_sheet_body_spam">
+        <item quantity="one">Bu sohbetteki yeni mesajları otomatik olarak spam klasörüne göndererek de gizleyebilirsin.</item>
+        <item quantity="other">Bu sohbetlerdeki yeni mesajları otomatik olarak spam klasörüne göndererek de gizleyebilirsin.</item>
+    </plurals>
+    <plurals name="direct_permissions_choice_delete_revamp_bottom_sheet_title">
+        <item quantity="one">Mesaj isteğini sil?</item>
+        <item quantity="other">Mesaj isteklerini sil?</item>
+    </plurals>
+    <plurals name="direct_permissions_choice_delete_x_chats">
+        <item quantity="one">Sohbeti kalıcı olarak sil?</item>
+        <item quantity="other">%1$d sohbeti kalıcı olarak sil?</item>
+    </plurals>
+    <plurals name="direct_permissions_inviter_follower_count_with_string_parameter">
+        <item quantity="one">1 takipçi</item>
+        <item quantity="other">%1$s takipçi</item>
+    </plurals>
+    <plurals name="direct_poll_message_total_votes_text">
+        <item quantity="other">%1$s oy</item>
+    </plurals>
+    <plurals name="direct_scheduled_message_bar_header">
+        <item quantity="other">Planlanmış %1$d mesaj</item>
+    </plurals>
+    <plurals name="direct_search_see_all_threads">
+        <item quantity="other">Tümünü gör (%1$d)</item>
+    </plurals>
+    <plurals name="direct_thread_agents_requests_title">
+        <item quantity="other">"Muse'ların katılması için istekler (%1$d)"</item>
+    </plurals>
+    <plurals name="direct_thread_agents_section_title">
+        <item quantity="other">Muse temsilcileri (%1$d)</item>
+    </plurals>
+    <plurals name="direct_thread_n_new_messages">
+        <item quantity="one">1 yeni mesaj</item>
+        <item quantity="other">%1$d yeni mesaj</item>
+    </plurals>
+    <plurals name="direct_thread_n_unwatched_reels">
+        <item quantity="one">1 izlenmemiş Reels videosu</item>
+        <item quantity="other">%1$d izlenmemiş Reels videosu</item>
+    </plurals>
+    <plurals name="direct_threads">
+        <item quantity="one">1 sohbet</item>
+        <item quantity="other">%1$d sohbet</item>
+    </plurals>
+    <plurals name="direct_welcome_message_edit_character_limit_reached_error">
+        <item quantity="one">Karşılama mesajı 1 karakterle sınırlıdır.</item>
+        <item quantity="other">Karşılama mesajı %1$d karakterle sınırlıdır.</item>
+    </plurals>
+    <plurals name="distribution_chart_views_text">
+        <item quantity="other">%1$s görüntüleme</item>
+    </plurals>
+    <plurals name="dmm_after_viewed_action_log_turn_on_message_expiration_duration_days_for_after_send_messages">
+        <item quantity="other">Yeni mesajlar gönderildikten %1$d gün sonra kaybolacak.</item>
+    </plurals>
+    <plurals name="dmm_after_viewed_action_log_turn_on_message_expiration_duration_days_for_after_viewed_messages">
+        <item quantity="other">Yeni mesajlar ve ifadeler herkes mesaj ve ifadeleri gördükten %1$d gün sonra kaybolacak.</item>
+    </plurals>
+    <plurals name="dmm_after_viewed_action_log_turn_on_message_expiration_duration_hours_for_after_send_messages">
+        <item quantity="other">Yeni mesajlar gönderildikten %1$d saat sonra kaybolacak.</item>
+    </plurals>
+    <plurals name="dmm_after_viewed_action_log_turn_on_message_expiration_duration_hours_for_after_viewed_messages">
+        <item quantity="other">Yeni mesajlar ve ifadeler herkes mesaj ve ifadeleri gördükten %1$d saat sonra kaybolacak.</item>
+    </plurals>
+    <plurals name="dmm_after_viewed_action_log_turn_on_message_expiration_duration_minutes_for_after_send_messages">
+        <item quantity="other">Yeni mesajlar gönderildikten %1$d dakika sonra kaybolacak.</item>
+    </plurals>
+    <plurals name="dmm_after_viewed_action_log_turn_on_message_expiration_duration_minutes_for_after_viewed_messages">
+        <item quantity="other">Yeni mesajlar ve ifadeler herkes mesaj ve ifadeleri gördükten %1$d dakika sonra kaybolacak.</item>
+    </plurals>
+    <plurals name="dmm_after_viewed_action_log_turn_on_message_expiration_duration_seconds_for_after_send_messages">
+        <item quantity="other">Yeni mesajlar gönderildikten %1$d saniye sonra kaybolacak.</item>
+    </plurals>
+    <plurals name="dmm_after_viewed_action_log_turn_on_message_expiration_duration_seconds_for_after_viewed_messages">
+        <item quantity="other">Yeni mesajlar ve ifadeler herkes mesaj ve ifadeleri gördükten %1$d saniye sonra kaybolacak.</item>
+    </plurals>
+    <plurals name="ends_in">
+        <item quantity="other">%1$s içinde sona eriyor</item>
+    </plurals>
+    <plurals name="ends_on">
+        <item quantity="other">%1$s tarihinde sona eriyor</item>
+    </plurals>
+    <plurals name="event_join_requests_banner_body">
+        <item quantity="other">Bu grup sohbetine katılmak için %1$d istek.</item>
+    </plurals>
+    <plurals name="exo_controls_fastforward_by_amount_description">
+        <item quantity="one">%d saniye ileri sar</item>
+        <item quantity="other">%d saniye ileri sar</item>
+    </plurals>
+    <plurals name="exo_controls_rewind_by_amount_description">
+        <item quantity="one">%d saniye geri sar</item>
+        <item quantity="other">%d saniye geri sar</item>
+    </plurals>
+    <plurals name="feed_products_hidden_row">
+        <item quantity="other">%1$d ürün bu gönderiden gizlendi</item>
+    </plurals>
+    <plurals name="feed_shopping_pill_shop_products">
+        <item quantity="other">Ürün satın al</item>
+    </plurals>
+    <plurals name="find_similar_detected_products">
+        <item quantity="other">%1$d ürün saptandı</item>
+    </plurals>
+    <plurals name="follow_badge">
+        <item quantity="one">1 Takip</item>
+        <item quantity="other">%1$d Takip</item>
+    </plurals>
+    <plurals name="follow_count">
+        <item quantity="one">1 Takip</item>
+        <item quantity="other">%1$d Takip</item>
+    </plurals>
+    <plurals name="followed_by_x_and_n_others">
+        <item quantity="one">%1$s ve &lt;font face=sans-serif-medium>1 diğer kişi&lt;/font> takip ediyor</item>
+        <item quantity="other">%1$s ve &lt;font face=sans-serif-medium>%2$s diğer kişi&lt;/font> takip ediyor</item>
+    </plurals>
+    <plurals name="followed_by_x_plus_n">
+        <item quantity="one">%1$s +1 kişi takip ediyor</item>
+        <item quantity="other">%1$s +%2$s kişi takip ediyor</item>
+    </plurals>
+    <plurals name="followed_by_x_plus_n_others">
+        <item quantity="one">%1$s&lt;font face=sans-serif-medium>+1 diğer kişi&lt;/font> takip ediyor</item>
+        <item quantity="other">%1$s ve &lt;font face=sans-serif-medium> +%2$s diğer kişi&lt;/font> takip ediyor</item>
+    </plurals>
+    <plurals name="followed_by_x_y_and_n_others">
+        <item quantity="one">%1$s, %2$s ve &lt;font face=sans-serif-medium>1 diğer kişi&lt;/font> takip ediyor</item>
+        <item quantity="other">%1$s, %2$s ve &lt;font face=sans-serif-medium>%3$s diğer kişi&lt;/font> takip ediyor</item>
+    </plurals>
+    <plurals name="followed_by_x_y_z_and_n_others">
+        <item quantity="one">%1$s, %2$s, %3$s ve &lt;font face=sans-serif-medium>1 diğer kişi&lt;/font> takip ediyor</item>
+        <item quantity="other">%1$s, %2$s, %3$s ve &lt;font face=sans-serif-medium>%4$s diğer kişi&lt;/font> takip ediyor</item>
+    </plurals>
+    <plurals name="followers_with_count">
+        <item quantity="one">%1$s takipçi</item>
+        <item quantity="other">%1$s Takipçi</item>
+    </plurals>
+    <plurals name="following_tab_limited_list_footer_text">
+        <item quantity="other">Ve &lt;b>%1$s diğer kişi&lt;/b></item>
+    </plurals>
+    <plurals name="friend_apps_instants_new_count">
+        <item quantity="other">%1$d yeni</item>
+    </plurals>
+    <plurals name="friend_apps_notes_new_count">
+        <item quantity="other">%1$d yeni</item>
+    </plurals>
+    <plurals name="friend_map_event_liked_by_formatted_count">
+        <item quantity="other">%1$s kişi beğendi</item>
+    </plurals>
+    <plurals name="friend_map_event_liked_by_username_and_others">
+        <item quantity="other">%1$s + %2$s diğer kişi beğendi</item>
+    </plurals>
+    <plurals name="full_screen_reel_reshare_attribution_others_label">
+        <item quantity="other">%1$s ve %2$d diğer kişi</item>
+    </plurals>
+    <plurals name="gallery_formats_picker_edit_selection_n_photos">
+        <item quantity="other">%1$d fotoğraf</item>
+    </plurals>
+    <plurals name="gallery_formats_picker_edit_selection_n_photos_one_video">
+        <item quantity="other">%1$d fotoğraf ve 1 video</item>
+    </plurals>
+    <plurals name="gallery_formats_picker_edit_selection_n_videos">
+        <item quantity="other">%1$d video</item>
+    </plurals>
+    <plurals name="gallery_formats_picker_edit_selection_one_photo_n_videos">
+        <item quantity="other">1 fotoğraf ve %1$d video</item>
+    </plurals>
+    <plurals name="gallery_reframe_replace_x_clips">
+        <item quantity="other">%1$d klibi değiştir</item>
+    </plurals>
+    <plurals name="gallery_unplayable_media_some_left_message">
+        <item quantity="other">%1$d video bu cihazda düzenlenemiyor ve kaldırıldı. Diğer içeriklerin yine de eklenecek.</item>
+    </plurals>
+    <plurals name="game_hub_catalog_play_count">
+        <item quantity="other">%1$s oynatım</item>
+    </plurals>
+    <plurals name="game_hub_high_score">
+        <item quantity="other">Yüksek skor: %1$s puan</item>
+    </plurals>
+    <plurals name="granted_extension_time_hours">
+        <item quantity="other">%1$d saat daha</item>
+    </plurals>
+    <plurals name="granted_extension_time_minutes">
+        <item quantity="other">%1$d dakika daha</item>
+    </plurals>
+    <plurals name="grid_carousel_n_photos_one_video">
+        <item quantity="other">"%3$d. Satır, %4$d. Sütunda %2$s'dan %1$d fotoğraf 1 video"</item>
+    </plurals>
+    <plurals name="grid_carousel_one_photo_n_videos">
+        <item quantity="other">"%3$d. Satır, %4$d. Sütunda %2$s'dan 1 fotoğraf %1$d video"</item>
+    </plurals>
+    <plurals name="group_follower_heading">
+        <item quantity="one">1 takipçi</item>
+        <item quantity="other">%1$s takipçi</item>
+    </plurals>
+    <plurals name="group_link_preview_subscribers">
+        <item quantity="other">%1$d abone</item>
+    </plurals>
+    <plurals name="hall_pass_followers_count">
+        <item quantity="one">1 takipçi</item>
+        <item quantity="other">%1$d takipçi</item>
+    </plurals>
+    <plurals name="hatch_agent_permission_checkout_expires_in_hours">
+        <item quantity="other">Süresi %1$d saat sonra doluyor</item>
+    </plurals>
+    <plurals name="hatch_agent_permission_checkout_expires_in_minutes">
+        <item quantity="other">Süresi %1$d dakika sonra doluyor</item>
+    </plurals>
+    <plurals name="hatch_agent_permission_composer_review">
+        <item quantity="one">Bir görevin gözden geçirilmesi gerekiyor</item>
+        <item quantity="other">%1$d görevin gözden geçirilmesi gerekiyor</item>
+    </plurals>
+    <plurals name="hatch_agent_permission_flight_passenger_count">
+        <item quantity="other">%1$d yolcu</item>
+    </plurals>
+    <plurals name="hatch_agent_permission_pending_card_text">
+        <item quantity="other">%1$d görevin gözden geçirilmesi gerekiyor</item>
+    </plurals>
+    <plurals name="hatch_agent_permission_shopify_item_count">
+        <item quantity="one">%1$d içerik</item>
+        <item quantity="other">%1$d ürün</item>
+    </plurals>
+    <plurals name="hatch_chat_inbox_unread">
+        <item quantity="other">%1$d okunmamış mesaj</item>
+    </plurals>
+    <plurals name="hatch_connector_catalog_custom_count">
+        <item quantity="other">%1$d konektör</item>
+    </plurals>
+    <plurals name="hatch_facepile_one_friend_and_others">
+        <item quantity="other">"%1$s ve %2$d diğer kişi Muse'da."</item>
+    </plurals>
+    <plurals name="hatch_facepile_three_friends_and_others">
+        <item quantity="other">"%1$s, %2$s, %3$s ve %4$d diğer kişi Muse'da."</item>
+    </plurals>
+    <plurals name="hatch_facepile_two_friends_and_others">
+        <item quantity="other">"%1$s, %2$s ve %3$d diğer kişi Muse'da."</item>
+    </plurals>
+    <plurals name="hatch_flight_details_carry_on_bags">
+        <item quantity="other">%1$d el bagajı</item>
+    </plurals>
+    <plurals name="hatch_flight_details_checked_bags">
+        <item quantity="other">%1$d uçak altı bagaj</item>
+    </plurals>
+    <plurals name="hatch_flight_stops">
+        <item quantity="other">%1$d durak</item>
+    </plurals>
+    <plurals name="hatch_generic_list_flight_stops">
+        <item quantity="other">%1$d durak</item>
+    </plurals>
+    <plurals name="hatch_image_options_multi_selection_message">
+        <item quantity="one">Seçenek %1$s</item>
+        <item quantity="other">Seçenekler %1$s</item>
+    </plurals>
+    <plurals name="hatch_image_options_use_images">
+        <item quantity="one">%1$d görsel kullan</item>
+        <item quantity="other">%1$d görseli kullan</item>
+    </plurals>
+    <plurals name="hatch_pdp_returns_free_for_days">
+        <item quantity="other">%1$d gün boyunca ücretsiz iade</item>
+    </plurals>
+    <plurals name="hatch_pdp_returns_window">
+        <item quantity="other">%1$d gün iade süresi</item>
+    </plurals>
+    <plurals name="hatch_permission_expiry_hours">
+        <item quantity="other">Geçici kartın süresi %1$d saat sonra doluyor</item>
+    </plurals>
+    <plurals name="hatch_product_items_count">
+        <item quantity="one">%1$d içerik</item>
+        <item quantity="other">%1$d ürün</item>
+    </plurals>
+    <plurals name="hatch_shopping_cart_item_count">
+        <item quantity="one">%1$d içerik</item>
+        <item quantity="other">%1$d ürün</item>
+    </plurals>
+    <plurals name="highlight_unseen_count">
+        <item quantity="one">1 yeni öne çıkan</item>
+        <item quantity="other">%1$d yeni öne çıkan</item>
+    </plurals>
+    <plurals name="highlight_update_text">
+        <item quantity="other">Öne çıkanlara eklendi</item>
+    </plurals>
+    <plurals name="horizontal_notification_text">
+        <item quantity="other">%1$d bildirim</item>
+    </plurals>
+    <plurals name="igd_inbox_thread_batch_deletion_snack_bar_message">
+        <item quantity="one">Sohbet silindi.</item>
+        <item quantity="other">Sohbetler silindi.</item>
+    </plurals>
+    <plurals name="igds_carousel_dot_position">
+        <item quantity="other">Sayfa %1$d/%2$d</item>
+    </plurals>
+    <plurals name="iglive_audience_mode_close_friends_edit_option_close_friends_added">
+        <item quantity="other">%1$d kişi</item>
+    </plurals>
+    <plurals name="iglive_chain_preview_main_text_with_guest">
+        <item quantity="one">%1$s ve 1 diğer kişi Canlı Yayında</item>
+        <item quantity="other">%1$s ve %2$d diğer kişi Canlı yayında</item>
+    </plurals>
+    <plurals name="iglive_chain_preview_whos_watching_text">
+        <item quantity="other">%1$d kişi izliyor</item>
+    </plurals>
+    <plurals name="iglive_gift_goal_gift_price">
+        <item quantity="other">%1$d Yıldız</item>
+    </plurals>
+    <plurals name="iglive_leaderboard_facepile_description">
+        <item quantity="other">%1$s kişi izliyor</item>
+    </plurals>
+    <plurals name="iglive_presence_text">
+        <item quantity="other">%1$d takipçi şimdi aktif</item>
+    </plurals>
+    <plurals name="impression_count">
+        <item quantity="one">1 gösterim</item>
+        <item quantity="other">%1$d gösterim</item>
+    </plurals>
+    <plurals name="inbox_folder_request_thread_move_dialog_title">
+        <item quantity="one">"%1$s'dan gelen mesajları şuraya taşı:"</item>
+        <item quantity="other">Gruptaki mesajları şuraya taşı:</item>
+    </plurals>
+    <plurals name="insights_hidden_products_body">
+        <item quantity="one">Bu ürün, içeriğinde görünmediği için gizlendi. Bir dahaki sefere, insanların dokunup satın alabilmesi için sadece öne çıkardığın ürünleri ekle. %1$s</item>
+        <item quantity="other">Bu ürünler, içeriğinde görünmedikleri için gizlendi. Bir dahaki sefere, insanların dokunup satın alabilmesi için sadece öne çıkardığın ürünleri ekle. %1$s</item>
+    </plurals>
+    <plurals name="insights_hidden_products_title">
+        <item quantity="one">Gizlenen ürünü gözden geçir</item>
+        <item quantity="other">Gizlenen ürünleri gözden geçir</item>
+    </plurals>
+    <plurals name="lead_ad_otp_screen_code_resend_countdown">
+        <item quantity="one">1 saniye sonra yeni bir kod gönderilebilir.</item>
+        <item quantity="other">%1$d saniye sonra yeni bir kod gönderilebilir.</item>
+    </plurals>
+    <plurals name="lead_ad_post_submission_otp_screen_code_resend_countdown">
+        <item quantity="one">Kod almadın mı? 1 saniye sonra tekrar gönderebilirsin.</item>
+        <item quantity="other">Kod almadın mı? %1$d saniye sonra tekrar gönderebilirsin.</item>
+    </plurals>
+    <plurals name="lead_ad_whatsapp_otp_screen_code_resend_countdown">
+        <item quantity="one">Kod almadın mı? 1 saniye sonra tekrar gönderebilir veya başka bir doğrulama yöntemi seçebilirsin.</item>
+        <item quantity="other">Kod almadın mı? %1$d saniye sonra tekrar gönderebilir veya başka bir doğrulama yöntemi seçebilirsin.</item>
+    </plurals>
+    <plurals name="lead_ads_multi_submit_continue_with_businesses_button">
+        <item quantity="other">%1$d işletmeyle devam et</item>
+    </plurals>
+    <plurals name="lead_gen_consumer_form_discard_confirmation_steps_left">
+        <item quantity="other">Tamamlanacak %1$d adım kaldı</item>
+    </plurals>
+    <plurals name="like_badge">
+        <item quantity="one">1 Beğenme</item>
+        <item quantity="other">%1$d Beğenme</item>
+    </plurals>
+    <plurals name="like_count">
+        <item quantity="one">1 beğenme</item>
+        <item quantity="other">%1$d beğenme</item>
+    </plurals>
+    <plurals name="liked_by_x_and_n_others">
+        <item quantity="one">%1$s ve &lt;font face=sans-serif-medium>1 diğer kişi&lt;/font> beğendi</item>
+        <item quantity="other">%1$s ve &lt;font face=sans-serif-medium>%2$s diğer kişi&lt;/font> beğendi</item>
+    </plurals>
+    <plurals name="liked_by_x_plus_n">
+        <item quantity="one">%1$s +1 kişi beğendi</item>
+        <item quantity="other">%1$s +%2$s kişi beğendi</item>
+    </plurals>
+    <plurals name="liked_by_x_y_and_n_others">
+        <item quantity="one">%1$s, %2$s ve &lt;font face=sans-serif-medium>1 diğer kişi&lt;/font> beğendi</item>
+        <item quantity="other">%1$s, %2$s ve &lt;font face=sans-serif-medium>%3$s diğer kişi&lt;/font> beğendi</item>
+    </plurals>
+    <plurals name="liked_by_x_y_z_and_n_others">
+        <item quantity="one">%1$s, %2$s, %3$s ve &lt;font face=sans-serif-medium>1 diğer kişi&lt;/font> beğendi</item>
+        <item quantity="other">%1$s, %2$s, %3$s ve &lt;font face=sans-serif-medium>%4$s diğer kişi&lt;/font> beğendi</item>
+    </plurals>
+    <plurals name="limits_plus_reminder_day_unit">
+        <item quantity="other">gün</item>
+    </plurals>
+    <plurals name="limits_plus_reminder_week_unit">
+        <item quantity="other">hafta</item>
+    </plurals>
+    <plurals name="limits_plus_when_row_subtext_day">
+        <item quantity="one">1 gün sonra</item>
+        <item quantity="other">%1$d gün sonra</item>
+    </plurals>
+    <plurals name="limits_plus_when_row_subtext_week">
+        <item quantity="one">1 hafta sonra</item>
+        <item quantity="other">%1$d hafta sonra</item>
+    </plurals>
+    <plurals name="live_in_reels_watching_now_social_context">
+        <item quantity="other">%1$s kişi şu anda izliyor</item>
+    </plurals>
+    <plurals name="live_preview_in_reels_viewer_count_social_context">
+        <item quantity="other">%1$s kişi şu anda izliyor</item>
+    </plurals>
+    <plurals name="live_question_like_count">
+        <item quantity="one">1 beğenme</item>
+        <item quantity="other">%1$d beğenme</item>
+    </plurals>
+    <plurals name="live_serp_tile_viewer_description">
+        <item quantity="one">%1$s, %2$d görüntüleyen</item>
+        <item quantity="other">%1$s, %2$d izleyici</item>
+    </plurals>
+    <plurals name="location_list_title">
+        <item quantity="other">%1$d Yer</item>
+    </plurals>
+    <plurals name="longform_upload_failed_clips_mismatch">
+        <item quantity="other">%1$d klip, bu videoda olmayan görüntüler içeriyor. %2$s</item>
+    </plurals>
+    <plurals name="longform_upload_failed_reels_unavailable">
+        <item quantity="other">%1$d Reels videosu eklenemedi</item>
+    </plurals>
+    <plurals name="longform_upload_posted_reels_linked">
+        <item quantity="other">%1$d Reels videosu paylaşıldı</item>
+    </plurals>
+    <plurals name="longform_upload_uploading_video_with_reels">
+        <item quantity="other">Videon ve %1$d Reels videon yükleniyor</item>
+    </plurals>
+    <plurals name="loot_canvas_item_detail_added_by_friends">
+        <item quantity="other">%1$d arkadaşın ekledi</item>
+    </plurals>
+    <plurals name="loot_inventory_added_by_count">
+        <item quantity="other">%1$d kişi ekledi</item>
+    </plurals>
+    <plurals name="madrid_connections_follow_all">
+        <item quantity="other">Tümünü takip et (%1$d)</item>
+    </plurals>
+    <plurals name="madrid_connections_follow_selected">
+        <item quantity="other">Takip et (%1$d)</item>
+    </plurals>
+    <plurals name="madrid_ig_request_mutual_connections_count">
+        <item quantity="other">%1$d ortak bağlantı</item>
+    </plurals>
+    <plurals name="madrid_ig_request_mutual_followers_count">
+        <item quantity="other">%1$d ortak takipçi</item>
+    </plurals>
+    <plurals name="madrid_ig_request_mutual_followers_with_name">
+        <item quantity="other">%1$s ve %2$d diğer kişi</item>
+    </plurals>
+    <plurals name="media_event_sheet_liked_by_count">
+        <item quantity="other">%1$s kişi</item>
+    </plurals>
+    <plurals name="media_event_sheet_liked_by_username_and_others">
+        <item quantity="other">%1$s ve %2$s diğer kişi</item>
+    </plurals>
+    <plurals name="meta_one_edit_link_time_remaining">
+        <item quantity="other">Meta One · Düzenlemek için %1$d dakika kaldı</item>
+    </plurals>
+    <plurals name="meta_one_upgrade_dialog_current_links">
+        <item quantity="other">%1$d bağlantı</item>
+    </plurals>
+    <plurals name="meta_one_upgrade_dialog_more_links">
+        <item quantity="other">%1$d bağlantı daha</item>
+    </plurals>
+    <plurals name="meta_verified_edit_link_time_remaining">
+        <item quantity="other">Düzenlemek için %1$d dakika kaldı</item>
+    </plurals>
+    <plurals name="moonshot_camera_new_instants_count">
+        <item quantity="other">%1$d yeni</item>
+    </plurals>
+    <plurals name="msys_add_friend_banner_subtitle">
+        <item quantity="other">%1$d ortak arkadaş</item>
+    </plurals>
+    <plurals name="msys_ds_4xu0wn">
+        <item quantity="one">Bir fotoğraf gönderdi</item>
+        <item quantity="other">%1$d fotoğraf gönderdi</item>
+    </plurals>
+    <plurals name="msys_ds_FqxrU">
+        <item quantity="other">%1$d yeni arkadaş</item>
+    </plurals>
+    <plurals name="msys_ds_Tey2G">
+        <item quantity="one">%1$s bir fotoğraf gönderdi</item>
+        <item quantity="other">%1$s, %2$d fotoğraf gönderdi</item>
+    </plurals>
+    <plurals name="msys_ds_l81ip">
+        <item quantity="one">Bir fotoğraf gönderdin</item>
+        <item quantity="other">%1$d fotoğraf gönderdin</item>
+    </plurals>
+    <plurals name="msys_ds_lceem">
+        <item quantity="one">%1$s bir fotoğraf gönderdi.</item>
+        <item quantity="other">%1$s, %2$d fotoğraf gönderdi.</item>
+    </plurals>
+    <plurals name="msys_frx_report_confirmation_title_multiple_participants">
+        <item quantity="other">%1$s, %2$s ve %3$d diğer kişiyle olan sohbeti şikayet etmek istiyor musun?</item>
+    </plurals>
+    <plurals name="msys_gcu_countdown_banner_duration_in_days">
+        <item quantity="other">%1$d gün sonra</item>
+    </plurals>
+    <plurals name="msys_gcu_countdown_banner_duration_in_hours">
+        <item quantity="other">%1$d saat sonra</item>
+    </plurals>
+    <plurals name="msys_group_invite_unconnected_members_context_line">
+        <item quantity="other">%1$d üyeye bağlı değilsin</item>
+    </plurals>
+    <plurals name="msys_homebase_authorize_newly_enabled_admin_message">
+        <item quantity="other">%1$s bu sohbet için bir Homebase oluşturdu. Bir sonraki %2$d mesaj, etkinlikler ve görevler oluşturmak için yapay zekayla paylaşılacak.</item>
+    </plurals>
+    <plurals name="msys_homebase_authorize_reauthorized_admin_message">
+        <item quantity="other">%1$s bu sohbetteki bir sonraki %2$d mesaj için Homebase yapay zeka mesaj paylaşımını yeniden başlattı.</item>
+    </plurals>
+    <plurals name="msys_homebase_daily_summary_n_months">
+        <item quantity="other">%1$d ay</item>
+    </plurals>
+    <plurals name="msys_homebase_daily_summary_n_weeks">
+        <item quantity="other">%1$d hafta</item>
+    </plurals>
+    <plurals name="msys_homebase_local_authorize_newly_enabled_admin_message">
+        <item quantity="other">Bu sohbet için bir Homebase oluşturdun. Bir sonraki %1$d mesaj, etkinlikler ve görevler oluşturmak için yapay zekayla paylaşılacak.</item>
+    </plurals>
+    <plurals name="msys_homebase_local_authorize_reauthorized_admin_message">
+        <item quantity="other">Bu sohbetteki bir sonraki %1$d mesaj için Homebase yapay zeka mesaj paylaşımını yeniden başlattın.</item>
+    </plurals>
+    <plurals name="msys_jewel_aggregate_message_request_body">
+        <item quantity="one">Yeni bir mesaj isteğin var</item>
+        <item quantity="other">%1$d yeni mesaj isteğin var</item>
+    </plurals>
+    <plurals name="msys_local_user_added_many_participants_to_group">
+        <item quantity="other">%1$s ve %2$d diğer kişiyi gruba ekledin.</item>
+    </plurals>
+    <plurals name="msys_local_user_removed_many_patricipants_from_group">
+        <item quantity="other">%1$s ve %2$d diğer kişiyi gruptan çıkardın.</item>
+    </plurals>
+    <plurals name="msys_lsrtc__call__unnamed_raised_hands">
+        <item quantity="one">%1$d kişi el kaldırdı</item>
+        <item quantity="other">%1$d el kaldırdı</item>
+    </plurals>
+    <plurals name="msys_lsrtc__rooms__pending_join_requests">
+        <item quantity="other">%1$d kişi katılmak istiyor</item>
+    </plurals>
+    <plurals name="msys_magic_word_changed_by_theme_multiple">
+        <item quantity="other">"%2$s'dan %1$d sözcük efekti eklendi %3$s"</item>
+    </plurals>
+    <plurals name="msys_magic_word_changed_with_adding_and_removing_by_local_user">
+        <item quantity="other">%1$d sözcük efektini değiştirdin.</item>
+    </plurals>
+    <plurals name="msys_magic_word_changed_with_adding_and_removing_by_other_user">
+        <item quantity="other">%1$s, %2$d sözcük efektini değiştirdi.</item>
+    </plurals>
+    <plurals name="msys_magic_word_changed_with_multiple_adding_by_local_user">
+        <item quantity="other">%1$d sözcük efektini ayarladın %2$s</item>
+    </plurals>
+    <plurals name="msys_magic_word_changed_with_multiple_adding_by_other_user">
+        <item quantity="other">%1$s, %2$d sözcük efektini ayarladı %3$s</item>
+    </plurals>
+    <plurals name="msys_magic_word_changed_with_multiple_removing_by_local_user">
+        <item quantity="other">%1$d sözcük efektini kaldırdın.</item>
+    </plurals>
+    <plurals name="msys_magic_word_changed_with_multiple_removing_by_other_user">
+        <item quantity="other">%1$s, %2$d sözcük efektini kaldırdı.</item>
+    </plurals>
+    <plurals name="msys_n_days">
+        <item quantity="other">%1$d gün</item>
+    </plurals>
+    <plurals name="msys_n_hours">
+        <item quantity="other">%1$d saat</item>
+    </plurals>
+    <plurals name="msys_n_minutes">
+        <item quantity="other">%1$d dakika</item>
+    </plurals>
+    <plurals name="msys_n_seconds">
+        <item quantity="other">%1$d saniye</item>
+    </plurals>
+    <plurals name="msys_notification_n_days_ago">
+        <item quantity="other">%1$d gün önce</item>
+    </plurals>
+    <plurals name="msys_notification_n_hours_ago">
+        <item quantity="other">%1$d saat önce</item>
+    </plurals>
+    <plurals name="msys_notification_n_minutes_ago">
+        <item quantity="other">%1$d dakika önce</item>
+    </plurals>
+    <plurals name="msys_notification_n_seconds_ago">
+        <item quantity="other">%1$d saniye önce</item>
+    </plurals>
+    <plurals name="msys_participant_added_local_user_and_many_participants_to_group">
+        <item quantity="one">%1$s seni ve diğer %2$d kişiyi gruba ekledi.</item>
+        <item quantity="other">%1$s seni ve %2$d diğer kişiyi gruba ekledi.</item>
+    </plurals>
+    <plurals name="msys_participant_added_many_other_participants_to_group">
+        <item quantity="other">%1$s, %2$s ve %3$d diğer kişiyi gruba ekledi.</item>
+    </plurals>
+    <plurals name="msys_participant_removed_local_user_and_many_users_from_group">
+        <item quantity="other">%1$s seni ve %2$d diğer kişiyi gruptan çıkardı.</item>
+    </plurals>
+    <plurals name="msys_participant_removed_many_other_participants_from_group">
+        <item quantity="other">%1$s, %2$s ve %3$d diğer kişiyi gruptan çıkardı.</item>
+    </plurals>
+    <plurals name="msys_people_will_see_chat_history">
+        <item quantity="one">Bu kişi sohbet geçmişini görebilecek</item>
+        <item quantity="other">Bu kişiler sohbet geçmişini görebilecek</item>
+    </plurals>
+    <plurals name="msys_pinned_banner_storytelling_prompt_count">
+        <item quantity="other">%1$d istem</item>
+    </plurals>
+    <plurals name="msys_pinned_banner_storytelling_response_count">
+        <item quantity="other">%1$d yanıt</item>
+    </plurals>
+    <plurals name="msys_shared_album_local_user_added_to_album">
+        <item quantity="other">"%2$s'e %1$d içerik ekledin."</item>
+    </plurals>
+    <plurals name="msys_shared_album_local_user_removed_album_content">
+        <item quantity="other">"%2$s'dan %1$d içeriği çıkardın."</item>
+    </plurals>
+    <plurals name="msys_shared_album_participant_added_to_album">
+        <item quantity="other">"%1$s, %3$s'e %2$d içerik ekledi."</item>
+    </plurals>
+    <plurals name="msys_shared_album_participant_removed_album_content">
+        <item quantity="other">"%1$s, %3$s'dan %2$d içeriği çıkardı."</item>
+    </plurals>
+    <plurals name="msys_unknown_user_add_local_user_and_many_participants_to_group">
+        <item quantity="other">Sen ve %1$d diğer kişi gruba eklendiniz.</item>
+    </plurals>
+    <plurals name="msys_unknown_user_added_many_participants_to_group">
+        <item quantity="other">%1$s ve %2$d diğer kişi gruba eklendi.</item>
+    </plurals>
+    <plurals name="msys_unknown_user_removed_local_user_and_many_participants_from_group">
+        <item quantity="other">Sen ve %1$d diğer kişi gruptan çıkarıldınız.</item>
+    </plurals>
+    <plurals name="msys_unknown_user_removed_many_participants_from_group">
+        <item quantity="other">%1$s ve %2$d diğer kişi gruptan çıkarıldı.</item>
+    </plurals>
+    <plurals name="msys_you_added_people">
+        <item quantity="other">%1$d kişiyi ekledin</item>
+    </plurals>
+    <plurals name="msys_you_added_people_with_names">
+        <item quantity="one">%1$s, %2$s ve bir diğer kişiyi ekledin</item>
+        <item quantity="other">%1$s, %2$s ve %3$d diğer kişiyi ekledin</item>
+    </plurals>
+    <plurals name="msys_you_sent_photos">
+        <item quantity="one">Bir fotoğraf gönderdin.</item>
+        <item quantity="other">%1$d fotoğraf gönderdin.</item>
+    </plurals>
+    <plurals name="multi_author_story_view_count_nux_photo_title_plural">
+        <item quantity="one">Fotoğrafın %1$s hikayesinde ve bir diğer hikayede.</item>
+        <item quantity="other">Fotoğrafın %1$s hikayesinde ve %2$s diğer hikayede.</item>
+    </plurals>
+    <plurals name="multi_author_story_view_count_nux_video_title_plural">
+        <item quantity="one">Videon %1$s hikayesinde ve bir diğer hikayede.</item>
+        <item quantity="other">Videon %1$s hikayesinde ve %2$s diğer hikayede.</item>
+    </plurals>
+    <plurals name="multi_effects_with_title_styled">
+        <item quantity="other">&lt;b>%1$s&lt;/b> ve %3$s diğer efekt</item>
+    </plurals>
+    <plurals name="multi_select_count">
+        <item quantity="one">%1$d seçildi</item>
+        <item quantity="other">%1$d Konuşma Seçildi</item>
+    </plurals>
+    <plurals name="multi_select_dialog_delete_channel_title">
+        <item quantity="other">%1$d kanalı sil?</item>
+    </plurals>
+    <plurals name="multi_select_dialog_delete_chat_title">
+        <item quantity="other">%1$d sohbet silinsin mi?</item>
+    </plurals>
+    <plurals name="multi_select_footer_button_accept">
+        <item quantity="other">Kabul Et (%1$d)</item>
+    </plurals>
+    <plurals name="multi_select_footer_button_delete">
+        <item quantity="other">Sil (%1$d)</item>
+    </plurals>
+    <plurals name="multi_select_footer_button_folder_general">
+        <item quantity="other">Genel (%1$d)</item>
+    </plurals>
+    <plurals name="multi_select_footer_button_folder_primary">
+        <item quantity="other">Ana (%1$d)</item>
+    </plurals>
+    <plurals name="n_people_follow_p_feedback_row">
+        <item quantity="one">&lt;font face=sans-serif-medium>1 kişi&lt;/font> takip %1$s</item>
+        <item quantity="other">"&lt;font face=sans-serif-medium>%1$s kişi&lt;/font> %2$s'i takip ediyor"</item>
+    </plurals>
+    <plurals name="new_leads_count">
+        <item quantity="one">1 yeni potansiyel müşteri aldın.</item>
+        <item quantity="other">%1$d yeni potansiyel müşteri aldın.</item>
+    </plurals>
+    <plurals name="new_post_badge">
+        <item quantity="one">1 Yeni Gönderi</item>
+        <item quantity="other">Yeni Gönderiler</item>
+    </plurals>
+    <plurals name="note_tray_friend_map_entrypoint_nearby_label">
+        <item quantity="one">%1$s + %2$d diğer kişi yakında</item>
+        <item quantity="other">%1$s + %2$d yakında</item>
+    </plurals>
+    <plurals name="note_tray_friend_map_entrypoint_sharing_label">
+        <item quantity="one">%1$s + 1 diğer kişi</item>
+        <item quantity="other">%1$s + %2$d diğer</item>
+    </plurals>
+    <plurals name="notes_comments_count_label">
+        <item quantity="other">%1$d yorum</item>
+    </plurals>
+    <plurals name="notes_dsp_self_note_save_count_text">
+        <item quantity="other">%1$d arkadaşın müzik uygulamalarına ekledi</item>
+    </plurals>
+    <plurals name="notes_poll_response_count_label">
+        <item quantity="other">%1$d yanıt</item>
+    </plurals>
+    <plurals name="notes_view_comments_count_label">
+        <item quantity="other">%1$d yorumu gör</item>
+    </plurals>
+    <plurals name="notification_badge">
+        <item quantity="one">1 Bildirim</item>
+        <item quantity="other">%1$d Bildirim</item>
+    </plurals>
+    <plurals name="num_collections_formatted">
+        <item quantity="one">1 ürün koleksiyonu</item>
+        <item quantity="other">%1$d ürün koleksiyonu</item>
+    </plurals>
+    <plurals name="num_products_formatted">
+        <item quantity="one">1 ürün</item>
+        <item quantity="other">%1$d ürün</item>
+    </plurals>
+    <plurals name="number_of_comments">
+        <item quantity="other">%1$s yorum</item>
+    </plurals>
+    <plurals name="number_of_likes">
+        <item quantity="other">%1$s beğenme</item>
+    </plurals>
+    <plurals name="number_of_plays">
+        <item quantity="other">%1$s oynatma</item>
+    </plurals>
+    <plurals name="number_of_posts">
+        <item quantity="other">%1$s gönderi</item>
+    </plurals>
+    <plurals name="number_of_public_posts">
+        <item quantity="other">%1$s herkese açık gönderi</item>
+    </plurals>
+    <plurals name="number_of_reactions">
+        <item quantity="one">%1$s beğenme veya ifade</item>
+        <item quantity="other">%1$s beğenme ve ifade</item>
+    </plurals>
+    <plurals name="number_of_shares">
+        <item quantity="other">%1$s paylaşım</item>
+    </plurals>
+    <plurals name="number_of_views">
+        <item quantity="other">%1$s görüntüleme</item>
+    </plurals>
+    <plurals name="on_this_day_subtitle">
+        <item quantity="one">1 yıl önce bugün.</item>
+        <item quantity="other">%1$d yıl önce bugün.</item>
+    </plurals>
+    <plurals name="on_x_countries">
+        <item quantity="one">Açık (1 Ülke)</item>
+        <item quantity="other">Açık (%1$d Ülke)</item>
+    </plurals>
+    <plurals name="our_story_people_count">
+        <item quantity="other">%1$d kişi</item>
+    </plurals>
+    <plurals name="partnered_with_x_and_n_others">
+        <item quantity="one">%1$s ve &lt;font face=sans-serif-medium>1 diğer kişi&lt;/font> ile ortaklık yaptı</item>
+        <item quantity="other">%1$s ve &lt;font face=sans-serif-medium>%2$s diğer kişi&lt;/font> ile ortaklık yaptı</item>
+    </plurals>
+    <plurals name="pending_group_adds_others_not_added_plurals_toast">
+        <item quantity="one">%1$s ve diğer %2$d kişi eklenmedi.</item>
+        <item quantity="other">%1$s ve %2$d diğer kişi eklenmedi.</item>
+    </plurals>
+    <plurals name="pending_promoted_posts">
+        <item quantity="one">Beklemede 1 reklamın var.</item>
+        <item quantity="other">Beklemede %1$d reklamın var.</item>
+    </plurals>
+    <plurals name="personal_dictionary_description_too_long_error">
+        <item quantity="other">Açıklamalar en fazla %1$d karakter olabilir.</item>
+    </plurals>
+    <plurals name="personal_dictionary_keyword_limit_error">
+        <item quantity="other">En fazla %1$d anahtar sözcük ekleyebilirsin.</item>
+    </plurals>
+    <plurals name="personal_dictionary_keyword_too_long_error">
+        <item quantity="other">Anahtar sözcükler en fazla %1$d karakter olabilir.</item>
+    </plurals>
+    <plurals name="personal_dictionary_keyword_too_short_error">
+        <item quantity="other">Anahtar sözcükler en az %1$d karakter uzunluğunda olmalıdır.</item>
+    </plurals>
+    <plurals name="plus_n_followers">
+        <item quantity="other">+%1$s takipçi</item>
+    </plurals>
+    <plurals name="pocket_install_sheet_social_context_multiple">
+        <item quantity="one">"%1$s ve diğer %2$d kişi Pocket'te"</item>
+        <item quantity="other">"%1$s ve %2$d diğer kişi Pocket'te"</item>
+    </plurals>
+    <plurals name="post_live_broadcaster_user_pay_summary_info">
+        <item quantity="one">1 rozetten tahmini %1$s kazandın.</item>
+        <item quantity="other">%2$s rozetten tahmini %1$s kazandın.</item>
+    </plurals>
+    <plurals name="post_live_viewer_count">
+        <item quantity="one">%1$s canlı videonu görüntüledi.</item>
+        <item quantity="other">%1$s, %2$s ve %3$d diğer kişi canlı videonu görüntüledi.</item>
+    </plurals>
+    <plurals name="post_live_viewer_user_pay_summary_info">
+        <item quantity="one">Bir rozet satın aldın. %1$s, rozet satın alan herkesin listesini görecek.</item>
+        <item quantity="other">%2$d rozet satın aldın. %1$s, rozet satın alan herkesin listesini görecek.</item>
+    </plurals>
+    <plurals name="preferred_languages_add_sheet_add_button">
+        <item quantity="one">Dil ekle</item>
+        <item quantity="other">Diller ekle</item>
+    </plurals>
+    <plurals name="preloads_montage_threads_badge_headline">
+        <item quantity="other">"Threads'de %1$d okunmamış bildirimin var"</item>
+    </plurals>
+    <plurals name="premium_reactions_likes_sheet_header">
+        <item quantity="one">1 premium ifade içeriyor.</item>
+        <item quantity="other">%1$s premium ifade içeriyor.</item>
+    </plurals>
+    <plurals name="premium_reactions_likes_sheet_header_crossposted">
+        <item quantity="one">"Instagram'dan 1 premium ifade, Facebook'tan %2$s ifade ve her iki uygulamadan %3$s görüntüleme dahil."</item>
+        <item quantity="other">"Instagram'dan %1$s premium ifade, Facebook'tan %2$s ifade ve her iki uygulamadan %3$s görüntüleme dahil."</item>
+    </plurals>
+    <plurals name="premium_reactions_likes_sheet_header_crossposted_no_fb_reactions">
+        <item quantity="other">"%1$s premium ifade ve Facebook'tan %2$s görüntüleme dahil."</item>
+    </plurals>
+    <plurals name="product_tag_relevance_tip_composer_alert">
+        <item quantity="one">Bu ürün Reels videonda gösterilmeyebilir. %1$s</item>
+        <item quantity="other">Bu ürünler Reels videonda gösterilmeyebilir. %1$s</item>
+    </plurals>
+    <plurals name="product_tag_relevance_tip_composer_alert_enforced">
+        <item quantity="one">Bu ürün Reels videonda gösterilmeyecek. %1$s</item>
+        <item quantity="other">Bu ürünler Reels videonda gösterilmeyecek. %1$s</item>
+    </plurals>
+    <plurals name="product_tag_relevance_tip_composer_upsell">
+        <item quantity="one">Bu Reels videosundaki bir ürün bağlantısının kilidini aç. %1$s</item>
+        <item quantity="other">Bu Reels videosundaki ürün bağlantılarının kilidini açın. %1$s</item>
+    </plurals>
+    <plurals name="product_tag_relevance_tip_details_footer">
+        <item quantity="one">Paylaşmaya devam edebilirsin ancak bu ürün gösterilmeyebilir. Değişiklik yaptığında tekrar kontrol edeceğiz.</item>
+        <item quantity="other">Paylaşmaya devam edebilirsin ancak bu ürünler gösterilmeyebilir. Değişiklik yaptığında tekrar kontrol edeceğiz.</item>
+    </plurals>
+    <plurals name="product_tag_relevance_tip_details_footer_enforced">
+        <item quantity="one">Paylaşmaya devam edebilirsin ancak bu ürün gösterilmeyecek. Değişiklik yaptığında tekrar kontrol edeceğiz.</item>
+        <item quantity="other">Paylaşmaya devam edebilirsin ancak bu ürünler gösterilmeyecek. Değişiklik yaptığında tekrar kontrol edeceğiz.</item>
+    </plurals>
+    <plurals name="product_tag_relevance_tip_details_link_subtitle">
+        <item quantity="one">Ürün bağlantısı, sadece ürün videonda açıkça göründüğünde gösterilir.</item>
+        <item quantity="other">Ürün bağlantıları sadece ürünler videonda net olarak göründüğünde gösterilir.</item>
+    </plurals>
+    <plurals name="product_tag_relevance_tip_details_link_title">
+        <item quantity="one">Ürün bağlantısı bu Reels videosunda gösterilmeyebilir</item>
+        <item quantity="other">Ürün bağlantıları bu Reels videosunda gösterilmeyebilir</item>
+    </plurals>
+    <plurals name="product_tag_relevance_tip_details_link_title_enforced">
+        <item quantity="one">Ürün bağlantısı bu Reels videosunda gösterilmeyecek</item>
+        <item quantity="other">Ürün bağlantıları bu Reels videosunda gösterilmeyecek</item>
+    </plurals>
+    <plurals name="product_tagging_post_product_limit_reached">
+        <item quantity="other">En fazla %1$d ürün ekleyebilirsin. Yeni bir ürün eklemek için bir ürünü kaldır.</item>
+    </plurals>
+    <plurals name="product_tagging_suggested_products">
+        <item quantity="one">Öneri mevcut</item>
+        <item quantity="other">Öneriler mevcut</item>
+    </plurals>
+    <plurals name="profile_header_followers_lc">
+        <item quantity="other">takipçi</item>
+    </plurals>
+    <plurals name="profile_picture_update_text">
+        <item quantity="other">Yeni profil resmi</item>
+    </plurals>
+    <plurals name="profile_user_list_follower_with_count">
+        <item quantity="other">%1$s Takipçi</item>
+    </plurals>
+    <plurals name="profile_user_list_group_profile_admins_with_count">
+        <item quantity="other">%1$s Yönetici</item>
+    </plurals>
+    <plurals name="profile_user_list_group_profile_blocked_with_count">
+        <item quantity="other">%1$s Engellenen</item>
+    </plurals>
+    <plurals name="profile_user_list_group_profile_members_with_count">
+        <item quantity="other">%1$s Üye</item>
+    </plurals>
+    <plurals name="promote_ad_tools_n_ads_overlay">
+        <item quantity="other">%1$d reklam</item>
+    </plurals>
+    <plurals name="prompt_used_by_people">
+        <item quantity="one">&lt;b>%1$s&lt;/b> ve &lt;b>1 diğer kişi&lt;/b> buna ekleme yaptı</item>
+        <item quantity="other">&lt;b>%1$s&lt;/b> ve &lt;b>%2$s diğer kişi&lt;/b> buna ekleme yaptı</item>
+    </plurals>
+    <plurals name="quick_snap_archive_delete_confirmation_title">
+        <item quantity="one">Şipşak silinsin mi?</item>
+        <item quantity="other">%1$d şipşak içerik silinsin mi?</item>
+    </plurals>
+    <plurals name="quick_snap_archive_shared_with_people_count">
+        <item quantity="other">%1$d kişi</item>
+    </plurals>
+    <plurals name="quick_snap_archive_video_duration_seconds">
+        <item quantity="other">%1$d sn</item>
+    </plurals>
+    <plurals name="quick_snap_camera_mention_chip_count">
+        <item quantity="other">%1$d kişi</item>
+    </plurals>
+    <plurals name="quick_snap_camera_mention_limit_toast">
+        <item quantity="other">En fazla %1$d kişiden bahsedebilirsin</item>
+    </plurals>
+    <plurals name="quick_snap_corner_stack_arc_text_instants">
+        <item quantity="other">%1$s ŞİPŞAK</item>
+    </plurals>
+    <plurals name="quick_snap_corner_stack_arc_text_new">
+        <item quantity="other">%1$s YENİ</item>
+    </plurals>
+    <plurals name="quick_snap_moods_v2_other_participant_content_description">
+        <item quantity="other">diğer %1$d kişi tarafından kullanılıyor</item>
+    </plurals>
+    <plurals name="quick_snap_viewer_mention_chip_count">
+        <item quantity="other">%1$d kişi</item>
+    </plurals>
+    <plurals name="quiz_voter_count_on_surfaces">
+        <item quantity="other">%1$s yanıt · Cevapla</item>
+    </plurals>
+    <plurals name="quiz_voter_count_on_surfaces_voted_viewer">
+        <item quantity="other">%1$s yanıt · Görüntüle</item>
+    </plurals>
+    <plurals name="recipient_picker_close_friends_count">
+        <item quantity="one">1 kişi</item>
+        <item quantity="other">%1$s kişi</item>
+    </plurals>
+    <plurals name="reel_dashboard_poll_result_option_tally_label">
+        <item quantity="other">oy %1$s için</item>
+    </plurals>
+    <plurals name="reel_dashboard_slider_results_summary">
+        <item quantity="one">1 kişi cevap verdi. Bu, verilen cevapların ortalamasıdır.</item>
+        <item quantity="other">%1$d kişi cevap verdi. Bu, verilen cevapların ortalamasıdır.</item>
+    </plurals>
+    <plurals name="reel_netego_threads_in_stories_likes">
+        <item quantity="other">%1$s beğenme</item>
+    </plurals>
+    <plurals name="reel_netego_threads_in_stories_replies">
+        <item quantity="other">%1$s yanıt</item>
+    </plurals>
+    <plurals name="reel_products_hidden_snackbar_message">
+        <item quantity="other">%1$d ürün, Reels videonda görünmediği için gizlendi.</item>
+    </plurals>
+    <plurals name="reel_story_digest_header_button_accessibility_label">
+        <item quantity="one">1 diğer hikaye</item>
+        <item quantity="other">%1$d hikaye daha</item>
+    </plurals>
+    <plurals name="reel_story_digest_header_button_label">
+        <item quantity="one">1 tane daha</item>
+        <item quantity="other">%1$d diğer</item>
+    </plurals>
+    <plurals name="reel_story_friend_digest_attribution_label_with_count">
+        <item quantity="one">1 diğer hikaye</item>
+        <item quantity="other">%1$d hikaye daha</item>
+    </plurals>
+    <plurals name="remove_spam_followers_title_plu">
+        <item quantity="one">1 takipçi çıkarılsın mı?</item>
+        <item quantity="other">%1$s takipçi çıkarılsın mı?</item>
+    </plurals>
+    <plurals name="remove_x_non_recip_followers_confirmation">
+        <item quantity="one">1 takipçiyi kaldır?</item>
+        <item quantity="other">%1$s takipçiyi kaldır?</item>
+    </plurals>
+    <plurals name="removed_spam_followers_async_title">
+        <item quantity="one">%1$s takipçi kaldırılmıyor</item>
+        <item quantity="other">%1$s takipçi kaldırılıyor</item>
+    </plurals>
+    <plurals name="removed_spam_followers_sync_title">
+        <item quantity="other">%1$s takipçi çıkarıldı.</item>
+    </plurals>
+    <plurals name="reposted_by_x_and_n_others">
+        <item quantity="one">%1$s ve &lt;font face=sans-serif-medium>1 diğer kişi&lt;/font> yeniden paylaştı</item>
+        <item quantity="other">%1$s ve &lt;font face=sans-serif-medium>%2$s diğer kişi&lt;/font> yeniden paylaştı</item>
+    </plurals>
+    <plurals name="reshare_metadata_text">
+        <item quantity="other">%1$s yeniden paylaşım</item>
+    </plurals>
+    <plurals name="restrict_group_chat_warning_message_user_overflow">
+        <item quantity="other">%1$s, %2$s ve kısıtladığın %3$d diğer hesap</item>
+    </plurals>
+    <plurals name="rff_message_sender_footer_text">
+        <item quantity="one">1 tavsiye gönderdin.</item>
+        <item quantity="other">%1$d tavsiye gönderdin.</item>
+    </plurals>
+    <plurals name="rff_message_sent_confirmation">
+        <item quantity="other">%1$d tavsiye gönderildi.</item>
+    </plurals>
+    <plurals name="riff_error_not_saved_due_to_max_saved_limit_description">
+        <item quantity="other">En fazla %1$s özel çıkartma kaydedebilirsin</item>
+    </plurals>
+    <plurals name="row_comment_combined_crosspost_threads_only">
+        <item quantity="other">"Threads'deki %1$s yanıtı gör"</item>
+    </plurals>
+    <plurals name="saved_collection_add_collaborator_dialog_title_more_than_two_users_username_text">
+        <item quantity="other">%1$s, %2$s ve %3$d diğer kişi</item>
+    </plurals>
+    <plurals name="search_social_context_new_post">
+        <item quantity="one">Yeni gönderi</item>
+        <item quantity="other">Yeni gönderiler</item>
+    </plurals>
+    <plurals name="search_social_context_x_new_post">
+        <item quantity="one">1 yeni gönderi</item>
+        <item quantity="other">%1$s yeni gönderi</item>
+    </plurals>
+    <plurals name="segmented_video_block_blacklist_subtitle">
+        <item quantity="one">1 video bazı ülkelerde engellendi.</item>
+        <item quantity="other">%1$d video bazı ülkelerde engellendi.</item>
+    </plurals>
+    <plurals name="segmented_video_block_global_subtitle">
+        <item quantity="one">1 video engellendi.</item>
+        <item quantity="other">%1$d Video Engellendi</item>
+    </plurals>
+    <plurals name="segmented_video_block_whitelist_subtitle">
+        <item quantity="one">1 video sadece bazı ülkelerde görüntülenebilir.</item>
+        <item quantity="other">%1$d video sadece bazı ülkelerde görüntülenebilir.</item>
+    </plurals>
+    <plurals name="selection_max_reached">
+        <item quantity="one">Aynı anda sadece 1 yorum seçebilirsin.</item>
+        <item quantity="other">Aynı anda sadece %1$d yorum seçebilirsin.</item>
+    </plurals>
+    <plurals name="series_insights_episode_likes_content_description">
+        <item quantity="other">%1$d. Bölüm, %2$s beğenme</item>
+    </plurals>
+    <plurals name="series_insights_episode_views_content_description">
+        <item quantity="other">%1$d. Bölüm, %2$s görüntüleme</item>
+    </plurals>
+    <plurals name="settings_panavision_public_bottom_sheet_follow_request_label">
+        <item quantity="other">Şimdi silmezsen bekleyen tüm takip istekleri otomatik olarak onaylanacak. %1$s bekleyen takip isteğini gözden geçir.</item>
+    </plurals>
+    <plurals name="sfd_comment_sheet_more_comments">
+        <item quantity="other">%1$s diğer yorum</item>
+    </plurals>
+    <plurals name="share_count_text">
+        <item quantity="other">%1$s paylaşım</item>
+    </plurals>
+    <plurals name="sharesheet_creator_guidance_bottomsheet_subtitle">
+        <item quantity="one">"Reels videonu Instagram'da paylaşmadan önce iyileştirmen için bir fırsat bulduk."</item>
+        <item quantity="other">"Reels videonu Instagram'da paylaşmadan önce iyileştirmen için %1$d fırsat bulduk."</item>
+    </plurals>
+    <plurals name="sharesheet_creator_guidance_bottomsheet_title">
+        <item quantity="one">Önerilen düzeltme</item>
+        <item quantity="other">Önerilen düzeltmeler</item>
+    </plurals>
+    <plurals name="shop_selector_product_count_label">
+        <item quantity="other">%1$s ürün</item>
+    </plurals>
+    <plurals name="shopping_cart_count_content_description">
+        <item quantity="one">Sepetinde 1 ürün var</item>
+        <item quantity="other">Sepetinde %1$d ürün var</item>
+    </plurals>
+    <plurals name="short_drama_episode_count">
+        <item quantity="other">%1$d bölüm</item>
+    </plurals>
+    <plurals name="short_drama_feed_series_attribution_from_others">
+        <item quantity="other">%1$s ve %2$d diğer kişiden</item>
+    </plurals>
+    <plurals name="short_drama_select_reels_added_episodes">
+        <item quantity="other">%1$d bölüm diziye eklendi.</item>
+    </plurals>
+    <plurals name="short_drama_select_reels_remaining_capacity_reached">
+        <item quantity="other">Bu diziye en fazla %1$d bölüm daha ekleyebilirsin.</item>
+    </plurals>
+    <plurals name="sidechat_summarize_message">
+        <item quantity="other">%1$d okunmamış mesajımı özetle</item>
+    </plurals>
+    <plurals name="spam_follow_requests_subtitle">
+        <item quantity="other">%1$s takip isteği</item>
+    </plurals>
+    <plurals name="standalone_fundraiser_sticker_social_context">
+        <item quantity="other">%1$s kişi bağışta bulundu · %2$s toplandı</item>
+    </plurals>
+    <plurals name="standalone_fundraiser_with_cohost_label">
+        <item quantity="one">&lt;b>%1$s&lt;/b> ve &lt;b>1 other&lt;/b></item>
+        <item quantity="other">&lt;b>%1$s&lt;/b> ve &lt;b>%2$s others&lt;/b></item>
+    </plurals>
+    <plurals name="starts">
+        <item quantity="other">Başlama zamanı: %1$s</item>
+    </plurals>
+    <plurals name="starts_in">
+        <item quantity="other">%1$s içinde başlıyor</item>
+    </plurals>
+    <plurals name="starts_on">
+        <item quantity="other">Başlama zamanı: %1$s</item>
+    </plurals>
+    <plurals name="status_task_schedule_interval_hours">
+        <item quantity="other">%1$d saatte bir</item>
+    </plurals>
+    <plurals name="status_task_schedule_interval_minutes">
+        <item quantity="one">Her %1$d dakikada bir</item>
+        <item quantity="other">%1$d dakikada bir</item>
+    </plurals>
+    <plurals name="status_task_schedule_interval_seconds">
+        <item quantity="one">Her %1$d saniyede</item>
+        <item quantity="other">%1$d saniyede bir</item>
+    </plurals>
+    <plurals name="sticker_category_card_previews_description">
+        <item quantity="other">%1$s, %2$d önizleme gösteriyor</item>
+    </plurals>
+    <plurals name="sticker_count_limit">
+        <item quantity="one">Bu çıkartmayı bir hikayeye en fazla bir kez ekleyebilirsin</item>
+        <item quantity="other">Bu çıkartmayı bir hikayeye en fazla %1$d kez ekleyebilirsin</item>
+    </plurals>
+    <plurals name="stories_inapp_notification_title_and_others">
+        <item quantity="one">%1$s ve diğer %2$d kişi</item>
+        <item quantity="other">%1$s ve %2$d diğer kişi</item>
+    </plurals>
+    <plurals name="story_chaining_midcard_more_authors">
+        <item quantity="other">%1$d diğer kişi</item>
+    </plurals>
+    <plurals name="story_count_label">
+        <item quantity="other">%1$d hikaye</item>
+    </plurals>
+    <plurals name="story_drafts_confirmation_title">
+        <item quantity="one">Taslağı sil?</item>
+        <item quantity="other">Taslakları sil?</item>
+    </plurals>
+    <plurals name="story_superlike_viewer_text_for_heart_count">
+        <item quantity="other">%1$d süper kalp</item>
+    </plurals>
+    <plurals name="suggested_product_pill_subtitle_suggestions">
+        <item quantity="other">%1$d öneri</item>
+    </plurals>
+    <plurals name="support_unread_messages_count">
+        <item quantity="one">1 okunmamış</item>
+        <item quantity="other">%1$d okunmamış</item>
+    </plurals>
+    <plurals name="switcher_unpacked_notifs_birthday_reminder_string">
+        <item quantity="other">%1$d doğum günü hatırlatması</item>
+    </plurals>
+    <plurals name="switcher_unpacked_notifs_birthday_reminder_string_with_extras">
+        <item quantity="other">%1$d doğum günü hatırlatması ve %2$d diğer</item>
+    </plurals>
+    <plurals name="switcher_unpacked_notifs_chat_string">
+        <item quantity="other">%1$d sohbet</item>
+    </plurals>
+    <plurals name="switcher_unpacked_notifs_chat_string_with_extras">
+        <item quantity="other">%1$d sohbet ve %2$d diğer</item>
+    </plurals>
+    <plurals name="switcher_unpacked_notifs_comment_string">
+        <item quantity="other">%1$d yorum</item>
+    </plurals>
+    <plurals name="switcher_unpacked_notifs_comment_string_with_extras">
+        <item quantity="other">%1$d yorum ve %2$d diğer</item>
+    </plurals>
+    <plurals name="switcher_unpacked_notifs_follow_string">
+        <item quantity="other">%1$d takip</item>
+    </plurals>
+    <plurals name="switcher_unpacked_notifs_follow_string_with_extras">
+        <item quantity="other">%1$d takip ve %2$d diğer</item>
+    </plurals>
+    <plurals name="switcher_unpacked_notifs_friend_request_string">
+        <item quantity="other">%1$d arkadaşlık isteği</item>
+    </plurals>
+    <plurals name="switcher_unpacked_notifs_friend_request_string_with_extras">
+        <item quantity="other">%1$d arkadaşlık isteği ve %2$d diğer</item>
+    </plurals>
+    <plurals name="switcher_unpacked_notifs_friend_update_string">
+        <item quantity="other">%1$d arkadaş güncellemesi</item>
+    </plurals>
+    <plurals name="switcher_unpacked_notifs_friend_update_string_with_extras">
+        <item quantity="other">%1$d arkadaş güncellemesi ve %2$d diğer</item>
+    </plurals>
+    <plurals name="switcher_unpacked_notifs_group_update_string">
+        <item quantity="other">%1$d grup güncellemesi</item>
+    </plurals>
+    <plurals name="switcher_unpacked_notifs_group_update_string_with_extras">
+        <item quantity="other">%1$d grup güncellemesi ve %2$d diğer</item>
+    </plurals>
+    <plurals name="switcher_unpacked_notifs_like_string">
+        <item quantity="other">%1$d beğenme</item>
+    </plurals>
+    <plurals name="switcher_unpacked_notifs_like_string_with_extras">
+        <item quantity="other">%1$d beğenme ve %2$d diğer</item>
+    </plurals>
+    <plurals name="switcher_unpacked_notifs_reaction_string">
+        <item quantity="other">%1$d ifade</item>
+    </plurals>
+    <plurals name="switcher_unpacked_notifs_reaction_string_with_extras">
+        <item quantity="other">%1$d ifade ve %2$d diğer</item>
+    </plurals>
+    <plurals name="tagged_accounts_plural">
+        <item quantity="one">etiketlenen hesap:</item>
+        <item quantity="other">etiketlenen hesaplar:</item>
+    </plurals>
+    <plurals name="template_eligibility_blocked_many">
+        <item quantity="other">Bu Reels videosundaki bazı araçlar şablonlarda desteklenmiyor: %1$s, %2$s ve %3$d diğer araç. Bu araçları kaldırıp tekrar deneyin.</item>
+    </plurals>
+    <plurals name="template_eligibility_unsupported_many">
+        <item quantity="other">Bu Reels videosundaki bazı araçlar şablonlarda desteklenmiyor: %1$s, %2$s ve %3$d diğer araç.</item>
+    </plurals>
+    <plurals name="text_format_language_filter_number_of_fonts">
+        <item quantity="other">%1$d yazı tipi</item>
+    </plurals>
+    <plurals name="thread_title_suffix_n_others">
+        <item quantity="one">... ve 1 diğer kişi</item>
+        <item quantity="other">... ve %1$d diğer kişi</item>
+    </plurals>
+    <plurals name="thread_title_x_and_n_others">
+        <item quantity="one">%1$s ve 1 diğer kişi</item>
+        <item quantity="other">%1$s ve %2$d diğer kişi</item>
+    </plurals>
+    <plurals name="thread_title_x_y_and_n_others">
+        <item quantity="one">%1$s, %2$s ve 1 diğer kişi</item>
+        <item quantity="other">%1$s, %2$s ve %3$s diğer kişi</item>
+    </plurals>
+    <plurals name="thread_title_x_y_z_and_n_others">
+        <item quantity="one">%1$s, %2$s ve 1 diğer kişi</item>
+        <item quantity="other">%1$s, %2$s, %3$s ve %4$s diğer kişi</item>
+    </plurals>
+    <plurals name="timestamp_date_at_time">
+        <item quantity="other">%1$s, %2$s</item>
+    </plurals>
+    <plurals name="timestamp_today_at">
+        <item quantity="other">bugün, %1$s</item>
+    </plurals>
+    <plurals name="timestamp_tomorrow_at">
+        <item quantity="other">yarın, %1$s</item>
+    </plurals>
+    <plurals name="trending_midcard_participant_count">
+        <item quantity="other">+%1$s hikaye</item>
+    </plurals>
+    <plurals name="trending_sheet_story_count">
+        <item quantity="other">%1$s hikaye</item>
+    </plurals>
+    <plurals name="tt_daily_limit_near_body_blocking">
+        <item quantity="other">Bugün %2$s uygulamasını kullanmak için %1$d dakikan daha var.</item>
+    </plurals>
+    <plurals name="tt_daily_limit_request_more_time_minutes">
+        <item quantity="other">%1$d dakika daha iste</item>
+    </plurals>
+    <plurals name="tt_duration_hours">
+        <item quantity="other">%1$d saat</item>
+    </plurals>
+    <plurals name="tt_duration_minutes">
+        <item quantity="other">%1$d dakika</item>
+    </plurals>
+    <plurals name="tt_night_mode_near_body">
+        <item quantity="other">Gece geç saatlere yönelik ek kısıtlamalar %1$d dakika içinde başlayacak.</item>
+    </plurals>
+    <plurals name="twinbox_accept_request_dialog_title">
+        <item quantity="one">Mesaja izin verilsin mi?</item>
+        <item quantity="other">Mesajlara izin verilsin mi?</item>
+    </plurals>
+    <plurals name="unfollow_flagged_accounts_async_title">
+        <item quantity="other">%1$s hesabı takip etmeyi bırakıyorsun</item>
+    </plurals>
+    <plurals name="unfollow_flagged_accounts_sync_title">
+        <item quantity="other">%1$s hesabı takibi bıraktın.</item>
+    </plurals>
+    <plurals name="unfollow_flagged_accounts_title_plu">
+        <item quantity="other">İşaretlenmiş %1$s hesabı takip etmeyi bırakmak istiyor musun?</item>
+    </plurals>
+    <plurals name="unfollow_x_following_failed">
+        <item quantity="one">Bu kullanıcıyı takip etmeyi bırakma isteğin başarısız oldu. Daha sonra tekrar dene.</item>
+        <item quantity="other">Bu kullanıcıları takip etmeyi bırakma isteğin başarısız oldu. Daha sonra tekrar dene.</item>
+    </plurals>
+    <plurals name="unfollow_x_following_success">
+        <item quantity="one">1 hesabı takip etmeyi bıraktın</item>
+        <item quantity="other">%1$s hesabı takip etmeyi bıraktın</item>
+    </plurals>
+    <plurals name="unified_feedback_comments_from_fb">
+        <item quantity="other">%1$s yorum</item>
+    </plurals>
+    <plurals name="unified_feedback_plays_from_fb">
+        <item quantity="other">%1$s oynatım</item>
+    </plurals>
+    <plurals name="unified_feedback_reactions_from_fb">
+        <item quantity="other">%1$s ifade</item>
+    </plurals>
+    <plurals name="unified_feedback_views_from_fb">
+        <item quantity="other">%1$s görüntüleme</item>
+    </plurals>
+    <plurals name="unseen_like_notification">
+        <item quantity="one">1 yeni beğenmen var</item>
+        <item quantity="other">%1$d yeni beğenmen var</item>
+    </plurals>
+    <plurals name="updated_days_ago_label">
+        <item quantity="other">%1$d gün önce güncellendi</item>
+    </plurals>
+    <plurals name="updated_hours_ago_label">
+        <item quantity="other">%1$d saat önce güncellendi</item>
+    </plurals>
+    <plurals name="updated_mins_ago_label">
+        <item quantity="other">%1$d dakika önce güncellendi</item>
+    </plurals>
+    <plurals name="user_pay_badges_thanks_sticker_list_supporters_title">
+        <item quantity="one">1 destekçi</item>
+        <item quantity="other">%1$d destekçileri</item>
+    </plurals>
+    <plurals name="user_pay_badges_thanks_sticker_notified_supporters_number">
+        <item quantity="one">Bu hikayeyi paylaştığında en son canlı videondan rozet satın alan 1 destekçiye bildirim gönderilecek. Görüntüle</item>
+        <item quantity="other">Bu hikayeyi paylaştığında en son canlı videondan rozet satın alan %1$d destekçiye bildirim gönderilecek. Görüntüle</item>
+    </plurals>
+    <plurals name="videocall_join_multiple_blocked_user_message">
+        <item quantity="one">Bu aramada engellediğin %1$s, %2$s ve 1 diğer kişi var.</item>
+        <item quantity="other">Bu aramada engellediğin %1$s, %2$s ve %3$d diğer kişi var.</item>
+    </plurals>
+    <plurals name="view_count">
+        <item quantity="one">1 görüntüleme</item>
+        <item quantity="other">%1$d görüntüleme</item>
+    </plurals>
+    <plurals name="view_x_more_replies">
+        <item quantity="other">%1$d diğer yanıtı gör</item>
+    </plurals>
+    <plurals name="view_x_previous_replies">
+        <item quantity="other">Önceki %1$d yanıtı gör</item>
+    </plurals>
+    <plurals name="voter_count_on_surfaces">
+        <item quantity="other">%1$s yanıt · Oy ver</item>
+    </plurals>
+    <plurals name="voter_count_on_surfaces_voted_viewer">
+        <item quantity="other">%1$s yanıt · Görüntüle</item>
+    </plurals>
+    <plurals name="voters_count">
+        <item quantity="other">%1$s yanıt</item>
+    </plurals>
+    <plurals name="x_and_n_others_follow_p">
+        <item quantity="one">"%1$s ve &lt;font face=sans-serif-medium>1 diğer kişi&lt;/font>, %2$s'i takip ediyor"</item>
+        <item quantity="other">%1$s ve &lt;font face=sans-serif-medium>%2$s diğer&lt;/font> takip %3$s</item>
+    </plurals>
+    <plurals name="x_and_n_others_replied">
+        <item quantity="one">%1$s ve &lt;b>1 diğer kişi&lt;/b> yanıtladı</item>
+        <item quantity="other">%1$s ve &lt;b>%2$s diğer kişi&lt;/b> yanıtladı</item>
+    </plurals>
+    <plurals name="x_and_n_others_replied_with_action">
+        <item quantity="one">%1$s ve &lt;b>1 diğer kişi&lt;/b> yanıtladı · &lt;b>Yanıtla&lt;/b></item>
+        <item quantity="other">%1$s ve &lt;b>%2$s diğer kişi&lt;/b> yanıtladı · &lt;b>Yanıtla&lt;/b></item>
+    </plurals>
+    <plurals name="x_and_n_others_voted">
+        <item quantity="one">%1$s ve &lt;b>1 diğer kişi&lt;/b> oy kullandı</item>
+        <item quantity="other">%1$s ve &lt;b>%2$s diğer kişi&lt;/b> oy kullandı</item>
+    </plurals>
+    <plurals name="x_and_n_others_voted_on_surfaces">
+        <item quantity="one">%1$s ve &lt;b>1 diğer kişi&lt;/b> oy kullandı · &lt;b>Oy kullan&lt;/b></item>
+        <item quantity="other">%1$s ve &lt;b>%2$s diğer kişi&lt;/b> oy kullandı · &lt;b>Oy kullan&lt;/b></item>
+    </plurals>
+    <plurals name="x_and_n_others_voted_on_surfaces_voted_viewer">
+        <item quantity="one">%1$s ve &lt;b>1 diğer kişi&lt;/b> oy kullandı · &lt;b>Göz at&lt;/b></item>
+        <item quantity="other">%1$s ve &lt;b>%2$s diğer kişi&lt;/b> oy kullandı · &lt;b>Göz at&lt;/b></item>
+    </plurals>
+    <plurals name="x_brand_partners">
+        <item quantity="other">%1$d marka ortağı</item>
+    </plurals>
+    <plurals name="x_chats_started">
+        <item quantity="one">1 sohbet başlatıldı</item>
+        <item quantity="other">%1$s sohbet başlatıldı</item>
+    </plurals>
+    <plurals name="x_comments_deleted">
+        <item quantity="one">Yorum silindi.</item>
+        <item quantity="other">%1$d yorum silindi.</item>
+    </plurals>
+    <plurals name="x_days">
+        <item quantity="one">%1$s day</item>
+        <item quantity="other">%1$s gün</item>
+    </plurals>
+    <plurals name="x_days_ago">
+        <item quantity="other">%1$s gün önce</item>
+    </plurals>
+    <plurals name="x_days_left">
+        <item quantity="other">%1$s gün kaldı</item>
+    </plurals>
+    <plurals name="x_hours">
+        <item quantity="other">%1$s saat</item>
+    </plurals>
+    <plurals name="x_hours_ago">
+        <item quantity="other">%1$s saat önce</item>
+    </plurals>
+    <plurals name="x_hours_left">
+        <item quantity="other">%1$s saat kaldı</item>
+    </plurals>
+    <plurals name="x_locations">
+        <item quantity="other">%1$d konum</item>
+    </plurals>
+    <plurals name="x_minutes">
+        <item quantity="other">%1$s dakika</item>
+    </plurals>
+    <plurals name="x_minutes_ago">
+        <item quantity="other">%1$s dakika önce</item>
+    </plurals>
+    <plurals name="x_minutes_left">
+        <item quantity="other">%1$s dakika kaldı</item>
+    </plurals>
+    <plurals name="x_new_post">
+        <item quantity="one">1 yeni gönderi</item>
+        <item quantity="other">%1$d yeni gönderi</item>
+    </plurals>
+    <plurals name="x_people">
+        <item quantity="one">1 Kişi</item>
+        <item quantity="other">%1$d kişi</item>
+    </plurals>
+    <plurals name="x_replies_deleted">
+        <item quantity="one">Yanıt silindi.</item>
+        <item quantity="other">%1$d yanıt silindi.</item>
+    </plurals>
+    <plurals name="x_seconds">
+        <item quantity="other">%1$s saniye</item>
+    </plurals>
+    <plurals name="x_seconds_ago">
+        <item quantity="other">%1$s saniye önce</item>
+    </plurals>
+    <plurals name="x_seconds_left">
+        <item quantity="other">%1$s saniye kaldı</item>
+    </plurals>
+    <plurals name="x_selected">
+        <item quantity="one">1 seçildi</item>
+        <item quantity="other">%1$d seçildi</item>
+    </plurals>
+    <plurals name="x_weeks">
+        <item quantity="other">%1$s hafta</item>
+    </plurals>
+    <plurals name="x_weeks_ago">
+        <item quantity="other">%1$s hafta önce</item>
+    </plurals>
+    <plurals name="x_weeks_left">
+        <item quantity="other">%1$s hafta kaldı</item>
+    </plurals>
+    <plurals name="x_y_and_n_others_replied">
+        <item quantity="one">%1$s, %2$s ve &lt;b>1 diğer kişi&lt;/b> yanıtladı</item>
+        <item quantity="other">%1$s, %2$s ve &lt;b>%3$s diğer kişi&lt;/b> yanıtladı</item>
+    </plurals>
+    <plurals name="x_y_and_n_others_replied_with_action">
+        <item quantity="one">%1$s, %2$s ve &lt;b>1 diğer kişi&lt;/b> yanıtladı · &lt;b>Yanıtla&lt;/b></item>
+        <item quantity="other">%1$s, %2$s ve &lt;b>%3$s diğer kişi&lt;/b> yanıtladı · &lt;b>Yanıtla&lt;/b></item>
+    </plurals>
+    <plurals name="x_y_and_n_others_voted">
+        <item quantity="one">%1$s, %2$s ve &lt;b>1 diğer kişi&lt;/b> oy kullandı</item>
+        <item quantity="other">%1$s, %2$s ve &lt;b>%3$s diğer kişi&lt;/b> oy kullandı</item>
+    </plurals>
+    <plurals name="x_y_and_n_others_voted_on_surfaces">
+        <item quantity="one">%1$s, %2$s ve &lt;b>1 diğer kişi&lt;/b> oy kullandı · &lt;b>Oy kullan&lt;/b></item>
+        <item quantity="other">%1$s, %2$s ve &lt;b>%3$s diğer kişi&lt;/b> oy kullandı · &lt;b>Oy kullan&lt;/b></item>
+    </plurals>
+    <plurals name="x_y_and_n_others_voted_on_surfaces_voted_viewer">
+        <item quantity="one">%1$s, %2$s ve &lt;b>1 diğer kişi&lt;/b> oy kullandı · &lt;b>Göz at&lt;/b></item>
+        <item quantity="other">%1$s, %2$s ve &lt;b>%3$s diğer kişi&lt;/b> oy kullandı · &lt;b>Göz at&lt;/b></item>
+    </plurals>
+    <plurals name="x_y_z_and_n_others_follow_p">
+        <item quantity="one">"%1$s, %2$s, %3$s ve &lt;font face=sans-serif-medium>1 diğer kişi&lt;/font>, %4$s'i takip ediyor"</item>
+        <item quantity="other">"%1$s, %2$s, %3$s ve &lt;font face=sans-serif-medium>%4$s diğer kişi&lt;/font>, %5$s'i takip ediyor"</item>
+    </plurals>
+    <plurals name="xmds_bottom_section_f3_header_text">
+        <item quantity="one">Diğer profil</item>
+        <item quantity="other">Diğer profiller</item>
+    </plurals>
+    <plurals name="xpost_continuity_post_reply_count_subtitle">
+        <item quantity="other">"Bu gönderinin Threads'de %1$s yanıtı var"</item>
+    </plurals>
+    <plurals name="xpost_continuity_reel_reply_count_subtitle">
+        <item quantity="other">"Bu Reels videosunun Threads'de %1$s yanıtı var"</item>
+    </plurals>
+    <plurals name="xpost_continuity_reply_count_title">
+        <item quantity="other">"Threads'deki %1$s yanıtı gör"</item>
+    </plurals>
+    <plurals name="xpost_continuity_social_proof_others">
+        <item quantity="one">"%1$s ve 1 diğer kişi Threads'de yanıt verdi"</item>
+        <item quantity="other">"%1$s ve %2$d diğer kişi Threads'de yanıt verdi"</item>
+    </plurals>
+    <plurals name="zar_confirm_birthday_label_with_age">
+        <item quantity="other">Doğum günü (%1$d yaşında)</item>
+    </plurals>
+    <plurals name="zar_facepile_count_only">
+        <item quantity="other">"Takip ettiğin %1$d kişi zaten Facebook'ta."</item>
+    </plurals>
+    <plurals name="zar_facepile_names_and_others">
+        <item quantity="other">"%1$s ve takip ettiğin %2$d diğer kişi zaten Facebook'ta."</item>
+    </plurals>
+    <plurals name="zari_a11y_post_preview">
+        <item quantity="other">%1$s adlı kullanıcıdan gönderi, %2$s, %3$d ifade</item>
+    </plurals>
+</resources>

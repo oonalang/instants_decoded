@@ -1,0 +1,133 @@
+.class public abstract LX/0OPW;
+.super Ljava/lang/Object;
+.source ""
+
+
+# direct methods
+.method public static final A00(Ljava/util/List;)Ljava/util/List;
+    .locals 6
+
+    invoke-static {}, LX/0005;->A0p()Ljava/util/ArrayList;
+
+    move-result-object v4
+
+    invoke-interface {p0}, Ljava/util/List;->iterator()Ljava/util/Iterator;
+
+    move-result-object p0
+
+    :cond_0
+    :goto_0
+    invoke-interface {p0}, Ljava/util/Iterator;->hasNext()Z
+
+    move-result v0
+
+    if-eqz v0, :cond_4
+
+    invoke-static {p0}, LX/0256;->A0n(Ljava/util/Iterator;)LX/0WCv;
+
+    move-result-object v1
+
+    invoke-virtual {v1}, LX/0WCv;->A0G()Ljava/lang/String;
+
+    move-result-object v5
+
+    if-eqz v5, :cond_0
+
+    sget-object v0, LX/0RxL;->A03:Ljava/util/Set;
+
+    invoke-interface {v0, v5}, Ljava/util/Set;->contains(Ljava/lang/Object;)Z
+
+    move-result v0
+
+    if-eqz v0, :cond_1
+
+    const-string v0, "Dropping uniform with reserved name \'"
+
+    invoke-static {v0, v5}, LX/0005;->A0o(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    move-result-object v1
+
+    const-string v0, "\'; the host manages this uniform"
+
+    invoke-static {v0, v1}, LX/0005;->A0i(Ljava/lang/String;Ljava/lang/StringBuilder;)Ljava/lang/String;
+
+    move-result-object v1
+
+    const-string v0, "BkShaderEffect"
+
+    invoke-static {v0, v1}, LX/02zg;->A04(Ljava/lang/String;Ljava/lang/String;)V
+
+    goto :goto_0
+
+    :cond_1
+    const/16 v0, 0x24
+
+    invoke-virtual {v1, v0}, LX/0WCv;->A0O(I)Ljava/util/List;
+
+    move-result-object v0
+
+    invoke-static {v0}, LX/0TNn;->A2O(Ljava/lang/Iterable;)Ljava/util/ArrayList;
+
+    move-result-object v3
+
+    invoke-interface {v0}, Ljava/util/List;->iterator()Ljava/util/Iterator;
+
+    move-result-object v2
+
+    :goto_1
+    invoke-interface {v2}, Ljava/util/Iterator;->hasNext()Z
+
+    move-result v0
+
+    if-eqz v0, :cond_3
+
+    invoke-interface {v2}, Ljava/util/Iterator;->next()Ljava/lang/Object;
+
+    move-result-object v1
+
+    instance-of v0, v1, Ljava/lang/Number;
+
+    if-eqz v0, :cond_2
+
+    check-cast v1, Ljava/lang/Number;
+
+    if-eqz v1, :cond_2
+
+    invoke-virtual {v1}, Ljava/lang/Number;->floatValue()F
+
+    move-result v0
+
+    :goto_2
+    invoke-static {v3, v0}, LX/012U;->A1X(Ljava/util/AbstractCollection;F)V
+
+    goto :goto_1
+
+    :cond_2
+    const/4 v0, 0x0
+
+    goto :goto_2
+
+    :cond_3
+    invoke-static {v3}, LX/0274;->A1g(Ljava/util/Collection;)[F
+
+    move-result-object v0
+
+    new-instance v1, LX/0M7b;
+
+    invoke-direct {v1}, Ljava/lang/Object;-><init>()V
+
+    iput-object v5, v1, LX/0M7b;->A00:Ljava/lang/String;
+
+    iput-object v0, v1, LX/0M7b;->A01:[F
+
+    const/4 v0, 0x0
+
+    sput v0, Lredex/$StoreFenceHelper;->DUMMY_VOLATILE:I
+
+    invoke-virtual {v4, v1}, Ljava/util/AbstractCollection;->add(Ljava/lang/Object;)Z
+
+    goto :goto_0
+
+    :cond_4
+    return-object v4
+.end method

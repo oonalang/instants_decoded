@@ -1,0 +1,294 @@
+.class public abstract LX/0VLC;
+.super Ljava/lang/Object;
+.source ""
+
+
+# direct methods
+.method public static final A00(Lcom/instagram/common/session/UserSession;Ljava/util/List;)V
+    .locals 11
+
+    const/4 v5, 0x1
+
+    invoke-static {p1, v5}, LX/00C1;->A13(Ljava/lang/Object;I)Ljava/util/ArrayList;
+
+    move-result-object v7
+
+    invoke-static {}, LX/0005;->A0p()Ljava/util/ArrayList;
+
+    move-result-object v2
+
+    invoke-static {}, LX/0005;->A0p()Ljava/util/ArrayList;
+
+    move-result-object v3
+
+    invoke-static {}, LX/0005;->A0p()Ljava/util/ArrayList;
+
+    move-result-object v4
+
+    invoke-interface {p1}, Ljava/util/List;->iterator()Ljava/util/Iterator;
+
+    move-result-object v6
+
+    :cond_0
+    :goto_0
+    invoke-interface {v6}, Ljava/util/Iterator;->hasNext()Z
+
+    move-result v0
+
+    if-eqz v0, :cond_4
+
+    invoke-interface {v6}, Ljava/util/Iterator;->next()Ljava/lang/Object;
+
+    move-result-object v1
+
+    instance-of v0, v1, LX/0PGW;
+
+    if-eqz v0, :cond_1
+
+    invoke-virtual {v7, v1}, Ljava/util/AbstractCollection;->add(Ljava/lang/Object;)Z
+
+    goto :goto_0
+
+    :cond_1
+    instance-of v0, v1, LX/0Q3G;
+
+    if-eqz v0, :cond_2
+
+    invoke-virtual {v2, v1}, Ljava/util/AbstractCollection;->add(Ljava/lang/Object;)Z
+
+    goto :goto_0
+
+    :cond_2
+    instance-of v0, v1, LX/0Q3F;
+
+    if-eqz v0, :cond_3
+
+    invoke-virtual {v3, v1}, Ljava/util/AbstractCollection;->add(Ljava/lang/Object;)Z
+
+    goto :goto_0
+
+    :cond_3
+    instance-of v0, v1, LX/0PH4;
+
+    if-eqz v0, :cond_0
+
+    invoke-virtual {v4, v1}, Ljava/util/AbstractCollection;->add(Ljava/lang/Object;)Z
+
+    goto :goto_0
+
+    :cond_4
+    invoke-static {p0}, LX/0Gn1;->A00(Lcom/instagram/common/session/UserSession;)LX/0b6o;
+
+    move-result-object v1
+
+    monitor-enter v1
+
+    :try_start_0
+    iget-object v0, v1, LX/0b6o;->A01:LX/0aNw;
+
+    invoke-virtual {v0, v7}, LX/0aNw;->A06(Ljava/util/List;)V
+    :try_end_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_2
+
+    monitor-exit v1
+
+    invoke-static {p0}, LX/0VIJ;->A00(Lcom/instagram/common/session/UserSession;)LX/0WmH;
+
+    move-result-object v0
+
+    iget-object v0, v0, LX/0WmH;->A00:LX/0aNw;
+
+    invoke-virtual {v0, v3}, LX/0aNw;->A06(Ljava/util/List;)V
+
+    invoke-static {p0}, LX/0VI2;->A00(Lcom/instagram/common/session/UserSession;)LX/0XmB;
+
+    move-result-object v1
+
+    monitor-enter v1
+
+    :try_start_1
+    iget-object v0, v1, LX/0XmB;->A00:LX/0aNw;
+
+    invoke-virtual {v0, v2}, LX/0aNw;->A06(Ljava/util/List;)V
+    :try_end_1
+    .catchall {:try_start_1 .. :try_end_1} :catchall_1
+
+    monitor-exit v1
+
+    sget-object v0, LX/04hU;->A00:LX/04hU;
+
+    invoke-virtual {v0, p0}, LX/04hU;->A0Z(Lcom/instagram/common/session/UserSession;)Z
+
+    move-result v0
+
+    if-eqz v0, :cond_8
+
+    invoke-virtual {v4}, Ljava/util/AbstractCollection;->iterator()Ljava/util/Iterator;
+
+    move-result-object v10
+
+    :cond_5
+    :goto_1
+    invoke-interface {v10}, Ljava/util/Iterator;->hasNext()Z
+
+    move-result v0
+
+    if-eqz v0, :cond_8
+
+    invoke-interface {v10}, Ljava/util/Iterator;->next()Ljava/lang/Object;
+
+    move-result-object v0
+
+    check-cast v0, LX/0PH4;
+
+    iget-object v1, v0, LX/0PH4;->A01:Lcom/instagram/model/keyword/Keyword;
+
+    iget-object v6, v1, Lcom/instagram/model/keyword/Keyword;->A08:Ljava/lang/String;
+
+    if-eqz v6, :cond_5
+
+    invoke-virtual {v6}, Ljava/lang/String;->length()I
+
+    move-result v0
+
+    if-eqz v0, :cond_5
+
+    invoke-virtual {v1}, Lcom/instagram/model/keyword/Keyword;->A00()LX/0G1I;
+
+    move-result-object v0
+
+    iget-object v7, v1, Lcom/instagram/model/keyword/Keyword;->A06:Ljava/lang/String;
+
+    iget-object v9, v1, Lcom/instagram/model/keyword/Keyword;->A09:Ljava/lang/String;
+
+    iget-object v8, v1, Lcom/instagram/model/keyword/Keyword;->A07:Ljava/lang/String;
+
+    const/4 v1, 0x0
+
+    if-eqz v0, :cond_7
+
+    iget-object v3, v0, LX/0bMz;->A01:LX/06cp;
+
+    invoke-static {v3}, LX/0019;->A0v(LX/06cp;)Ljava/lang/String;
+
+    move-result-object v2
+
+    const v0, -0x7d9c3a52
+
+    invoke-interface {v3, v0}, LX/06cp;->CqP(I)Ljava/lang/Integer;
+
+    move-result-object v1
+
+    const v0, 0x5d50723d
+
+    invoke-static {v3, v0, v5}, LX/001Y;->A1T(LX/06cp;IZ)Z
+
+    move-result v0
+
+    :goto_2
+    new-instance v3, LX/0HqH;
+
+    invoke-direct {v3}, Ljava/lang/Object;-><init>()V
+
+    iput-object v6, v3, LX/0HqH;->A02:Ljava/lang/String;
+
+    iput-object v9, v3, LX/0HqH;->A03:Ljava/lang/String;
+
+    iput-object v8, v3, LX/0HqH;->A01:Ljava/lang/String;
+
+    iput-object v2, v3, LX/0HqH;->A04:Ljava/lang/String;
+
+    iput-object v1, v3, LX/0HqH;->A00:Ljava/lang/Integer;
+
+    iput-boolean v0, v3, LX/0HqH;->A05:Z
+
+    const/4 v0, 0x0
+
+    sput v0, Lredex/$StoreFenceHelper;->DUMMY_VOLATILE:I
+
+    invoke-static {v7, v5}, LX/0423;->A14(Ljava/lang/Object;I)V
+
+    sget-object v2, LX/0YmP;->A00:Ljava/util/concurrent/ConcurrentHashMap;
+
+    invoke-virtual {v2}, Ljava/util/AbstractMap;->size()I
+
+    move-result v1
+
+    const/16 v0, 0xc8
+
+    if-lt v1, v0, :cond_6
+
+    invoke-virtual {v2}, Ljava/util/AbstractMap;->clear()V
+
+    sget-object v0, LX/0YmP;->A01:Ljava/util/concurrent/ConcurrentHashMap;
+
+    invoke-virtual {v0}, Ljava/util/AbstractMap;->clear()V
+
+    :cond_6
+    invoke-virtual {v2, v6, v3}, Ljava/util/AbstractMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+
+    sget-object v1, LX/0YmP;->A01:Ljava/util/concurrent/ConcurrentHashMap;
+
+    invoke-static {v7}, LX/0124;->A0c(Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object v0
+
+    invoke-virtual {v1, v0, v6}, Ljava/util/AbstractMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+
+    goto :goto_1
+
+    :cond_7
+    move-object v2, v1
+
+    const/4 v0, 0x0
+
+    goto :goto_2
+
+    :cond_8
+    invoke-static {p0}, LX/0VIC;->A00(Lcom/instagram/common/session/UserSession;)LX/0b8L;
+
+    move-result-object v1
+
+    monitor-enter v1
+
+    :try_start_2
+    iget-object v0, v1, LX/0b8L;->A00:LX/0aNw;
+
+    invoke-virtual {v0, v4}, LX/0aNw;->A06(Ljava/util/List;)V
+    :try_end_2
+    .catchall {:try_start_2 .. :try_end_2} :catchall_0
+
+    monitor-exit v1
+
+    return-void
+
+    :catchall_0
+    move-exception v0
+
+    :try_start_3
+    monitor-exit v1
+    :try_end_3
+    .catchall {:try_start_3 .. :try_end_3} :catchall_0
+
+    throw v0
+
+    :catchall_1
+    move-exception v0
+
+    :try_start_4
+    monitor-exit v1
+    :try_end_4
+    .catchall {:try_start_4 .. :try_end_4} :catchall_1
+
+    throw v0
+
+    :catchall_2
+    move-exception v0
+
+    :try_start_5
+    monitor-exit v1
+    :try_end_5
+    .catchall {:try_start_5 .. :try_end_5} :catchall_2
+
+    throw v0
+.end method

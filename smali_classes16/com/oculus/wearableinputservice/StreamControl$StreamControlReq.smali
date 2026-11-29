@@ -1,0 +1,568 @@
+.class public final Lcom/oculus/wearableinputservice/StreamControl$StreamControlReq;
+.super LX/0Uph;
+.source ""
+
+# interfaces
+.implements LX/1Mzr;
+
+
+# static fields
+.field public static final DEFAULT_INSTANCE:Lcom/oculus/wearableinputservice/StreamControl$StreamControlReq;
+
+.field public static final ENABLEACC_FIELD_NUMBER:I = 0x5
+
+.field public static final ENABLEACLORAW_FIELD_NUMBER:I = 0x14
+
+.field public static final ENABLEACTIVITYDETECTION_FIELD_NUMBER:I = 0x37
+
+.field public static final ENABLEBANDORIENTATIONALGOSTATE_FIELD_NUMBER:I = 0x1e
+
+.field public static final ENABLEBANDORIENTATIONRESULT_FIELD_NUMBER:I = 0x1d
+
+.field public static final ENABLEBATTERYUPDATES_FIELD_NUMBER:I = 0xc
+
+.field public static final ENABLEBIOZ_FIELD_NUMBER:I = 0x22
+
+.field public static final ENABLECONFIGUPDATE_FIELD_NUMBER:I = 0x13
+
+.field public static final ENABLEDCLORAW_FIELD_NUMBER:I = 0x19
+
+.field public static final ENABLEDETECTORUPDATE_FIELD_NUMBER:I = 0x1b
+
+.field public static final ENABLEDEVICESTATE_FIELD_NUMBER:I = 0x10
+
+.field public static final ENABLEDEVICETELEMETRY_FIELD_NUMBER:I = 0xd
+
+.field public static final ENABLEGESTURES_FIELD_NUMBER:I = 0x3
+
+.field public static final ENABLEGRIPSTRENGTH_FIELD_NUMBER:I = 0x31
+
+.field public static final ENABLEGYRO_FIELD_NUMBER:I = 0x6
+
+.field public static final ENABLEHEALTHALGOSSTATEUPDATES_FIELD_NUMBER:I = 0x2e
+
+.field public static final ENABLEHEALTHCALORIES_FIELD_NUMBER:I = 0x35
+
+.field public static final ENABLEHEALTHDATABATCH_FIELD_NUMBER:I = 0x21
+
+.field public static final ENABLEHEALTHEVENTUPDATES_FIELD_NUMBER:I = 0x2c
+
+.field public static final ENABLEHEALTHEXERCISEPOINTS_FIELD_NUMBER:I = 0x36
+
+.field public static final ENABLEHEALTHHR_FIELD_NUMBER:I = 0x33
+
+.field public static final ENABLEHEALTHSTEPS_FIELD_NUMBER:I = 0x34
+
+.field public static final ENABLEHR_FIELD_NUMBER:I = 0x2f
+
+.field public static final ENABLEINFERENCECCSAMPLE_FIELD_NUMBER:I = 0x3a
+
+.field public static final ENABLEINFERENCEJAMBA_FIELD_NUMBER:I = 0x38
+
+.field public static final ENABLEINFERENCEPASSIVECONTEXT_FIELD_NUMBER:I = 0x32
+
+.field public static final ENABLEINFERENCETEXT_FIELD_NUMBER:I = 0x2b
+
+.field public static final ENABLEINFERENCETRACKPAD_FIELD_NUMBER:I = 0x3b
+
+.field public static final ENABLEKWALTZTELEMETRY_FIELD_NUMBER:I = 0x1c
+
+.field public static final ENABLELOGGING_FIELD_NUMBER:I = 0xa
+
+.field public static final ENABLEMAG_FIELD_NUMBER:I = 0x7
+
+.field public static final ENABLEMETALIFTCAPTURE_FIELD_NUMBER:I = 0x30
+
+.field public static final ENABLEOBDSTATEEVENT_FIELD_NUMBER:I = 0x26
+
+.field public static final ENABLEOPUS_FIELD_NUMBER:I = 0x3c
+
+.field public static final ENABLEPASSIVECONTEXTEPISODEEVENTS_FIELD_NUMBER:I = 0x3d
+
+.field public static final ENABLEPIPELINEEVENT_FIELD_NUMBER:I = 0x17
+
+.field public static final ENABLEQUAT_FIELD_NUMBER:I = 0x8
+
+.field public static final ENABLERAWBTI_FIELD_NUMBER:I = 0xe
+
+.field public static final ENABLERAWCMSJ_FIELD_NUMBER:I = 0x1f
+
+.field public static final ENABLERAWCSA_FIELD_NUMBER:I = 0x12
+
+.field public static final ENABLERAWEMGIMUBATCH_FIELD_NUMBER:I = 0x11
+
+.field public static final ENABLERAWEMG_FIELD_NUMBER:I = 0x2
+
+.field public static final ENABLERAWIMU_FIELD_NUMBER:I = 0x1
+
+.field public static final ENABLERAWINFERENCEDETECTOR_FIELD_NUMBER:I = 0x2a
+
+.field public static final ENABLERAWINFERENCE_FIELD_NUMBER:I = 0x4
+
+.field public static final ENABLERAWPPG_FIELD_NUMBER:I = 0xf
+
+.field public static final ENABLERAWPREPROCESSING_FIELD_NUMBER:I = 0x1a
+
+.field public static final ENABLETELEMETRY_FIELD_NUMBER:I = 0xb
+
+.field public static final ENABLETHERMALDATA_FIELD_NUMBER:I = 0x29
+
+.field public static final ENABLETOUCHEVENT_FIELD_NUMBER:I = 0x18
+
+.field public static final ENABLETRACKPADTOUCH_FIELD_NUMBER:I = 0x2d
+
+.field public static final ENABLEUNIBAND_FIELD_NUMBER:I = 0x16
+
+.field public static final ENABLEVCMEVENT_FIELD_NUMBER:I = 0x20
+
+.field public static final ENABLEWAKESTATUS_FIELD_NUMBER:I = 0x9
+
+.field public static final ENABLEWRISTDOWNEVENT_FIELD_NUMBER:I = 0x28
+
+.field public static final ENABLEWRISTTILTEVENT_FIELD_NUMBER:I = 0x27
+
+.field public static final OPAQUESTREAMS_FIELD_NUMBER:I = 0x15
+
+.field public static volatile PARSER:LX/1Mzs; = null
+
+.field public static final PRIORITY_FIELD_NUMBER:I = 0x23
+
+.field public static final STREAMS_FIELD_NUMBER:I = 0x24
+
+.field public static final USECASEFOCUSNAME_FIELD_NUMBER:I = 0x25
+
+
+# instance fields
+.field public bitField0_:I
+
+.field public bitField1_:I
+
+.field public enableAcc_:Z
+
+.field public enableAcloRaw_:Z
+
+.field public enableActivityDetection_:Z
+
+.field public enableBandOrientationAlgoState_:Z
+
+.field public enableBandOrientationResult_:Z
+
+.field public enableBatteryUpdates_:Z
+
+.field public enableBioz_:Z
+
+.field public enableConfigUpdate_:Z
+
+.field public enableDcloRaw_:Z
+
+.field public enableDetectorUpdate_:Z
+
+.field public enableDeviceState_:Z
+
+.field public enableDeviceTelemetry_:Z
+
+.field public enableGestures_:Z
+
+.field public enableGripStrength_:Z
+
+.field public enableGyro_:Z
+
+.field public enableHealthAlgosStateUpdates_:Z
+
+.field public enableHealthCalories_:Z
+
+.field public enableHealthDataBatch_:Z
+
+.field public enableHealthEventUpdates_:Z
+
+.field public enableHealthExercisePoints_:Z
+
+.field public enableHealthHr_:Z
+
+.field public enableHealthSteps_:Z
+
+.field public enableHr_:Z
+
+.field public enableInferenceCcSample_:Z
+
+.field public enableInferenceJamba_:Z
+
+.field public enableInferencePassiveContext_:Z
+
+.field public enableInferenceText_:Z
+
+.field public enableInferenceTrackpad_:Z
+
+.field public enableKwaltzTelemetry_:Z
+
+.field public enableLogging_:Z
+
+.field public enableMag_:Z
+
+.field public enableMetaliftCapture_:Z
+
+.field public enableObdStateEvent_:Z
+
+.field public enableOpus_:Z
+
+.field public enablePassiveContextEpisodeEvents_:Z
+
+.field public enablePipelineEvent_:Z
+
+.field public enableQuat_:Z
+
+.field public enableRawBti_:Z
+
+.field public enableRawCMSJ_:Z
+
+.field public enableRawCsa_:Z
+
+.field public enableRawEmgImuBatch_:Z
+
+.field public enableRawEmg_:Z
+
+.field public enableRawImu_:Z
+
+.field public enableRawInferenceDetector_:Z
+
+.field public enableRawInference_:Z
+
+.field public enableRawPpg_:Z
+
+.field public enableRawPreprocessing_:Z
+
+.field public enableTelemetry_:Z
+
+.field public enableThermalData_:Z
+
+.field public enableTouchEvent_:Z
+
+.field public enableTrackpadTouch_:Z
+
+.field public enableUniband_:Z
+
+.field public enableVcmEvent_:Z
+
+.field public enableWakeStatus_:Z
+
+.field public enableWristDownEvent_:Z
+
+.field public enableWristTiltEvent_:Z
+
+.field public opaqueStreams_:LX/1Aim;
+
+.field public priority_:I
+
+.field public streams_:LX/1Aim;
+
+.field public useCaseFocusName_:Ljava/lang/String;
+
+
+# direct methods
+.method public static constructor <clinit>()V
+    .locals 2
+
+    new-instance v1, Lcom/oculus/wearableinputservice/StreamControl$StreamControlReq;
+
+    invoke-direct {v1}, Lcom/oculus/wearableinputservice/StreamControl$StreamControlReq;-><init>()V
+
+    sput-object v1, Lcom/oculus/wearableinputservice/StreamControl$StreamControlReq;->DEFAULT_INSTANCE:Lcom/oculus/wearableinputservice/StreamControl$StreamControlReq;
+
+    const-class v0, Lcom/oculus/wearableinputservice/StreamControl$StreamControlReq;
+
+    invoke-static {v1, v0}, LX/0Uph;->A0F(LX/0Uph;Ljava/lang/Class;)V
+
+    return-void
+.end method
+
+.method public constructor <init>()V
+    .locals 1
+
+    invoke-direct {p0}, LX/0Uph;-><init>()V
+
+    sget-object v0, LX/1Aim;->A01:LX/1Aim;
+
+    iput-object v0, p0, Lcom/oculus/wearableinputservice/StreamControl$StreamControlReq;->opaqueStreams_:LX/1Aim;
+
+    iput-object v0, p0, Lcom/oculus/wearableinputservice/StreamControl$StreamControlReq;->streams_:LX/1Aim;
+
+    const-string v0, ""
+
+    iput-object v0, p0, Lcom/oculus/wearableinputservice/StreamControl$StreamControlReq;->useCaseFocusName_:Ljava/lang/String;
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final A0O(Ljava/lang/Integer;)Ljava/lang/Object;
+    .locals 30
+
+    invoke-virtual/range {p1 .. p1}, Ljava/lang/Number;->intValue()I
+
+    move-result v2
+
+    const/4 v1, 0x1
+
+    const/4 v0, 0x0
+
+    packed-switch v2, :pswitch_data_0
+
+    invoke-static {}, LX/020P;->A18()Ljava/lang/UnsupportedOperationException;
+
+    move-result-object v0
+
+    throw v0
+
+    :pswitch_0
+    invoke-static {v1}, Ljava/lang/Byte;->valueOf(B)Ljava/lang/Byte;
+
+    move-result-object v0
+
+    return-object v0
+
+    :pswitch_1
+    return-object v0
+
+    :pswitch_2
+    sget-object v0, Lcom/oculus/wearableinputservice/StreamControl$StreamControlReq;->DEFAULT_INSTANCE:Lcom/oculus/wearableinputservice/StreamControl$StreamControlReq;
+
+    return-object v0
+
+    :pswitch_3
+    const/16 v0, 0x40
+
+    new-array v2, v0, [Ljava/lang/Object;
+
+    const-string v3, "bitField0_"
+
+    const-string v4, "bitField1_"
+
+    const-string v5, "enableRawImu_"
+
+    const-string v6, "enableRawEmg_"
+
+    const-string v7, "enableGestures_"
+
+    const-string v8, "enableRawInference_"
+
+    const-string v9, "enableAcc_"
+
+    const-string v10, "enableGyro_"
+
+    const-string v11, "enableMag_"
+
+    const-string v12, "enableQuat_"
+
+    const-string v13, "enableWakeStatus_"
+
+    const-string v14, "enableLogging_"
+
+    const-string v15, "enableTelemetry_"
+
+    const-string v16, "enableBatteryUpdates_"
+
+    const-string v17, "enableDeviceTelemetry_"
+
+    const-string v18, "enableRawBti_"
+
+    const-string v19, "enableRawPpg_"
+
+    const-string v20, "enableDeviceState_"
+
+    const-string v21, "enableRawEmgImuBatch_"
+
+    const-string v22, "enableRawCsa_"
+
+    const-string v23, "enableConfigUpdate_"
+
+    const-string v24, "enableAcloRaw_"
+
+    const-string v25, "opaqueStreams_"
+
+    sget-object v26, LX/0kJm;->A00:LX/0nSA;
+
+    const-string v27, "enableUniband_"
+
+    const-string v28, "enablePipelineEvent_"
+
+    const-string v29, "enableTouchEvent_"
+
+    filled-new-array/range {v3 .. v29}, [Ljava/lang/Object;
+
+    move-result-object v3
+
+    const/4 v1, 0x0
+
+    const/16 v0, 0x1b
+
+    invoke-static {v3, v1, v2, v1, v0}, Ljava/lang/System;->arraycopy(Ljava/lang/Object;ILjava/lang/Object;II)V
+
+    const-string v3, "enableDcloRaw_"
+
+    const-string v4, "enableRawPreprocessing_"
+
+    const-string v5, "enableDetectorUpdate_"
+
+    const-string v6, "enableKwaltzTelemetry_"
+
+    const-string v7, "enableBandOrientationResult_"
+
+    const-string v8, "enableBandOrientationAlgoState_"
+
+    const-string v9, "enableRawCMSJ_"
+
+    const-string v10, "enableVcmEvent_"
+
+    const-string v11, "enableHealthDataBatch_"
+
+    const-string v12, "enableBioz_"
+
+    const-string v13, "priority_"
+
+    const-string v14, "streams_"
+
+    sget-object v15, LX/0kKl;->A00:LX/0nSA;
+
+    const-string v16, "useCaseFocusName_"
+
+    const-string v17, "enableObdStateEvent_"
+
+    const-string v18, "enableWristTiltEvent_"
+
+    const-string v19, "enableWristDownEvent_"
+
+    const-string v20, "enableThermalData_"
+
+    const-string v21, "enableRawInferenceDetector_"
+
+    const-string v22, "enableInferenceText_"
+
+    const-string v23, "enableHealthEventUpdates_"
+
+    const-string v24, "enableTrackpadTouch_"
+
+    const-string v25, "enableHealthAlgosStateUpdates_"
+
+    const-string v26, "enableHr_"
+
+    const-string v27, "enableMetaliftCapture_"
+
+    const-string v28, "enableGripStrength_"
+
+    const-string v29, "enableInferencePassiveContext_"
+
+    filled-new-array/range {v3 .. v29}, [Ljava/lang/Object;
+
+    move-result-object v3
+
+    invoke-static {v3, v1, v2, v0, v0}, Ljava/lang/System;->arraycopy(Ljava/lang/Object;ILjava/lang/Object;II)V
+
+    const-string v3, "enableHealthHr_"
+
+    const-string v4, "enableHealthSteps_"
+
+    const-string v5, "enableHealthCalories_"
+
+    const-string v6, "enableHealthExercisePoints_"
+
+    const-string v7, "enableActivityDetection_"
+
+    const-string v8, "enableInferenceJamba_"
+
+    const-string v9, "enableInferenceCcSample_"
+
+    const-string v10, "enableInferenceTrackpad_"
+
+    const-string v11, "enableOpus_"
+
+    const-string v12, "enablePassiveContextEpisodeEvents_"
+
+    filled-new-array/range {v3 .. v12}, [Ljava/lang/Object;
+
+    move-result-object v4
+
+    const/16 v3, 0x36
+
+    const/16 v0, 0xa
+
+    invoke-static {v4, v1, v2, v3, v0}, Ljava/lang/System;->arraycopy(Ljava/lang/Object;ILjava/lang/Object;II)V
+
+    const-string v1, "\u0000<\u0000\u0002\u0001=<\u0002\u0000\u0000\u0001\u1007\u0000\u0002\u1007\u0001\u0003\u1007\u0002\u0004\u1007\u0003\u0005\u1007\u0004\u0006\u1007\u0005\u0007\u1007\u0006\u0008\u1007\u0007\t\u1007\u0008\n\u1007\t\u000b\u1007\n\u000c\u1007\u000b\r\u1007\u000c\u000e\u1007\r\u000f\u1007\u000e\u0010\u1007\u000f\u0011\u1007\u0010\u0012\u1007\u0011\u0013\u1007\u0012\u0014\u1007\u0013\u00152\u0016\u1007\u0014\u0017\u1007\u0015\u0018\u1007\u0016\u0019\u1007\u0017\u001a\u1007\u0018\u001b\u1007\u0019\u001c\u1007\u001a\u001d\u1007\u001b\u001e\u1007\u001c\u001f\u1007\u001d \u1007\u001e!\u1007\u001f\"\u1007 #\u100c8$2%\u12089&\u1007!\'\u1007\"(\u1007#)\u1007$*\u1007%+\u1007&,\u1007\'-\u1007(.\u1007)/\u1007*0\u1007+1\u1007,2\u1007-3\u1007.4\u1007/5\u100706\u100717\u100728\u10073:\u10074;\u10075<\u10076=\u10077"
+
+    sget-object v0, Lcom/oculus/wearableinputservice/StreamControl$StreamControlReq;->DEFAULT_INSTANCE:Lcom/oculus/wearableinputservice/StreamControl$StreamControlReq;
+
+    invoke-static {v0, v1, v2}, LX/0Uph;->A03(LX/0rmL;Ljava/lang/String;[Ljava/lang/Object;)LX/0fLy;
+
+    move-result-object v0
+
+    return-object v0
+
+    :pswitch_4
+    new-instance v0, LX/0XJB;
+
+    invoke-direct {v0}, LX/0XJB;-><init>()V
+
+    return-object v0
+
+    :pswitch_5
+    new-instance v0, Lcom/oculus/wearableinputservice/StreamControl$StreamControlReq;
+
+    invoke-direct {v0}, Lcom/oculus/wearableinputservice/StreamControl$StreamControlReq;-><init>()V
+
+    return-object v0
+
+    :pswitch_6
+    sget-object v0, Lcom/oculus/wearableinputservice/StreamControl$StreamControlReq;->PARSER:LX/1Mzs;
+
+    if-nez v0, :cond_1
+
+    const-class v1, Lcom/oculus/wearableinputservice/StreamControl$StreamControlReq;
+
+    monitor-enter v1
+
+    :try_start_0
+    sget-object v0, Lcom/oculus/wearableinputservice/StreamControl$StreamControlReq;->PARSER:LX/1Mzs;
+
+    if-nez v0, :cond_0
+
+    sget-object v0, LX/0rmN;->A01:LX/0nqG;
+
+    sget-object v0, Lcom/oculus/wearableinputservice/StreamControl$StreamControlReq;->DEFAULT_INSTANCE:Lcom/oculus/wearableinputservice/StreamControl$StreamControlReq;
+
+    invoke-static {v0}, LX/0Uph;->A00(LX/0Uph;)LX/0rmN;
+
+    move-result-object v0
+
+    sput-object v0, Lcom/oculus/wearableinputservice/StreamControl$StreamControlReq;->PARSER:LX/1Mzs;
+
+    :cond_0
+    monitor-exit v1
+
+    return-object v0
+
+    :catchall_0
+    move-exception v0
+
+    monitor-exit v1
+    :try_end_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+
+    throw v0
+
+    :cond_1
+    return-object v0
+
+    nop
+
+    :pswitch_data_0
+    .packed-switch 0x0
+        :pswitch_0
+        :pswitch_1
+        :pswitch_3
+        :pswitch_5
+        :pswitch_4
+        :pswitch_2
+        :pswitch_6
+    .end packed-switch
+.end method

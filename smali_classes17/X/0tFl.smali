@@ -1,0 +1,91 @@
+.class public final synthetic LX/0tFl;
+.super Ljava/lang/Object;
+.source ""
+
+# interfaces
+.implements Ljava/lang/Runnable;
+
+
+# instance fields
+.field public final synthetic A00:LX/0mk1;
+
+.field public final synthetic A01:LX/0mBG;
+
+.field public final synthetic A02:LX/0iUN;
+
+.field public final synthetic A03:LX/19aM;
+
+.field public final synthetic A04:Ljava/lang/String;
+
+.field public final synthetic A05:Ljava/util/List;
+
+
+# direct methods
+.method public synthetic constructor <init>(LX/0mk1;LX/0mBG;LX/0iUN;LX/19aM;Ljava/lang/String;Ljava/util/List;)V
+    .locals 0
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    iput-object p1, p0, LX/0tFl;->A00:LX/0mk1;
+
+    iput-object p5, p0, LX/0tFl;->A04:Ljava/lang/String;
+
+    iput-object p2, p0, LX/0tFl;->A01:LX/0mBG;
+
+    iput-object p4, p0, LX/0tFl;->A03:LX/19aM;
+
+    iput-object p3, p0, LX/0tFl;->A02:LX/0iUN;
+
+    iput-object p6, p0, LX/0tFl;->A05:Ljava/util/List;
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final run()V
+    .locals 9
+
+    iget-object v2, p0, LX/0tFl;->A00:LX/0mk1;
+
+    iget-object v7, p0, LX/0tFl;->A04:Ljava/lang/String;
+
+    iget-object v4, p0, LX/0tFl;->A01:LX/0mBG;
+
+    iget-object v6, p0, LX/0tFl;->A03:LX/19aM;
+
+    iget-object v5, p0, LX/0tFl;->A02:LX/0iUN;
+
+    iget-object v8, p0, LX/0tFl;->A05:Ljava/util/List;
+
+    const-string v0, "Use case "
+
+    invoke-static {v0, v7}, LX/0005;->A0o(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    move-result-object v1
+
+    const-string v0, " RESET"
+
+    invoke-static {v2, v0, v1}, LX/0mk1;->A09(LX/0mk1;Ljava/lang/String;Ljava/lang/StringBuilder;)V
+
+    iget-object v3, v2, LX/0mk1;->A0N:LX/0jRN;
+
+    invoke-virtual/range {v3 .. v8}, LX/0jRN;->A04(LX/0mBG;LX/0iUN;LX/19aM;Ljava/lang/String;Ljava/util/List;)V
+
+    invoke-static {v2}, LX/0mk1;->A05(LX/0mk1;)V
+
+    invoke-virtual {v2}, LX/0mk1;->A0F()V
+
+    invoke-virtual {v2}, LX/0mk1;->A0G()V
+
+    iget-object v1, v2, LX/0mk1;->A0a:Ljava/lang/Integer;
+
+    sget-object v0, LX/0009;->A1G:Ljava/lang/Integer;
+
+    if-ne v1, v0, :cond_0
+
+    invoke-virtual {v2}, LX/0mk1;->A0E()V
+
+    :cond_0
+    return-void
+.end method

@@ -1,0 +1,36 @@
+{
+  "schemaVersion": 1,
+  "sdkVersion": 1,
+  "identifier": "1c9466a2-b510-4abb-818c-9a4c4d4be8dc",
+  "displayName": "Blinds vertical",
+  "description": "[IG Edits] Transition name. With \"Blinds vertical\", the next clip slides in as vertical blinds over the current one.",
+  "iglu": {
+    "behavior": {
+      "type": "transition",
+      "durationMs": 700,
+      "curve": "linear"
+    },
+    "customization": [
+      {
+        "name": "duration",
+        "default": 0.7,
+        "min": 0.1,
+        "max": 5.0,
+        "displayName": "Duration",
+        "displayMethod": "time"
+      }
+    ]
+  },
+  "ios": {
+    "previewAsset": {
+      "handle": "AQAENLCv8q6a"
+    }
+  },
+  "android": {
+    "previewAsset": {
+      "key": "2199772a",
+      "handle": "AQAG2U9t1QWu",
+      "md5": "8c5267b7f9a4126c86a70cc541336ab0"
+    }
+  }
+}

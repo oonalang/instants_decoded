@@ -1,0 +1,236 @@
+.class public final LX/0FQ2;
+.super LX/04Fq;
+.source ""
+
+# interfaces
+.implements LX/0WjN;
+
+
+# static fields
+.field public static final __redex_internal_original_name:Ljava/lang/String; = "DataSaverNetworkOptionsFragment"
+
+
+# instance fields
+.field public A00:Lcom/instagram/common/session/UserSession;
+
+
+# direct methods
+.method public constructor <init>()V
+    .locals 0
+
+    invoke-direct {p0}, LX/06lm;-><init>()V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final A2f(Landroid/os/Bundle;)V
+    .locals 2
+
+    const v0, 0x2c5f61b8
+
+    invoke-static {v0}, LX/06bp;->A02(I)I
+
+    move-result v1
+
+    invoke-super {p0, p1}, LX/04Fq;->A2f(Landroid/os/Bundle;)V
+
+    invoke-static {p0}, LX/0179;->A0U(Landroidx/fragment/app/Fragment;)Lcom/instagram/common/session/UserSession;
+
+    move-result-object v0
+
+    iput-object v0, p0, LX/0FQ2;->A00:Lcom/instagram/common/session/UserSession;
+
+    const v0, 0x54653851
+
+    invoke-static {v0, v1}, LX/06bp;->A09(II)V
+
+    return-void
+.end method
+
+.method public final bridge synthetic A34()LX/06cA;
+    .locals 1
+
+    iget-object v0, p0, LX/0FQ2;->A00:Lcom/instagram/common/session/UserSession;
+
+    if-eqz v0, :cond_0
+
+    return-object v0
+
+    :cond_0
+    const-string v0, "session"
+
+    invoke-static {v0}, LX/0423;->A19(Ljava/lang/String;)V
+
+    invoke-static {}, LX/0002;->createAndThrow()LX/0002;
+
+    move-result-object v0
+
+    throw v0
+.end method
+
+.method public final Abf(LX/0Nm9;)V
+    .locals 1
+
+    invoke-static {p1}, LX/0423;->A10(Ljava/lang/Object;)V
+
+    const v0, 0x7f131caf
+
+    invoke-virtual {p1, v0}, LX/0Nm9;->A1D(I)V
+
+    invoke-virtual {p1}, LX/0Nm9;->A16()V
+
+    return-void
+.end method
+
+.method public final getModuleName()Ljava/lang/String;
+    .locals 1
+
+    const-string v0, "data_saver_network_options"
+
+    return-object v0
+.end method
+
+.method public final onResume()V
+    .locals 7
+
+    const v0, 0x632b4217
+
+    invoke-static {v0}, LX/06bp;->A02(I)I
+
+    move-result v4
+
+    invoke-super {p0}, LX/0CzE;->onResume()V
+
+    invoke-static {}, LX/0005;->A0p()Ljava/util/ArrayList;
+
+    move-result-object v5
+
+    invoke-static {}, LX/0005;->A0p()Ljava/util/ArrayList;
+
+    move-result-object v3
+
+    const v0, 0x7f131caa
+
+    invoke-virtual {p0, v0}, Landroidx/fragment/app/Fragment;->A1w(I)Ljava/lang/String;
+
+    move-result-object v2
+
+    const-string v1, "0"
+
+    const-string v6, ""
+
+    new-instance v0, LX/0LNV;
+
+    invoke-direct {v0, v1, v2, v6}, LX/0LNV;-><init>(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)V
+
+    invoke-virtual {v3, v0}, Ljava/util/AbstractCollection;->add(Ljava/lang/Object;)Z
+
+    const v0, 0x7f131cae
+
+    invoke-virtual {p0, v0}, Landroidx/fragment/app/Fragment;->A1w(I)Ljava/lang/String;
+
+    move-result-object v2
+
+    const-string v1, "1"
+
+    new-instance v0, LX/0LNV;
+
+    invoke-direct {v0, v1, v2, v6}, LX/0LNV;-><init>(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)V
+
+    invoke-virtual {v3, v0}, Ljava/util/AbstractCollection;->add(Ljava/lang/Object;)Z
+
+    const v0, 0x7f131cad
+
+    invoke-virtual {p0, v0}, Landroidx/fragment/app/Fragment;->A1w(I)Ljava/lang/String;
+
+    move-result-object v2
+
+    const-string v1, "2"
+
+    new-instance v0, LX/0LNV;
+
+    invoke-direct {v0, v1, v2, v6}, LX/0LNV;-><init>(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)V
+
+    invoke-virtual {v3, v0}, Ljava/util/AbstractCollection;->add(Ljava/lang/Object;)Z
+
+    const/4 v6, 0x1
+
+    invoke-static {p0, v6}, Landroidx/fragment/app/Fragment;->A02(Landroidx/fragment/app/Fragment;Z)Landroidx/fragment/app/Fragment;
+
+    move-result-object v0
+
+    if-eqz v0, :cond_2
+
+    check-cast v0, LX/0FR1;
+
+    invoke-static {v0}, LX/0423;->A12(Ljava/lang/Object;)V
+
+    iget-object v0, v0, LX/0FR1;->A00:Lcom/instagram/common/session/UserSession;
+
+    if-eqz v0, :cond_1
+
+    invoke-static {v0}, LX/04px;->A00(Lcom/instagram/common/session/UserSession;)LX/04pz;
+
+    move-result-object v0
+
+    iget-object v0, v0, LX/04pz;->A00:LX/06jf;
+
+    invoke-static {v0}, LX/0423;->A10(Ljava/lang/Object;)V
+
+    iget-object v2, v0, LX/06jf;->A01:LX/0a5l;
+
+    const/16 v0, 0x30c
+
+    invoke-static {v0}, LX/0000;->A00(I)Ljava/lang/String;
+
+    move-result-object v0
+
+    const/4 v1, -0x1
+
+    invoke-interface {v2, v0, v1}, LX/0a5l;->getInt(Ljava/lang/String;I)I
+
+    move-result v0
+
+    if-ne v0, v1, :cond_0
+
+    const/4 v0, 0x1
+
+    :cond_0
+    invoke-static {v0}, Ljava/lang/String;->valueOf(I)Ljava/lang/String;
+
+    move-result-object v2
+
+    new-instance v1, LX/09mq;
+
+    invoke-direct {v1, p0, v6}, LX/09mq;-><init>(Ljava/lang/Object;I)V
+
+    new-instance v0, LX/0Mq5;
+
+    invoke-direct {v0, v1, v2, v3}, LX/0Mq5;-><init>(Landroid/widget/RadioGroup$OnCheckedChangeListener;Ljava/lang/String;Ljava/util/List;)V
+
+    invoke-virtual {v5, v0}, Ljava/util/AbstractCollection;->add(Ljava/lang/Object;)Z
+
+    invoke-virtual {p0, v5}, LX/04Fq;->A3P(Ljava/util/Collection;)V
+
+    const v0, 0x4a2c7c2b    # 2825994.8f
+
+    invoke-static {v0, v4}, LX/06bp;->A09(II)V
+
+    return-void
+
+    :cond_1
+    invoke-static {}, LX/0019;->A0j()Ljava/lang/IllegalStateException;
+
+    move-result-object v0
+
+    throw v0
+
+    :cond_2
+    invoke-static {}, LX/0019;->A0j()Ljava/lang/IllegalStateException;
+
+    move-result-object v0
+
+    throw v0
+.end method

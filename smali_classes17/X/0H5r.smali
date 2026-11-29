@@ -1,0 +1,92 @@
+.class public final LX/0H5r;
+.super LX/0fig;
+.source ""
+
+
+# instance fields
+.field public final A00:Ljava/util/List;
+
+.field public final A01:Ljava/util/List;
+
+
+# direct methods
+.method public constructor <init>()V
+    .locals 1
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    invoke-static {}, LX/0005;->A0p()Ljava/util/ArrayList;
+
+    move-result-object v0
+
+    iput-object v0, p0, LX/0H5r;->A01:Ljava/util/List;
+
+    invoke-static {}, LX/0005;->A0p()Ljava/util/ArrayList;
+
+    move-result-object v0
+
+    iput-object v0, p0, LX/0H5r;->A00:Ljava/util/List;
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final A02()I
+    .locals 1
+
+    iget-object v0, p0, LX/0H5r;->A00:Ljava/util/List;
+
+    invoke-interface {v0}, Ljava/util/List;->size()I
+
+    move-result v0
+
+    return v0
+.end method
+
+.method public final A03()I
+    .locals 1
+
+    iget-object v0, p0, LX/0H5r;->A01:Ljava/util/List;
+
+    invoke-interface {v0}, Ljava/util/List;->size()I
+
+    move-result v0
+
+    return v0
+.end method
+
+.method public final A04(II)Z
+    .locals 1
+
+    const/4 v0, 0x1
+
+    return v0
+.end method
+
+.method public final A05(II)Z
+    .locals 2
+
+    iget-object v0, p0, LX/0H5r;->A01:Ljava/util/List;
+
+    invoke-static {v0, p1}, LX/0137;->A0a(Ljava/util/List;I)I
+
+    move-result v1
+
+    iget-object v0, p0, LX/0H5r;->A00:Ljava/util/List;
+
+    invoke-static {v0, p2}, LX/0137;->A0a(Ljava/util/List;I)I
+
+    move-result v0
+
+    if-ne v1, v0, :cond_0
+
+    const/4 v0, 0x1
+
+    return v0
+
+    :cond_0
+    const/4 v0, 0x0
+
+    return v0
+.end method

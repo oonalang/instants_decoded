@@ -1,0 +1,2255 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="add_mentioned_users_success_message">
+        <item quantity="one">Menção adicionada.</item>
+        <item quantity="other">Menções adicionadas.</item>
+    </plurals>
+    <plurals name="agent_permission_requested_time_days">
+        <item quantity="other">Há %1$d d</item>
+    </plurals>
+    <plurals name="agent_permission_requested_time_hours">
+        <item quantity="other">Há %1$d h</item>
+    </plurals>
+    <plurals name="agent_permission_requested_time_minutes">
+        <item quantity="other">Há %1$d min</item>
+    </plurals>
+    <plurals name="ai_character_memory_settings_delete_confirmation_body">
+        <item quantity="one">Sua mensagem original continuará na conversa e poderá ser usada como referência pela IA.</item>
+        <item quantity="other">Suas mensagens originais continuarão na conversa e ainda poderão ser usadas como referência pela IA.</item>
+    </plurals>
+    <plurals name="ai_chat_messages_count_text">
+        <item quantity="one">1 mensagem</item>
+        <item quantity="other">%1$s mensagens</item>
+    </plurals>
+    <plurals name="ai_home_chats_count">
+        <item quantity="one">%1$s mensagem</item>
+        <item quantity="other">%1$s mensagens</item>
+    </plurals>
+    <plurals name="ai_memory_settings_delete_confirmation_body">
+        <item quantity="one">Sua mensagem original continuará na conversa e poderá ser usada como referência pela Meta AI.</item>
+        <item quantity="other">Suas mensagens originais continuarão na conversa e ainda poderão ser usadas como referência pela Meta AI.</item>
+    </plurals>
+    <plurals name="ai_restyle_preset_usage_count_with_effect_label">
+        <item quantity="one">Efeito • Usado em %1$s story</item>
+        <item quantity="other">Efeito • Usado em %1$s stories</item>
+    </plurals>
+    <plurals name="ai_restyle_preset_usage_count_without_effect_label">
+        <item quantity="one">Usado em %1$s story</item>
+        <item quantity="other">Usado em %1$s stories</item>
+    </plurals>
+    <plurals name="ai_subscription_multiple_delete_popup_title">
+        <item quantity="one">Excluir 1 atualização?</item>
+        <item quantity="other">Excluir %1$d atualizações?</item>
+    </plurals>
+    <plurals name="alt_text_popup_description">
+        <item quantity="one">Descreva sua foto para pessoas com deficiências visuais.</item>
+        <item quantity="other">Descreva suas fotos para pessoas com deficiências visuais.</item>
+    </plurals>
+    <plurals name="anonymous_comments_message">
+        <item quantity="one">Veja 1 comentário no {original_post}.</item>
+        <item quantity="other">Veja %1$d comentários no {original_post}.</item>
+    </plurals>
+    <plurals name="anonymous_likers_message">
+        <item quantity="one">Veja 1 curtida no {original_post}.</item>
+        <item quantity="other">Veja %1$d curtidas no {original_post}.</item>
+    </plurals>
+    <plurals name="approve_x_comments_dialog_body">
+        <item quantity="one">Você selecionou 1 comentário. Se você aprovar uma resposta, o comentário original também será aprovado.</item>
+        <item quantity="other">Você selecionou %1$d comentários. Se você aprovar uma resposta, o comentário original também será aprovado.</item>
+    </plurals>
+    <plurals name="approve_x_comments_dialog_primary_button">
+        <item quantity="one">Aprovar comentário</item>
+        <item quantity="other">Aprovar comentários</item>
+    </plurals>
+    <plurals name="approve_x_comments_dialog_title">
+        <item quantity="one">Aprovar 1 comentário?</item>
+        <item quantity="other">Aprovar %1$d comentários?</item>
+    </plurals>
+    <plurals name="approve_x_replies_dialog_title">
+        <item quantity="one">Aprovar esta resposta?</item>
+        <item quantity="other">Aprovar estas respostas?</item>
+    </plurals>
+    <plurals name="attachment_card_hosted_by">
+        <item quantity="one">Organizado por %1$s</item>
+        <item quantity="other">Organizada por %1$s</item>
+    </plurals>
+    <plurals name="attachment_card_hosted_by_x_y_and_n_others">
+        <item quantity="one">Organizada por %1$s, %2$s e 1 outra pessoa</item>
+        <item quantity="other">Organizada por %1$s, %2$s e outras %3$d pessoas</item>
+    </plurals>
+    <plurals name="attribution_story_template_plural_label">
+        <item quantity="one">%1$s story</item>
+        <item quantity="other">%1$s stories</item>
+    </plurals>
+    <plurals name="audience_picker_members_section_title">
+        <item quantity="one">1 pessoa</item>
+        <item quantity="other">%1$d pessoas</item>
+    </plurals>
+    <plurals name="audio_mix_attribution_abbreviated">
+        <item quantity="other">%1$s e mais %2$d</item>
+    </plurals>
+    <plurals name="audio_replace_sheet_headline">
+        <item quantity="one">Uma faixa de áudio do seu reel não está mais disponível.</item>
+        <item quantity="other">As faixas de áudio do seu reel não estão mais disponíveis.</item>
+    </plurals>
+    <plurals name="average_time_spent_hours">
+        <item quantity="one">%1$d hora</item>
+        <item quantity="other">%1$d horas</item>
+    </plurals>
+    <plurals name="average_time_spent_minutes">
+        <item quantity="one">%1$d minuto</item>
+        <item quantity="other">%1$d minutos</item>
+    </plurals>
+    <plurals name="ayt_clips_gallery_max_selection_header">
+        <item quantity="one">Selecione 1 foto ou vídeo</item>
+        <item quantity="other">Selecione %1$d fotos ou vídeos</item>
+    </plurals>
+    <plurals name="barcelona_community_cards_answers_this_week">
+        <item quantity="one">%1$s novo cartão ·</item>
+        <item quantity="other">%1$s novos cartões ·</item>
+    </plurals>
+    <plurals name="barcelona_community_cards_member_count_footer">
+        <item quantity="one">%1$s · %2$s membro</item>
+        <item quantity="other">%1$s · %2$s membros</item>
+    </plurals>
+    <plurals name="barcelona_expand_replies">
+        <item quantity="one">%1$s resposta</item>
+        <item quantity="other">%1$s respostas</item>
+    </plurals>
+    <plurals name="barcelona_live_chat_card_joined_count">
+        <item quantity="one">%1$d pessoa entrou</item>
+        <item quantity="other">%1$d pessoas entraram</item>
+    </plurals>
+    <plurals name="barcelona_magic_word_recs_reply_label">
+        <item quantity="one">Recomendação adicionada</item>
+        <item quantity="other">Recomendações adicionadas</item>
+    </plurals>
+    <plurals name="barcelona_magic_word_recs_summary">
+        <item quantity="one">%1$d recomendação nas respostas:</item>
+        <item quantity="other">%1$d recomendações em respostas:</item>
+    </plurals>
+    <plurals name="barcelona_poll_vote_row_text">
+        <item quantity="one">%1$d voto</item>
+        <item quantity="other">%1$d votos</item>
+    </plurals>
+    <plurals name="barcelona_post_like_count">
+        <item quantity="one">%1$s curtida</item>
+        <item quantity="other">%1$s curtidas</item>
+    </plurals>
+    <plurals name="barcelona_search_topic_recent_post_count_label">
+        <item quantity="one">%1$s post recente</item>
+        <item quantity="other">%1$s posts recentes</item>
+    </plurals>
+    <plurals name="barcelona_serp_topic_members_label">
+        <item quantity="one">%1$s membro</item>
+        <item quantity="other">%1$s membros</item>
+    </plurals>
+    <plurals name="basel_bottom_sheet_social_context_text_multiple_users">
+        <item quantity="one">&lt;b>%1$s&lt;/b> e %2$s outra pessoa estão no Edits</item>
+        <item quantity="other">&lt;b>%1$s&lt;/b> e outras %2$s pessoas estão no Edits</item>
+    </plurals>
+    <plurals name="basel_trimming_screen_time_ruler_second_label">
+        <item quantity="other">%1$d s</item>
+    </plurals>
+    <plurals name="basketball_score_card_points">
+        <item quantity="one">Ponto</item>
+        <item quantity="other">Pontos</item>
+    </plurals>
+    <plurals name="batch_follow_request_confirmation">
+        <item quantity="one">%1$s pedido para seguir confirmado.</item>
+        <item quantity="other">%1$s pedidos para seguir confirmados.</item>
+    </plurals>
+    <plurals name="batch_follow_request_deleted_confirmation">
+        <item quantity="one">%1$s pedido para seguir excluído.</item>
+        <item quantity="other">%1$s pedidos para seguir excluídos.</item>
+    </plurals>
+    <plurals name="batch_fr_confirmation_failed">
+        <item quantity="one">Não foi possível confirmar seu pedido para seguir no momento. Tente novamente mais tarde.</item>
+        <item quantity="other">Não foi possível confirmar seus pedidos para seguir no momento. Tente novamente mais tarde.</item>
+    </plurals>
+    <plurals name="batch_fr_deletion_completed">
+        <item quantity="one">1 pedido para seguir excluído.</item>
+        <item quantity="other">%1$s pedidos para seguir excluídos.</item>
+    </plurals>
+    <plurals name="batch_fr_deletion_failed">
+        <item quantity="one">Não foi possível excluir seu pedido para seguir no momento. Tente novamente mais tarde.</item>
+        <item quantity="other">Não foi possível excluir seus pedidos para seguir no momento. Tente novamente mais tarde.</item>
+    </plurals>
+    <plurals name="batch_fr_deletion_in_progress">
+        <item quantity="one">1 pedido para seguir está sendo excluído. Isso pode demorar algum tempo.</item>
+        <item quantity="other">%1$s pedidos para seguir estão sendo excluídos. Isso pode demorar algum tempo.</item>
+    </plurals>
+    <plurals name="batch_non_recip_follow_failed">
+        <item quantity="one">Seu pedido para seguir de volta esse usuário falhou. Tente novamente mais tarde.</item>
+        <item quantity="other">Seu pedido para seguir de volta esses usuários falhou. Tente novamente mais tarde.</item>
+    </plurals>
+    <plurals name="batch_non_recip_remove_failed">
+        <item quantity="one">Sua solicitação para remover esse seguidor falhou. Tente novamente mais tarde.</item>
+        <item quantity="other">Sua solicitação para remover esses seguidores falhou. Tente novamente mais tarde.</item>
+    </plurals>
+    <plurals name="batch_non_recip_remove_success">
+        <item quantity="one">1 seguidor removido</item>
+        <item quantity="other">%1$s seguidores removidos</item>
+    </plurals>
+    <plurals name="blend_midcard_recommended_for_x_and_n_others">
+        <item quantity="one">para %1$s e &lt;font face=sans-serif-medium>1 outra pessoa&lt;/font></item>
+        <item quantity="other">para %1$s e &lt;font face=sans-serif-medium>outras %2$s pessoas&lt;/font></item>
+    </plurals>
+    <plurals name="blend_participants_x_y_z_and_n_others">
+        <item quantity="one">&lt;b>%1$s, %2$s, %3$s&lt;/b> e &lt;b>1 outra pessoa&lt;/b> entraram neste blend.</item>
+        <item quantity="other">&lt;b>%1$s, %2$s, %3$s&lt;/b> e &lt;b>outras %4$s pessoas&lt;/b> entraram neste blend.</item>
+    </plurals>
+    <plurals name="blend_recommended_for_x_and_n_others">
+        <item quantity="one">Sugerido para %1$s e &lt;font face=sans-serif-medium>1 outra pessoa&lt;/font></item>
+        <item quantity="other">Sugerido para %1$s e &lt;font face=sans-serif-medium>outras %2$s pessoas&lt;/font></item>
+    </plurals>
+    <plurals name="blend_recommended_for_x_y_and_n_others">
+        <item quantity="one">Sugerido para %1$s, %2$s e &lt;font face=sans-serif-medium>1 outra pessoa&lt;/font></item>
+        <item quantity="other">Sugerido para %1$s, %2$s e &lt;font face=sans-serif-medium>outras %3$s pessoas&lt;/font></item>
+    </plurals>
+    <plurals name="blend_recommended_for_x_y_z_and_n_others">
+        <item quantity="one">Sugerido para %1$s, %2$s, %3$s e &lt;font face=sans-serif-medium>1 outra pessoa&lt;/font></item>
+        <item quantity="other">Sugerido para %1$s, %2$s, %3$s e &lt;font face=sans-serif-medium>outras %4$s pessoas&lt;/font></item>
+    </plurals>
+    <plurals name="block_x_accounts_dialog_body">
+        <item quantity="one">Você selecionou 1 conta. Ela não poderá encontrar seu perfil, posts ou story no Instagram.</item>
+        <item quantity="other">Você selecionou %1$d contas. Elas não poderão encontrar seu perfil, seus posts nem seus stories no Instagram.</item>
+    </plurals>
+    <plurals name="block_x_accounts_dialog_primary_button">
+        <item quantity="one">Bloquear conta</item>
+        <item quantity="other">Bloquear contas</item>
+    </plurals>
+    <plurals name="block_x_accounts_dialog_title">
+        <item quantity="one">Bloquear 1 conta?</item>
+        <item quantity="other">Bloquear %1$d contas?</item>
+    </plurals>
+    <plurals name="bloom_saved_reels_count">
+        <item quantity="one">%1$d reel</item>
+        <item quantity="other">%1$d reels</item>
+    </plurals>
+    <plurals name="bottom_sheet_music_note_save_count">
+        <item quantity="one">%1$d pessoa adicionou essa música ao Spotify</item>
+        <item quantity="other">%1$d pessoas adicionaram essa música ao Spotify</item>
+    </plurals>
+    <plurals name="bottom_sheet_spotify_note_save_count">
+        <item quantity="one">%1$d pessoa adicionou músicas da sua nota ao Spotify</item>
+        <item quantity="other">%1$d pessoas adicionaram músicas da sua nota ao Spotify</item>
+    </plurals>
+    <plurals name="bugreporter_error_not_enough_characters">
+        <item quantity="one">Insira uma descrição com pelo menos %1$d caractere</item>
+        <item quantity="other">Insira uma descrição com pelo menos %1$d caracteres</item>
+    </plurals>
+    <plurals name="bugreporter_error_not_enough_words">
+        <item quantity="one">Insira uma descrição com pelo menos %1$d palavra</item>
+        <item quantity="other">Insira uma descrição com pelo menos %1$d palavras</item>
+    </plurals>
+    <plurals name="bulk_block_confirmation_toast">
+        <item quantity="one">Conta bloqueada</item>
+        <item quantity="other">Contas bloqueadas</item>
+    </plurals>
+    <plurals name="carrera_review_interests_add_topics_button">
+        <item quantity="one">Adicionar %1$d tópico</item>
+        <item quantity="other">Adicionar %1$d tópicos</item>
+    </plurals>
+    <plurals name="ccp_feed_comments_feedback_for_consumers">
+        <item quantity="one">%1$s comentário no Facebook</item>
+        <item quantity="other">%1$s comentários no Facebook</item>
+    </plurals>
+    <plurals name="ccp_feed_comments_feedback_for_producers">
+        <item quantity="one">Ver %1$s comentário no Facebook</item>
+        <item quantity="other">Ver %1$s comentários no Facebook</item>
+    </plurals>
+    <plurals name="ccp_feed_likes_and_reaction_feedback_for_consumers">
+        <item quantity="one">%1$s reação no Facebook</item>
+        <item quantity="other">%1$s reações no Facebook</item>
+    </plurals>
+    <plurals name="ccp_feed_likes_and_reaction_feedback_for_producers">
+        <item quantity="one">Ver %1$s reação no Facebook</item>
+        <item quantity="other">Ver %1$s reações no Facebook</item>
+    </plurals>
+    <plurals name="channel_label">
+        <item quantity="one">Canal</item>
+        <item quantity="other">Canais</item>
+    </plurals>
+    <plurals name="channel_performance_recommended_actions_weekly_goal_completed_subtitle">
+        <item quantity="one">Você concluiu tudo esta semana. Volte em %1$s dia para ver novas recomendações de ações.</item>
+        <item quantity="other">Você concluiu tudo esta semana. Volte em %1$s dias para ver novas recomendações de ações.</item>
+    </plurals>
+    <plurals name="channels_context_line">
+        <item quantity="one">%1$s • %2$s membro</item>
+        <item quantity="other">%1$s • %2$s membros</item>
+    </plurals>
+    <plurals name="channels_context_line_without_type">
+        <item quantity="one">%1$s membro</item>
+        <item quantity="other">%1$s membros</item>
+    </plurals>
+    <plurals name="chat_badge">
+        <item quantity="one">1 conversa</item>
+        <item quantity="other">%1$d conversas</item>
+    </plurals>
+    <plurals name="clips_follow_prompt_followed_by_others_you_know">
+        <item quantity="one">Seguido(a) por &lt;font face=sans-serif-medium>%1$s outra pessoa&lt;/font> que você conhece</item>
+        <item quantity="other">Seguido(a) por &lt;font face=sans-serif-medium>outras %1$s pessoas&lt;/font> que você conhece</item>
+    </plurals>
+    <plurals name="clips_follow_prompt_mutuals">
+        <item quantity="one">%1$s em comum</item>
+        <item quantity="other">%1$s seguidores em comum</item>
+    </plurals>
+    <plurals name="clips_hidden_products_attribution_text">
+        <item quantity="one">%1$d produto oculto</item>
+        <item quantity="other">%1$d produtos ocultos</item>
+    </plurals>
+    <plurals name="clips_only_preloading_suggested_fix">
+        <item quantity="one">1 correção sugerida</item>
+        <item quantity="other">%1$d correções sugeridas</item>
+    </plurals>
+    <plurals name="clips_question_sticker_response_count_text">
+        <item quantity="one">%1$d resposta</item>
+        <item quantity="other">%1$d respostas</item>
+    </plurals>
+    <plurals name="clips_reshare_series_episode_count">
+        <item quantity="one">%1$d episódio</item>
+        <item quantity="other">%1$d episódios</item>
+    </plurals>
+    <plurals name="clips_snippets_attribution_label">
+        <item quantity="one">Elementos de {username1}</item>
+        <item quantity="other">Elementos de {username1} e de outras {count} pessoas</item>
+    </plurals>
+    <plurals name="clips_timeline_auto_mix_clips_remaining">
+        <item quantity="one">%1$s clipe restante</item>
+        <item quantity="other">%1$s clipes restantes</item>
+    </plurals>
+    <plurals name="clips_timeline_auto_mix_completed_toast">
+        <item quantity="one">Áudio atualizado em %1$d clipe</item>
+        <item quantity="other">Áudio atualizado em %1$d clipes</item>
+    </plurals>
+    <plurals name="clips_timeline_auto_mix_sheet_adjust_volume">
+        <item quantity="one">Ajustar volume em %1$d clipe</item>
+        <item quantity="other">Ajustar volume em %1$d clipes</item>
+    </plurals>
+    <plurals name="clips_timeline_auto_mix_sheet_remove_noise">
+        <item quantity="one">Remover ruído em %1$d clipe</item>
+        <item quantity="other">Remover ruído em %1$d clipes</item>
+    </plurals>
+    <plurals name="clips_timeline_block_pick_count_msg">
+        <item quantity="one">Escolha %1$d item para usar essa combinação</item>
+        <item quantity="other">Selecione %1$d itens para usar essa combinação</item>
+    </plurals>
+    <plurals name="clips_timeline_bottomsheet_suggested_fix">
+        <item quantity="one">%1$s correção sugerida</item>
+        <item quantity="other">%1$s correções sugeridas</item>
+    </plurals>
+    <plurals name="clips_watch_full_video_view_count">
+        <item quantity="one">%1$s visualização</item>
+        <item quantity="other">%1$s visualizações</item>
+    </plurals>
+    <plurals name="collaborators_and_n_others">
+        <item quantity="one">e &lt;b>%1$s %2$soutra pessoa&lt;/b></item>
+        <item quantity="other">e &lt;b>outras %1$s %2$spessoas&lt;/b></item>
+    </plurals>
+    <plurals name="collaborators_w_and_n_others">
+        <item quantity="other">%1$s e &lt;b>%2$s %3$soutros&lt;/b></item>
+    </plurals>
+    <plurals name="collection_post_count">
+        <item quantity="one">1 post</item>
+        <item quantity="other">%1$d posts</item>
+    </plurals>
+    <plurals name="comment_badge">
+        <item quantity="one">1 comentário</item>
+        <item quantity="other">%1$d comentários</item>
+    </plurals>
+    <plurals name="comment_prompt_interactive_cta_reply_count">
+        <item quantity="one">%1$s resposta</item>
+        <item quantity="other">%1$s respostas</item>
+    </plurals>
+    <plurals name="comment_prompt_reply_count">
+        <item quantity="one">Responder · %1$s resposta</item>
+        <item quantity="other">Responder · %1$s respostas</item>
+    </plurals>
+    <plurals name="commented_by_x_and_n_others">
+        <item quantity="one">%1$s e &lt;b>1 outra pessoa&lt;/b> comentaram</item>
+        <item quantity="other">%1$s e &lt;b>outras %2$s pessoas&lt;/b> comentaram</item>
+    </plurals>
+    <plurals name="commented_by_x_y_z_and_n_others">
+        <item quantity="one">%1$s, %2$s, %3$s e &lt;b>1 outra pessoa&lt;/b> comentaram</item>
+        <item quantity="other">%1$s, %2$s, %3$s e &lt;b>outras %4$s pessoas&lt;/b> comentaram</item>
+    </plurals>
+    <plurals name="commerce_page_free_returns_within_days">
+        <item quantity="one">&lt;b>Devoluções grátis&lt;/b> em até %1$d dia</item>
+        <item quantity="other">&lt;b>Devoluções grátis&lt;/b> em até %1$d dias</item>
+    </plurals>
+    <plurals name="commerce_page_grid_tile_color_count">
+        <item quantity="one">%1$d cor</item>
+        <item quantity="other">%1$d cores</item>
+    </plurals>
+    <plurals name="commerce_page_merchant_follower_count">
+        <item quantity="one">· %1$s seguidor</item>
+        <item quantity="other">· %1$s seguidores</item>
+    </plurals>
+    <plurals name="commerce_page_promo_ends_in_days">
+        <item quantity="one">Termina em %1$d dia</item>
+        <item quantity="other">Termina em %1$d dias</item>
+    </plurals>
+    <plurals name="commerce_page_reviews_count">
+        <item quantity="one">%1$d avaliação</item>
+        <item quantity="other">%1$d avaliações</item>
+    </plurals>
+    <plurals name="commerce_page_reviews_star_count">
+        <item quantity="one">%1$d estrela</item>
+        <item quantity="other">%1$d estrelas</item>
+    </plurals>
+    <plurals name="commerce_page_seller_follower_count">
+        <item quantity="one">%1$s seguidor</item>
+        <item quantity="other">%1$s seguidores</item>
+    </plurals>
+    <plurals name="countdown_sticker_day">
+        <item quantity="one">dia</item>
+        <item quantity="other">dias</item>
+    </plurals>
+    <plurals name="countdown_sticker_hour">
+        <item quantity="one">hora</item>
+        <item quantity="other">horas</item>
+    </plurals>
+    <plurals name="countdown_sticker_minute">
+        <item quantity="one">minuto</item>
+        <item quantity="other">minutos</item>
+    </plurals>
+    <plurals name="countdown_sticker_month">
+        <item quantity="one">mês</item>
+        <item quantity="other">meses</item>
+    </plurals>
+    <plurals name="countdown_sticker_second">
+        <item quantity="one">segundo</item>
+        <item quantity="other">segundos</item>
+    </plurals>
+    <plurals name="countdown_timer_days_remaining">
+        <item quantity="one">Termina em %1$d dia</item>
+        <item quantity="other">Termina em %1$d dias</item>
+    </plurals>
+    <plurals name="cutout_anything_sticker_not_saved_due_to_max_saved_limit_description">
+        <item quantity="one">Você só pode salvar %1$s figurinha personalizada</item>
+        <item quantity="other">Você só pode salvar %1$s figurinhas personalizadas</item>
+    </plurals>
+    <plurals name="cutouts_multi_attribution_sheet_option">
+        <item quantity="one">Ver figurinha de recorte</item>
+        <item quantity="other">Ver figurinhas de recorte</item>
+    </plurals>
+    <plurals name="desktop_browser_tasks_count">
+        <item quantity="one">%1$d tarefa do navegador</item>
+        <item quantity="other">%1$d tarefas do navegador</item>
+    </plurals>
+    <plurals name="dialog_user_bulk_unblocked_title">
+        <item quantity="one">%1$d conta está desbloqueada</item>
+        <item quantity="other">%1$d contas estão desbloqueadas</item>
+    </plurals>
+    <plurals name="direct_activity_indicator_seen_by_count">
+        <item quantity="other">Visto por %1$s</item>
+    </plurals>
+    <plurals name="direct_add_member_dialog_message_without_all">
+        <item quantity="one">%1$s verá as mensagens anteriores dessa conversa.</item>
+        <item quantity="other">Eles verão as mensagens anteriores dessa conversa.</item>
+    </plurals>
+    <plurals name="direct_blocked_users_in_channel_title">
+        <item quantity="one">Alguém que você restringiu está neste canal</item>
+        <item quantity="other">%1$d contas que você bloqueou estão neste canal</item>
+    </plurals>
+    <plurals name="direct_blocked_users_in_community_chat_title">
+        <item quantity="one">Alguém que você bloqueou está nesta conversa</item>
+        <item quantity="other">%1$d contas que você bloqueou estão nesta conversa</item>
+    </plurals>
+    <plurals name="direct_blocked_users_in_group_title">
+        <item quantity="one">Alguém que você bloqueou está nessa conversa</item>
+        <item quantity="other">%1$d contas que você bloqueou estão nesta conversa</item>
+    </plurals>
+    <plurals name="direct_broadcast_chats_max_collaborators_message">
+        <item quantity="one">Você só pode ter %1$d colaborador em um canal de cada vez.</item>
+        <item quantity="other">Você só pode ter %1$d colaboradores em um canal de cada vez.</item>
+    </plurals>
+    <plurals name="direct_community_chat_join_requests">
+        <item quantity="one">Pedido para participar da conversa (%1$s)</item>
+        <item quantity="other">Pedidos para participar da conversa (%1$s)</item>
+    </plurals>
+    <plurals name="direct_community_chat_sticker_subtitle">
+        <item quantity="one">Conversa da comunidade • %1$s membro</item>
+        <item quantity="other">Conversa da comunidade • %1$s membros</item>
+    </plurals>
+    <plurals name="direct_community_chat_waitlist">
+        <item quantity="other">Lista de espera (%1$s)</item>
+    </plurals>
+    <plurals name="direct_cutout_stickers_deletion_dialog_message">
+        <item quantity="one">Todos os reels e stories que outras pessoas criaram com essa figurinha serão excluídos. Os reels e stories criados por você não serão excluídos, mas você não poderá acessar nem usar a figurinha novamente.</item>
+        <item quantity="other">Todos os reels e stories que outras pessoas criaram com essas figurinhas serão excluídos. Os reels e stories criados por você não serão excluídos, mas você não poderá acessar nem usar as figurinhas novamente.</item>
+    </plurals>
+    <plurals name="direct_cutout_stickers_deletion_dialog_title">
+        <item quantity="one">Excluir figurinha?</item>
+        <item quantity="other">Excluir %1$d figurinhas?</item>
+    </plurals>
+    <plurals name="direct_cutout_stickers_deletion_failed">
+        <item quantity="one">Não foi possível excluir %1$d figurinha. Tente novamente.</item>
+        <item quantity="other">Não foi possível excluir %1$d figurinhas. Tente novamente.</item>
+    </plurals>
+    <plurals name="direct_delete_message_toast">
+        <item quantity="one">%1$d mensagem foi excluída para você.</item>
+        <item quantity="other">%1$d mensagens excluídas para você.</item>
+    </plurals>
+    <plurals name="direct_digest_is_active_x_hours_ago">
+        <item quantity="one">Online há 1 h</item>
+        <item quantity="other">Online há %1$d h</item>
+    </plurals>
+    <plurals name="direct_digest_is_active_x_mins_ago">
+        <item quantity="one">Online há 1 min</item>
+        <item quantity="other">Online há %1$d min</item>
+    </plurals>
+    <plurals name="direct_faq_import_bottom_button_footer">
+        <item quantity="one">Selecionar até 1 pergunta</item>
+        <item quantity="other">Selecionar até %1$d perguntas</item>
+    </plurals>
+    <plurals name="direct_faq_import_max_limit_reached_message">
+        <item quantity="one">Você não pode importar mais de 1 pergunta</item>
+        <item quantity="other">Não é possível importar mais de %1$d perguntas</item>
+    </plurals>
+    <plurals name="direct_feature_limits_blocked_composer_title_days">
+        <item quantity="one">Você não pode enviar mensagens por %1$s dia</item>
+        <item quantity="other">Você não pode enviar mensagens por %1$s dias</item>
+    </plurals>
+    <plurals name="direct_feature_limits_blocked_composer_title_hours">
+        <item quantity="one">Você não pode enviar mensagens por %1$s hora</item>
+        <item quantity="other">Você não pode enviar mensagens por %1$s horas</item>
+    </plurals>
+    <plurals name="direct_fragment_broadcast_chats_members_subtitle">
+        <item quantity="one">%1$s membro</item>
+        <item quantity="other">%1$s membros</item>
+    </plurals>
+    <plurals name="direct_frequently_asked_questions_headline_in_feed">
+        <item quantity="one">Pergunta frequente</item>
+        <item quantity="other">Perguntas frequentes</item>
+    </plurals>
+    <plurals name="direct_inbox_discovery_channels_custom_snippet_social_context">
+        <item quantity="one">%1$s + 1 membro participam</item>
+        <item quantity="other">%1$s + %2$s membros participam</item>
+    </plurals>
+    <plurals name="direct_max_recipients_reached_body">
+        <item quantity="other">O número total de pessoas que podem estar em um grupo é %1$s. Limite o número de pessoas a %1$s, incluindo você, para concluir a criação deste grupo.</item>
+    </plurals>
+    <plurals name="direct_media_composer_send_button_description">
+        <item quantity="one">Enviar</item>
+        <item quantity="other">Enviar %1$s</item>
+    </plurals>
+    <plurals name="direct_members_with_count_in_community_chat">
+        <item quantity="one">Member (%1$s)</item>
+        <item quantity="other">Members (%1$s)</item>
+    </plurals>
+    <plurals name="direct_message_pending_secondary_title">
+        <item quantity="one">Expira em %1$s dia</item>
+        <item quantity="other">Expira em %1$s dias</item>
+    </plurals>
+    <plurals name="direct_messages">
+        <item quantity="one">1 mensagem</item>
+        <item quantity="other">%1$d mensagens</item>
+    </plurals>
+    <plurals name="direct_notification_summary_more_messages">
+        <item quantity="one">mais %1$d mensagem</item>
+        <item quantity="other">mais %1$d mensagens</item>
+    </plurals>
+    <plurals name="direct_pending_group_messages_banner_expired">
+        <item quantity="one">%1$s: essa pessoa foi removida porque não seguiu você no prazo de 7 dias após ser adicionada.</item>
+        <item quantity="other">%1$s: essas pessoas foram removidas porque não começaram a seguir você no prazo de 7 dias após serem adicionadas.</item>
+    </plurals>
+    <plurals name="direct_pending_group_messages_banner_pending">
+        <item quantity="one">%1$s está pendente. Se essa pessoa não começar a seguir você, ela será removida em 7 dias. Que tal começar a segui-la primeiro?</item>
+        <item quantity="other">%1$s estão pendentes. Se essas pessoas não começarem a seguir você, elas serão removidas em 7 dias. Que tal começar a segui-las primeiro?</item>
+    </plurals>
+    <plurals name="direct_pending_requests_action_bar">
+        <item quantity="one">%1$d solicitação</item>
+        <item quantity="other">%1$d pedidos</item>
+    </plurals>
+    <plurals name="direct_permissions_choice_delete_revamp_bottom_sheet_body">
+        <item quantity="one">Você também pode ocultar novas mensagens nessa conversa enviando-as automaticamente para a pasta de pedidos ocultos.</item>
+        <item quantity="other">Você também pode ocultar novas mensagens nessas conversas enviando-as automaticamente para a pasta de pedidos ocultos.</item>
+    </plurals>
+    <plurals name="direct_permissions_choice_delete_revamp_bottom_sheet_body_spam">
+        <item quantity="one">Você também pode ocultar novas mensagens nessa conversa enviando-as automaticamente para a pasta Spam.</item>
+        <item quantity="other">Você também pode ocultar novas mensagens nessas conversas enviando-as automaticamente para a pasta Spam.</item>
+    </plurals>
+    <plurals name="direct_permissions_choice_delete_revamp_bottom_sheet_title">
+        <item quantity="one">Excluir pedido de contato?</item>
+        <item quantity="other">Excluir pedidos de contato?</item>
+    </plurals>
+    <plurals name="direct_permissions_choice_delete_x_chats">
+        <item quantity="one">Excluir conversa definitivamente?</item>
+        <item quantity="other">Excluir %1$d conversas permanentemente?</item>
+    </plurals>
+    <plurals name="direct_permissions_inviter_follower_count_with_string_parameter">
+        <item quantity="one">1 seguidor</item>
+        <item quantity="other">%1$s seguidores</item>
+    </plurals>
+    <plurals name="direct_poll_message_total_votes_text">
+        <item quantity="one">%1$s voto</item>
+        <item quantity="other">%1$s votos</item>
+    </plurals>
+    <plurals name="direct_scheduled_message_bar_header">
+        <item quantity="one">%1$d mensagem programada</item>
+        <item quantity="other">%1$d mensagens programadas</item>
+    </plurals>
+    <plurals name="direct_search_see_all_threads">
+        <item quantity="other">Ver tudo %1$d</item>
+    </plurals>
+    <plurals name="direct_thread_agents_requests_title">
+        <item quantity="other">Pedidos para Muses participarem (%1$d)</item>
+    </plurals>
+    <plurals name="direct_thread_agents_section_title">
+        <item quantity="other">Agentes da Muse (%1$d)</item>
+    </plurals>
+    <plurals name="direct_thread_n_new_messages">
+        <item quantity="one">1 nova mensagem</item>
+        <item quantity="other">%1$d novas mensagens</item>
+    </plurals>
+    <plurals name="direct_thread_n_unwatched_reels">
+        <item quantity="one">1 reel não assistido</item>
+        <item quantity="other">%1$d reels não assistidos</item>
+    </plurals>
+    <plurals name="direct_threads">
+        <item quantity="one">1 conversa</item>
+        <item quantity="other">%1$d conversas</item>
+    </plurals>
+    <plurals name="direct_welcome_message_edit_character_limit_reached_error">
+        <item quantity="one">A mensagem de boas-vindas tem um limite de 1 caractere.</item>
+        <item quantity="other">A mensagem de boas-vindas tem um limite de %1$d caracteres.</item>
+    </plurals>
+    <plurals name="distribution_chart_views_text">
+        <item quantity="one">%1$s visualização</item>
+        <item quantity="other">%1$s visualizações</item>
+    </plurals>
+    <plurals name="dmm_after_viewed_action_log_turn_on_message_expiration_duration_days_for_after_send_messages">
+        <item quantity="one">As novas mensagens desaparecerão %1$d dia após o envio.</item>
+        <item quantity="other">As novas mensagens desaparecerão %1$d dias após o envio.</item>
+    </plurals>
+    <plurals name="dmm_after_viewed_action_log_turn_on_message_expiration_duration_days_for_after_viewed_messages">
+        <item quantity="one">As novas mensagens e reações desaparecerão %1$d dia depois que todos as tiverem visto.</item>
+        <item quantity="other">As novas mensagens e reações desaparecerão %1$d dias depois que todos as tiverem visto.</item>
+    </plurals>
+    <plurals name="dmm_after_viewed_action_log_turn_on_message_expiration_duration_hours_for_after_send_messages">
+        <item quantity="one">As novas mensagens desaparecerão %1$d hora após o envio.</item>
+        <item quantity="other">As novas mensagens desaparecerão %1$d horas após o envio.</item>
+    </plurals>
+    <plurals name="dmm_after_viewed_action_log_turn_on_message_expiration_duration_hours_for_after_viewed_messages">
+        <item quantity="one">As novas mensagens e reações desaparecerão %1$d hora depois que todos as tiverem visto.</item>
+        <item quantity="other">As novas mensagens e reações desaparecerão %1$d horas depois que todos as tiverem visto.</item>
+    </plurals>
+    <plurals name="dmm_after_viewed_action_log_turn_on_message_expiration_duration_minutes_for_after_send_messages">
+        <item quantity="one">As novas mensagens desaparecerão %1$d minuto após o envio.</item>
+        <item quantity="other">As novas mensagens desaparecerão %1$d minutos após o envio.</item>
+    </plurals>
+    <plurals name="dmm_after_viewed_action_log_turn_on_message_expiration_duration_minutes_for_after_viewed_messages">
+        <item quantity="one">As novas mensagens e reações desaparecerão %1$d minuto depois que todos as tiverem visto.</item>
+        <item quantity="other">As novas mensagens e reações desaparecerão %1$d minutos depois que todos as tiverem visto.</item>
+    </plurals>
+    <plurals name="dmm_after_viewed_action_log_turn_on_message_expiration_duration_seconds_for_after_send_messages">
+        <item quantity="one">As novas mensagens desaparecerão %1$d segundo após o envio.</item>
+        <item quantity="other">As novas mensagens desaparecerão %1$d segundos após o envio.</item>
+    </plurals>
+    <plurals name="dmm_after_viewed_action_log_turn_on_message_expiration_duration_seconds_for_after_viewed_messages">
+        <item quantity="one">As novas mensagens e reações desaparecerão %1$d segundo depois que todos as tiverem visto.</item>
+        <item quantity="other">As novas mensagens e reações desaparecerão %1$d segundos depois que todos as tiverem visto.</item>
+    </plurals>
+    <plurals name="ends_in">
+        <item quantity="other">Termina em %1$s</item>
+    </plurals>
+    <plurals name="ends_on">
+        <item quantity="other">Termina em %1$s</item>
+    </plurals>
+    <plurals name="event_join_requests_banner_body">
+        <item quantity="one">%1$d pedido para participar desta conversa em grupo.</item>
+        <item quantity="other">%1$d pedidos para participar desta conversa em grupo.</item>
+    </plurals>
+    <plurals name="exo_controls_fastforward_by_amount_description">
+        <item quantity="one">Avançar %d segundo</item>
+        <item quantity="other">Avançar %d segundos</item>
+    </plurals>
+    <plurals name="exo_controls_rewind_by_amount_description">
+        <item quantity="one">Voltar %d segundo</item>
+        <item quantity="other">Voltar %d segundos</item>
+    </plurals>
+    <plurals name="feed_products_hidden_row">
+        <item quantity="one">%1$d produto oculto neste post</item>
+        <item quantity="other">%1$d produtos ocultos neste post</item>
+    </plurals>
+    <plurals name="feed_shopping_pill_shop_products">
+        <item quantity="one">Comprar produto</item>
+        <item quantity="other">Comprar produtos</item>
+    </plurals>
+    <plurals name="find_similar_detected_products">
+        <item quantity="one">%1$d produto detectado</item>
+        <item quantity="other">%1$d produtos detectados</item>
+    </plurals>
+    <plurals name="follow_badge">
+        <item quantity="one">1 seguidor</item>
+        <item quantity="other">%1$d seguidores</item>
+    </plurals>
+    <plurals name="follow_count">
+        <item quantity="one">1 pessoa começou a seguir</item>
+        <item quantity="other">%1$d seguidores</item>
+    </plurals>
+    <plurals name="followed_by_x_and_n_others">
+        <item quantity="one">Seguido(a) por %1$s e &lt;font face=sans-serif-medium>1 outra pessoa&lt;/font></item>
+        <item quantity="other">Seguido por %1$s e &lt;font face=sans-serif-medium>outras %2$s pessoas&lt;/font></item>
+    </plurals>
+    <plurals name="followed_by_x_plus_n">
+        <item quantity="one">Seguido(a) por %1$s e 1 outra pessoa</item>
+        <item quantity="other">Seguido(a) por %1$s e outras %2$s pessoas</item>
+    </plurals>
+    <plurals name="followed_by_x_plus_n_others">
+        <item quantity="one">Seguido por %1$s&lt;font face=sans-serif-medium> e 1 outra pessoa&lt;/font></item>
+        <item quantity="other">Seguido por %1$s&lt;font face=sans-serif-medium> +%2$s e outras pessoas&lt;/font></item>
+    </plurals>
+    <plurals name="followed_by_x_y_and_n_others">
+        <item quantity="one">Seguido por %1$s, %2$s e &lt;font face=sans-serif-medium> 1 outra pessoa&lt;/font></item>
+        <item quantity="other">Seguido(a) por %1$s, %2$s e &lt;font face=sans-serif-medium>outras %3$s pessoas&lt;/font></item>
+    </plurals>
+    <plurals name="followed_by_x_y_z_and_n_others">
+        <item quantity="one">Seguido(a) por %1$s, %2$s, %3$s e &lt;font face=sans-serif-medium>1 outra pessoa&lt;/font></item>
+        <item quantity="other">Seguido(a) por %1$s, %2$s, %3$s e &lt;font face=sans-serif-medium>outras %4$s pessoas&lt;/font></item>
+    </plurals>
+    <plurals name="followers_with_count">
+        <item quantity="other">%1$s seguidores</item>
+    </plurals>
+    <plurals name="following_tab_limited_list_footer_text">
+        <item quantity="one">E &lt;b>%1$s outra&lt;/b></item>
+        <item quantity="other">E &lt;b>%1$s outros&lt;/b></item>
+    </plurals>
+    <plurals name="friend_apps_instants_new_count">
+        <item quantity="one">%1$d novo</item>
+        <item quantity="other">%1$d novos</item>
+    </plurals>
+    <plurals name="friend_apps_notes_new_count">
+        <item quantity="one">%1$d nova</item>
+        <item quantity="other">%1$d novas</item>
+    </plurals>
+    <plurals name="friend_map_event_liked_by_formatted_count">
+        <item quantity="other">Curtido por %1$s</item>
+    </plurals>
+    <plurals name="friend_map_event_liked_by_username_and_others">
+        <item quantity="one">Curtido por %1$s e %2$s outra pessoa</item>
+        <item quantity="other">Curtido por %1$s e %2$s outras pessoas</item>
+    </plurals>
+    <plurals name="full_screen_reel_reshare_attribution_others_label">
+        <item quantity="one">%1$s e %2$d outra pessoa</item>
+        <item quantity="other">%1$s e outras %2$d pessoas</item>
+    </plurals>
+    <plurals name="gallery_formats_picker_edit_selection_n_photos">
+        <item quantity="one">%1$d foto</item>
+        <item quantity="other">%1$d fotos</item>
+    </plurals>
+    <plurals name="gallery_formats_picker_edit_selection_n_photos_one_video">
+        <item quantity="other">%1$d fotos e 1 vídeo</item>
+    </plurals>
+    <plurals name="gallery_formats_picker_edit_selection_n_videos">
+        <item quantity="one">%1$d vídeo</item>
+        <item quantity="other">%1$d vídeos</item>
+    </plurals>
+    <plurals name="gallery_formats_picker_edit_selection_one_photo_n_videos">
+        <item quantity="one">1 foto e %1$d vídeo</item>
+        <item quantity="other">1 foto e %1$d vídeos</item>
+    </plurals>
+    <plurals name="gallery_reframe_replace_x_clips">
+        <item quantity="one">Substituir %1$d clipe</item>
+        <item quantity="other">Substituir %1$d clipes</item>
+    </plurals>
+    <plurals name="gallery_unplayable_media_some_left_message">
+        <item quantity="one">%1$d vídeo não pode ser editado neste dispositivo e foi removido. Seus outros itens ainda serão adicionados.</item>
+        <item quantity="other">%1$d vídeos não podem ser editados neste dispositivo e foram removidos. Seus outros itens ainda serão adicionados.</item>
+    </plurals>
+    <plurals name="game_hub_catalog_play_count">
+        <item quantity="one">%1$s jogada</item>
+        <item quantity="other">%1$s jogadas</item>
+    </plurals>
+    <plurals name="game_hub_high_score">
+        <item quantity="one">Recorde: %1$s ponto</item>
+        <item quantity="other">Recorde: %1$s pontos</item>
+    </plurals>
+    <plurals name="granted_extension_time_hours">
+        <item quantity="one">Mais %1$d hora</item>
+        <item quantity="other">Mais %1$d horas</item>
+    </plurals>
+    <plurals name="granted_extension_time_minutes">
+        <item quantity="one">Mais %1$d minuto</item>
+        <item quantity="other">Mais %1$d minutos</item>
+    </plurals>
+    <plurals name="grid_carousel_n_photos_one_video">
+        <item quantity="one">%1$d foto e 1 vídeo de %2$s na linha %3$d, coluna %4$d</item>
+        <item quantity="other">%1$d fotos e 1 vídeo de %2$s na linha %3$d, coluna %4$d</item>
+    </plurals>
+    <plurals name="grid_carousel_one_photo_n_videos">
+        <item quantity="one">1 foto e %1$d vídeo de %2$s na linha %3$d, coluna %4$d</item>
+        <item quantity="other">1 foto e %1$d vídeos de %2$s na linha %3$d, coluna %4$d</item>
+    </plurals>
+    <plurals name="group_follower_heading">
+        <item quantity="one">1 seguidor</item>
+        <item quantity="other">%1$s seguidores</item>
+    </plurals>
+    <plurals name="group_link_preview_subscribers">
+        <item quantity="one">%1$d assinante</item>
+        <item quantity="other">%1$d assinantes</item>
+    </plurals>
+    <plurals name="hall_pass_followers_count">
+        <item quantity="one">1 seguidor</item>
+        <item quantity="other">%1$d seguidores</item>
+    </plurals>
+    <plurals name="hatch_agent_permission_checkout_expires_in_hours">
+        <item quantity="one">Expira em %1$d hora</item>
+        <item quantity="other">Expira em %1$d horas</item>
+    </plurals>
+    <plurals name="hatch_agent_permission_checkout_expires_in_minutes">
+        <item quantity="one">Expira em %1$d minuto</item>
+        <item quantity="other">Expira em %1$d minutos</item>
+    </plurals>
+    <plurals name="hatch_agent_permission_composer_review">
+        <item quantity="one">Uma tarefa precisa de análise</item>
+        <item quantity="other">%1$d tarefas precisam de análise</item>
+    </plurals>
+    <plurals name="hatch_agent_permission_flight_passenger_count">
+        <item quantity="one">%1$d passageiro</item>
+        <item quantity="other">%1$d passageiros</item>
+    </plurals>
+    <plurals name="hatch_agent_permission_pending_card_text">
+        <item quantity="one">%1$d tarefa precisa de análise</item>
+        <item quantity="other">%1$d tarefas precisam de análise</item>
+    </plurals>
+    <plurals name="hatch_agent_permission_shopify_item_count">
+        <item quantity="one">%1$d item</item>
+        <item quantity="other">%1$d itens</item>
+    </plurals>
+    <plurals name="hatch_chat_inbox_unread">
+        <item quantity="one">%1$d mensagem não lida</item>
+        <item quantity="other">%1$d mensagens não lidas</item>
+    </plurals>
+    <plurals name="hatch_connector_catalog_custom_count">
+        <item quantity="one">%1$d conector</item>
+        <item quantity="other">%1$d conectores</item>
+    </plurals>
+    <plurals name="hatch_facepile_one_friend_and_others">
+        <item quantity="one">%1$s e %2$d outra pessoa estão no Muse.</item>
+        <item quantity="other">%1$s e outras %2$d pessoas estão no Muse.</item>
+    </plurals>
+    <plurals name="hatch_facepile_three_friends_and_others">
+        <item quantity="one">%1$s, %2$s, %3$s e %4$d outra pessoa estão no Muse.</item>
+        <item quantity="other">%1$s, %2$s, %3$s e outras %4$d pessoas estão no Muse.</item>
+    </plurals>
+    <plurals name="hatch_facepile_two_friends_and_others">
+        <item quantity="one">%1$s, %2$s e %3$d outra pessoa estão no Muse.</item>
+        <item quantity="other">%1$s, %2$s e outras %3$d pessoas estão no Muse.</item>
+    </plurals>
+    <plurals name="hatch_flight_details_carry_on_bags">
+        <item quantity="one">%1$d bagagem de mão</item>
+        <item quantity="other">%1$d malas de mão</item>
+    </plurals>
+    <plurals name="hatch_flight_details_checked_bags">
+        <item quantity="one">%1$d mala para despachar</item>
+        <item quantity="other">%1$d malas para despachar</item>
+    </plurals>
+    <plurals name="hatch_flight_stops">
+        <item quantity="one">%1$d parada</item>
+        <item quantity="other">%1$d paradas</item>
+    </plurals>
+    <plurals name="hatch_generic_list_flight_stops">
+        <item quantity="one">%1$d parada</item>
+        <item quantity="other">%1$d paradas</item>
+    </plurals>
+    <plurals name="hatch_image_options_multi_selection_message">
+        <item quantity="one">Opção %1$s</item>
+        <item quantity="other">Opções %1$s</item>
+    </plurals>
+    <plurals name="hatch_image_options_use_images">
+        <item quantity="one">Usar %1$d imagem</item>
+        <item quantity="other">Usar %1$d imagens</item>
+    </plurals>
+    <plurals name="hatch_pdp_returns_free_for_days">
+        <item quantity="one">Devoluções grátis por %1$d dia</item>
+        <item quantity="other">Devoluções grátis por %1$d dias</item>
+    </plurals>
+    <plurals name="hatch_pdp_returns_window">
+        <item quantity="one">Devoluções no prazo de %1$d dias</item>
+        <item quantity="other">%1$d dias para devolução</item>
+    </plurals>
+    <plurals name="hatch_permission_expiry_hours">
+        <item quantity="one">O cartão temporário expira em %1$d hora</item>
+        <item quantity="other">O cartão temporário expira em %1$d horas</item>
+    </plurals>
+    <plurals name="hatch_product_items_count">
+        <item quantity="one">%1$d item</item>
+        <item quantity="other">%1$d itens</item>
+    </plurals>
+    <plurals name="hatch_shopping_cart_item_count">
+        <item quantity="one">%1$d item</item>
+        <item quantity="other">%1$d itens</item>
+    </plurals>
+    <plurals name="highlight_unseen_count">
+        <item quantity="one">1 novo destaque</item>
+        <item quantity="other">%1$d novos destaques</item>
+    </plurals>
+    <plurals name="highlight_update_text">
+        <item quantity="one">Adicionado ao destaque</item>
+        <item quantity="other">Adicionado aos destaques</item>
+    </plurals>
+    <plurals name="horizontal_notification_text">
+        <item quantity="one">%1$d notificação</item>
+        <item quantity="other">%1$d notificações</item>
+    </plurals>
+    <plurals name="igd_inbox_thread_batch_deletion_snack_bar_message">
+        <item quantity="one">Conversa excluída.</item>
+        <item quantity="other">Conversas excluídas.</item>
+    </plurals>
+    <plurals name="igds_carousel_dot_position">
+        <item quantity="other">Página %1$d de %2$d</item>
+    </plurals>
+    <plurals name="iglive_audience_mode_close_friends_edit_option_close_friends_added">
+        <item quantity="one">%1$d pessoa</item>
+        <item quantity="other">%1$d pessoas</item>
+    </plurals>
+    <plurals name="iglive_chain_preview_main_text_with_guest">
+        <item quantity="one">%1$s e 1 outra pessoa estão ao vivo</item>
+        <item quantity="other">%1$s e outras %2$d pessoas estão ao vivo</item>
+    </plurals>
+    <plurals name="iglive_chain_preview_whos_watching_text">
+        <item quantity="one">%1$d pessoa está assistindo</item>
+        <item quantity="other">%1$d pessoas estão assistindo</item>
+    </plurals>
+    <plurals name="iglive_gift_goal_gift_price">
+        <item quantity="one">%1$d Estrela</item>
+        <item quantity="other">%1$d Estrelas</item>
+    </plurals>
+    <plurals name="iglive_leaderboard_facepile_description">
+        <item quantity="one">%1$s pessoa assistindo</item>
+        <item quantity="other">%1$s pessoas assistindo</item>
+    </plurals>
+    <plurals name="iglive_presence_text">
+        <item quantity="one">%1$d seguidor online agora</item>
+        <item quantity="other">%1$d seguidores online agora</item>
+    </plurals>
+    <plurals name="impression_count">
+        <item quantity="one">1 impressão</item>
+        <item quantity="other">%1$d impressões</item>
+    </plurals>
+    <plurals name="inbox_folder_request_thread_move_dialog_title">
+        <item quantity="one">Mover mensagens de %1$s para:</item>
+        <item quantity="other">Mover mensagens do grupo para:</item>
+    </plurals>
+    <plurals name="insights_hidden_products_body">
+        <item quantity="one">Esse produto foi oculto porque não aparece no seu conteúdo. Da próxima vez, adicione apenas o que você destacar para que as pessoas possam tocar para comprar. %1$s</item>
+        <item quantity="other">Esses produtos foram ocultos porque não aparecem no seu conteúdo. Da próxima vez, adicione apenas o que você destacar para que as pessoas possam tocar para comprar. %1$s</item>
+    </plurals>
+    <plurals name="insights_hidden_products_title">
+        <item quantity="one">Analisar produto que foi ocultado</item>
+        <item quantity="other">Analisar produtos que foram ocultados</item>
+    </plurals>
+    <plurals name="lead_ad_otp_screen_code_resend_countdown">
+        <item quantity="one">Você deve esperar 1 segundo até que um novo código possa ser enviado.</item>
+        <item quantity="other">Você deve esperar %1$d segundos até que um novo código possa ser enviado.</item>
+    </plurals>
+    <plurals name="lead_ad_post_submission_otp_screen_code_resend_countdown">
+        <item quantity="one">Não recebeu o código? Você pode reenviá-lo após 1 segundo.</item>
+        <item quantity="other">Não recebeu o código? Você pode reenviá-lo após %1$d segundos.</item>
+    </plurals>
+    <plurals name="lead_ad_whatsapp_otp_screen_code_resend_countdown">
+        <item quantity="one">Não recebeu o código? Você pode reenviá-lo após 1 segundo ou escolher outro método de verificação.</item>
+        <item quantity="other">Não recebeu o código? Você pode reenviá-lo após %1$d segundos ou escolher outro método de verificação.</item>
+    </plurals>
+    <plurals name="lead_ads_multi_submit_continue_with_businesses_button">
+        <item quantity="one">Continuar com %1$d empresa</item>
+        <item quantity="other">Continuar com %1$d empresas</item>
+    </plurals>
+    <plurals name="lead_gen_consumer_form_discard_confirmation_steps_left">
+        <item quantity="one">Mais %1$d etapa para finalizar</item>
+        <item quantity="other">Mais %1$d etapas para finalizar</item>
+    </plurals>
+    <plurals name="like_badge">
+        <item quantity="one">1 curtida</item>
+        <item quantity="other">%1$d curtidas</item>
+    </plurals>
+    <plurals name="like_count">
+        <item quantity="one">1 curtida</item>
+        <item quantity="other">%1$d curtidas</item>
+    </plurals>
+    <plurals name="liked_by_x_and_n_others">
+        <item quantity="one">Curtido por %1$s e &lt;font face=sans-serif-medium>1 outra pessoa&lt;/font></item>
+        <item quantity="other">Curtido por %1$s e &lt;font face=sans-serif-medium>outras %2$s pessoas&lt;/font></item>
+    </plurals>
+    <plurals name="liked_by_x_plus_n">
+        <item quantity="one">Curtido por %1$s +1</item>
+        <item quantity="other">Curtido por %1$s +%2$s</item>
+    </plurals>
+    <plurals name="liked_by_x_y_and_n_others">
+        <item quantity="one">Curtido por %1$s, %2$s e &lt;font face=sans-serif-medium>1 outra pessoa&lt;/font></item>
+        <item quantity="other">Curtido por %1$s, %2$s e &lt;font face=sans-serif-medium>outras %3$s pessoas&lt;/font></item>
+    </plurals>
+    <plurals name="liked_by_x_y_z_and_n_others">
+        <item quantity="one">Curtido por %1$s, %2$s, %3$s e &lt;font face=sans-serif-medium>1 outra pessoa&lt;/font></item>
+        <item quantity="other">Curtido por %1$s, %2$s, %3$s e &lt;font face=sans-serif-medium>outras %4$s pessoas&lt;/font></item>
+    </plurals>
+    <plurals name="limits_plus_reminder_day_unit">
+        <item quantity="one">dia</item>
+        <item quantity="other">dias</item>
+    </plurals>
+    <plurals name="limits_plus_reminder_week_unit">
+        <item quantity="one">semana</item>
+        <item quantity="other">semanas</item>
+    </plurals>
+    <plurals name="limits_plus_when_row_subtext_day">
+        <item quantity="one">Em 1 dia</item>
+        <item quantity="other">Em %1$d dias</item>
+    </plurals>
+    <plurals name="limits_plus_when_row_subtext_week">
+        <item quantity="one">Em 1 semana</item>
+        <item quantity="other">Em %1$d semanas</item>
+    </plurals>
+    <plurals name="live_in_reels_watching_now_social_context">
+        <item quantity="other">%1$s assistindo agora</item>
+    </plurals>
+    <plurals name="live_preview_in_reels_viewer_count_social_context">
+        <item quantity="one">%1$s pessoa está assistindo agora</item>
+        <item quantity="other">%1$s pessoas estão assistindo agora</item>
+    </plurals>
+    <plurals name="live_question_like_count">
+        <item quantity="one">1 curtida</item>
+        <item quantity="other">%1$d curtidas</item>
+    </plurals>
+    <plurals name="live_serp_tile_viewer_description">
+        <item quantity="one">%1$s, %2$d visualizador</item>
+        <item quantity="other">%1$s, %2$d visualizadores</item>
+    </plurals>
+    <plurals name="location_list_title">
+        <item quantity="one">%1$d local</item>
+        <item quantity="other">%1$d locais</item>
+    </plurals>
+    <plurals name="longform_upload_action_share_without_clips">
+        <item quantity="one">Compartilhar sem ele</item>
+        <item quantity="other">Compartilhar sem eles</item>
+    </plurals>
+    <plurals name="longform_upload_failed_clips_mismatch">
+        <item quantity="one">%1$d clipe contém filmagens que não estão neste vídeo. %2$s</item>
+        <item quantity="other">%1$d clipes contêm filmagens que não estão neste vídeo. %2$s</item>
+    </plurals>
+    <plurals name="longform_upload_failed_reels_unavailable">
+        <item quantity="one">Não foi possível adicionar %1$d reel</item>
+        <item quantity="other">Não foi possível adicionar %1$d reels</item>
+    </plurals>
+    <plurals name="longform_upload_posted_reels_linked">
+        <item quantity="one">%1$d reel compartilhado</item>
+        <item quantity="other">%1$d reels compartilhados</item>
+    </plurals>
+    <plurals name="longform_upload_uploading_video_with_reels">
+        <item quantity="one">Carregando seu vídeo e %1$d reel</item>
+        <item quantity="other">Carregando seu vídeo e %1$d reels</item>
+    </plurals>
+    <plurals name="loot_canvas_item_detail_added_by_friends">
+        <item quantity="one">Adicionada por %1$d amigo</item>
+        <item quantity="other">Adicionada por %1$d amigos</item>
+    </plurals>
+    <plurals name="loot_inventory_added_by_count">
+        <item quantity="one">Adicionada por %1$d pessoa</item>
+        <item quantity="other">Adicionada por %1$d pessoas</item>
+    </plurals>
+    <plurals name="madrid_connections_follow_all">
+        <item quantity="other">Seguir todos (%1$d)</item>
+    </plurals>
+    <plurals name="madrid_connections_follow_selected">
+        <item quantity="other">Seguir (%1$d)</item>
+    </plurals>
+    <plurals name="madrid_ig_request_mutual_connections_count">
+        <item quantity="one">%1$d conexão em comum</item>
+        <item quantity="other">%1$d conexões em comum</item>
+    </plurals>
+    <plurals name="madrid_ig_request_mutual_followers_count">
+        <item quantity="one">%1$d seguidor em comum</item>
+        <item quantity="other">%1$d seguidores em comum</item>
+    </plurals>
+    <plurals name="madrid_ig_request_mutual_followers_with_name">
+        <item quantity="one">%1$s e %2$d outra pessoa</item>
+        <item quantity="other">%1$s e outras %2$d pessoas</item>
+    </plurals>
+    <plurals name="media_event_sheet_liked_by_count">
+        <item quantity="one">%1$s pessoa</item>
+        <item quantity="other">%1$s pessoas</item>
+    </plurals>
+    <plurals name="media_event_sheet_liked_by_username_and_others">
+        <item quantity="one">%1$s e %2$s outra pessoa</item>
+        <item quantity="other">%1$s e outras %2$s pessoas</item>
+    </plurals>
+    <plurals name="meta_one_edit_link_time_remaining">
+        <item quantity="one">Meta One · %1$d minuto restante para editar</item>
+        <item quantity="other">Meta One · %1$d min restantes para editar</item>
+    </plurals>
+    <plurals name="meta_one_upgrade_dialog_current_links">
+        <item quantity="one">%1$d link</item>
+        <item quantity="other">%1$d links</item>
+    </plurals>
+    <plurals name="meta_one_upgrade_dialog_more_links">
+        <item quantity="one">Mais %1$d link</item>
+        <item quantity="other">Mais %1$d links</item>
+    </plurals>
+    <plurals name="meta_verified_edit_link_time_remaining">
+        <item quantity="one">%1$d minuto restante para editar</item>
+        <item quantity="other">%1$d minutos restantes para editar</item>
+    </plurals>
+    <plurals name="moonshot_camera_new_instants_count">
+        <item quantity="other">%1$d novo</item>
+    </plurals>
+    <plurals name="msys_add_friend_banner_subtitle">
+        <item quantity="one">%1$d amigo em comum</item>
+        <item quantity="other">%1$d amigos em comum</item>
+    </plurals>
+    <plurals name="msys_ds_4xu0wn">
+        <item quantity="one">Enviou uma foto</item>
+        <item quantity="other">Enviou %1$d fotos</item>
+    </plurals>
+    <plurals name="msys_ds_FqxrU">
+        <item quantity="one">%1$d novo amigo</item>
+        <item quantity="other">%1$d novos amigos</item>
+    </plurals>
+    <plurals name="msys_ds_Tey2G">
+        <item quantity="one">%1$s enviou uma foto</item>
+        <item quantity="other">%1$s enviou %2$d fotos</item>
+    </plurals>
+    <plurals name="msys_ds_l81ip">
+        <item quantity="one">Você enviou uma foto</item>
+        <item quantity="other">Você enviou %1$d fotos</item>
+    </plurals>
+    <plurals name="msys_ds_lceem">
+        <item quantity="one">%1$s enviou uma foto.</item>
+        <item quantity="other">%1$s enviou %2$d fotos.</item>
+    </plurals>
+    <plurals name="msys_frx_report_confirmation_title_multiple_participants">
+        <item quantity="other">Denunciar conversa com %1$s, %2$s e outras %3$d pessoas?</item>
+    </plurals>
+    <plurals name="msys_gcu_countdown_banner_duration_in_days">
+        <item quantity="one">em %1$d dia</item>
+        <item quantity="other">em %1$d dias</item>
+    </plurals>
+    <plurals name="msys_gcu_countdown_banner_duration_in_hours">
+        <item quantity="one">em %1$d hora</item>
+        <item quantity="other">em %1$d horas</item>
+    </plurals>
+    <plurals name="msys_group_invite_unconnected_members_context_line">
+        <item quantity="one">Você não tem conexão com %1$d membro</item>
+        <item quantity="other">Você não tem conexão com %1$d membros</item>
+    </plurals>
+    <plurals name="msys_homebase_authorize_newly_enabled_admin_message">
+        <item quantity="other">%1$s criou um Homebase para esta conversa. As próximas %2$d mensagens serão compartilhadas com a IA para criar eventos e tarefas.</item>
+    </plurals>
+    <plurals name="msys_homebase_authorize_reauthorized_admin_message">
+        <item quantity="one">%1$s retomou o compartilhamento de mensagens de IA do Homebase para a próxima %2$d mensagem nesta conversa.</item>
+        <item quantity="other">%1$s retomou o compartilhamento de mensagens de IA do Homebase para as próximas %2$d mensagens nesta conversa.</item>
+    </plurals>
+    <plurals name="msys_homebase_daily_summary_n_months">
+        <item quantity="one">%1$d mês</item>
+        <item quantity="other">%1$d meses</item>
+    </plurals>
+    <plurals name="msys_homebase_daily_summary_n_weeks">
+        <item quantity="one">%1$d semana</item>
+        <item quantity="other">%1$d semanas</item>
+    </plurals>
+    <plurals name="msys_homebase_local_authorize_newly_enabled_admin_message">
+        <item quantity="other">Você criou um Homebase para esta conversa. As próximas %1$d mensagens serão compartilhadas com a IA para criar eventos e tarefas.</item>
+    </plurals>
+    <plurals name="msys_homebase_local_authorize_reauthorized_admin_message">
+        <item quantity="one">Você retomou o compartilhamento de mensagens de IA do Homebase para a próxima %1$d mensagem nesta conversa.</item>
+        <item quantity="other">Você retomou o compartilhamento de mensagens de IA do Homebase para as próximas %1$d mensagens nesta conversa.</item>
+    </plurals>
+    <plurals name="msys_jewel_aggregate_message_request_body">
+        <item quantity="one">Você tem um novo pedido de contato</item>
+        <item quantity="other">Você tem %1$d novos pedidos de contato</item>
+    </plurals>
+    <plurals name="msys_local_user_added_many_participants_to_group">
+        <item quantity="other">Você adicionou %1$s e outros %2$d participantes ao grupo.</item>
+    </plurals>
+    <plurals name="msys_local_user_removed_many_patricipants_from_group">
+        <item quantity="one">Você removeu %1$s e %2$d outro participante do grupo.</item>
+        <item quantity="other">Você removeu %1$s e outros %2$d participantes do grupo.</item>
+    </plurals>
+    <plurals name="msys_lsrtc__call__unnamed_raised_hands">
+        <item quantity="one">%1$d levantou a mão</item>
+        <item quantity="other">%1$d levantaram as mãos</item>
+    </plurals>
+    <plurals name="msys_lsrtc__rooms__pending_join_requests">
+        <item quantity="one">%1$d pessoa esperando para entrar</item>
+        <item quantity="other">%1$d pessoas esperando para entrar</item>
+    </plurals>
+    <plurals name="msys_magic_word_changed_by_theme_multiple">
+        <item quantity="one">%1$d efeito de palavra de %2$s foi adicionado %3$s</item>
+        <item quantity="other">%1$d efeitos de palavra de %2$s foram adicionados %3$s</item>
+    </plurals>
+    <plurals name="msys_magic_word_changed_with_adding_and_removing_by_local_user">
+        <item quantity="one">Você alterou %1$d efeito de palavra.</item>
+        <item quantity="other">Você alterou %1$d efeitos de palavra.</item>
+    </plurals>
+    <plurals name="msys_magic_word_changed_with_adding_and_removing_by_other_user">
+        <item quantity="one">%1$s alterou %2$d efeito de palavra.</item>
+        <item quantity="other">%1$s alterou %2$d efeitos de palavra.</item>
+    </plurals>
+    <plurals name="msys_magic_word_changed_with_multiple_adding_by_local_user">
+        <item quantity="one">Você definiu %1$d efeito de palavra %2$s</item>
+        <item quantity="other">Você definiu %1$d efeitos de palavra %2$s</item>
+    </plurals>
+    <plurals name="msys_magic_word_changed_with_multiple_adding_by_other_user">
+        <item quantity="one">%1$s definiu %2$d efeito de palavra %3$s</item>
+        <item quantity="other">%1$s definiu %2$d efeitos de palavra %3$s</item>
+    </plurals>
+    <plurals name="msys_magic_word_changed_with_multiple_removing_by_local_user">
+        <item quantity="one">Você removeu %1$d efeito de palavra.</item>
+        <item quantity="other">Você removeu %1$d efeitos de palavra.</item>
+    </plurals>
+    <plurals name="msys_magic_word_changed_with_multiple_removing_by_other_user">
+        <item quantity="one">%1$s removeu %2$d efeito de palavra.</item>
+        <item quantity="other">%1$s removeu %2$d efeitos de palavra.</item>
+    </plurals>
+    <plurals name="msys_n_days">
+        <item quantity="one">%1$d dia</item>
+        <item quantity="other">%1$d dias</item>
+    </plurals>
+    <plurals name="msys_n_hours">
+        <item quantity="one">%1$d hora</item>
+        <item quantity="other">%1$d horas</item>
+    </plurals>
+    <plurals name="msys_n_minutes">
+        <item quantity="one">%1$d minuto</item>
+        <item quantity="other">%1$d minutos</item>
+    </plurals>
+    <plurals name="msys_n_seconds">
+        <item quantity="one">%1$d segundo</item>
+        <item quantity="other">%1$d segundos</item>
+    </plurals>
+    <plurals name="msys_notification_n_days_ago">
+        <item quantity="one">Há %1$d dia</item>
+        <item quantity="other">Há %1$d dias</item>
+    </plurals>
+    <plurals name="msys_notification_n_hours_ago">
+        <item quantity="one">Há %1$d hora</item>
+        <item quantity="other">Há %1$d horas</item>
+    </plurals>
+    <plurals name="msys_notification_n_minutes_ago">
+        <item quantity="one">Há %1$d minuto</item>
+        <item quantity="other">Há %1$d minutos</item>
+    </plurals>
+    <plurals name="msys_notification_n_seconds_ago">
+        <item quantity="one">Há %1$d segundo</item>
+        <item quantity="other">Há %1$d segundos</item>
+    </plurals>
+    <plurals name="msys_participant_added_local_user_and_many_participants_to_group">
+        <item quantity="one">%1$s adicionou você e %2$d outro ao grupo.</item>
+        <item quantity="other">%1$s adicionou você e outros %2$d participantes ao grupo.</item>
+    </plurals>
+    <plurals name="msys_participant_added_many_other_participants_to_group">
+        <item quantity="one">%1$s adicionou %2$s e %3$d outro participante ao grupo.</item>
+        <item quantity="other">%1$s adicionou %2$s e outros %3$d participantes ao grupo.</item>
+    </plurals>
+    <plurals name="msys_participant_removed_local_user_and_many_users_from_group">
+        <item quantity="one">%1$s removeu você e %2$d outro do grupo.</item>
+        <item quantity="other">%1$s removeu você e outros %2$d participantes do grupo.</item>
+    </plurals>
+    <plurals name="msys_participant_removed_many_other_participants_from_group">
+        <item quantity="one">%1$s removeu %2$s e %3$d outro do grupo.</item>
+        <item quantity="other">%1$s removeu %2$s e outros %3$d participantes do grupo.</item>
+    </plurals>
+    <plurals name="msys_people_will_see_chat_history">
+        <item quantity="one">Essa pessoa poderá ver o histórico de conversas</item>
+        <item quantity="other">Essas pessoas poderão ver o histórico de conversas</item>
+    </plurals>
+    <plurals name="msys_pinned_banner_storytelling_prompt_count">
+        <item quantity="one">%1$d comando</item>
+        <item quantity="other">%1$d comandos</item>
+    </plurals>
+    <plurals name="msys_pinned_banner_storytelling_response_count">
+        <item quantity="one">%1$d resposta</item>
+        <item quantity="other">%1$d respostas</item>
+    </plurals>
+    <plurals name="msys_shared_album_local_user_added_to_album">
+        <item quantity="other">Você adicionou %1$d itens ao álbum %2$s.</item>
+    </plurals>
+    <plurals name="msys_shared_album_local_user_removed_album_content">
+        <item quantity="one">Você removeu %1$d item de %2$s.</item>
+        <item quantity="other">Você removeu %1$d itens de %2$s.</item>
+    </plurals>
+    <plurals name="msys_shared_album_participant_added_to_album">
+        <item quantity="other">%1$s adicionou %2$d itens ao álbum %3$s.</item>
+    </plurals>
+    <plurals name="msys_shared_album_participant_removed_album_content">
+        <item quantity="one">%1$s removeu %2$d item de %3$s.</item>
+        <item quantity="other">%1$s removeu %2$d itens de %3$s.</item>
+    </plurals>
+    <plurals name="msys_unknown_user_add_local_user_and_many_participants_to_group">
+        <item quantity="other">Você e outros %1$d participantes foram adicionados ao grupo.</item>
+    </plurals>
+    <plurals name="msys_unknown_user_added_many_participants_to_group">
+        <item quantity="one">%1$s e %2$d outro participante foram adicionados ao grupo.</item>
+        <item quantity="other">%1$s e outros %2$d participantes foram adicionados ao grupo.</item>
+    </plurals>
+    <plurals name="msys_unknown_user_removed_local_user_and_many_participants_from_group">
+        <item quantity="other">Você e outros %1$d participantes foram removidos do grupo.</item>
+    </plurals>
+    <plurals name="msys_unknown_user_removed_many_participants_from_group">
+        <item quantity="one">%1$s e %2$d outro participante foram removidos do grupo.</item>
+        <item quantity="other">%1$s e outros %2$d participantes foram removidos do grupo.</item>
+    </plurals>
+    <plurals name="msys_you_added_people">
+        <item quantity="one">Você adicionou %1$d pessoa</item>
+        <item quantity="other">Você adicionou %1$d pessoas</item>
+    </plurals>
+    <plurals name="msys_you_added_people_with_names">
+        <item quantity="one">Você adicionou %1$s, %2$s e outra pessoa</item>
+        <item quantity="other">Você adicionou %1$s, %2$s e mais %3$d pessoas</item>
+    </plurals>
+    <plurals name="msys_you_sent_photos">
+        <item quantity="one">Você enviou uma foto.</item>
+        <item quantity="other">Você enviou %1$d fotos.</item>
+    </plurals>
+    <plurals name="multi_author_story_view_count_nux_photo_title_plural">
+        <item quantity="one">Sua foto está no story de %1$s e de uma outra pessoa.</item>
+        <item quantity="other">Sua foto está no story de %1$s e de outras %2$s pessoas.</item>
+    </plurals>
+    <plurals name="multi_author_story_view_count_nux_video_title_plural">
+        <item quantity="one">Seu vídeo está no story de %1$s e de uma outra pessoa.</item>
+        <item quantity="other">Seu vídeo está no story de %1$s e de outras %2$s pessoas.</item>
+    </plurals>
+    <plurals name="multi_effects_with_title_styled">
+        <item quantity="one">&lt;b>%1$s&lt;/b> e %3$s outro efeito</item>
+        <item quantity="other">&lt;b>%1$s&lt;/b> e outros %3$s efeitos</item>
+    </plurals>
+    <plurals name="multi_select_count">
+        <item quantity="one">%1$d selecionado</item>
+        <item quantity="other">%1$d selecionados(as)</item>
+    </plurals>
+    <plurals name="multi_select_dialog_delete_channel_title">
+        <item quantity="one">Excluir %1$d canal?</item>
+        <item quantity="other">Excluir %1$d canais?</item>
+    </plurals>
+    <plurals name="multi_select_dialog_delete_chat_title">
+        <item quantity="one">Excluir %1$d conversa?</item>
+        <item quantity="other">Excluir %1$d conversas?</item>
+    </plurals>
+    <plurals name="multi_select_footer_button_accept">
+        <item quantity="other">Aceitar (%1$d)</item>
+    </plurals>
+    <plurals name="multi_select_footer_button_delete">
+        <item quantity="other">Excluir (%1$d)</item>
+    </plurals>
+    <plurals name="multi_select_footer_button_folder_general">
+        <item quantity="other">Geral (%1$d)</item>
+    </plurals>
+    <plurals name="multi_select_footer_button_folder_primary">
+        <item quantity="other">Principal (%1$d)</item>
+    </plurals>
+    <plurals name="n_people_follow_p_feedback_row">
+        <item quantity="one">&lt;font face=sans-serif-medium>1 pessoa&lt;/font> segue %1$s</item>
+        <item quantity="other">&lt;font face=sans-serif-medium>%1$s pessoas&lt;/font> seguem %2$s</item>
+    </plurals>
+    <plurals name="name_with_count">
+        <item quantity="one">%1$s</item>
+        <item quantity="other">%1$s mais %2$d</item>
+    </plurals>
+    <plurals name="new_leads_count">
+        <item quantity="one">Você recebeu 1 novo lead.</item>
+        <item quantity="other">Você recebeu %1$d novos cadastros.</item>
+    </plurals>
+    <plurals name="new_post_badge">
+        <item quantity="one">1 novo post</item>
+        <item quantity="other">Novos posts</item>
+    </plurals>
+    <plurals name="note_tray_friend_map_entrypoint_nearby_label">
+        <item quantity="one">%1$s + outras %2$d pessoas estão por perto</item>
+        <item quantity="other">%1$s + %2$d estão por perto</item>
+    </plurals>
+    <plurals name="note_tray_friend_map_entrypoint_sharing_label">
+        <item quantity="one">%1$s e 1 outra pessoa</item>
+        <item quantity="other">%1$s + outras %2$d pessoas</item>
+    </plurals>
+    <plurals name="notes_comments_count_label">
+        <item quantity="one">%1$d comentário</item>
+        <item quantity="other">%1$d comentários</item>
+    </plurals>
+    <plurals name="notes_dsp_self_note_save_count_text">
+        <item quantity="one">Adicionada a apps de música por %1$d amigo</item>
+        <item quantity="other">Adicionada a apps de música por %1$d amigos</item>
+    </plurals>
+    <plurals name="notes_poll_response_count_label">
+        <item quantity="one">%1$d resposta</item>
+        <item quantity="other">%1$d respostas</item>
+    </plurals>
+    <plurals name="notes_view_comments_count_label">
+        <item quantity="one">Ver %1$d comentário</item>
+        <item quantity="other">Ver %1$d comentários</item>
+    </plurals>
+    <plurals name="notification_badge">
+        <item quantity="one">1 notificação</item>
+        <item quantity="other">%1$d notificações</item>
+    </plurals>
+    <plurals name="num_collections_formatted">
+        <item quantity="one">1 coleção de produtos</item>
+        <item quantity="other">%1$d coleções de produtos</item>
+    </plurals>
+    <plurals name="num_products_formatted">
+        <item quantity="one">1 produto</item>
+        <item quantity="other">%1$d produtos</item>
+    </plurals>
+    <plurals name="number_of_comments">
+        <item quantity="one">%1$s comentário</item>
+        <item quantity="other">%1$s comentários</item>
+    </plurals>
+    <plurals name="number_of_likes">
+        <item quantity="one">%1$s curtida</item>
+        <item quantity="other">%1$s curtidas</item>
+    </plurals>
+    <plurals name="number_of_plays">
+        <item quantity="one">%1$s reprodução</item>
+        <item quantity="other">%1$s reproduções</item>
+    </plurals>
+    <plurals name="number_of_posts">
+        <item quantity="one">%1$s post</item>
+        <item quantity="other">%1$s posts</item>
+    </plurals>
+    <plurals name="number_of_public_posts">
+        <item quantity="one">%1$s post público</item>
+        <item quantity="other">%1$s posts públicos</item>
+    </plurals>
+    <plurals name="number_of_reactions">
+        <item quantity="one">%1$s curtida ou reação</item>
+        <item quantity="other">%1$s curtidas e reações</item>
+    </plurals>
+    <plurals name="number_of_shares">
+        <item quantity="one">%1$s compartilhamento</item>
+        <item quantity="other">%1$s compartilhamentos</item>
+    </plurals>
+    <plurals name="number_of_views">
+        <item quantity="one">%1$s visualização</item>
+        <item quantity="other">%1$s visualizações</item>
+    </plurals>
+    <plurals name="on_this_day_subtitle">
+        <item quantity="one">Há 1 ano hoje.</item>
+        <item quantity="other">Há %1$d anos hoje.</item>
+    </plurals>
+    <plurals name="on_x_countries">
+        <item quantity="one">Ativado (1 país)</item>
+        <item quantity="other">Ativado (%1$d países)</item>
+    </plurals>
+    <plurals name="our_story_people_count">
+        <item quantity="one">%1$d pessoa</item>
+        <item quantity="other">%1$d pessoas</item>
+    </plurals>
+    <plurals name="partnered_with_x_and_n_others">
+        <item quantity="one">Em parceria com %1$s e &lt;font face=sans-serif-medium>1 outra pessoa&lt;/font></item>
+        <item quantity="other">Em parceria com %1$s e &lt;font face=sans-serif-medium>outras %2$s pessoas&lt;/font></item>
+    </plurals>
+    <plurals name="pending_group_adds_others_not_added_plurals_toast">
+        <item quantity="one">%1$s e %2$d outra pessoa não foram adicionadas.</item>
+        <item quantity="other">%1$s e outras %2$d pessoas não foram adicionadas.</item>
+    </plurals>
+    <plurals name="pending_promoted_posts">
+        <item quantity="one">Você tem 1 anúncio pendente.</item>
+        <item quantity="other">Você tem %1$d anúncios pendentes.</item>
+    </plurals>
+    <plurals name="personal_dictionary_description_too_long_error">
+        <item quantity="one">As descrições podem ter até %1$d caractere.</item>
+        <item quantity="other">As descrições podem ter até %1$d caracteres.</item>
+    </plurals>
+    <plurals name="personal_dictionary_keyword_limit_error">
+        <item quantity="one">Você pode adicionar até %1$d palavra-chave.</item>
+        <item quantity="other">Você pode adicionar até %1$d palavras-chave.</item>
+    </plurals>
+    <plurals name="personal_dictionary_keyword_too_long_error">
+        <item quantity="one">As palavras-chave podem ter até %1$d caractere.</item>
+        <item quantity="other">As palavras-chave podem ter até %1$d caracteres.</item>
+    </plurals>
+    <plurals name="personal_dictionary_keyword_too_short_error">
+        <item quantity="one">As palavras-chave devem ter no mínimo %1$d caractere.</item>
+        <item quantity="other">As palavras-chave devem ter no mínimo %1$d caracteres.</item>
+    </plurals>
+    <plurals name="plus_n_followers">
+        <item quantity="one">+%1$s seguidor</item>
+        <item quantity="other">+%1$s seguidores</item>
+    </plurals>
+    <plurals name="pocket_install_sheet_social_context_multiple">
+        <item quantity="one">%1$s e %2$d outra pessoa estão no Pocket</item>
+        <item quantity="other">%1$s e outras %2$d pessoas estão no Pocket</item>
+    </plurals>
+    <plurals name="post_live_broadcaster_user_pay_summary_info">
+        <item quantity="one">Você ganhou um total estimado de %1$s com 1 selo.</item>
+        <item quantity="other">Você ganhou um total estimado de %1$s de %2$s selos.</item>
+    </plurals>
+    <plurals name="post_live_viewer_count">
+        <item quantity="one">%1$s viu seu vídeo ao vivo.</item>
+        <item quantity="other">%1$s, %2$s e +%3$d outras pessoas viram seu vídeo ao vivo.</item>
+    </plurals>
+    <plurals name="post_live_viewer_user_pay_summary_info">
+        <item quantity="one">Você comprou um selo. %1$s verá uma lista de todos que compraram selos.</item>
+        <item quantity="other">Você comprou %2$d selos. %1$s verá uma lista de todos que compraram selos.</item>
+    </plurals>
+    <plurals name="preferred_languages_add_sheet_add_button">
+        <item quantity="one">Adicionar idioma</item>
+        <item quantity="other">Adicionar idiomas</item>
+    </plurals>
+    <plurals name="preloads_montage_threads_badge_headline">
+        <item quantity="one">Você tem %1$d notificação não lida no Threads</item>
+        <item quantity="other">Você tem %1$d notificações não lidas no Threads</item>
+    </plurals>
+    <plurals name="premium_reactions_likes_sheet_header">
+        <item quantity="one">Inclui 1 reação premium.</item>
+        <item quantity="other">Inclui %1$s reações premium.</item>
+    </plurals>
+    <plurals name="premium_reactions_likes_sheet_header_crossposted">
+        <item quantity="one">Inclui 1 reação premium no Instagram, %2$s reações no Facebook e %3$s visualizações em ambos os apps.</item>
+        <item quantity="other">Inclui %1$s reações premium no Instagram, %2$s reações no Facebook e %3$s visualizações em ambos os apps.</item>
+    </plurals>
+    <plurals name="premium_reactions_likes_sheet_header_crossposted_no_fb_reactions">
+        <item quantity="one">Inclui %1$s reação premium e %2$s visualizações no Facebook.</item>
+        <item quantity="other">Inclui %1$s reações premium e %2$s visualizações no Facebook.</item>
+    </plurals>
+    <plurals name="product_tag_relevance_tip_composer_alert">
+        <item quantity="one">Esse produto pode não ser exibido no seu reel. %1$s</item>
+        <item quantity="other">Esses produtos podem não aparecer no seu reel. %1$s</item>
+    </plurals>
+    <plurals name="product_tag_relevance_tip_composer_alert_enforced">
+        <item quantity="one">Este produto não aparecerá no seu reel. %1$s</item>
+        <item quantity="other">Esses produtos não serão exibidos no seu reel. %1$s</item>
+    </plurals>
+    <plurals name="product_tag_relevance_tip_composer_upsell">
+        <item quantity="one">Desbloqueie um link de produto neste reel. %1$s</item>
+        <item quantity="other">Desbloqueie links de produtos neste reel. %1$s</item>
+    </plurals>
+    <plurals name="product_tag_relevance_tip_details_footer">
+        <item quantity="one">Você ainda pode compartilhar, mas esse produto pode não ser exibido. Verificaremos novamente quando você fizer alterações.</item>
+        <item quantity="other">Você ainda pode compartilhar, mas esses produtos podem não ser exibidos. Verificaremos novamente quando você fizer alterações.</item>
+    </plurals>
+    <plurals name="product_tag_relevance_tip_details_footer_enforced">
+        <item quantity="one">Você ainda pode compartilhar, mas esse produto não será exibido. Verificaremos novamente quando você fizer alterações.</item>
+        <item quantity="other">Você ainda pode compartilhar, mas esses produtos não serão exibidos. Verificaremos novamente quando você fizer alterações.</item>
+    </plurals>
+    <plurals name="product_tag_relevance_tip_details_link_subtitle">
+        <item quantity="one">O link do produto só é exibido quando o produto aparece claramente no seu vídeo.</item>
+        <item quantity="other">Os links de produtos só são exibidos quando os produtos aparecem claramente no seu vídeo.</item>
+    </plurals>
+    <plurals name="product_tag_relevance_tip_details_link_title">
+        <item quantity="one">O link do produto pode não ser exibido neste reel</item>
+        <item quantity="other">Os links de produtos podem não aparecer neste reel</item>
+    </plurals>
+    <plurals name="product_tag_relevance_tip_details_link_title_enforced">
+        <item quantity="one">O link do produto não aparecerá neste reel</item>
+        <item quantity="other">Os links de produtos não aparecerão neste reel</item>
+    </plurals>
+    <plurals name="product_tagging_post_product_limit_reached">
+        <item quantity="one">Você só pode adicionar até %1$d produto. Remova um produto para adicionar outro.</item>
+        <item quantity="other">Você só pode adicionar até %1$d produtos. Remova um produto para adicionar outro.</item>
+    </plurals>
+    <plurals name="product_tagging_suggested_products">
+        <item quantity="one">Sugestão disponível</item>
+        <item quantity="other">Sugestões disponíveis</item>
+    </plurals>
+    <plurals name="profile_header_followers_lc">
+        <item quantity="one">seguidor</item>
+        <item quantity="other">seguidores</item>
+    </plurals>
+    <plurals name="profile_picture_update_text">
+        <item quantity="other">Nova foto do perfil</item>
+    </plurals>
+    <plurals name="profile_user_list_follower_with_count">
+        <item quantity="one">%1$s seguidor</item>
+        <item quantity="other">%1$s seguidores</item>
+    </plurals>
+    <plurals name="profile_user_list_group_profile_admins_with_count">
+        <item quantity="one">%1$s administrador</item>
+        <item quantity="other">%1$s administradores</item>
+    </plurals>
+    <plurals name="profile_user_list_group_profile_blocked_with_count">
+        <item quantity="one">%1$s bloqueado</item>
+        <item quantity="other">%1$s bloqueados</item>
+    </plurals>
+    <plurals name="profile_user_list_group_profile_members_with_count">
+        <item quantity="one">%1$s membro</item>
+        <item quantity="other">%1$s membros</item>
+    </plurals>
+    <plurals name="promote_ad_tools_n_ads_overlay">
+        <item quantity="one">%1$d anúncio</item>
+        <item quantity="other">%1$d anúncios</item>
+    </plurals>
+    <plurals name="prompt_used_by_people">
+        <item quantity="one">&lt;b>%1$s&lt;/b> e &lt;b>1 outra &lt;/b> pessoa responderam</item>
+        <item quantity="other">&lt;b>%1$s&lt;/b> e &lt;b>%2$s outras&lt;/b> pessoas responderam</item>
+    </plurals>
+    <plurals name="quick_snap_archive_delete_confirmation_title">
+        <item quantity="one">Excluir instant?</item>
+        <item quantity="other">Excluir %1$d instants?</item>
+    </plurals>
+    <plurals name="quick_snap_archive_shared_with_people_count">
+        <item quantity="one">%1$d pessoa</item>
+        <item quantity="other">%1$d pessoas</item>
+    </plurals>
+    <plurals name="quick_snap_archive_video_duration_seconds">
+        <item quantity="other">%1$d s</item>
+    </plurals>
+    <plurals name="quick_snap_camera_mention_chip_count">
+        <item quantity="one">%1$d pessoa</item>
+        <item quantity="other">%1$d pessoas</item>
+    </plurals>
+    <plurals name="quick_snap_camera_mention_limit_toast">
+        <item quantity="one">Você pode mencionar até %1$d pessoa</item>
+        <item quantity="other">Você pode mencionar até %1$d pessoas</item>
+    </plurals>
+    <plurals name="quick_snap_corner_stack_arc_text_instants">
+        <item quantity="one">%1$s INSTANT</item>
+        <item quantity="other">%1$s INSTANTS</item>
+    </plurals>
+    <plurals name="quick_snap_corner_stack_arc_text_new">
+        <item quantity="one">%1$s NOVO</item>
+        <item quantity="other">%1$s NOVOS</item>
+    </plurals>
+    <plurals name="quick_snap_moods_v2_other_participant_content_description">
+        <item quantity="one">Usada por %1$d outra pessoa</item>
+        <item quantity="other">Usada por outras %1$d pessoas</item>
+    </plurals>
+    <plurals name="quick_snap_viewer_mention_chip_count">
+        <item quantity="one">%1$d pessoa</item>
+        <item quantity="other">%1$d pessoas</item>
+    </plurals>
+    <plurals name="quiz_voter_count_on_surfaces">
+        <item quantity="one">%1$s resposta · Responder</item>
+        <item quantity="other">%1$s respostas · Responder</item>
+    </plurals>
+    <plurals name="quiz_voter_count_on_surfaces_voted_viewer">
+        <item quantity="one">%1$s resposta · Ver</item>
+        <item quantity="other">%1$s respostas · Ver</item>
+    </plurals>
+    <plurals name="recipient_picker_close_friends_count">
+        <item quantity="one">1 pessoa</item>
+        <item quantity="other">%1$s pessoas</item>
+    </plurals>
+    <plurals name="reel_dashboard_poll_result_option_tally_label">
+        <item quantity="one">voto para %1$s</item>
+        <item quantity="other">votos para %1$s</item>
+    </plurals>
+    <plurals name="reel_dashboard_slider_results_summary">
+        <item quantity="one">1 pessoa respondeu. Esta é a média de respostas.</item>
+        <item quantity="other">%1$d pessoas responderam. Esta é a média de respostas.</item>
+    </plurals>
+    <plurals name="reel_netego_threads_in_stories_likes">
+        <item quantity="one">%1$s curtida</item>
+        <item quantity="other">%1$s curtidas</item>
+    </plurals>
+    <plurals name="reel_netego_threads_in_stories_replies">
+        <item quantity="one">%1$s resposta</item>
+        <item quantity="other">%1$s respostas</item>
+    </plurals>
+    <plurals name="reel_products_hidden_snackbar_message">
+        <item quantity="one">%1$d produto está oculto porque não aparece no seu reel.</item>
+        <item quantity="other">%1$d produtos estão ocultos porque não aparecem no seu reel.</item>
+    </plurals>
+    <plurals name="reel_story_digest_header_button_accessibility_label">
+        <item quantity="one">Mais 1 story</item>
+        <item quantity="other">Mais %1$d stories</item>
+    </plurals>
+    <plurals name="reel_story_digest_header_button_label">
+        <item quantity="one">Mais 1</item>
+        <item quantity="other">Mais %1$d</item>
+    </plurals>
+    <plurals name="reel_story_friend_digest_attribution_label_with_count">
+        <item quantity="one">Mais 1 story</item>
+        <item quantity="other">Mais %1$d stories</item>
+    </plurals>
+    <plurals name="remove_spam_followers_title_plu">
+        <item quantity="one">Remover 1 seguidor?</item>
+        <item quantity="other">Remover %1$s seguidores?</item>
+    </plurals>
+    <plurals name="remove_x_non_recip_followers_confirmation">
+        <item quantity="one">Remover 1 seguidor?</item>
+        <item quantity="other">Remover %1$s seguidores?</item>
+    </plurals>
+    <plurals name="removed_spam_followers_async_title">
+        <item quantity="one">%1$s seguidor está sendo removido</item>
+        <item quantity="other">%1$s seguidores estão sendo removidos</item>
+    </plurals>
+    <plurals name="removed_spam_followers_sync_title">
+        <item quantity="one">%1$s seguidor removido.</item>
+        <item quantity="other">%1$s seguidores removidos.</item>
+    </plurals>
+    <plurals name="reposted_by_x_and_n_others">
+        <item quantity="one">Repostado por %1$s e &lt;font face=sans-serif-medium>1 outra pessoa&lt;/font></item>
+        <item quantity="other">Repostado por %1$s e &lt;font face=sans-serif-medium>outras %2$s pessoas&lt;/font></item>
+    </plurals>
+    <plurals name="reshare_metadata_text">
+        <item quantity="one">%1$s recompartilhamento</item>
+        <item quantity="other">%1$s recompartilhamentos</item>
+    </plurals>
+    <plurals name="restrict_group_chat_warning_message_user_overflow">
+        <item quantity="one">%1$s, %2$s e %3$d outra conta que você restringiu</item>
+        <item quantity="other">%1$s, %2$s e outras %3$d contas que você restringiu</item>
+    </plurals>
+    <plurals name="rff_message_sender_footer_text">
+        <item quantity="one">Você enviou 1 recomendação.</item>
+        <item quantity="other">Você enviou %1$d recomendações.</item>
+    </plurals>
+    <plurals name="rff_message_sent_confirmation">
+        <item quantity="one">%1$d recomendação enviada.</item>
+        <item quantity="other">%1$d recomendações enviadas</item>
+    </plurals>
+    <plurals name="riff_error_not_saved_due_to_max_saved_limit_description">
+        <item quantity="one">Você só pode salvar %1$s figurinha personalizada</item>
+        <item quantity="other">Você só pode salvar %1$s figurinhas personalizadas</item>
+    </plurals>
+    <plurals name="row_comment_combined_crosspost_threads_only">
+        <item quantity="one">Ver %1$s resposta no Threads</item>
+        <item quantity="other">Ver %1$s respostas no Threads</item>
+    </plurals>
+    <plurals name="saved_collection_add_collaborator_dialog_title_more_than_two_users_username_text">
+        <item quantity="one">%1$s, %2$s e %3$d outra pessoa</item>
+        <item quantity="other">%1$s, %2$s e outras %3$d pessoas</item>
+    </plurals>
+    <plurals name="search_social_context_new_post">
+        <item quantity="one">Novo post</item>
+        <item quantity="other">Novos posts</item>
+    </plurals>
+    <plurals name="search_social_context_x_new_post">
+        <item quantity="one">1 novo post</item>
+        <item quantity="other">%1$s novos posts</item>
+    </plurals>
+    <plurals name="segmented_video_block_blacklist_subtitle">
+        <item quantity="one">1 vídeo foi bloqueado em alguns países.</item>
+        <item quantity="other">%1$d vídeos foram bloqueados em alguns países.</item>
+    </plurals>
+    <plurals name="segmented_video_block_global_subtitle">
+        <item quantity="one">1 vídeo foi bloqueado.</item>
+        <item quantity="other">%1$d vídeos foram bloqueados</item>
+    </plurals>
+    <plurals name="segmented_video_block_whitelist_subtitle">
+        <item quantity="one">1 vídeo está disponível somente em alguns países.</item>
+        <item quantity="other">%1$d vídeos estão disponíveis somente em alguns países.</item>
+    </plurals>
+    <plurals name="selection_max_reached">
+        <item quantity="one">Você pode escolher apenas 1 comentário de cada vez.</item>
+        <item quantity="other">Você pode escolher apenas %1$d comentários de cada vez.</item>
+    </plurals>
+    <plurals name="series_insights_episode_likes_content_description">
+        <item quantity="one">Episódio %1$d, %2$s curtida</item>
+        <item quantity="other">Episódio %1$d, %2$s curtidas</item>
+    </plurals>
+    <plurals name="series_insights_episode_views_content_description">
+        <item quantity="one">Episódio %1$d, %2$s visualização</item>
+        <item quantity="other">Episódio %1$d, %2$s visualizações</item>
+    </plurals>
+    <plurals name="settings_panavision_public_bottom_sheet_follow_request_label">
+        <item quantity="one">Todos os pedidos para seguir pendentes serão aprovados automaticamente, a menos que você os exclua agora. Analise %1$s pedido para seguir pendente.</item>
+        <item quantity="other">Todos os pedidos para seguir pendentes serão aprovados automaticamente, a menos que você os exclua agora. Analise %1$s pedidos para seguir pendentes.</item>
+    </plurals>
+    <plurals name="sfd_comment_sheet_more_comments">
+        <item quantity="one">Mais %1$s comentário</item>
+        <item quantity="other">Mais %1$s comentários</item>
+    </plurals>
+    <plurals name="share_count_text">
+        <item quantity="one">%1$s compartilhamento</item>
+        <item quantity="other">%1$s compartilhamentos</item>
+    </plurals>
+    <plurals name="sharesheet_creator_guidance_bottomsheet_subtitle">
+        <item quantity="one">Encontramos uma oportunidade para melhorar seu reel antes de compartilhá-lo no Instagram.</item>
+        <item quantity="other">Encontramos %1$d oportunidades para melhorar seu reel antes de compartilhá-lo no Instagram.</item>
+    </plurals>
+    <plurals name="sharesheet_creator_guidance_bottomsheet_title">
+        <item quantity="one">Correção sugerida</item>
+        <item quantity="other">Correções sugeridas</item>
+    </plurals>
+    <plurals name="shop_selector_product_count_label">
+        <item quantity="one">%1$s produto</item>
+        <item quantity="other">%1$s produtos</item>
+    </plurals>
+    <plurals name="shopping_cart_count_content_description">
+        <item quantity="one">1 item no seu carrinho</item>
+        <item quantity="other">%1$d itens no seu carrinho</item>
+    </plurals>
+    <plurals name="short_drama_episode_count">
+        <item quantity="one">%1$d episódio</item>
+        <item quantity="other">%1$d episódios</item>
+    </plurals>
+    <plurals name="short_drama_feed_series_attribution_from_others">
+        <item quantity="other">De %1$s e outras %2$d pessoas</item>
+    </plurals>
+    <plurals name="short_drama_select_reels_added_episodes">
+        <item quantity="one">%1$d episódio adicionado à série.</item>
+        <item quantity="other">%1$d episódios adicionados à série.</item>
+    </plurals>
+    <plurals name="short_drama_select_reels_remaining_capacity_reached">
+        <item quantity="one">Você só pode adicionar até mais %1$d episódio a essa série.</item>
+        <item quantity="other">Você só pode adicionar até mais %1$d episódios a essa série.</item>
+    </plurals>
+    <plurals name="sidechat_summarize_message">
+        <item quantity="one">Resuma minha %1$d mensagem não lida</item>
+        <item quantity="other">Resuma minhas %1$d mensagens não lidas</item>
+    </plurals>
+    <plurals name="spam_follow_requests_subtitle">
+        <item quantity="one">%1$s pedido para seguir</item>
+        <item quantity="other">%1$s pedidos para seguir</item>
+    </plurals>
+    <plurals name="standalone_fundraiser_sticker_social_context">
+        <item quantity="one">%1$s doou · %2$s arrecadados</item>
+        <item quantity="other">%1$s doaram · %2$s arrecadados</item>
+    </plurals>
+    <plurals name="standalone_fundraiser_with_cohost_label">
+        <item quantity="one">&lt;b>%1$s&lt;/b> e &lt;b>1 other&lt;/b></item>
+        <item quantity="other">&lt;b>%1$s&lt;/b> e &lt;b>%2$s others&lt;/b></item>
+    </plurals>
+    <plurals name="starts">
+        <item quantity="other">Começa em %1$s</item>
+    </plurals>
+    <plurals name="starts_in">
+        <item quantity="other">Começa em %1$s</item>
+    </plurals>
+    <plurals name="starts_on">
+        <item quantity="other">Começa em %1$s</item>
+    </plurals>
+    <plurals name="status_task_schedule_interval_hours">
+        <item quantity="one">A cada %1$d hora</item>
+        <item quantity="other">A cada %1$d horas</item>
+    </plurals>
+    <plurals name="status_task_schedule_interval_minutes">
+        <item quantity="one">A cada %1$d minuto</item>
+        <item quantity="other">A cada %1$d minutos</item>
+    </plurals>
+    <plurals name="status_task_schedule_interval_seconds">
+        <item quantity="one">A cada %1$d segundo</item>
+        <item quantity="other">A cada %1$d segundos</item>
+    </plurals>
+    <plurals name="sticker_category_card_previews_description">
+        <item quantity="one">%1$s, mostrando %2$d prévia</item>
+        <item quantity="other">%1$s, mostrando %2$d prévias</item>
+    </plurals>
+    <plurals name="sticker_count_limit">
+        <item quantity="one">Você não pode adicionar essa figurinha mais de uma vez por story</item>
+        <item quantity="other">Você não pode adicionar essa figurinha mais de %1$d vezes por story</item>
+    </plurals>
+    <plurals name="stories_inapp_notification_title_and_others">
+        <item quantity="one">%1$s e %2$d outra pessoa</item>
+        <item quantity="other">%1$s e outras %2$d pessoas</item>
+    </plurals>
+    <plurals name="story_chaining_midcard_more_authors">
+        <item quantity="one">%1$d outro autor</item>
+        <item quantity="other">outras %1$d pessoas</item>
+    </plurals>
+    <plurals name="story_count_label">
+        <item quantity="one">Story de %1$d</item>
+        <item quantity="other">Stories de %1$d</item>
+    </plurals>
+    <plurals name="story_drafts_confirmation_title">
+        <item quantity="one">Excluir rascunho?</item>
+        <item quantity="other">Excluir rascunhos?</item>
+    </plurals>
+    <plurals name="story_superlike_viewer_text_for_heart_count">
+        <item quantity="one">%1$d supercoração</item>
+        <item quantity="other">%1$d supercorações</item>
+    </plurals>
+    <plurals name="suggested_product_pill_subtitle_suggestions">
+        <item quantity="one">%1$d sugestão</item>
+        <item quantity="other">%1$d sugestões</item>
+    </plurals>
+    <plurals name="support_unread_messages_count">
+        <item quantity="one">1 não lida</item>
+        <item quantity="other">%1$d não lidas</item>
+    </plurals>
+    <plurals name="switcher_unpacked_notifs_birthday_reminder_string">
+        <item quantity="one">%1$d lembrete de aniversário</item>
+        <item quantity="other">%1$d lembretes de aniversário</item>
+    </plurals>
+    <plurals name="switcher_unpacked_notifs_birthday_reminder_string_with_extras">
+        <item quantity="one">%1$d lembrete de aniversário e mais %2$d</item>
+        <item quantity="other">%1$d lembretes de aniversário e mais %2$d</item>
+    </plurals>
+    <plurals name="switcher_unpacked_notifs_chat_string">
+        <item quantity="one">%1$d conversa</item>
+        <item quantity="other">%1$d conversas</item>
+    </plurals>
+    <plurals name="switcher_unpacked_notifs_chat_string_with_extras">
+        <item quantity="one">%1$d conversa e mais %2$d</item>
+        <item quantity="other">%1$d conversas e mais %2$d</item>
+    </plurals>
+    <plurals name="switcher_unpacked_notifs_comment_string">
+        <item quantity="one">%1$d comentário</item>
+        <item quantity="other">%1$d comentários</item>
+    </plurals>
+    <plurals name="switcher_unpacked_notifs_comment_string_with_extras">
+        <item quantity="one">%1$d comentário e mais %2$d</item>
+        <item quantity="other">%1$d comentários e mais %2$d</item>
+    </plurals>
+    <plurals name="switcher_unpacked_notifs_follow_string">
+        <item quantity="one">%1$d seguidor</item>
+        <item quantity="other">%1$d seguidores</item>
+    </plurals>
+    <plurals name="switcher_unpacked_notifs_follow_string_with_extras">
+        <item quantity="one">%1$d seguidor e mais %2$d</item>
+        <item quantity="other">%1$d seguidores e mais %2$d</item>
+    </plurals>
+    <plurals name="switcher_unpacked_notifs_friend_request_string">
+        <item quantity="one">%1$d pedido de amizade</item>
+        <item quantity="other">%1$d pedidos de amizade</item>
+    </plurals>
+    <plurals name="switcher_unpacked_notifs_friend_request_string_with_extras">
+        <item quantity="one">%1$d pedido de amizade e mais %2$d</item>
+        <item quantity="other">%1$d pedidos de amizade e mais %2$d</item>
+    </plurals>
+    <plurals name="switcher_unpacked_notifs_friend_update_string">
+        <item quantity="one">%1$d atualização de amigo</item>
+        <item quantity="other">%1$d atualizações de amigo</item>
+    </plurals>
+    <plurals name="switcher_unpacked_notifs_friend_update_string_with_extras">
+        <item quantity="one">%1$d atualização de amigo e mais %2$d</item>
+        <item quantity="other">%1$d atualizações de amigo e mais %2$d</item>
+    </plurals>
+    <plurals name="switcher_unpacked_notifs_group_update_string">
+        <item quantity="one">%1$d atualização de grupo</item>
+        <item quantity="other">%1$d atualizações de grupo</item>
+    </plurals>
+    <plurals name="switcher_unpacked_notifs_group_update_string_with_extras">
+        <item quantity="one">%1$d atualização de grupo e mais %2$d</item>
+        <item quantity="other">%1$d atualizações de grupo e mais %2$d</item>
+    </plurals>
+    <plurals name="switcher_unpacked_notifs_like_string">
+        <item quantity="one">%1$d curtida</item>
+        <item quantity="other">%1$d curtidas</item>
+    </plurals>
+    <plurals name="switcher_unpacked_notifs_like_string_with_extras">
+        <item quantity="one">%1$d curtida e mais %2$d</item>
+        <item quantity="other">%1$d curtidas e mais %2$d</item>
+    </plurals>
+    <plurals name="switcher_unpacked_notifs_reaction_string">
+        <item quantity="one">%1$d reação</item>
+        <item quantity="other">%1$d reações</item>
+    </plurals>
+    <plurals name="switcher_unpacked_notifs_reaction_string_with_extras">
+        <item quantity="one">%1$d reação e mais %2$d</item>
+        <item quantity="other">%1$d reações e mais %2$d</item>
+    </plurals>
+    <plurals name="tagged_accounts_plural">
+        <item quantity="one">conta marcada:</item>
+        <item quantity="other">contas marcadas:</item>
+    </plurals>
+    <plurals name="template_eligibility_blocked_many">
+        <item quantity="other">Algumas ferramentas neste reel não são compatíveis com modelos: %1$s, %2$s e outras %3$d ferramentas. Remova-as e tente novamente.</item>
+    </plurals>
+    <plurals name="template_eligibility_unsupported_many">
+        <item quantity="other">Algumas ferramentas neste reel não são compatíveis com modelos: %1$s, %2$s e outras %3$d ferramentas.</item>
+    </plurals>
+    <plurals name="text_format_language_filter_number_of_fonts">
+        <item quantity="one">%1$d fonte</item>
+        <item quantity="other">%1$d fontes</item>
+    </plurals>
+    <plurals name="thread_title_suffix_n_others">
+        <item quantity="one">… e 1 outra pessoa</item>
+        <item quantity="other">… e outras %1$d pessoas</item>
+    </plurals>
+    <plurals name="thread_title_x_and_n_others">
+        <item quantity="one">%1$s e 1 outra pessoa</item>
+        <item quantity="other">%1$s e outras %2$d pessoas</item>
+    </plurals>
+    <plurals name="thread_title_x_y_and_n_others">
+        <item quantity="one">%1$s, %2$s e 1 outra pessoa</item>
+        <item quantity="other">%1$s, %2$s e outras %3$s pessoas</item>
+    </plurals>
+    <plurals name="thread_title_x_y_z_and_n_others">
+        <item quantity="one">%1$s, %2$s e 1 outra pessoa</item>
+        <item quantity="other">%1$s, %2$s, %3$s e outras %4$s pessoas</item>
+    </plurals>
+    <plurals name="timestamp_date_at_time">
+        <item quantity="other">%1$s às %2$s</item>
+    </plurals>
+    <plurals name="timestamp_today_at">
+        <item quantity="other">hoje às %1$s</item>
+    </plurals>
+    <plurals name="timestamp_tomorrow_at">
+        <item quantity="other">amanhã às %1$s</item>
+    </plurals>
+    <plurals name="trending_midcard_participant_count">
+        <item quantity="one">e mais %1$s story</item>
+        <item quantity="other">e mais %1$s stories</item>
+    </plurals>
+    <plurals name="trending_sheet_story_count">
+        <item quantity="one">%1$s story</item>
+        <item quantity="other">%1$s stories</item>
+    </plurals>
+    <plurals name="tt_daily_limit_near_body_blocking">
+        <item quantity="one">Você tem mais %1$d minuto para usar o %2$s hoje.</item>
+        <item quantity="other">Você tem mais %1$d minutos para usar o %2$s hoje.</item>
+    </plurals>
+    <plurals name="tt_daily_limit_request_more_time_minutes">
+        <item quantity="one">Pedir mais %1$d minuto</item>
+        <item quantity="other">Pedir mais %1$d minutos</item>
+    </plurals>
+    <plurals name="tt_duration_hours">
+        <item quantity="one">%1$d hora</item>
+        <item quantity="other">%1$d horas</item>
+    </plurals>
+    <plurals name="tt_duration_minutes">
+        <item quantity="one">%1$d minuto</item>
+        <item quantity="other">%1$d minutos</item>
+    </plurals>
+    <plurals name="tt_night_mode_near_body">
+        <item quantity="one">Restrições adicionais da noite começarão em %1$d minuto.</item>
+        <item quantity="other">Restrições adicionais da noite começarão em %1$d minutos.</item>
+    </plurals>
+    <plurals name="twinbox_accept_request_dialog_title">
+        <item quantity="one">Permitir mensagem?</item>
+        <item quantity="other">Permitir mensagens?</item>
+    </plurals>
+    <plurals name="unfollow_flagged_accounts_async_title">
+        <item quantity="one">Deixando de seguir %1$s conta</item>
+        <item quantity="other">Deixando de seguir %1$s contas</item>
+    </plurals>
+    <plurals name="unfollow_flagged_accounts_sync_title">
+        <item quantity="other">Deixou de seguir %1$s contas.</item>
+    </plurals>
+    <plurals name="unfollow_flagged_accounts_title_plu">
+        <item quantity="one">Deixar de seguir %1$s conta sinalizada?</item>
+        <item quantity="other">Deixar de seguir %1$s contas sinalizadas?</item>
+    </plurals>
+    <plurals name="unfollow_x_following_failed">
+        <item quantity="one">Seu pedido para deixar de seguir esse usuário falhou. Tente novamente mais tarde.</item>
+        <item quantity="other">Seu pedido para deixar de seguir esses usuários falhou. Tente novamente mais tarde.</item>
+    </plurals>
+    <plurals name="unfollow_x_following_success">
+        <item quantity="one">Deixou de seguir 1 conta</item>
+        <item quantity="other">Deixou de seguir %1$s contas</item>
+    </plurals>
+    <plurals name="unified_feedback_comments_from_fb">
+        <item quantity="one">%1$s comentário</item>
+        <item quantity="other">%1$s comentários</item>
+    </plurals>
+    <plurals name="unified_feedback_plays_from_fb">
+        <item quantity="one">%1$s reprodução</item>
+        <item quantity="other">%1$s reproduções</item>
+    </plurals>
+    <plurals name="unified_feedback_reactions_from_fb">
+        <item quantity="one">%1$s reação</item>
+        <item quantity="other">%1$s reações</item>
+    </plurals>
+    <plurals name="unified_feedback_views_from_fb">
+        <item quantity="one">%1$s visualização</item>
+        <item quantity="other">%1$s visualizações</item>
+    </plurals>
+    <plurals name="unseen_like_notification">
+        <item quantity="one">Você tem 1 nova curtida</item>
+        <item quantity="other">Você tem %1$d novas curtidas</item>
+    </plurals>
+    <plurals name="updated_days_ago_label">
+        <item quantity="one">Atualizado há %1$d dia</item>
+        <item quantity="other">Atualizado há %1$d dias</item>
+    </plurals>
+    <plurals name="updated_hours_ago_label">
+        <item quantity="one">Atualizado há %1$d hora</item>
+        <item quantity="other">Atualizado há %1$d horas</item>
+    </plurals>
+    <plurals name="updated_mins_ago_label">
+        <item quantity="one">Atualizado há %1$d minuto</item>
+        <item quantity="other">Atualizado há %1$d minutos</item>
+    </plurals>
+    <plurals name="user_pay_badges_thanks_sticker_list_supporters_title">
+        <item quantity="one">1 apoiador</item>
+        <item quantity="other">%1$d apoiadores</item>
+    </plurals>
+    <plurals name="user_pay_badges_thanks_sticker_notified_supporters_number">
+        <item quantity="one">1 apoiador com selo do seu vídeo ao vivo mais recente receberá uma notificação quando você compartilhar esse story. Ver</item>
+        <item quantity="other">%1$d apoiadores com selo do seu vídeo ao vivo mais recente receberão uma notificação quando você compartilhar esse story. Ver</item>
+    </plurals>
+    <plurals name="videocall_join_multiple_blocked_user_message">
+        <item quantity="one">%1$s, %2$s e 1 outra pessoa que você bloqueou estão nesta ligação.</item>
+        <item quantity="other">%1$s, %2$s e outras %3$d pessoas que você bloqueou estão nesta ligação.</item>
+    </plurals>
+    <plurals name="view_count">
+        <item quantity="one">1 visualização</item>
+        <item quantity="other">%1$d visualizações</item>
+    </plurals>
+    <plurals name="view_x_more_replies">
+        <item quantity="one">Ver mais %1$d resposta</item>
+        <item quantity="other">Ver mais %1$d respostas</item>
+    </plurals>
+    <plurals name="view_x_previous_replies">
+        <item quantity="other">Ver %1$d respostas anteriores</item>
+    </plurals>
+    <plurals name="voter_count_on_surfaces">
+        <item quantity="one">%1$s resposta · Votar</item>
+        <item quantity="other">%1$s respostas · Votar</item>
+    </plurals>
+    <plurals name="voter_count_on_surfaces_voted_viewer">
+        <item quantity="one">%1$s resposta · Ver</item>
+        <item quantity="other">%1$s respostas · Ver</item>
+    </plurals>
+    <plurals name="voters_count">
+        <item quantity="one">%1$s resposta</item>
+        <item quantity="other">%1$s respostas</item>
+    </plurals>
+    <plurals name="x_and_n_others_follow_p">
+        <item quantity="one">%1$s e &lt;font face=sans-serif-medium>1 outra pessoa&lt;/font> seguem %2$s</item>
+        <item quantity="other">%1$s e outras &lt;font face=sans-serif-medium>%2$s pessoas &lt;/font> estão seguindo %3$s</item>
+    </plurals>
+    <plurals name="x_and_n_others_replied">
+        <item quantity="one">%1$s e &lt;b>1 outra pessoa&lt;/b> responderam</item>
+        <item quantity="other">%1$s e &lt;b>outras %2$s pessoas&lt;/b> responderam</item>
+    </plurals>
+    <plurals name="x_and_n_others_replied_with_action">
+        <item quantity="one">%1$s e &lt;b>1 outra pessoa&lt;/b> responderam · &lt;b>Responder&lt;/b></item>
+        <item quantity="other">%1$s e &lt;b>%2$s outras pessoas&lt;/b> responderam · &lt;b>Responder&lt;/b></item>
+    </plurals>
+    <plurals name="x_and_n_others_voted">
+        <item quantity="one">%1$s e &lt;b>1 outra pessoa&lt;/b> votaram</item>
+        <item quantity="other">%1$s e &lt;b>outras %2$s pessoas&lt;/b> votaram</item>
+    </plurals>
+    <plurals name="x_and_n_others_voted_on_surfaces">
+        <item quantity="one">%1$s e &lt;b>mais 1 pessoa&lt;/b> votaram · &lt;b>Votar&lt;/b></item>
+        <item quantity="other">%1$s e &lt;b>outras %2$s pessoas&lt;/b> votaram · &lt;b>Votar&lt;/b></item>
+    </plurals>
+    <plurals name="x_and_n_others_voted_on_surfaces_voted_viewer">
+        <item quantity="one">%1$s e &lt;b>mais 1 pessoa&lt;/b> votaram · &lt;b>Ver&lt;/b></item>
+        <item quantity="other">%1$s e &lt;b>outras %2$s pessoas&lt;/b> votaram · &lt;b>Ver&lt;/b></item>
+    </plurals>
+    <plurals name="x_brand_partners">
+        <item quantity="one">%1$d parceiro de marca</item>
+        <item quantity="other">%1$d parceiros de marca</item>
+    </plurals>
+    <plurals name="x_chats_started">
+        <item quantity="one">1 conversa iniciada</item>
+        <item quantity="other">%1$s conversas iniciadas</item>
+    </plurals>
+    <plurals name="x_comments_deleted">
+        <item quantity="one">Comentário excluído.</item>
+        <item quantity="other">%1$d comentários excluídos.</item>
+    </plurals>
+    <plurals name="x_days">
+        <item quantity="one">%1$s dia</item>
+        <item quantity="other">%1$s dias</item>
+    </plurals>
+    <plurals name="x_days_ago">
+        <item quantity="one">Há %1$s dia</item>
+        <item quantity="other">Há %1$s dias</item>
+    </plurals>
+    <plurals name="x_days_left">
+        <item quantity="one">%1$s dia restante</item>
+        <item quantity="other">%1$s dias restantes</item>
+    </plurals>
+    <plurals name="x_hours">
+        <item quantity="one">%1$s hora</item>
+        <item quantity="other">%1$s horas</item>
+    </plurals>
+    <plurals name="x_hours_ago">
+        <item quantity="one">Há %1$s hora</item>
+        <item quantity="other">Há %1$s horas</item>
+    </plurals>
+    <plurals name="x_hours_left">
+        <item quantity="one">%1$s hora restante</item>
+        <item quantity="other">%1$s horas restantes</item>
+    </plurals>
+    <plurals name="x_locations">
+        <item quantity="one">%1$d localização</item>
+        <item quantity="other">%1$d localizações</item>
+    </plurals>
+    <plurals name="x_minutes">
+        <item quantity="one">%1$s minuto</item>
+        <item quantity="other">%1$s minutos</item>
+    </plurals>
+    <plurals name="x_minutes_ago">
+        <item quantity="one">Há %1$s minuto</item>
+        <item quantity="other">há %1$s minutos</item>
+    </plurals>
+    <plurals name="x_minutes_left">
+        <item quantity="one">%1$s minuto restante</item>
+        <item quantity="other">%1$s minutos restantes</item>
+    </plurals>
+    <plurals name="x_new_post">
+        <item quantity="one">1 novo post</item>
+        <item quantity="other">%1$d novos posts</item>
+    </plurals>
+    <plurals name="x_people">
+        <item quantity="one">1 pessoa</item>
+        <item quantity="other">%1$d pessoas</item>
+    </plurals>
+    <plurals name="x_replies_deleted">
+        <item quantity="one">Resposta excluída.</item>
+        <item quantity="other">%1$d respostas excluídas.</item>
+    </plurals>
+    <plurals name="x_seconds">
+        <item quantity="one">%1$s segundo</item>
+        <item quantity="other">%1$s segundos</item>
+    </plurals>
+    <plurals name="x_seconds_ago">
+        <item quantity="one">Há %1$s segundo</item>
+        <item quantity="other">Há %1$s segundos</item>
+    </plurals>
+    <plurals name="x_seconds_left">
+        <item quantity="one">%1$s segundo restante</item>
+        <item quantity="other">%1$s segundos restantes</item>
+    </plurals>
+    <plurals name="x_selected">
+        <item quantity="one">1 selecionado</item>
+        <item quantity="other">%1$d selecionado(s)</item>
+    </plurals>
+    <plurals name="x_weeks">
+        <item quantity="one">%1$s semana</item>
+        <item quantity="other">%1$s semanas</item>
+    </plurals>
+    <plurals name="x_weeks_ago">
+        <item quantity="one">Há %1$s semana</item>
+        <item quantity="other">Há %1$s semanas</item>
+    </plurals>
+    <plurals name="x_weeks_left">
+        <item quantity="one">%1$s semana restante</item>
+        <item quantity="other">%1$s semanas restantes</item>
+    </plurals>
+    <plurals name="x_y_and_n_others_replied">
+        <item quantity="one">%1$s, %2$s e &lt;b>1 outra pessoa&lt;/b> responderam</item>
+        <item quantity="other">%1$s, %2$s e &lt;b>outras %3$s pessoas&lt;/b> responderam</item>
+    </plurals>
+    <plurals name="x_y_and_n_others_replied_with_action">
+        <item quantity="one">%1$s, %2$s e &lt;b>1 outra pessoa&lt;/b> responderam · &lt;b>Responder&lt;/b></item>
+        <item quantity="other">%1$s, %2$s e &lt;b>outras %3$s pessoas&lt;/b> responderam · &lt;b>Responder&lt;/b></item>
+    </plurals>
+    <plurals name="x_y_and_n_others_voted">
+        <item quantity="one">%1$s, %2$s e &lt;b>1 outra pessoa&lt;/b> votaram</item>
+        <item quantity="other">%1$s, %2$s e &lt;b>outras %3$s pessoas&lt;/b> votaram</item>
+    </plurals>
+    <plurals name="x_y_and_n_others_voted_on_surfaces">
+        <item quantity="one">%1$s, %2$s e &lt;b>mais 1 pessoa&lt;/b> votaram · &lt;b>Votar&lt;/b></item>
+        <item quantity="other">%1$s, %2$s e &lt;b>outras %3$s pessoas&lt;/b> votaram · &lt;b>Votar&lt;/b></item>
+    </plurals>
+    <plurals name="x_y_and_n_others_voted_on_surfaces_voted_viewer">
+        <item quantity="one">%1$s, %2$s e &lt;b>mais 1 pessoa&lt;/b> votaram · &lt;b>Ver&lt;/b></item>
+        <item quantity="other">%1$s, %2$s e &lt;b>outras %3$s pessoas&lt;/b> votaram · &lt;b>Ver&lt;/b></item>
+    </plurals>
+    <plurals name="x_y_z_and_n_others_follow_p">
+        <item quantity="one">%1$s, %2$s, %3$s e &lt;font face=sans-serif-medium>1 outra pessoa&lt;/font> seguem %4$s</item>
+        <item quantity="other">%1$s, %2$s, %3$s e &lt;font face=sans-serif-medium>outras %4$s pessoas&lt;/font> seguem %5$s</item>
+    </plurals>
+    <plurals name="xmds_bottom_section_f3_header_text">
+        <item quantity="one">Outro perfil</item>
+        <item quantity="other">Outros perfis</item>
+    </plurals>
+    <plurals name="xpost_continuity_post_reply_count_subtitle">
+        <item quantity="one">Este post tem %1$s resposta no Threads</item>
+        <item quantity="other">Este post tem %1$s respostas no Threads</item>
+    </plurals>
+    <plurals name="xpost_continuity_reel_reply_count_subtitle">
+        <item quantity="one">Este reel tem %1$s resposta no Threads</item>
+        <item quantity="other">Este reel tem %1$s respostas no Threads</item>
+    </plurals>
+    <plurals name="xpost_continuity_reply_count_title">
+        <item quantity="one">Ver %1$s resposta no Threads</item>
+        <item quantity="other">Ver %1$s respostas no Threads</item>
+    </plurals>
+    <plurals name="xpost_continuity_social_proof_others">
+        <item quantity="one">%1$s e 1 outra pessoa responderam no Threads</item>
+        <item quantity="other">%1$s e outras %2$d pessoas responderam no Threads</item>
+    </plurals>
+    <plurals name="zar_confirm_birthday_label_with_age">
+        <item quantity="one">Aniversário (%1$d ano)</item>
+        <item quantity="other">Aniversário (%1$d anos)</item>
+    </plurals>
+    <plurals name="zar_facepile_count_only">
+        <item quantity="one">%1$d pessoa que você segue já está no Facebook.</item>
+        <item quantity="other">%1$d pessoas que você segue já estão no Facebook.</item>
+    </plurals>
+    <plurals name="zar_facepile_names_and_others">
+        <item quantity="other">%1$s e outras %2$d pessoas que você segue já estão no Facebook.</item>
+    </plurals>
+    <plurals name="zari_a11y_post_preview">
+        <item quantity="one">Post de %1$s, %2$s, %3$d reação</item>
+        <item quantity="other">Post de %1$s, %2$s, %3$d reações</item>
+    </plurals>
+</resources>

@@ -1,0 +1,39 @@
+{
+  "schemaVersion": 1,
+  "sdkVersion": 1,
+  "identifier": "868C0607-17F0-4AB4-9BEC-70D90C3717E0",
+  "displayName": "Dark Shade",
+  "description": "[IG Edits] Video effect name. With \"Dark Shade\", the creator gets a face-tracked look: a LUT color grade plus red lips and soft pink blush.",
+  "iglu": {
+    "legacyId": 3231
+  },
+  "assets": [
+    {
+      "name": "dark_shade_lut.png",
+      "assetHash": "e9dffefb30c97ace5e82c6a962e1a2f4773e54f9c61d00e374188d58f09d7411",
+      "hubAssetId": "1124877863459999"
+    },
+    {
+      "name": "dark_shade_makeup.png",
+      "assetHash": "63d8536cc4b69a7f661e91b8f20f8b416a6f2112133892089ede87bd53db56ed",
+      "hubAssetId": "1866577931147031"
+    }
+  ],
+  "ios": {
+    "previewAsset": {
+      "handle": "AQAJZcfZhAuu"
+    }
+  },
+  "android": {
+    "previewAsset": {
+      "key": "989b4014",
+      "handle": "AQAEJjFnjw1m",
+      "md5": "57ba603458a10d6920e1e58c3d06ca3a"
+    }
+  },
+  "desktop": {
+    "previewAsset": {
+      "handle": "GC3z6DLZy0PynngDALPdoRUUst4KbhQoAAAD"
+    }
+  }
+}

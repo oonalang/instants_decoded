@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="add_comment_for_non_self_hint_variants">
+        <item>Ajoutez un commentaire pour %1$s</item>
+        <item>Lancez la conversation...</item>
+        <item>Qu’en pensez-vous?</item>
+    </string-array>
+    <string-array name="add_comment_for_non_self_hint_variants_with_comments">
+        <item>Ajoutez un commentaire pour %1$s</item>
+        <item>Participez à la conversation…</item>
+        <item>Qu’en pensez-vous?</item>
+    </string-array>
+    <string-array name="comments_sorting_options">
+        <item>Commentaires principaux</item>
+        <item>Les plus récents d’abord</item>
+    </string-array>
+    <string-array name="exo_controls_playback_speeds">
+        <item>0,25x</item>
+        <item>0,5x</item>
+        <item>0,75x</item>
+        <item>Normal</item>
+        <item>1,25x</item>
+        <item>1,5x</item>
+        <item>2x</item>
+    </string-array>
+    <string-array name="notes_birthday_blocked_words">
+        <item>repose en paix</item>
+        <item>repose en paix</item>
+        <item>repose en paix</item>
+        <item>décédé</item>
+        <item>en mémoire</item>
+        <item>parti trop tôt</item>
+        <item>repose au paradis</item>
+        <item>haine</item>
+        <item>poche</item>
+        <item>poche</item>
+        <item>😭</item>
+        <item>🥺</item>
+        <item>😢</item>
+        <item>😥</item>
+        <item>😪</item>
+        <item>😓</item>
+        <item>😔</item>
+        <item>☹️</item>
+        <item>😕</item>
+        <item>🙁</item>
+        <item>😟</item>
+        <item>😞</item>
+        <item>🪦</item>
+        <item>💔</item>
+        <item>🕊</item>
+        <item>🤬</item>
+        <item>😡</item>
+        <item>⚰️</item>
+        <item>⚱</item>
+        <item>❤️‍🩹</item>
+    </string-array>
+    <string-array name="notes_birthday_trigger_words">
+        <item>joyeux anniversaire</item>
+        <item>bon anniversaire</item>
+        <item>bonne fête</item>
+        <item>pensées d’anniversaire</item>
+        <item>fais un vœu</item>
+        <item>reine des anniversaires</item>
+        <item>roi de la fête</item>
+        <item>mon anniversaire</item>
+        <item>🎂</item>
+        <item>🎁</item>
+        <item>🎈</item>
+        <item>🥳</item>
+        <item>🎉</item>
+    </string-array>
+</resources>

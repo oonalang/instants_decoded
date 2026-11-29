@@ -1,0 +1,72 @@
+.class public final LX/0cDl;
+.super Ljava/lang/Object;
+.source ""
+
+# interfaces
+.implements LX/0hel;
+
+
+# instance fields
+.field public A00:Lcom/instagram/api/schemas/HatchImmersiveInFeedUnitClientDictImpl;
+
+.field public A01:LX/0R5J;
+
+.field public A02:LX/0RP4;
+
+
+# virtual methods
+.method public final C81()LX/0R5J;
+    .locals 1
+
+    iget-object v0, p0, LX/0cDl;->A01:LX/0R5J;
+
+    return-object v0
+.end method
+
+.method public final CEy()Ljava/lang/Integer;
+    .locals 1
+
+    iget-object v0, p0, LX/0cDl;->A00:Lcom/instagram/api/schemas/HatchImmersiveInFeedUnitClientDictImpl;
+
+    iget-object v0, v0, Lcom/instagram/api/schemas/HatchImmersiveInFeedUnitClientDictImpl;->A01:Ljava/lang/Integer;
+
+    return-object v0
+.end method
+
+.method public final synthetic CLz()Ljava/lang/String;
+    .locals 1
+
+    iget-object v0, p0, LX/0cDl;->A00:Lcom/instagram/api/schemas/HatchImmersiveInFeedUnitClientDictImpl;
+
+    iget-object v0, v0, Lcom/instagram/api/schemas/HatchImmersiveInFeedUnitClientDictImpl;->A05:Ljava/lang/String;
+
+    return-object v0
+.end method
+
+.method public final CSz()Lcom/instagram/api/schemas/PushupClientGapRulesClientDict;
+    .locals 1
+
+    iget-object v0, p0, LX/0cDl;->A00:Lcom/instagram/api/schemas/HatchImmersiveInFeedUnitClientDictImpl;
+
+    iget-object v0, v0, Lcom/instagram/api/schemas/HatchImmersiveInFeedUnitClientDictImpl;->A00:Lcom/instagram/api/schemas/PushupClientGapRulesClientDict;
+
+    return-object v0
+.end method
+
+.method public final Di3()Ljava/lang/String;
+    .locals 1
+
+    iget-object v0, p0, LX/0cDl;->A00:Lcom/instagram/api/schemas/HatchImmersiveInFeedUnitClientDictImpl;
+
+    iget-object v0, v0, Lcom/instagram/api/schemas/HatchImmersiveInFeedUnitClientDictImpl;->A0C:Ljava/lang/String;
+
+    return-object v0
+.end method
+
+.method public final DrJ()Ljava/lang/Integer;
+    .locals 1
+
+    const/4 v0, 0x0
+
+    return-object v0
+.end method

@@ -1,0 +1,36 @@
+{
+  "schemaVersion": 1,
+  "sdkVersion": 1,
+  "identifier": "6e715dfb-ae2f-4417-b70f-35e26396e48f",
+  "displayName": "Crop pan corners",
+  "description": "[IG Edits] Transition name. The current clip shrinks into a rounded card, the cards pan sideways, and the next clip grows back to full frame.",
+  "iglu": {
+    "behavior": {
+      "type": "transition",
+      "durationMs": 1000,
+      "curve": "linear"
+    },
+    "customization": [
+      {
+        "name": "duration",
+        "default": 1.0,
+        "min": 0.1,
+        "max": 5.0,
+        "displayName": "Duration",
+        "displayMethod": "time"
+      }
+    ]
+  },
+  "ios": {
+    "previewAsset": {
+      "handle": "AQAFQNRPRqxk"
+    }
+  },
+  "android": {
+    "previewAsset": {
+      "key": "a5d1112f",
+      "handle": "AQAItW6iYMj4",
+      "md5": "e2aeaa4c17b382b6923c68635f3a7b6e"
+    }
+  }
+}

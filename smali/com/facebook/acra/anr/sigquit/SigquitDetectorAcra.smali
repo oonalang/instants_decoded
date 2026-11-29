@@ -1,0 +1,292 @@
+.class public Lcom/facebook/acra/anr/sigquit/SigquitDetectorAcra;
+.super Ljava/lang/Object;
+.source ""
+
+# interfaces
+.implements LX/00yA;
+
+
+# static fields
+.field public static A02:LX/00yA;
+
+
+# instance fields
+.field public A00:Lcom/facebook/acra/anr/multisignal/MultiSignalANRDetector;
+
+.field public A01:Landroid/os/Handler;
+
+
+# direct methods
+.method public static native nativeAddSignalHandler()V
+.end method
+
+.method public static native nativeCleanupAppStateFile()V
+.end method
+
+.method public static native nativeHookMethods()Z
+.end method
+
+.method public static native nativeInit(Ljava/lang/Object;ILjava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;ZZZZZLjava/lang/String;Z)V
+.end method
+
+.method public static native nativeSendNextSigquitTraceUnconditionally()V
+.end method
+
+.method public static native nativeStartDetector()V
+.end method
+
+.method public static native nativeStopDetector()V
+.end method
+
+.method public static native nativeWaitForSignal()V
+.end method
+
+.method private onSigquit(ZJJJ)V
+    .locals 0
+
+    .line 0
+    return-void
+.end method
+
+.method private onSigquitTracesAvailable(Ljava/lang/String;Ljava/lang/String;ZZ)V
+    .locals 3
+
+    .line 0
+    const-string v2, "SigquitDetectorAcra"
+
+    .line 1
+    .line 2
+    invoke-static {p3}, Ljava/lang/Boolean;->valueOf(Z)Ljava/lang/Boolean;
+
+    .line 3
+    .line 4
+    .line 5
+    move-result-object v1
+
+    .line 6
+    invoke-static {p4}, Ljava/lang/Boolean;->valueOf(Z)Ljava/lang/Boolean;
+
+    .line 7
+    .line 8
+    .line 9
+    move-result-object v0
+
+    .line 10
+    filled-new-array {v1, v0}, [Ljava/lang/Object;
+
+    .line 11
+    .line 12
+    .line 13
+    move-result-object v1
+
+    .line 14
+    const-string v0, "sigquitDetected inFgV1: %b inFgV2: %b"
+
+    .line 15
+    .line 16
+    invoke-static {v2, v0, v1}, LX/00Mf;->A0J(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
+
+    .line 17
+    .line 18
+    .line 19
+    iget-object v0, p0, Lcom/facebook/acra/anr/sigquit/SigquitDetectorAcra;->A00:Lcom/facebook/acra/anr/multisignal/MultiSignalANRDetector;
+
+    .line 20
+    .line 21
+    invoke-virtual {v0, p1, p2, p3, p4}, Lcom/facebook/acra/anr/multisignal/MultiSignalANRDetector;->A03(Ljava/lang/String;Ljava/lang/String;ZZ)V
+
+    .line 22
+    .line 23
+    .line 24
+    return-void
+.end method
+
+
+# virtual methods
+.method public final cleanupAppStateFile()V
+    .locals 0
+
+    .line 0
+    invoke-static {}, Lcom/facebook/acra/anr/sigquit/SigquitDetectorAcra;->nativeCleanupAppStateFile()V
+
+    .line 1
+    .line 2
+    .line 3
+    return-void
+.end method
+
+.method public final init(LX/00Ar;Z)V
+    .locals 16
+
+    .line 0
+    move-object/from16 v2, p1
+
+    .line 1
+    .line 2
+    iget-object v0, v2, LX/00Ar;->A06:Landroid/os/Handler;
+
+    .line 3
+    .line 4
+    move-object/from16 v3, p0
+
+    .line 5
+    .line 6
+    iput-object v0, v3, Lcom/facebook/acra/anr/sigquit/SigquitDetectorAcra;->A01:Landroid/os/Handler;
+
+    .line 7
+    .line 8
+    const-string v1, "SigquitDetectorAcra"
+
+    .line 9
+    .line 10
+    const-string v0, "nativeInit"
+
+    .line 11
+    .line 12
+    invoke-static {v1, v0}, LX/00Mf;->A0D(Ljava/lang/String;Ljava/lang/String;)V
+
+    .line 13
+    .line 14
+    .line 15
+    sget v4, Landroid/os/Build$VERSION;->SDK_INT:I
+
+    .line 16
+    .line 17
+    iget-object v5, v2, LX/00Ar;->A09:Ljava/lang/String;
+
+    .line 18
+    .line 19
+    iget-object v6, v2, LX/00Ar;->A0A:Ljava/lang/String;
+
+    .line 20
+    .line 21
+    iget-object v7, v2, LX/00Ar;->A0D:Ljava/lang/String;
+
+    .line 22
+    .line 23
+    iget-object v8, v2, LX/00Ar;->A0C:Ljava/lang/String;
+
+    .line 24
+    .line 25
+    iget-object v1, v2, LX/00Ar;->A0B:Ljava/lang/String;
+
+    .line 26
+    .line 27
+    const-string v0, ":"
+
+    .line 28
+    .line 29
+    invoke-virtual {v1, v0}, Ljava/lang/String;->contains(Ljava/lang/CharSequence;)Z
+
+    .line 30
+    .line 31
+    .line 32
+    move-result v0
+
+    .line 33
+    if-eqz v0, :cond_0
+
+    .line 34
+    .line 35
+    const-string v0, ":browser"
+
+    .line 36
+    .line 37
+    invoke-virtual {v1, v0}, Ljava/lang/String;->endsWith(Ljava/lang/String;)Z
+
+    .line 38
+    .line 39
+    .line 40
+    move-result v0
+
+    .line 41
+    const/4 v9, 0x0
+
+    .line 42
+    if-eqz v0, :cond_1
+
+    .line 43
+    .line 44
+    :cond_0
+    const/4 v9, 0x1
+
+    .line 45
+    :cond_1
+    const/4 v11, 0x0
+
+    .line 46
+    iget-boolean v12, v2, LX/00Ar;->A0H:Z
+
+    .line 47
+    .line 48
+    invoke-virtual {v2}, LX/00Ar;->A00()Ljava/lang/String;
+
+    .line 49
+    .line 50
+    .line 51
+    move-result-object v14
+
+    .line 52
+    move/from16 v10, p2
+
+    .line 53
+    .line 54
+    move v13, v11
+
+    .line 55
+    move v15, v11
+
+    .line 56
+    invoke-static/range {v3 .. v15}, Lcom/facebook/acra/anr/sigquit/SigquitDetectorAcra;->nativeInit(Ljava/lang/Object;ILjava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;ZZZZZLjava/lang/String;Z)V
+
+    .line 57
+    .line 58
+    .line 59
+    return-void
+.end method
+
+.method public final installSignalHandler(Landroid/os/Handler;Z)V
+    .locals 3
+
+    .line 0
+    new-instance v2, LX/00ya;
+
+    .line 1
+    .line 2
+    invoke-direct {v2, p0}, LX/00ya;-><init>(Lcom/facebook/acra/anr/sigquit/SigquitDetectorAcra;)V
+
+    .line 3
+    .line 4
+    .line 5
+    iget-object v1, p0, Lcom/facebook/acra/anr/sigquit/SigquitDetectorAcra;->A01:Landroid/os/Handler;
+
+    .line 6
+    .line 7
+    new-instance v0, LX/00yb;
+
+    .line 8
+    .line 9
+    invoke-direct {v0, p1, p0, v2}, LX/00yb;-><init>(Landroid/os/Handler;Lcom/facebook/acra/anr/sigquit/SigquitDetectorAcra;Ljava/lang/Runnable;)V
+
+    .line 10
+    .line 11
+    .line 12
+    invoke-virtual {v1, v0}, Landroid/os/Handler;->post(Ljava/lang/Runnable;)Z
+
+    .line 13
+    .line 14
+    .line 15
+    return-void
+.end method
+
+.method public final stopDetector()V
+    .locals 0
+
+    .line 0
+    invoke-static {}, Lcom/facebook/acra/anr/sigquit/SigquitDetectorAcra;->nativeStopDetector()V
+
+    .line 1
+    .line 2
+    .line 3
+    return-void
+.end method

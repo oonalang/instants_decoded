@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shape android:shape="oval"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <solid android:color="@color/bds_grey_18" />
+    <size android:height="@dimen/bottom_search_bar_height" android:width="@dimen/bottom_search_bar_height" />
+</shape>

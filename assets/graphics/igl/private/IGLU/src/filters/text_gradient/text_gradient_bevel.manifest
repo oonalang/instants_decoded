@@ -1,0 +1,8 @@
+{
+  "schemaVersion": 1,
+  "sdkVersion": 1,
+  "identifier": "text_gradient_bevel",
+  "displayName": "Puffy",
+  "description": "[IG Edits] Text effect name. With \"Puffy\", the creator can add a soft side-lit shine highlight to text by smoothstepping the alpha difference between two horizontally offset blur samples.",
+  "iglu": {}
+}

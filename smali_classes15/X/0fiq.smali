@@ -1,0 +1,27 @@
+.class public abstract LX/0fiq;
+.super Ljava/lang/Object;
+.source ""
+
+
+# direct methods
+.method public static final A00(Lcom/instagram/common/session/UserSession;)LX/0b3p;
+    .locals 2
+
+    const/16 v0, 0x3a
+
+    new-instance v1, LX/0hol;
+
+    invoke-direct {v1, p0, v0}, LX/0hol;-><init>(Ljava/lang/Object;I)V
+
+    const-class v0, LX/0b3p;
+
+    invoke-static {v1}, LX/0423;->A11(Ljava/lang/Object;)V
+
+    invoke-static {p0, v0, v1}, LX/001B;->A0g(LX/0NuT;Ljava/lang/Class;Lkotlin/jvm/functions/Function0;)Ljava/lang/Object;
+
+    move-result-object v0
+
+    check-cast v0, LX/0b3p;
+
+    return-object v0
+.end method

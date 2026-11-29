@@ -1,0 +1,73 @@
+.class public final LX/0T7J;
+.super Ljava/lang/Object;
+.source ""
+
+# interfaces
+.implements LX/0XPt;
+
+
+# instance fields
+.field public final synthetic A00:LX/0qMc;
+
+.field public final synthetic A01:LX/0THW;
+
+.field public final synthetic A02:Ljava/lang/String;
+
+
+# direct methods
+.method public constructor <init>(LX/0qMc;LX/0THW;Ljava/lang/String;)V
+    .locals 0
+
+    iput-object p1, p0, LX/0T7J;->A00:LX/0qMc;
+
+    iput-object p2, p0, LX/0T7J;->A01:LX/0THW;
+
+    iput-object p3, p0, LX/0T7J;->A02:Ljava/lang/String;
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final FCC(LX/0SxU;)V
+    .locals 4
+
+    iget-object v0, p0, LX/0T7J;->A00:LX/0qMc;
+
+    iget-wide v2, v0, LX/0qMc;->A04:J
+
+    iget v0, p1, LX/0SxU;->A00:I
+
+    const/4 v1, 0x1
+
+    add-int/lit8 v0, v0, 0x1
+
+    iput v0, p1, LX/0SxU;->A00:I
+
+    iget-boolean v0, p1, LX/0SxU;->A0J:Z
+
+    if-nez v0, :cond_0
+
+    iput-boolean v1, p1, LX/0SxU;->A0J:Z
+
+    iput-wide v2, p1, LX/0SxU;->A03:J
+
+    :cond_0
+    iput-wide v2, p1, LX/0SxU;->A05:J
+
+    iget-object v1, p0, LX/0T7J;->A01:LX/0THW;
+
+    iget-object v0, p0, LX/0T7J;->A02:Ljava/lang/String;
+
+    invoke-static {v1, p1, v0}, LX/0THW;->A00(LX/0THW;LX/0SxU;Ljava/lang/String;)V
+
+    return-void
+.end method
+
+.method public final FCa()V
+    .locals 0
+
+    return-void
+.end method

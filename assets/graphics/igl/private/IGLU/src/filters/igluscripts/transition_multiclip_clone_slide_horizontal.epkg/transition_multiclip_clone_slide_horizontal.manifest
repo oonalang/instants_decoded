@@ -1,0 +1,36 @@
+{
+  "schemaVersion": 1,
+  "sdkVersion": 1,
+  "identifier": "8888d7e8-f850-4dba-9d90-8c9c7d30f46f",
+  "displayName": "Clone slide horizontal",
+  "description": "[IG Edits] Transition name. With \"Clone slide horizontal\", copies of the next clip slide in horizontally over the current one.",
+  "iglu": {
+    "behavior": {
+      "type": "transition",
+      "durationMs": 700,
+      "curve": "linear"
+    },
+    "customization": [
+      {
+        "name": "duration",
+        "default": 0.7,
+        "min": 0.1,
+        "max": 5.0,
+        "displayName": "Duration",
+        "displayMethod": "time"
+      }
+    ]
+  },
+  "ios": {
+    "previewAsset": {
+      "handle": "AQAHqQvV4OEe"
+    }
+  },
+  "android": {
+    "previewAsset": {
+      "key": "f5c98673",
+      "handle": "AQAENsnOqc07",
+      "md5": "19ef445a6ba83a7ce5a53d45dc6b059a"
+    }
+  }
+}

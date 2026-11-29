@@ -1,0 +1,389 @@
+.class public final LX/0iy1;
+.super Ljava/lang/Object;
+.source ""
+
+
+# instance fields
+.field public A00:I
+
+.field public A01:I
+
+.field public A02:I
+
+.field public A03:I
+
+.field public A04:I
+
+.field public A05:I
+
+
+# direct methods
+.method public constructor <init>()V
+    .locals 1
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    const/4 v0, 0x0
+
+    iput v0, p0, LX/0iy1;->A02:I
+
+    iput v0, p0, LX/0iy1;->A03:I
+
+    iput v0, p0, LX/0iy1;->A04:I
+
+    iput v0, p0, LX/0iy1;->A00:I
+
+    iput v0, p0, LX/0iy1;->A01:I
+
+    iput v0, p0, LX/0iy1;->A05:I
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final A00(LX/15ys;)Z
+    .locals 18
+
+    move-object/from16 v5, p0
+
+    iget v0, v5, LX/0iy1;->A05:I
+
+    const/4 v4, 0x6
+
+    const/16 v17, 0x0
+
+    if-eq v0, v4, :cond_13
+
+    if-eqz p1, :cond_13
+
+    invoke-interface/range {p1 .. p1}, LX/15ys;->length()I
+
+    move-result v1
+
+    iget v0, v5, LX/0iy1;->A02:I
+
+    if-le v1, v0, :cond_13
+
+    invoke-interface/range {p1 .. p1}, LX/15ys;->E4I()Ljava/io/InputStream;
+
+    move-result-object v3
+
+    :try_start_0
+    iget v0, v5, LX/0iy1;->A02:I
+
+    int-to-long v6, v0
+
+    :goto_0
+    const-wide/16 v15, 0x0
+
+    cmp-long v0, v6, v15
+
+    if-lez v0, :cond_1
+
+    invoke-virtual {v3, v6, v7}, Ljava/io/InputStream;->skip(J)J
+
+    move-result-wide v1
+
+    cmp-long v0, v1, v15
+
+    if-lez v0, :cond_0
+
+    sub-long/2addr v6, v1
+
+    goto :goto_0
+
+    :cond_0
+    invoke-virtual {v3}, Ljava/io/InputStream;->read()I
+
+    move-result v1
+
+    const/4 v0, -0x1
+
+    if-eq v1, v0, :cond_1
+
+    const-wide/16 v0, -0x1
+
+    add-long/2addr v6, v0
+
+    goto :goto_0
+
+    :cond_1
+    iget v2, v5, LX/0iy1;->A01:I
+
+    :goto_1
+    const/4 v14, 0x0
+
+    const/4 v10, 0x1
+    :try_end_0
+    .catch Ljava/io/IOException; {:try_start_0 .. :try_end_0} :catch_3
+    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+
+    :try_start_1
+    iget v0, v5, LX/0iy1;->A05:I
+
+    if-eq v0, v4, :cond_11
+
+    invoke-virtual {v3}, Ljava/io/InputStream;->read()I
+
+    move-result v7
+
+    const/4 v11, -0x1
+
+    if-eq v7, v11, :cond_11
+
+    iget v1, v5, LX/0iy1;->A02:I
+
+    add-int/lit8 v0, v1, 0x1
+
+    iput v0, v5, LX/0iy1;->A02:I
+
+    iget v9, v5, LX/0iy1;->A05:I
+
+    const/16 v8, 0xff
+
+    if-eqz v9, :cond_c
+
+    const/4 v6, 0x2
+
+    if-eq v9, v10, :cond_b
+
+    const/4 v0, 0x3
+
+    if-eq v9, v6, :cond_9
+
+    if-eq v9, v0, :cond_4
+
+    const/4 v1, 0x5
+
+    const/4 v0, 0x4
+
+    if-eq v9, v0, :cond_d
+
+    if-ne v9, v1, :cond_10
+
+    iget v0, v5, LX/0iy1;->A03:I
+
+    shl-int/lit8 v0, v0, 0x8
+
+    add-int/2addr v0, v7
+
+    if-ge v0, v6, :cond_2
+
+    iput v4, v5, LX/0iy1;->A05:I
+
+    goto :goto_5
+
+    :cond_2
+    add-int/lit8 v10, v0, -0x2
+
+    int-to-long v0, v10
+
+    :goto_2
+    cmp-long v8, v0, v15
+
+    if-lez v8, :cond_e
+
+    invoke-virtual {v3, v0, v1}, Ljava/io/InputStream;->skip(J)J
+
+    move-result-wide v12
+
+    cmp-long v8, v12, v15
+
+    if-lez v8, :cond_3
+
+    sub-long/2addr v0, v12
+
+    goto :goto_2
+
+    :cond_3
+    invoke-virtual {v3}, Ljava/io/InputStream;->read()I
+
+    move-result v8
+
+    if-eq v8, v11, :cond_e
+
+    const-wide/16 v8, -0x1
+
+    add-long/2addr v0, v8
+
+    goto :goto_2
+
+    :cond_4
+    if-eq v7, v8, :cond_a
+
+    if-eqz v7, :cond_f
+
+    const/16 v0, 0xda
+
+    if-eq v7, v0, :cond_5
+
+    const/16 v0, 0xd9
+
+    if-eq v7, v0, :cond_5
+
+    if-eq v7, v10, :cond_f
+
+    const/16 v0, 0xd0
+
+    if-lt v7, v0, :cond_8
+
+    const/16 v0, 0xd7
+
+    if-gt v7, v0, :cond_7
+
+    goto :goto_3
+
+    :cond_5
+    add-int/lit8 v0, v1, -0x1
+
+    iget v1, v5, LX/0iy1;->A04:I
+
+    if-lez v1, :cond_6
+
+    iput v0, v5, LX/0iy1;->A00:I
+
+    :cond_6
+    add-int/lit8 v0, v1, 0x1
+
+    iput v0, v5, LX/0iy1;->A04:I
+
+    iput v1, v5, LX/0iy1;->A01:I
+
+    :cond_7
+    const/16 v0, 0xd9
+
+    if-eq v7, v0, :cond_f
+
+    const/16 v0, 0xd8
+
+    if-eq v7, v0, :cond_f
+
+    :cond_8
+    const/4 v6, 0x4
+
+    goto :goto_3
+
+    :cond_9
+    if-ne v7, v8, :cond_10
+
+    :cond_a
+    iput v0, v5, LX/0iy1;->A05:I
+
+    goto :goto_4
+
+    :cond_b
+    const/16 v0, 0xd8
+
+    if-eq v7, v0, :cond_f
+
+    const/4 v6, 0x6
+
+    goto :goto_3
+
+    :cond_c
+    const/4 v1, 0x6
+
+    if-ne v7, v8, :cond_d
+
+    const/4 v1, 0x1
+
+    :cond_d
+    iput v1, v5, LX/0iy1;->A05:I
+
+    goto :goto_4
+
+    :cond_e
+    iget v0, v5, LX/0iy1;->A02:I
+
+    add-int/2addr v0, v10
+
+    iput v0, v5, LX/0iy1;->A02:I
+
+    :cond_f
+    :goto_3
+    iput v6, v5, LX/0iy1;->A05:I
+
+    :cond_10
+    :goto_4
+    iput v7, v5, LX/0iy1;->A03:I
+
+    goto/16 :goto_1
+    :try_end_1
+    .catch Ljava/io/IOException; {:try_start_1 .. :try_end_1} :catch_0
+    .catch Ljava/io/IOException; {:try_start_1 .. :try_end_1} :catch_3
+    .catchall {:try_start_1 .. :try_end_1} :catchall_0
+
+    :catch_0
+    :cond_11
+    :try_start_2
+    iget v0, v5, LX/0iy1;->A05:I
+
+    if-eq v0, v4, :cond_12
+
+    iget v0, v5, LX/0iy1;->A01:I
+
+    if-eq v0, v2, :cond_12
+
+    const/4 v14, 0x1
+    :try_end_2
+    .catch Ljava/io/IOException; {:try_start_2 .. :try_end_2} :catch_3
+    .catchall {:try_start_2 .. :try_end_2} :catchall_0
+
+    :cond_12
+    :goto_5
+    :try_start_3
+    invoke-virtual {v3}, Ljava/io/InputStream;->close()V
+
+    return v14
+    :try_end_3
+    .catch Ljava/io/IOException; {:try_start_3 .. :try_end_3} :catch_1
+
+    :catch_1
+    move-exception v0
+
+    invoke-static {v0}, LX/0BVC;->A0Y(Ljava/lang/Object;)Ljava/lang/AssertionError;
+
+    move-result-object v0
+
+    throw v0
+
+    :catchall_0
+    move-exception v0
+
+    :try_start_4
+    invoke-virtual {v3}, Ljava/io/InputStream;->close()V
+    :try_end_4
+    .catch Ljava/io/IOException; {:try_start_4 .. :try_end_4} :catch_2
+
+    throw v0
+
+    :catch_2
+    move-exception v0
+
+    invoke-static {v0}, LX/0BVC;->A0Y(Ljava/lang/Object;)Ljava/lang/AssertionError;
+
+    move-result-object v0
+
+    throw v0
+
+    :catch_3
+    :try_start_5
+    invoke-virtual {v3}, Ljava/io/InputStream;->close()V
+
+    return v17
+    :try_end_5
+    .catch Ljava/io/IOException; {:try_start_5 .. :try_end_5} :catch_4
+
+    :catch_4
+    move-exception v0
+
+    invoke-static {v0}, LX/0BVC;->A0Y(Ljava/lang/Object;)Ljava/lang/AssertionError;
+
+    move-result-object v0
+
+    throw v0
+
+    :cond_13
+    return v17
+.end method

@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="add_comment_for_non_self_hint_variants">
+        <item>افزودن نظری درباره %1$s</item>
+        <item>شروع مکالمه…</item>
+        <item>چه نظری در این مورد دارید؟</item>
+    </string-array>
+    <string-array name="add_comment_for_non_self_hint_variants_with_comments">
+        <item>افزودن نظری درباره %1$s</item>
+        <item>پیوستن به مکالمه…</item>
+        <item>چه نظری در این مورد دارید؟</item>
+    </string-array>
+    <string-array name="comments_sorting_options">
+        <item>نظرهای برتر</item>
+        <item>ابتدا جدیدترین</item>
+    </string-array>
+    <string-array name="exo_controls_playback_speeds">
+        <item>۰٫۲۵ برابر</item>
+        <item>۰٫۵ برابر</item>
+        <item>۰٫۷۵ برابر</item>
+        <item>عادی</item>
+        <item>۱٫۲۵ برابر</item>
+        <item>۱٫۵ برابر</item>
+        <item>۲ برابر</item>
+    </string-array>
+    <string-array name="notes_birthday_blocked_words">
+        <item>روحش شاد</item>
+        <item>روحش شاد</item>
+        <item>سخت نگیر</item>
+        <item>فوت کرد</item>
+        <item>یادش گرامی</item>
+        <item>خیلی زود از دنیا رفت</item>
+        <item>روحش قرین رحمت</item>
+        <item>نفرت</item>
+        <item>مکیدن</item>
+        <item>مکیدن</item>
+        <item>😭</item>
+        <item>🥺</item>
+        <item>😢</item>
+        <item>😥</item>
+        <item>😪</item>
+        <item>😓</item>
+        <item>😔</item>
+        <item>☹️</item>
+        <item>😕</item>
+        <item>🙁</item>
+        <item>😟</item>
+        <item>😞</item>
+        <item>🪦</item>
+        <item>💔</item>
+        <item>🕊</item>
+        <item>🤬</item>
+        <item>😡</item>
+        <item>⚰️</item>
+        <item>⚱</item>
+        <item>❤️‍🩹</item>
+    </string-array>
+    <string-array name="notes_birthday_trigger_words">
+        <item>تولدت مبارک</item>
+        <item>تولدت مبارک</item>
+        <item>تولدت مبارک</item>
+        <item>vibes تولد</item>
+        <item>آرزو کنید</item>
+        <item>شاه تولد</item>
+        <item>شاه تولد</item>
+        <item>تولدم</item>
+        <item>🎂</item>
+        <item>🎁</item>
+        <item>🎈</item>
+        <item>🥳</item>
+        <item>🎉</item>
+    </string-array>
+    <string-array name="quiz_sticker_answer_row_hint_text">
+        <item>گزینه ۱</item>
+        <item>گزینه ۲</item>
+        <item>گزینه ۳</item>
+        <item>گزینه ۴</item>
+    </string-array>
+    <string-array name="quiz_sticker_answer_row_options">
+        <item>الف</item>
+        <item>ب</item>
+        <item>ج</item>
+        <item>د</item>
+    </string-array>
+</resources>

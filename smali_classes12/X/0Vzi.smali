@@ -1,0 +1,30 @@
+.class public final LX/0Vzi;
+.super Ljava/lang/Object;
+.source ""
+
+# interfaces
+.implements LX/0dan;
+
+
+# instance fields
+.field public final synthetic A00:LX/0YdL;
+
+.field public final synthetic A01:LX/0WCv;
+
+.field public final synthetic A02:LX/0S6l;
+
+
+# direct methods
+.method public constructor <init>(LX/0YdL;LX/0WCv;LX/0S6l;)V
+    .locals 0
+
+    iput-object p2, p0, LX/0Vzi;->A01:LX/0WCv;
+
+    iput-object p3, p0, LX/0Vzi;->A02:LX/0S6l;
+
+    iput-object p1, p0, LX/0Vzi;->A00:LX/0YdL;
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    return-void
+.end method

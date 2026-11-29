@@ -1,0 +1,44 @@
+{
+  "schemaVersion": 1,
+  "sdkVersion": 1,
+  "identifier": "553240626503518",
+  "displayName": "فلتر تموز 1",
+  "description": "[IG Edits] Video effect name. With \"فلتر تموز 1\", the creator gets a matte, desaturated color grade with a cool lilac tint, soft pink blush and tinted lips tracked to the face.",
+  "iglu": {
+    "legacyId": 3304
+  },
+  "assets": [
+    {
+      "name": "tammuz_filter_lut.png",
+      "assetHash": "fa16139400f4cc32c56ec7c0286b2645e9fe1d7f39478f94c9bfd3c4f95db253",
+      "hubAssetId": "1921412762603270"
+    },
+    {
+      "name": "tammuz_filter_makeup.png",
+      "assetHash": "f1f9a8c9f7f84e939b87ae2a6157c9cab982c1fe9362edf937a1e8f5898e0d32",
+      "hubAssetId": "1137437192118262"
+    },
+    {
+      "name": "tammuz_filter_makeup_normal.png",
+      "assetHash": "1978cdccb06cdf00c92d1193487464d51fd1469b93fa3192a7c8c058ed2a4a49",
+      "hubAssetId": "2317570762399002"
+    }
+  ],
+  "ios": {
+    "previewAsset": {
+      "handle": "AQAE13g7YIsD"
+    }
+  },
+  "android": {
+    "previewAsset": {
+      "key": "a6d63b8e",
+      "handle": "AQAD7mczo2WK",
+      "md5": "b5c1b2d70f7bee67b4feb6fe03eb9a91"
+    }
+  },
+  "desktop": {
+    "previewAsset": {
+      "handle": "GHAxjTMd4El9A9ELAAXDCchLl-sDbhQoAAAD"
+    }
+  }
+}

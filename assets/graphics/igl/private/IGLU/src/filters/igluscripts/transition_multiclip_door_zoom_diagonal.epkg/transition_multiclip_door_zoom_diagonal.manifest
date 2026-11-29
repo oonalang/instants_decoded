@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "sdkVersion": 1,
+  "identifier": "49e43ad5-5d5a-4c88-af27-6a4f3b093466",
+  "displayName": "Door zoom diagonal",
+  "description": "[IG Edits] Transition name. A diagonally opening center door reveals the incoming clip while both clips zoom.",
+  "iglu": {
+    "behavior": {
+      "type": "transition",
+      "durationMs": 850,
+      "curve": "linear"
+    },
+    "customization": [
+      {
+        "name": "duration",
+        "default": 0.85,
+        "min": 0.1,
+        "max": 5.0,
+        "displayName": "Duration",
+        "displayMethod": "time"
+      },
+      {
+        "name": "motionBlur",
+        "default": 1,
+        "min": 0,
+        "max": 1,
+        "displayName": "Motion Blur"
+      }
+    ]
+  },
+  "ios": {
+    "previewAsset": {
+      "handle": "AQAFKd3WHIkP"
+    }
+  },
+  "android": {
+    "previewAsset": {
+      "key": "24ef089c",
+      "handle": "AQAFKhzw9OU0",
+      "md5": "b5f86f737ea4c3d72b442cb40b7e14af"
+    }
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "schemaVersion": 1,
+  "sdkVersion": 1,
+  "identifier": "0afbef6d-7ec8-4be2-9e6d-6f5e1ce64703",
+  "displayName": "Clone slide vertical",
+  "description": "[IG Edits] Transition name. With \"Clone slide vertical\", copies of the next clip slide in vertically over the current one.",
+  "iglu": {
+    "behavior": {
+      "type": "transition",
+      "durationMs": 700,
+      "curve": "linear"
+    },
+    "customization": [
+      {
+        "name": "duration",
+        "default": 0.7,
+        "min": 0.1,
+        "max": 5.0,
+        "displayName": "Duration",
+        "displayMethod": "time"
+      }
+    ]
+  },
+  "ios": {
+    "previewAsset": {
+      "handle": "AQBkgV5KeDpr"
+    }
+  },
+  "android": {
+    "previewAsset": {
+      "key": "fdab5b58",
+      "handle": "AQCTIf4F8FYN",
+      "md5": "2a2ac16bce609248bf6d18e59135204a"
+    }
+  }
+}

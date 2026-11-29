@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="add_comment_for_non_self_hint_variants">
+        <item>Napišite komentar za korisnika %1$s</item>
+        <item>Započnite razgovor...</item>
+        <item>Što mislite o ovom?</item>
+    </string-array>
+    <string-array name="add_comment_for_non_self_hint_variants_with_comments">
+        <item>Napišite komentar za korisnika %1$s</item>
+        <item>Pridružite se razgovoru...</item>
+        <item>Što mislite o ovom?</item>
+    </string-array>
+    <string-array name="comments_sorting_options">
+        <item>Najbolji komentari</item>
+        <item>Najprije najnovije</item>
+    </string-array>
+    <string-array name="exo_controls_playback_speeds">
+        <item>0,25 x</item>
+        <item>0,5 x</item>
+        <item>0,75 x</item>
+        <item>Uobičajeno</item>
+        <item>1,25 x</item>
+        <item>1,5 x</item>
+        <item>2 x</item>
+    </string-array>
+    <string-array name="notes_birthday_blocked_words">
+        <item>počivaj u miru</item>
+        <item>Počivao u miru</item>
+        <item>počivaj u miru</item>
+        <item>preminuo, preminula</item>
+        <item>u voljenom sjećanju</item>
+        <item>prerani odlazak</item>
+        <item>počivaj u raju</item>
+        <item>mržnja</item>
+        <item>loše</item>
+        <item>loše</item>
+        <item>😭</item>
+        <item>🥺</item>
+        <item>😢</item>
+        <item>😥</item>
+        <item>😪</item>
+        <item>😓</item>
+        <item>😔</item>
+        <item>☹️</item>
+        <item>😕</item>
+        <item>🙁</item>
+        <item>😟</item>
+        <item>😞</item>
+        <item>🪦</item>
+        <item>💔</item>
+        <item>🕊</item>
+        <item>🤬</item>
+        <item>😡</item>
+        <item>⚰️</item>
+        <item>⚱</item>
+        <item>❤️‍🩹</item>
+    </string-array>
+    <string-array name="notes_birthday_trigger_words">
+        <item>sretan rođendan</item>
+        <item>sretan rođendan</item>
+        <item>sretan rođendan</item>
+        <item>rođendanske vibre</item>
+        <item>zaželi želju</item>
+        <item>kraljica rođendana</item>
+        <item>kralj rođendana</item>
+        <item>moj rođendan</item>
+        <item>🎂</item>
+        <item>🎁</item>
+        <item>🎈</item>
+        <item>🥳</item>
+        <item>🎉</item>
+    </string-array>
+    <string-array name="quiz_sticker_answer_row_hint_text">
+        <item>1. mogućnost</item>
+        <item>2. mogućnost</item>
+        <item>3. mogućnost</item>
+        <item>4. mogućnost</item>
+    </string-array>
+</resources>

@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="add_comment_for_non_self_hint_variants">
+        <item>新增對%1$s的留言</item>
+        <item>開始對話......</item>
+        <item>你對此有何看法？</item>
+    </string-array>
+    <string-array name="add_comment_for_non_self_hint_variants_with_comments">
+        <item>新增對%1$s的留言</item>
+        <item>加入對話……</item>
+        <item>你對此有何看法？</item>
+    </string-array>
+    <string-array name="comments_sorting_options">
+        <item>最相關留言</item>
+        <item>由新到舊</item>
+    </string-array>
+    <string-array name="exo_controls_playback_speeds">
+        <item>0.25 倍</item>
+        <item>0.5 倍</item>
+        <item>0.75 倍</item>
+        <item>正常</item>
+        <item>1.25 倍</item>
+        <item>1.5 倍</item>
+        <item>2 倍</item>
+    </string-array>
+    <string-array name="notes_birthday_blocked_words">
+        <item>永享安寧</item>
+        <item>願你安息</item>
+        <item>安息</item>
+        <item>過世</item>
+        <item>音容宛在</item>
+        <item>英年早逝</item>
+        <item>駕鶴西歸</item>
+        <item>討厭</item>
+        <item>糟透了</item>
+        <item>遜</item>
+        <item>😭</item>
+        <item>🥺</item>
+        <item>😢</item>
+        <item>😥</item>
+        <item>😪</item>
+        <item>😓</item>
+        <item>😔</item>
+        <item>☹️</item>
+        <item>😕</item>
+        <item>🙁</item>
+        <item>😟</item>
+        <item>😞</item>
+        <item>🪦</item>
+        <item>💔</item>
+        <item>🕊</item>
+        <item>🤬</item>
+        <item>😡</item>
+        <item>⚰️</item>
+        <item>⚱</item>
+        <item>❤️‍🩹</item>
+    </string-array>
+    <string-array name="notes_birthday_trigger_words">
+        <item>生日快樂</item>
+        <item>生日快樂</item>
+        <item>生日快樂</item>
+        <item>壽誕快樂</item>
+        <item>許願</item>
+        <item>女神生日快樂</item>
+        <item>男神生日快樂</item>
+        <item>我的生日</item>
+        <item>🎂</item>
+        <item>🎁</item>
+        <item>🎈</item>
+        <item>🥳</item>
+        <item>🎉</item>
+    </string-array>
+    <string-array name="quiz_sticker_answer_row_hint_text">
+        <item>選項 1</item>
+        <item>選項 2</item>
+        <item>選項 3</item>
+        <item>選項 4</item>
+    </string-array>
+</resources>

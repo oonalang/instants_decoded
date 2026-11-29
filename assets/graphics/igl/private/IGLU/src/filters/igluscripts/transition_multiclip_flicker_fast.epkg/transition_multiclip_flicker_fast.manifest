@@ -1,0 +1,36 @@
+{
+  "schemaVersion": 1,
+  "sdkVersion": 1,
+  "identifier": "dd210ed9-d25c-4f8b-9f9f-a4c68850fb8d",
+  "displayName": "Flicker fast",
+  "description": "[IG Edits] Transition name. With \"Flicker fast\", bands of light flash across the cut to the next clip.",
+  "iglu": {
+    "behavior": {
+      "type": "transition",
+      "durationMs": 267,
+      "curve": "linear"
+    },
+    "customization": [
+      {
+        "name": "duration",
+        "default": 0.267,
+        "min": 0.1,
+        "max": 5.0,
+        "displayName": "Duration",
+        "displayMethod": "time"
+      }
+    ]
+  },
+  "ios": {
+    "previewAsset": {
+      "handle": "AQAF199ke06A"
+    }
+  },
+  "android": {
+    "previewAsset": {
+      "key": "58bd0a9e",
+      "handle": "AQAFcM9F0O7G",
+      "md5": "e6caed7b52e0c27b54955a0dd1ae33e2"
+    }
+  }
+}

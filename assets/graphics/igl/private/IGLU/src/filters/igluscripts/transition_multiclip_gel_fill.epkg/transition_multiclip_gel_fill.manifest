@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "sdkVersion": 1,
+  "identifier": "ea3957b5-ed32-4e0b-b299-07386b28eacd",
+  "displayName": "Gel fill",
+  "description": "[IG Edits] Transition name. With \"Gel fill\", the next clip fills in as a wobbly gel blob over the current one.",
+  "iglu": {
+    "behavior": {
+      "type": "transition",
+      "durationMs": 700,
+      "curve": "linear"
+    },
+    "customization": [
+      {
+        "name": "duration",
+        "default": 0.7,
+        "min": 0.1,
+        "max": 5.0,
+        "displayName": "Duration",
+        "displayMethod": "time"
+      },
+      {
+        "name": "noiseScale",
+        "default": 0.8782,
+        "min": 0.1,
+        "max": 8.0,
+        "displayName": "Amount"
+      }
+    ]
+  },
+  "ios": {
+    "previewAsset": {
+      "handle": "AQAFUDnkB9Z4"
+    }
+  },
+  "android": {
+    "previewAsset": {
+      "key": "379d615a",
+      "handle": "AQAFopKPsgOG",
+      "md5": "c70f86af9130ec5b7886c4a9663760e7"
+    }
+  }
+}

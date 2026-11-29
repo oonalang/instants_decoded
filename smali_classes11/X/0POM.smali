@@ -1,0 +1,437 @@
+.class public final LX/0POM;
+.super Ljava/lang/Object;
+.source ""
+
+
+# instance fields
+.field public A00:F
+
+.field public A01:F
+
+.field public A02:I
+
+.field public A03:I
+
+.field public A04:I
+
+.field public A05:I
+
+.field public A06:I
+
+.field public A07:I
+
+.field public A08:Lcom/instagram/common/clips/model/AudioOutputTransformData;
+
+.field public A09:Lcom/instagram/music/common/model/AudioAnalysisMetadata;
+
+.field public A0A:Lcom/instagram/unifieddatamodel/clipsdraftasset/ClipsDraftAsset;
+
+.field public A0B:Lcom/instagram/unifieddatamodel/volumecurve/VolumeCurve;
+
+.field public A0C:Ljava/lang/Float;
+
+.field public A0D:Ljava/lang/Float;
+
+.field public A0E:Ljava/lang/Integer;
+
+.field public A0F:Ljava/lang/String;
+
+.field public A0G:Ljava/lang/String;
+
+.field public A0H:Ljava/lang/String;
+
+.field public A0I:Ljava/lang/String;
+
+.field public A0J:Ljava/lang/String;
+
+.field public A0K:Ljava/util/List;
+
+.field public A0L:Ljava/util/List;
+
+.field public A0M:Z
+
+.field public A0N:Z
+
+.field public A0O:Z
+
+
+# direct methods
+.method public constructor <init>()V
+    .locals 1
+
+    .line 268435456
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    .line 268435457
+    .line 268435458
+    .line 268435459
+    const/4 v0, -0x1
+
+    .line 268435460
+    iput v0, p0, LX/0POM;->A06:I
+
+    .line 268435461
+    .line 268435462
+    const/high16 v0, 0x3f800000    # 1.0f
+
+    .line 268435463
+    .line 268435464
+    iput v0, p0, LX/0POM;->A01:F
+
+    .line 268435465
+    .line 268435466
+    iput v0, p0, LX/0POM;->A00:F
+
+    .line 268435467
+    .line 268435468
+    invoke-static {}, LX/0005;->A0W()Ljava/lang/String;
+
+    .line 268435469
+    .line 268435470
+    .line 268435471
+    move-result-object v0
+
+    .line 268435472
+    iput-object v0, p0, LX/0POM;->A0J:Ljava/lang/String;
+
+    .line 268435473
+    .line 268435474
+    sget-object v0, LX/0284;->A00:LX/0284;
+
+    .line 268435475
+    .line 268435476
+    iput-object v0, p0, LX/0POM;->A0L:Ljava/util/List;
+
+    .line 268435477
+    .line 268435478
+    return-void
+.end method
+
+.method public constructor <init>(LX/0DpB;)V
+    .locals 1
+
+    invoke-static {p1}, LX/0423;->A10(Ljava/lang/Object;)V
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    const/4 v0, -0x1
+
+    iput v0, p0, LX/0POM;->A06:I
+
+    const/high16 v0, 0x3f800000    # 1.0f
+
+    iput v0, p0, LX/0POM;->A01:F
+
+    iput v0, p0, LX/0POM;->A00:F
+
+    invoke-static {}, LX/0005;->A0W()Ljava/lang/String;
+
+    move-result-object v0
+
+    iput-object v0, p0, LX/0POM;->A0J:Ljava/lang/String;
+
+    sget-object v0, LX/0284;->A00:LX/0284;
+
+    iput-object v0, p0, LX/0POM;->A0L:Ljava/util/List;
+
+    iget v0, p1, LX/0DpB;->A07:I
+
+    iput v0, p0, LX/0POM;->A03:I
+
+    iget v0, p1, LX/0DpB;->A06:I
+
+    iput v0, p0, LX/0POM;->A02:I
+
+    iget-object v0, p1, LX/0DpB;->A0I:Ljava/lang/String;
+
+    iput-object v0, p0, LX/0POM;->A0G:Ljava/lang/String;
+
+    iget-object v0, p1, LX/0DpB;->A0E:Lcom/instagram/unifieddatamodel/clipsdraftasset/ClipsDraftAsset;
+
+    iput-object v0, p0, LX/0POM;->A0A:Lcom/instagram/unifieddatamodel/clipsdraftasset/ClipsDraftAsset;
+
+    iget v0, p1, LX/0DpB;->A09:I
+
+    iput v0, p0, LX/0POM;->A05:I
+
+    iget v0, p1, LX/0DpB;->A08:I
+
+    iput v0, p0, LX/0POM;->A04:I
+
+    iget-object v0, p1, LX/0DpB;->A0K:Ljava/util/List;
+
+    iput-object v0, p0, LX/0POM;->A0K:Ljava/util/List;
+
+    iget v0, p1, LX/0DpB;->A0B:I
+
+    iput v0, p0, LX/0POM;->A07:I
+
+    iget-boolean v0, p1, LX/0DpB;->A0O:Z
+
+    iput-boolean v0, p0, LX/0POM;->A0O:Z
+
+    iget v0, p1, LX/0DpB;->A0A:I
+
+    iput v0, p0, LX/0POM;->A06:I
+
+    iget v0, p1, LX/0DpB;->A05:F
+
+    iput v0, p0, LX/0POM;->A01:F
+
+    iget-boolean v0, p1, LX/0DpB;->A0N:Z
+
+    iput-boolean v0, p0, LX/0POM;->A0N:Z
+
+    iget v0, p1, LX/0DpB;->A04:F
+
+    iput v0, p0, LX/0POM;->A00:F
+
+    iget-object v0, p1, LX/0DpB;->A03:Ljava/lang/String;
+
+    iput-object v0, p0, LX/0POM;->A0I:Ljava/lang/String;
+
+    iget-object v0, p1, LX/0DpB;->A02:Ljava/lang/String;
+
+    iput-object v0, p0, LX/0POM;->A0H:Ljava/lang/String;
+
+    iget-object v0, p1, LX/0DpB;->A01:Ljava/lang/String;
+
+    iput-object v0, p0, LX/0POM;->A0F:Ljava/lang/String;
+
+    iget-object v0, p1, LX/0DpB;->A0G:Ljava/lang/Float;
+
+    iput-object v0, p0, LX/0POM;->A0D:Ljava/lang/Float;
+
+    iget-object v0, p1, LX/0DpB;->A0F:Ljava/lang/Float;
+
+    iput-object v0, p0, LX/0POM;->A0C:Ljava/lang/Float;
+
+    iget-object v0, p1, LX/0DpB;->A0C:Lcom/instagram/common/clips/model/AudioOutputTransformData;
+
+    iput-object v0, p0, LX/0POM;->A08:Lcom/instagram/common/clips/model/AudioOutputTransformData;
+
+    iget-object v0, p1, LX/0DpB;->A0H:Ljava/lang/Integer;
+
+    iput-object v0, p0, LX/0POM;->A0E:Ljava/lang/Integer;
+
+    iget-object v0, p1, LX/0DpB;->A0J:Ljava/lang/String;
+
+    iput-object v0, p0, LX/0POM;->A0J:Ljava/lang/String;
+
+    iget-boolean v0, p1, LX/0DpB;->A0M:Z
+
+    iput-boolean v0, p0, LX/0POM;->A0M:Z
+
+    iget-object v0, p1, LX/0DpB;->A0D:Lcom/instagram/music/common/model/AudioAnalysisMetadata;
+
+    iput-object v0, p0, LX/0POM;->A09:Lcom/instagram/music/common/model/AudioAnalysisMetadata;
+
+    iget-object v0, p1, LX/0DpB;->A0L:Ljava/util/List;
+
+    iput-object v0, p0, LX/0POM;->A0L:Ljava/util/List;
+
+    iget-object v0, p1, LX/0DpB;->A00:Lcom/instagram/unifieddatamodel/volumecurve/VolumeCurve;
+
+    iput-object v0, p0, LX/0POM;->A0B:Lcom/instagram/unifieddatamodel/volumecurve/VolumeCurve;
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final A00()LX/0DpB;
+    .locals 43
+
+    move-object/from16 v0, p0
+
+    iget v1, v0, LX/0POM;->A03:I
+
+    move/from16 v23, v1
+
+    iget v1, v0, LX/0POM;->A02:I
+
+    move/from16 v22, v1
+
+    iget-object v1, v0, LX/0POM;->A0G:Ljava/lang/String;
+
+    move-object/from16 v24, v1
+
+    iget-object v1, v0, LX/0POM;->A0A:Lcom/instagram/unifieddatamodel/clipsdraftasset/ClipsDraftAsset;
+
+    move-object/from16 v42, v1
+
+    iget v1, v0, LX/0POM;->A05:I
+
+    move/from16 v21, v1
+
+    iget v1, v0, LX/0POM;->A04:I
+
+    move/from16 v20, v1
+
+    iget-object v1, v0, LX/0POM;->A0K:Ljava/util/List;
+
+    move-object/from16 v19, v1
+
+    iget v1, v0, LX/0POM;->A07:I
+
+    move/from16 v18, v1
+
+    iget-boolean v1, v0, LX/0POM;->A0O:Z
+
+    move/from16 v17, v1
+
+    iget v15, v0, LX/0POM;->A06:I
+
+    iget v14, v0, LX/0POM;->A01:F
+
+    iget-boolean v13, v0, LX/0POM;->A0N:Z
+
+    iget v12, v0, LX/0POM;->A00:F
+
+    iget-object v11, v0, LX/0POM;->A0I:Ljava/lang/String;
+
+    iget-object v10, v0, LX/0POM;->A0H:Ljava/lang/String;
+
+    iget-object v9, v0, LX/0POM;->A0F:Ljava/lang/String;
+
+    iget-object v8, v0, LX/0POM;->A0D:Ljava/lang/Float;
+
+    iget-object v7, v0, LX/0POM;->A0C:Ljava/lang/Float;
+
+    iget-object v6, v0, LX/0POM;->A08:Lcom/instagram/common/clips/model/AudioOutputTransformData;
+
+    iget-object v5, v0, LX/0POM;->A0E:Ljava/lang/Integer;
+
+    iget-object v4, v0, LX/0POM;->A0J:Ljava/lang/String;
+
+    iget-boolean v3, v0, LX/0POM;->A0M:Z
+
+    iget-object v2, v0, LX/0POM;->A09:Lcom/instagram/music/common/model/AudioAnalysisMetadata;
+
+    iget-object v1, v0, LX/0POM;->A0L:Ljava/util/List;
+
+    iget-object v0, v0, LX/0POM;->A0B:Lcom/instagram/unifieddatamodel/volumecurve/VolumeCurve;
+
+    new-instance v16, LX/0DpB;
+
+    move/from16 v32, v12
+
+    move/from16 v33, v23
+
+    move/from16 v34, v22
+
+    move/from16 v35, v21
+
+    move/from16 v36, v20
+
+    move/from16 v37, v18
+
+    move/from16 v38, v15
+
+    move/from16 v39, v17
+
+    move/from16 v40, v13
+
+    move/from16 v41, v3
+
+    move-object/from16 v21, v8
+
+    move-object/from16 v22, v7
+
+    move-object/from16 v23, v5
+
+    move-object/from16 v25, v11
+
+    move-object/from16 v26, v10
+
+    move-object/from16 v27, v9
+
+    move-object/from16 v28, v4
+
+    move-object/from16 v29, v19
+
+    move-object/from16 v30, v1
+
+    move/from16 v31, v14
+
+    move-object/from16 v17, v6
+
+    move-object/from16 v18, v2
+
+    move-object/from16 v19, v42
+
+    move-object/from16 v20, v0
+
+    invoke-direct/range {v16 .. v41}, LX/0DpB;-><init>(Lcom/instagram/common/clips/model/AudioOutputTransformData;Lcom/instagram/music/common/model/AudioAnalysisMetadata;Lcom/instagram/unifieddatamodel/clipsdraftasset/ClipsDraftAsset;Lcom/instagram/unifieddatamodel/volumecurve/VolumeCurve;Ljava/lang/Float;Ljava/lang/Float;Ljava/lang/Integer;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/util/List;Ljava/util/List;FFIIIIIIZZZ)V
+
+    return-object v16
+.end method
+
+.method public final A01(Ljava/lang/Integer;Ljava/lang/Integer;Ljava/lang/Integer;)V
+    .locals 5
+
+    if-eqz p1, :cond_0
+
+    invoke-virtual {p1}, Ljava/lang/Number;->intValue()I
+
+    move-result v0
+
+    iput v0, p0, LX/0POM;->A05:I
+
+    :cond_0
+    if-eqz p2, :cond_1
+
+    invoke-virtual {p2}, Ljava/lang/Number;->intValue()I
+
+    move-result v0
+
+    iput v0, p0, LX/0POM;->A07:I
+
+    :cond_1
+    if-eqz p3, :cond_4
+
+    iget v1, p0, LX/0POM;->A02:I
+
+    iget v0, p0, LX/0POM;->A03:I
+
+    sub-int/2addr v1, v0
+
+    iget v0, p0, LX/0POM;->A07:I
+
+    sub-int/2addr v1, v0
+
+    invoke-virtual {p3}, Ljava/lang/Number;->intValue()I
+
+    move-result v4
+
+    iget v3, p0, LX/0POM;->A05:I
+
+    iget v2, p0, LX/0POM;->A00:F
+
+    int-to-float v1, v1
+
+    const/4 v0, 0x0
+
+    cmpl-float v0, v2, v0
+
+    if-gtz v0, :cond_2
+
+    const/high16 v2, 0x3f800000    # 1.0f
+
+    :cond_2
+    invoke-static {v1, v2}, LX/012B;->A0C(FF)I
+
+    move-result v0
+
+    add-int/2addr v3, v0
+
+    if-le v4, v3, :cond_3
+
+    move v4, v3
+
+    :cond_3
+    iput v4, p0, LX/0POM;->A04:I
+
+    :cond_4
+    return-void
+.end method

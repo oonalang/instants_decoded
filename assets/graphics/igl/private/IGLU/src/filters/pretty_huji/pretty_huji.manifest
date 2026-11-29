@@ -1,0 +1,44 @@
+{
+  "schemaVersion": 1,
+  "sdkVersion": 1,
+  "identifier": "1200244004488787",
+  "displayName": "Pretty Huji",
+  "description": "[IG Edits] Face filter name. With \"Pretty Huji\", the creator can apply a Spark-ported color look with face-tracked makeup.",
+  "iglu": {
+    "legacyId": 3391
+  },
+  "assets": [
+    {
+      "name": "pretty_huji_lut.png",
+      "assetHash": "84181fa318d1f4d70d3f12d7157fe041ac80eee5a1c01132d70b9b055877332e",
+      "hubAssetId": "1100989466260380"
+    },
+    {
+      "name": "pretty_huji_makeup.png",
+      "assetHash": "48efb7a659bf0cd3f5c33f339b8b83d44f93eb9a3ca6ed8774e108c795e2eab2",
+      "hubAssetId": "1522827163233244"
+    },
+    {
+      "name": "pretty_huji_makeup_normal.png",
+      "assetHash": "fde271f456ca3e6b8a989242fccf5772feb1a0fb9f64622f96ad3b43027ce4ec",
+      "hubAssetId": "28827510056941548"
+    }
+  ],
+  "ios": {
+    "previewAsset": {
+      "handle": "AQAGgMAC7-QT"
+    }
+  },
+  "android": {
+    "previewAsset": {
+      "key": "54458b12",
+      "handle": "AQAF8RjHC55a",
+      "md5": "d3ea0f1fd88c32135f221fbda55b827e"
+    }
+  },
+  "desktop": {
+    "previewAsset": {
+      "handle": "GAy7zDQbtcG97goEAEPAvh18ewFjbhQoAAAD"
+    }
+  }
+}

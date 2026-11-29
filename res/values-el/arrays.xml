@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="add_comment_for_non_self_hint_variants">
+        <item>Προσθέστε ένα σχόλιο για τον χρήστη %1$s</item>
+        <item>Ξεκινήστε τη συζήτηση...</item>
+        <item>Ποια είναι η γνώμη σας;</item>
+    </string-array>
+    <string-array name="add_comment_for_non_self_hint_variants_with_comments">
+        <item>Προσθέστε ένα σχόλιο για τον χρήστη %1$s</item>
+        <item>Λάβετε μέρος στη συζήτηση...</item>
+        <item>Ποια είναι η γνώμη σας;</item>
+    </string-array>
+    <string-array name="comments_sorting_options">
+        <item>Κορυφαία σχόλια</item>
+        <item>Νεότερα πρώτα</item>
+    </string-array>
+    <string-array name="exo_controls_playback_speeds">
+        <item>0,25x</item>
+        <item>0,5x</item>
+        <item>0,75x</item>
+        <item>Κανονική</item>
+        <item>1,25x</item>
+        <item>1,5x</item>
+        <item>2x</item>
+    </string-array>
+    <string-array name="notes_birthday_blocked_words">
+        <item>αναπαύσου εν ειρήνη</item>
+        <item>rip</item>
+        <item>αιωνία του/της η μνήμη</item>
+        <item>έφυγε από τη ζωή</item>
+        <item>αιωνία του/της η μνήμη</item>
+        <item>έφυγε νωρίς</item>
+        <item>καλό παράδεισο</item>
+        <item>μισώ</item>
+        <item>χάλια</item>
+        <item>χάλια</item>
+        <item>😭</item>
+        <item>🥺</item>
+        <item>😢</item>
+        <item>😥</item>
+        <item>😪</item>
+        <item>😓</item>
+        <item>😔</item>
+        <item>☹️</item>
+        <item>😕</item>
+        <item>🙁</item>
+        <item>😟</item>
+        <item>😞</item>
+        <item>🪦</item>
+        <item>💔</item>
+        <item>🕊</item>
+        <item>🤬</item>
+        <item>😡</item>
+        <item>⚰️</item>
+        <item>⚱</item>
+        <item>❤️‍🩹</item>
+    </string-array>
+    <string-array name="notes_birthday_trigger_words">
+        <item>Χρόνια πολλά</item>
+        <item>χρόνια πολλά</item>
+        <item>να ζήσεις</item>
+        <item>διάθεση γενεθλίων</item>
+        <item>κάνε μια ευχή</item>
+        <item>πολύχρονη</item>
+        <item>πολύχρονος</item>
+        <item>τα γενέθλιά μου</item>
+        <item>🎂</item>
+        <item>🎁</item>
+        <item>🎈</item>
+        <item>🥳</item>
+        <item>🎉</item>
+    </string-array>
+    <string-array name="quiz_sticker_answer_row_hint_text">
+        <item>Επιλογή 1</item>
+        <item>Επιλογή 2</item>
+        <item>Επιλογή 3</item>
+        <item>Επιλογή 4</item>
+    </string-array>
+    <string-array name="quiz_sticker_answer_row_options">
+        <item>Α</item>
+        <item>B</item>
+        <item>Γ</item>
+        <item>Δ</item>
+    </string-array>
+</resources>

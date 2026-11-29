@@ -1,0 +1,8 @@
+{
+  "schemaVersion": 1,
+  "sdkVersion": 1,
+  "identifier": "459cc9e9-9416-4d80-9639-03b51305295b",
+  "displayName": "Color Tint",
+  "description": "[Meta Photos] Internal effect name, not shown in a picker. \"Color Tint\" multiplies a layer's color by a tint color, or recolors the layer's brightness with it.",
+  "iglu": {}
+}

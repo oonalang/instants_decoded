@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="add_comment_for_non_self_hint_variants">
+        <item>[Add a comment for %1$s#439774d7a7953a58435c1872b3b3fb8f:1]</item>
+        <item>[Start the conversation…#df7001d81e93c3caf0b3d415ca61dd7b:1]</item>
+        <item>[What do you think of this?#18e104aef215debfa9c2fe5b6b34498b:1]</item>
+    </string-array>
+    <string-array name="add_comment_for_non_self_hint_variants_with_comments">
+        <item>[Add a comment for %1$s#439774d7a7953a58435c1872b3b3fb8f:1]</item>
+        <item>[Join the conversation…#34ab95bd69d933ccf208c5998f1ea0ea:1]</item>
+        <item>[What do you think of this?#18e104aef215debfa9c2fe5b6b34498b:1]</item>
+    </string-array>
+    <string-array name="comments_sorting_options">
+        <item>[Top comments#e7c5bfb56d73191c64171a2987a9f4d2:1]</item>
+        <item>[Newest first#8d22c904118cac88594a7a13da364057:1]</item>
+    </string-array>
+    <string-array name="notes_birthday_blocked_words">
+        <item>[rest in peace#95defd96945bd24890f846d881728704:1]</item>
+        <item>[rip#7d54289db303f649410d3cf242ceda3e:1]</item>
+        <item>[rest easy#f1c429eee49a43f109a73ebe404ed8ab:1]</item>
+        <item>[passed away#766d9069bf00d895fe7c55944be72fd9:1]</item>
+        <item>[in loving memory#43e5678fe56bbf1de043831de4a77adb:1]</item>
+        <item>[gone too soon#dc53e248ba7f9ebd80ca3b331115d155:1]</item>
+        <item>[rest in paradise#075c99f513e49f3075c8a85af07920cf:1]</item>
+        <item>[hate#570b96af363cfb12f4b7b521cfba82dc:1]</item>
+        <item>[sucks#4cd6ab2dfdfa04863cba9ddc55bf8c02:1]</item>
+        <item>[suck#6fabcf213ff05b28b4ab13b73b732c84:1]</item>
+        <item>[😭#9612d832063a540e680a3d4bb01262f9:1]</item>
+        <item>[🥺#a9c4688a0e380b64e1c1868f64b1a5a7:1]</item>
+        <item>[😢#73277c241be20aade706a0646b25fc45:1]</item>
+        <item>[😥#3861c12b82f785b2bcf09fa130253d96:1]</item>
+        <item>[😪#cec5cd42c5417eab991575ea8d68032f:1]</item>
+        <item>[😓#1e46f2c05bf4afe7b4b9bcf63d8a4ef2:1]</item>
+        <item>[😔#85ca64a2c9b4a7fc9bcf0e89bcad2f2a:1]</item>
+        <item>[☹️#74bbf8cca323b6b065f422b9efe3ce73:1]</item>
+        <item>[😕#59e00c209fb4d00706e335352c4d9e1c:1]</item>
+        <item>[🙁#350bb5037b30e6c455f2ef228f0616fc:1]</item>
+        <item>[😟#de0979ac9e71fb72e7252ced2b11cac7:1]</item>
+        <item>[😞#66478dbe9dcc3b36250e7ae3894541e2:1]</item>
+        <item>[🪦#991ba29ea59b295508f902f2e1a13238:1]</item>
+        <item>[💔#093ea052e4a97db02248cdf02b880d63:1]</item>
+        <item>[🕊#62e5453ebef6b90b97a75fffa08993ca:1]</item>
+        <item>[🤬#ac222af65143e5633b0d8e4f25cfd12b:1]</item>
+        <item>[😡#0f45e23338637b45f8c9aa630bdb9cc3:1]</item>
+        <item>[⚰️#c8118c7c204346dbb453e86520d7fdfe:1]</item>
+        <item>[⚱#aebae532a97579a6446b8224a75b7894:1]</item>
+        <item>[❤️‍🩹#43af95154c92d2f3e56b81cacffb06d9:1]</item>
+    </string-array>
+    <string-array name="notes_birthday_trigger_words">
+        <item>[happy birthday#108acd046c68757966b0c3fe4dfda16c:1]</item>
+        <item>[happy bday#0cef3950617b52d437d09c2184b17110:1]</item>
+        <item>[hbd#75806a7cffbbe8b12ab0e6440b541a3d:1]</item>
+        <item>[birthday vibes#95403ba15c8ddfefa5bcd9ec91e0ad86:1]</item>
+        <item>[make a wish#a6409d134fa36a886593c4a1d29a7258:1]</item>
+        <item>[birthday queen#460ddd6fc8741b56eb3f902e0c994eb9:1]</item>
+        <item>[birthday king#9cb49970b97867dc1048b5d8c1f07830:1]</item>
+        <item>[my birthday#251bc1097da36adb5c58d3665b5627bd:1]</item>
+        <item>[🎂#a58401c80cf05ca1393066b7a5594c16:1]</item>
+        <item>[🎁#bb888e2dda4555fbc572daa53584564c:1]</item>
+        <item>[🎈#63d5d6caeeabeeb38c709bbf6a14623f:1]</item>
+        <item>[🥳#a3b2a62ca95820e5bc89f4cbf5ec3d14:1]</item>
+        <item>[🎉#4fc9d65ed5a29c812526a3f6e8265f6d:1]</item>
+    </string-array>
+    <string-array name="quiz_sticker_answer_row_hint_text">
+        <item>[Option 1#1951d6ab3d6178972da9f5eb9ca1d9ec:1]</item>
+        <item>[Option 2#62db99de239264add9bf0d936f3dcae6:1]</item>
+        <item>[Option 3#12eae3214b8221ca58adfa317f973e2c:1]</item>
+        <item>[Option 4#949f7725adfe9c884080ed6e8cc5c625:1]</item>
+    </string-array>
+    <string-array name="quiz_sticker_answer_row_options">
+        <item>[A#eae4450588312f17c4b64a415c1b709f:1]</item>
+        <item>[B#9e38f50ed9286ee557cb7bad5936c676:1]</item>
+        <item>[C#6ea8e98dd33e4b2d90e6da83b3e1edcf:1]</item>
+        <item>[D#465db9b0241f25dc5438e746b89a712a:1]</item>
+    </string-array>
+</resources>

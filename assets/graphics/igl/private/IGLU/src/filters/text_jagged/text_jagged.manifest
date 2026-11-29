@@ -1,0 +1,8 @@
+{
+  "schemaVersion": 1,
+  "sdkVersion": 1,
+  "identifier": "text_jagged",
+  "displayName": "Stop Motion",
+  "description": "Label for the Stop Motion text effect style.",
+  "iglu": {}
+}

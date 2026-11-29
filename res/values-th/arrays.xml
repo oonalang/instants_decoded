@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="add_comment_for_non_self_hint_variants">
+        <item>เพิ่มความคิดเห็นสำหรับ %1$s</item>
+        <item>เริ่มต้นการสนทนา…</item>
+        <item>คุณคิดอย่างไรกับสิ่งนี้</item>
+    </string-array>
+    <string-array name="add_comment_for_non_self_hint_variants_with_comments">
+        <item>เพิ่มความคิดเห็นสำหรับ %1$s</item>
+        <item>เข้าร่วมการสนทนา…</item>
+        <item>คุณคิดอย่างไรกับสิ่งนี้</item>
+    </string-array>
+    <string-array name="comments_sorting_options">
+        <item>ความคิดเห็นยอดนิยม</item>
+        <item>ใหม่ที่สุดก่อน</item>
+    </string-array>
+    <string-array name="exo_controls_playback_speeds">
+        <item>0.25x</item>
+        <item>0.5x</item>
+        <item>0.75x</item>
+        <item>ปกติ</item>
+        <item>1.25x</item>
+        <item>1.5x</item>
+        <item>2x</item>
+    </string-array>
+    <string-array name="notes_birthday_blocked_words">
+        <item>ไปสู่สุขคติ</item>
+        <item>ขอให้ไปสู่สุคติ</item>
+        <item>หลับให้สบาย</item>
+        <item>เสียชีวิต</item>
+        <item>ด้วยความระลึกถึง</item>
+        <item>ด่วนจากไป</item>
+        <item>ไปสู่สรวงสวรรค์</item>
+        <item>เกลียดชัง</item>
+        <item>แย่</item>
+        <item>ห่วย</item>
+        <item>😭</item>
+        <item>🥺</item>
+        <item>😢</item>
+        <item>😥</item>
+        <item>😪</item>
+        <item>😓</item>
+        <item>😔</item>
+        <item>☹️</item>
+        <item>😕</item>
+        <item>🙁</item>
+        <item>😟</item>
+        <item>😞</item>
+        <item>🪦</item>
+        <item>💔</item>
+        <item>🕊</item>
+        <item>🤬</item>
+        <item>😡</item>
+        <item>⚰️</item>
+        <item>⚱</item>
+        <item>❤️‍🩹</item>
+    </string-array>
+    <string-array name="notes_birthday_trigger_words">
+        <item>สุขสันต์วันเกิด</item>
+        <item>สุขสันต์วันเกิด</item>
+        <item>สสวก.</item>
+        <item>บรรยากาศวันเกิด</item>
+        <item>ขอพร</item>
+        <item>สุขสันต์วันเกิดตัวแม่</item>
+        <item>สุขสันต์วันเกิดตัวพ่อ</item>
+        <item>วันเกิดของฉัน</item>
+        <item>🎂</item>
+        <item>🎁</item>
+        <item>🎈</item>
+        <item>🥳</item>
+        <item>🎉</item>
+    </string-array>
+    <string-array name="quiz_sticker_answer_row_hint_text">
+        <item>ตัวเลือกที่ 1</item>
+        <item>ตัวเลือกที่ 2</item>
+        <item>ตัวเลือกที่ 3</item>
+        <item>ตัวเลือกที่ 4</item>
+    </string-array>
+</resources>

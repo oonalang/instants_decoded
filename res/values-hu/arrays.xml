@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="add_comment_for_non_self_hint_variants">
+        <item>Hozzászólást írhatsz %1$s számára</item>
+        <item>Beszélgetést kezdeményezhetsz</item>
+        <item>Mi a véleményed róla?</item>
+    </string-array>
+    <string-array name="add_comment_for_non_self_hint_variants_with_comments">
+        <item>Hozzászólást írhatsz %1$s számára</item>
+        <item>Kapcsolódj be a beszélgetésbe…</item>
+        <item>Mi a véleményed róla?</item>
+    </string-array>
+    <string-array name="comments_sorting_options">
+        <item>A legnépszerűbbek</item>
+        <item>A legújabb elsőként</item>
+    </string-array>
+    <string-array name="exo_controls_playback_speeds">
+        <item>0,25×</item>
+        <item>0,5×</item>
+        <item>0,75×</item>
+        <item>Normál</item>
+        <item>1,25×</item>
+        <item>1,5×</item>
+        <item>2×</item>
+    </string-array>
+    <string-array name="notes_birthday_blocked_words">
+        <item>nyugodj békében</item>
+        <item>rip</item>
+        <item>nyugodj békében</item>
+        <item>meghalt</item>
+        <item>szeretettel gondolok rád</item>
+        <item>túl korán távoztál</item>
+        <item>már az angyalokkal vagy</item>
+        <item>gyűlölet</item>
+        <item>gáz</item>
+        <item>gáz</item>
+        <item>😭</item>
+        <item>🥺</item>
+        <item>😢</item>
+        <item>😥</item>
+        <item>😪</item>
+        <item>😓</item>
+        <item>😔</item>
+        <item>☹️</item>
+        <item>😕</item>
+        <item>🙁</item>
+        <item>😟</item>
+        <item>😞</item>
+        <item>🪦</item>
+        <item>💔</item>
+        <item>🕊</item>
+        <item>🤬</item>
+        <item>😡</item>
+        <item>⚰️</item>
+        <item>⚱</item>
+        <item>❤️‍🩹</item>
+    </string-array>
+    <string-array name="notes_birthday_trigger_words">
+        <item>boldog születésnapot</item>
+        <item>Boldog születésnapot!</item>
+        <item>hbd</item>
+        <item>születésnapi hangulat</item>
+        <item>Kívánj valamit!</item>
+        <item>születésnapos királylány</item>
+        <item>születésnapos királyfi</item>
+        <item>a születésnapom</item>
+        <item>🎂</item>
+        <item>🎁</item>
+        <item>🎈</item>
+        <item>🥳</item>
+        <item>🎉</item>
+    </string-array>
+    <string-array name="quiz_sticker_answer_row_hint_text">
+        <item>1. lehetőség</item>
+        <item>2. lehetőség</item>
+        <item>3. lehetőség</item>
+        <item>4-es válasz</item>
+    </string-array>
+</resources>

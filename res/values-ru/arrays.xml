@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="add_comment_for_non_self_hint_variants">
+        <item>Оставьте комментарий для %1$s</item>
+        <item>Начните переписку...</item>
+        <item>Что вы об этом думаете?</item>
+    </string-array>
+    <string-array name="add_comment_for_non_self_hint_variants_with_comments">
+        <item>Оставьте комментарий для %1$s</item>
+        <item>Присоединяйтесь к обсуждению...</item>
+        <item>Что вы об этом думаете?</item>
+    </string-array>
+    <string-array name="comments_sorting_options">
+        <item>Топ комментариев</item>
+        <item>Сначала новые</item>
+    </string-array>
+    <string-array name="exo_controls_playback_speeds">
+        <item>0,25</item>
+        <item>0,5</item>
+        <item>0,75</item>
+        <item>Обычная</item>
+        <item>1,25</item>
+        <item>1,5</item>
+        <item>2</item>
+    </string-array>
+    <string-array name="notes_birthday_blocked_words">
+        <item>покоиться с миром</item>
+        <item>покойся с миром</item>
+        <item>земля пухом</item>
+        <item>ушел(-а) из жизни</item>
+        <item>помним, любим, скорбим</item>
+        <item>уйти слишком рано</item>
+        <item>покоиться в раю</item>
+        <item>ненависть</item>
+        <item>так себе</item>
+        <item>так себе</item>
+        <item>😭</item>
+        <item>🥺</item>
+        <item>😢</item>
+        <item>😥</item>
+        <item>😪</item>
+        <item>😓</item>
+        <item>😔</item>
+        <item>☹️</item>
+        <item>😕</item>
+        <item>🙁</item>
+        <item>😟</item>
+        <item>😞</item>
+        <item>🪦</item>
+        <item>💔</item>
+        <item>🕊</item>
+        <item>🤬</item>
+        <item>😡</item>
+        <item>⚰️</item>
+        <item>⚱</item>
+        <item>❤️‍🩹</item>
+    </string-array>
+    <string-array name="notes_birthday_trigger_words">
+        <item>c днем рождения</item>
+        <item>с днем рождения</item>
+        <item>с днем рождения</item>
+        <item>атмосфера дня рождения</item>
+        <item>загадайте желание</item>
+        <item>именинница</item>
+        <item>именинник</item>
+        <item>день рождения</item>
+        <item>🎂</item>
+        <item>🎁</item>
+        <item>🎈</item>
+        <item>🥳</item>
+        <item>🎉</item>
+    </string-array>
+    <string-array name="quiz_sticker_answer_row_hint_text">
+        <item>Вариант 1</item>
+        <item>Вариант 2</item>
+        <item>Вариант 3</item>
+        <item>Вариант 4</item>
+    </string-array>
+    <string-array name="quiz_sticker_answer_row_options">
+        <item>А</item>
+        <item>B</item>
+        <item>C</item>
+        <item>D</item>
+    </string-array>
+</resources>

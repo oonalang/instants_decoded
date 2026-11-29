@@ -1,0 +1,36 @@
+{
+  "schemaVersion": 1,
+  "sdkVersion": 1,
+  "identifier": "e6d3302a-5a7e-4373-8fed-0e52ef4e4414",
+  "displayName": "Filmstrip",
+  "description": "[IG Edits] Transition name. With \"Filmstrip\", the frame whips down a strip of film from the current clip to the next one, with warm film-burn flashes.",
+  "iglu": {
+    "behavior": {
+      "type": "transition",
+      "durationMs": 600,
+      "curve": "linear"
+    },
+    "customization": [
+      {
+        "name": "duration",
+        "default": 0.6,
+        "min": 0.1,
+        "max": 5.0,
+        "displayName": "Duration",
+        "displayMethod": "time"
+      }
+    ]
+  },
+  "ios": {
+    "previewAsset": {
+      "handle": "AQAIAIhE6I2R"
+    }
+  },
+  "android": {
+    "previewAsset": {
+      "key": "1efbef05",
+      "handle": "AQAQUxXItfCP",
+      "md5": "49b0de4c08044e647e39e6e8df53d0a3"
+    }
+  }
+}

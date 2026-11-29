@@ -1,0 +1,246 @@
+.class public final LX/0mcV;
+.super Ljava/lang/Object;
+.source ""
+
+
+# instance fields
+.field public final A00:Ljava/util/List;
+
+
+# direct methods
+.method public constructor <init>()V
+    .locals 1
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    const/16 v0, 0x14
+
+    invoke-static {v0}, LX/0061;->A11(I)Ljava/util/ArrayList;
+
+    move-result-object v0
+
+    iput-object v0, p0, LX/0mcV;->A00:Ljava/util/List;
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final A00(Ljava/lang/String;)Ljava/lang/String;
+    .locals 5
+
+    const/4 v1, 0x0
+
+    invoke-static {p1, v1}, LX/0423;->A14(Ljava/lang/Object;I)V
+
+    iget-object v4, p0, LX/0mcV;->A00:Ljava/util/List;
+
+    invoke-interface {v4}, Ljava/util/List;->size()I
+
+    move-result v0
+
+    add-int/lit8 v3, v0, -0x2
+
+    const/4 v0, -0x2
+
+    invoke-static {v3, v1, v0}, LX/02dm;->A00(III)I
+
+    move-result v2
+
+    if-gt v2, v3, :cond_1
+
+    :goto_0
+    add-int/lit8 v1, v3, -0x2
+
+    invoke-static {v4, v3}, LX/0061;->A0y(Ljava/util/List;I)Ljava/lang/String;
+
+    move-result-object v0
+
+    invoke-virtual {p1, v0}, Ljava/lang/String;->equalsIgnoreCase(Ljava/lang/String;)Z
+
+    move-result v0
+
+    if-eqz v0, :cond_0
+
+    add-int/lit8 v0, v3, 0x1
+
+    invoke-static {v4, v0}, LX/0061;->A0y(Ljava/util/List;I)Ljava/lang/String;
+
+    move-result-object v0
+
+    return-object v0
+
+    :cond_0
+    if-eq v3, v2, :cond_1
+
+    move v3, v1
+
+    goto :goto_0
+
+    :cond_1
+    const/4 v0, 0x0
+
+    return-object v0
+.end method
+
+.method public final A01()LX/0veO;
+    .locals 2
+
+    iget-object v1, p0, LX/0mcV;->A00:Ljava/util/List;
+
+    const/4 v0, 0x0
+
+    new-array v0, v0, [Ljava/lang/String;
+
+    invoke-interface {v1, v0}, Ljava/util/List;->toArray([Ljava/lang/Object;)[Ljava/lang/Object;
+
+    move-result-object v0
+
+    if-eqz v0, :cond_0
+
+    check-cast v0, [Ljava/lang/String;
+
+    new-instance v1, LX/0veO;
+
+    invoke-direct {v1}, Ljava/lang/Object;-><init>()V
+
+    iput-object v0, v1, LX/0veO;->A00:[Ljava/lang/String;
+
+    const/4 v0, 0x0
+
+    sput v0, Lredex/$StoreFenceHelper;->DUMMY_VOLATILE:I
+
+    return-object v1
+
+    :cond_0
+    invoke-static {}, LX/0BVC;->A0f()Ljava/lang/NullPointerException;
+
+    move-result-object v0
+
+    throw v0
+.end method
+
+.method public final A02(Ljava/lang/String;)V
+    .locals 5
+
+    const/4 v1, 0x0
+
+    invoke-static {p1, v1}, LX/0423;->A14(Ljava/lang/Object;I)V
+
+    const/4 v4, 0x1
+
+    const/16 v3, 0x3a
+
+    invoke-static {p1, v3, v4}, LX/0EL9;->A08(Ljava/lang/CharSequence;CI)I
+
+    move-result v2
+
+    const/4 v0, -0x1
+
+    if-eq v2, v0, :cond_0
+
+    invoke-virtual {p1, v1, v2}, Ljava/lang/String;->substring(II)Ljava/lang/String;
+
+    move-result-object v1
+
+    invoke-static {v2, p1}, LX/020P;->A0w(ILjava/lang/String;)Ljava/lang/String;
+
+    move-result-object v0
+
+    invoke-virtual {p0, v1, v0}, LX/0mcV;->A05(Ljava/lang/String;Ljava/lang/String;)V
+
+    return-void
+
+    :cond_0
+    invoke-virtual {p1, v1}, Ljava/lang/String;->charAt(I)C
+
+    move-result v1
+
+    const-string v0, ""
+
+    if-ne v1, v3, :cond_1
+
+    invoke-virtual {p1, v4}, Ljava/lang/String;->substring(I)Ljava/lang/String;
+
+    move-result-object p1
+
+    :cond_1
+    invoke-virtual {p0, v0, p1}, LX/0mcV;->A05(Ljava/lang/String;Ljava/lang/String;)V
+
+    return-void
+.end method
+
+.method public final A03(Ljava/lang/String;)V
+    .locals 3
+
+    const/4 v2, 0x0
+
+    :goto_0
+    iget-object v1, p0, LX/0mcV;->A00:Ljava/util/List;
+
+    invoke-interface {v1}, Ljava/util/List;->size()I
+
+    move-result v0
+
+    if-ge v2, v0, :cond_1
+
+    invoke-static {v1, v2}, LX/0061;->A0y(Ljava/util/List;I)Ljava/lang/String;
+
+    move-result-object v0
+
+    invoke-virtual {p1, v0}, Ljava/lang/String;->equalsIgnoreCase(Ljava/lang/String;)Z
+
+    move-result v0
+
+    if-eqz v0, :cond_0
+
+    invoke-interface {v1, v2}, Ljava/util/List;->remove(I)Ljava/lang/Object;
+
+    invoke-interface {v1, v2}, Ljava/util/List;->remove(I)Ljava/lang/Object;
+
+    add-int/lit8 v2, v2, -0x2
+
+    :cond_0
+    add-int/lit8 v2, v2, 0x2
+
+    goto :goto_0
+
+    :cond_1
+    return-void
+.end method
+
+.method public final A04(Ljava/lang/String;Ljava/lang/String;)V
+    .locals 0
+
+    invoke-static {p1}, LX/0423;->A10(Ljava/lang/Object;)V
+
+    invoke-static {p2}, LX/0423;->A11(Ljava/lang/Object;)V
+
+    invoke-static {p1}, LX/0nqg;->A00(Ljava/lang/String;)V
+
+    invoke-static {p2, p1}, LX/0nqg;->A01(Ljava/lang/String;Ljava/lang/String;)V
+
+    invoke-virtual {p0, p1, p2}, LX/0mcV;->A05(Ljava/lang/String;Ljava/lang/String;)V
+
+    return-void
+.end method
+
+.method public final A05(Ljava/lang/String;Ljava/lang/String;)V
+    .locals 2
+
+    invoke-static {p1}, LX/0423;->A10(Ljava/lang/Object;)V
+
+    invoke-static {p2}, LX/0423;->A11(Ljava/lang/Object;)V
+
+    iget-object v1, p0, LX/0mcV;->A00:Ljava/util/List;
+
+    invoke-interface {v1, p1}, Ljava/util/List;->add(Ljava/lang/Object;)Z
+
+    invoke-static {p2}, LX/001B;->A0j(Ljava/lang/CharSequence;)Ljava/lang/String;
+
+    move-result-object v0
+
+    invoke-interface {v1, v0}, Ljava/util/List;->add(Ljava/lang/Object;)Z
+
+    return-void
+.end method

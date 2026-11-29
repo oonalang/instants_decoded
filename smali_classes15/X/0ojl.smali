@@ -1,0 +1,89 @@
+.class public final LX/0ojl;
+.super Ljava/lang/Object;
+.source ""
+
+# interfaces
+.implements LX/0zAA;
+
+
+# instance fields
+.field public A00:Lcom/instagram/common/session/UserSession;
+
+.field public A01:Ljava/lang/String;
+
+
+# virtual methods
+.method public final bridge synthetic BCn(LX/0RnD;Ljava/lang/Object;Ljava/lang/Object;)LX/0YLc;
+    .locals 11
+
+    check-cast p2, LX/0bMz;
+
+    iget-object v3, p0, LX/0ojl;->A01:Ljava/lang/String;
+
+    const/4 v0, 0x0
+
+    if-eqz p2, :cond_4
+
+    invoke-static {p2}, LX/0BRI;->A0P(LX/0bMz;)LX/0RYT;
+
+    move-result-object v2
+
+    :goto_0
+    iget-object v1, p0, LX/0ojl;->A00:Lcom/instagram/common/session/UserSession;
+
+    invoke-static {v1, v2}, LX/0lxE;->A06(Lcom/instagram/common/session/UserSession;LX/0RYT;)Ljava/lang/String;
+
+    move-result-object v2
+
+    if-eqz p2, :cond_3
+
+    invoke-static {p2}, LX/0RWX;->A00(LX/0bMz;)LX/0Zly;
+
+    move-result-object v1
+
+    :goto_1
+    sget-object v6, LX/0284;->A00:LX/0284;
+
+    iget-wide v9, p1, LX/0RnD;->A00:J
+
+    const-wide/16 v7, 0x0
+
+    if-eqz p2, :cond_0
+
+    invoke-static {p2}, LX/001B;->A0i(LX/0bMz;)Ljava/lang/String;
+
+    move-result-object v4
+
+    if-nez v4, :cond_1
+
+    :cond_0
+    const-string v4, "n/a"
+
+    if-eqz p2, :cond_2
+
+    :cond_1
+    invoke-static {p2}, LX/0BRI;->A0O(LX/0bMz;)LX/0EWg;
+
+    move-result-object v0
+
+    :cond_2
+    invoke-static {v0}, LX/0lxE;->A08(LX/0EWg;)Ljava/lang/String;
+
+    move-result-object v5
+
+    new-instance v0, LX/0YLc;
+
+    invoke-direct/range {v0 .. v10}, LX/0YLc;-><init>(LX/0Zly;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/util/List;JJ)V
+
+    return-object v0
+
+    :cond_3
+    sget-object v1, LX/0Zly;->A06:LX/0Zly;
+
+    goto :goto_1
+
+    :cond_4
+    move-object v2, v0
+
+    goto :goto_0
+.end method

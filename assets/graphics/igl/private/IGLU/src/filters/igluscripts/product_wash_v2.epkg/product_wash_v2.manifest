@@ -1,0 +1,112 @@
+{
+  "schemaVersion": 1,
+  "sdkVersion": 1,
+  "identifier": "ac331afb-0c59-4caa-9b4e-3cd91030eb0f",
+  "displayName": "Product Wash V2",
+  "description": "[IG Visual Discovery] Product highlight effect name. With \"Product Wash V2\", waves of light sweep over the product a viewer selected in a paused reel, tracing a rim around it.",
+  "iglu": {
+    "behavior": {
+      "type": "fixedIntro",
+      "durationMs": 2000,
+      "curve": "linear"
+    },
+    "customization": [
+      {
+        "name": "waveCount",
+        "default": 2,
+        "min": 0.5,
+        "max": 8
+      },
+      {
+        "name": "opacity",
+        "default": 0.9,
+        "min": 0,
+        "max": 1
+      },
+      {
+        "name": "type",
+        "default": 0,
+        "min": 0,
+        "max": 1
+      },
+      {
+        "name": "easeIn",
+        "default": 0.347826,
+        "min": 0,
+        "max": 1
+      },
+      {
+        "name": "easeOut",
+        "default": 0.304348,
+        "min": 0,
+        "max": 1
+      },
+      {
+        "name": "startOffset",
+        "default": 0.695652,
+        "min": 0,
+        "max": 1
+      },
+      {
+        "name": "dipAmount",
+        "default": 0.706522,
+        "min": 0,
+        "max": 1
+      },
+      {
+        "name": "dipSlope",
+        "default": 0.25,
+        "min": 0.25,
+        "max": 6
+      },
+      {
+        "name": "edgeGain",
+        "default": 2.08696,
+        "min": 0,
+        "max": 16
+      },
+      {
+        "name": "edgeBlur",
+        "default": 1.73913,
+        "min": 0,
+        "max": 8
+      },
+      {
+        "name": "edgeAmount",
+        "default": 0.402174,
+        "min": 0,
+        "max": 1
+      },
+      {
+        "name": "maskSmoothing",
+        "default": 2,
+        "min": 0,
+        "max": 8
+      },
+      {
+        "name": "maskAA",
+        "default": 0.2,
+        "min": 0.01,
+        "max": 0.5
+      },
+      {
+        "name": "outlineThickness",
+        "default": 10,
+        "min": 0,
+        "max": 25
+      },
+      {
+        "name": "outlineSoftness",
+        "default": 0.6,
+        "min": 0,
+        "max": 1
+      },
+      {
+        "name": "outlineAmount",
+        "default": 0.565217,
+        "min": 0,
+        "max": 1
+      }
+    ]
+  }
+}

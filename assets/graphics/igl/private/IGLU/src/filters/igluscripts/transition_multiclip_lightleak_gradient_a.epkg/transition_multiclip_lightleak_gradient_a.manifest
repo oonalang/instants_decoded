@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "sdkVersion": 1,
+  "identifier": "24a4bf6a-082f-4394-be23-791d9fcfaba2",
+  "displayName": "Light leak gradient A",
+  "description": "[IG Edits] Transition name. A pink light leak flares across the frame and hides the cut to the next clip.",
+  "iglu": {
+    "behavior": {
+      "type": "transition",
+      "durationMs": 583,
+      "curve": "linear"
+    },
+    "customization": [
+      {
+        "name": "duration",
+        "default": 0.5833333333333334,
+        "min": 0.1,
+        "max": 5.0,
+        "displayName": "Duration",
+        "displayMethod": "time"
+      }
+    ]
+  },
+  "assets": [
+    {
+      "name": "overlayVideoA.mp4",
+      "assetHash": "497f01452630383f5cd8349e7562d209fc6244aab4ecfb9f8a460b873621d1e2",
+      "hubAssetId": "1872498997250957"
+    }
+  ],
+  "ios": {
+    "previewAsset": {
+      "handle": "AQADidkSlyZi"
+    }
+  },
+  "android": {
+    "previewAsset": {
+      "key": "9f9963",
+      "handle": "AQAD-KeEilJU",
+      "md5": "06a675172b9e9271e2367e066c404862"
+    }
+  }
+}

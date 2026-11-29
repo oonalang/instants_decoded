@@ -1,0 +1,36 @@
+{
+  "schemaVersion": 1,
+  "sdkVersion": 1,
+  "identifier": "5d180394-8e15-4fad-a7c2-e656da685c7d",
+  "displayName": "Slide overlap left",
+  "description": "[IG Edits] Transition name. The next clip slides in from the left over the current clip, which slides out to the right.",
+  "iglu": {
+    "behavior": {
+      "type": "transition",
+      "durationMs": 1000,
+      "curve": "linear"
+    },
+    "customization": [
+      {
+        "name": "duration",
+        "default": 1.0,
+        "min": 0.1,
+        "max": 5.0,
+        "displayName": "Duration",
+        "displayMethod": "time"
+      }
+    ]
+  },
+  "ios": {
+    "previewAsset": {
+      "handle": "AQAFtRh2nGL3"
+    }
+  },
+  "android": {
+    "previewAsset": {
+      "key": "cb398c6e",
+      "handle": "AQAD8EsUyBu9",
+      "md5": "913752aa2fec64189d5b77cb2ed430b3"
+    }
+  }
+}

@@ -1,0 +1,70 @@
+.class public final LX/0Sv2;
+.super LX/0Sxe;
+.source ""
+
+# interfaces
+.implements LX/1Mdz;
+
+
+# static fields
+.field public static final zzb:LX/0Sv2;
+
+
+# instance fields
+.field public zzd:I
+
+.field public zze:Ljava/lang/String;
+
+.field public zzf:Ljava/lang/String;
+
+.field public zzg:Ljava/lang/String;
+
+.field public zzh:Ljava/lang/String;
+
+.field public zzi:Ljava/lang/String;
+
+.field public zzj:Ljava/lang/String;
+
+.field public zzk:Z
+
+.field public zzl:I
+
+
+# direct methods
+.method public static constructor <clinit>()V
+    .locals 2
+
+    new-instance v1, LX/0Sv2;
+
+    invoke-direct {v1}, LX/0Sv2;-><init>()V
+
+    sput-object v1, LX/0Sv2;->zzb:LX/0Sv2;
+
+    const-class v0, LX/0Sv2;
+
+    invoke-static {v1, v0}, LX/0Sxe;->A02(LX/0Sxe;Ljava/lang/Class;)V
+
+    return-void
+.end method
+
+.method public constructor <init>()V
+    .locals 1
+
+    invoke-direct {p0}, LX/0Sxe;-><init>()V
+
+    const-string v0, ""
+
+    iput-object v0, p0, LX/0Sv2;->zze:Ljava/lang/String;
+
+    iput-object v0, p0, LX/0Sv2;->zzf:Ljava/lang/String;
+
+    iput-object v0, p0, LX/0Sv2;->zzg:Ljava/lang/String;
+
+    iput-object v0, p0, LX/0Sv2;->zzh:Ljava/lang/String;
+
+    iput-object v0, p0, LX/0Sv2;->zzi:Ljava/lang/String;
+
+    iput-object v0, p0, LX/0Sv2;->zzj:Ljava/lang/String;
+
+    return-void
+.end method

@@ -1,0 +1,85 @@
+{
+  "schemaVersion": 1,
+  "displayName": "Doodle In",
+  "description": "[IG Edits] Video effect name. With \"Doodle In\", the creator can reveal the subject as a hand-drawn brush stroke scribbles it into place with a glowing edge.",
+  "iglu": {
+    "legacyId": 5161,
+    "behavior": {
+      "type": "fixedIntro",
+      "durationMs": 2000,
+      "curve": "linear"
+    },
+    "customization": [
+      {
+        "name": "direction",
+        "defaultSelection": "down",
+        "available": [
+          "up",
+          "down"
+        ],
+        "displayName": "Direction",
+        "displayNameDescription": "[IG Edits] Picker label choosing which way a video effect's wipe travels across the frame (up or down)."
+      },
+      {
+        "name": "duration",
+        "default": 2.0,
+        "min": 0.5,
+        "max": 5.0,
+        "displayName": "Duration",
+        "displayNameDescription": "[IG Edits] Slider label controlling how long a video effect's animation lasts; exact units and range vary per effect (seconds or normalized).",
+        "displayMethod": "time"
+      },
+      {
+        "name": "color",
+        "defaultSelection": "#E600FF",
+        "available": [
+          "#E600FF",
+          "#FFFFFF",
+          "#000000",
+          "#FFD600",
+          "#FF7A00",
+          "#FE1D37",
+          "#FF0169",
+          "#D300C5",
+          "#7638FA",
+          "#37038B",
+          "#1CD164",
+          "#0095F6",
+          "#AD88FC",
+          "#FDD5FD",
+          "#FFABE1",
+          "#FFC584",
+          "#FFF8C2",
+          "#09FF00",
+          "#FFFF00",
+          "#5AFAC7",
+          "#0000FF"
+        ],
+        "displayName": "Color",
+        "displayNameDescription": "[IG Edits] Color picker label. The user selects a color used by the video effect (e.g., glow tint, outline color, sparkle color); available palette varies per effect."
+      }
+    ],
+    "subject": {
+      "overlay": true
+    }
+  },
+  "assets": [
+    {
+      "name": "brushTex.png",
+      "assetHash": "fc02e18c4b89e56365e6fba75dee5b9bf6e6795465bd55811ae416852e465b78",
+      "hubAssetId": "2104621856813108"
+    }
+  ],
+  "ios": {
+    "previewAsset": {
+      "handle": "AQAFURKFXSni"
+    }
+  },
+  "android": {
+    "previewAsset": {
+      "key": "8c8657a8",
+      "handle": "AQAPsG0XprcR",
+      "md5": "791b812ed8326b4109cf3d2e0545df49"
+    }
+  }
+}

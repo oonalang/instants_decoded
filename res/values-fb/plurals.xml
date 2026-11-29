@@ -1,0 +1,2287 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="add_mentioned_users_success_message">
+        <item quantity="one">[Added mention.#7fe6517e2c5954f21f166ee05c7fb040:1]</item>
+        <item quantity="other">[Added mentions.#dbfefc3ca7e392943a22509cc311a27c:1]</item>
+    </plurals>
+    <plurals name="agent_permission_requested_time_days">
+        <item quantity="one">[%1$dd ago#84e653356a4b7e12c99cecc5b9f5c00c:1]</item>
+        <item quantity="other">[%1$dd ago#f5ec065222f91180278e123a865ccdaf:1]</item>
+    </plurals>
+    <plurals name="agent_permission_requested_time_hours">
+        <item quantity="one">[%1$dh ago#dfbc7b6626f64f2164ab61acfdfa947c:1]</item>
+        <item quantity="other">[%1$dh ago#8765768f63ea86c9ad86f905ee034c5f:1]</item>
+    </plurals>
+    <plurals name="agent_permission_requested_time_minutes">
+        <item quantity="one">[%1$dm ago#679bae49d9549a81d52a1868f508ec6d:1]</item>
+        <item quantity="other">[%1$dm ago#5c7a82eccbdbd9865071d599d24592a9:1]</item>
+    </plurals>
+    <plurals name="ai_character_memory_settings_delete_confirmation_body">
+        <item quantity="one">[Your original message will remain in the chat, which the AI may still reference.#4fbbb2bb4139459b7b70af49631480e1:1]</item>
+        <item quantity="other">[Your original messages will remain in the chat, which the AI may still reference.#c65c289650e91f216058e5f3e245e50f:1]</item>
+    </plurals>
+    <plurals name="ai_chat_messages_count_text">
+        <item quantity="one">[1 Message#42a1dd33e571d74dda7718f1508190a8:1]</item>
+        <item quantity="other">[%1$s Messages#da925c816187e6284cb9bd8287f9ce7c:1]</item>
+    </plurals>
+    <plurals name="ai_home_chats_count">
+        <item quantity="one">[%1$s message#c985b7ec14829919626c50592ec73f27:1]</item>
+        <item quantity="other">[%1$s messages#63ecd6bb037908f46a301c857b37df3d:1]</item>
+    </plurals>
+    <plurals name="ai_memory_settings_delete_confirmation_body">
+        <item quantity="one">[Your original message will remain in the chat, which Meta AI may still reference.#25408a80466a1e5441a367041136c578:1]</item>
+        <item quantity="other">[Your original messages will remain in the chat, which Meta AI may still reference.#83b959a175db068591c264709196ee35:1]</item>
+    </plurals>
+    <plurals name="ai_restyle_preset_usage_count_with_effect_label">
+        <item quantity="one">[Effect • Used in %1$s story#12e2d3456fc16c9375c45da7b58faf3e:1]</item>
+        <item quantity="other">[Effect • Used in %1$s stories#24c4dae6d66810432ee0d7a4487fab38:1]</item>
+    </plurals>
+    <plurals name="ai_restyle_preset_usage_count_without_effect_label">
+        <item quantity="one">[Used in %1$s story#85ce5fd41e5a279291538a3363067668:1]</item>
+        <item quantity="other">[Used in %1$s stories#fc602371168106b26240a1a370f9f56d:1]</item>
+    </plurals>
+    <plurals name="ai_subscription_multiple_delete_popup_title">
+        <item quantity="one">[Delete 1 update?#1b7f58042f150ed98392d59d7c72160f:1]</item>
+        <item quantity="other">[Delete %1$d updates?#3390314f5b9015ff9a0fc9e28f947105:1]</item>
+    </plurals>
+    <plurals name="alt_text_popup_description">
+        <item quantity="one">[Describe your photo for people with visual impairments.#ec3ce37787a16fe57126935e8cfa1a9b:1]</item>
+        <item quantity="other">[Describe your photos for people with visual impairments.#aec5628ec691db42e2cd5f26d4f915bc:1]</item>
+    </plurals>
+    <plurals name="anonymous_comments_message">
+        <item quantity="one">[See 1 comment on {original_post}.#b7ef04a9a1f3ac494c008a02135ab5e0:1]</item>
+        <item quantity="other">[See %1$d comments on {original_post}.#f30e0d117ec05c25efee6b56f60c461e:1]</item>
+    </plurals>
+    <plurals name="anonymous_likers_message">
+        <item quantity="one">[See 1 like on {original_post}.#c594ede4545a03ca1d86d62ac66bf5cd:1]</item>
+        <item quantity="other">[See %1$d likes on {original_post}.#dbe68156d842645da889f909a6318be5:1]</item>
+    </plurals>
+    <plurals name="approve_x_comments_dialog_body">
+        <item quantity="one">[You selected 1 comment. If you approve a reply, the original comment will also be approved.#6299dd9a81deb3ca45a578f27dc01641:1]</item>
+        <item quantity="other">[You selected %1$d comments. If you approve a reply, the original comment will also be approved.#2641ffa974e1526b0360a73f6c9711b7:1]</item>
+    </plurals>
+    <plurals name="approve_x_comments_dialog_primary_button">
+        <item quantity="one">[Approve comment#e2432aab594a6821e57ef3066dddc0a6:1]</item>
+        <item quantity="other">[Approve comments#5c585e55160f8b9fe4baea57fbfac1c0:1]</item>
+    </plurals>
+    <plurals name="approve_x_comments_dialog_title">
+        <item quantity="one">[Approve 1 comment?#db08ad605d1ad31387c98cd3429d7fb0:1]</item>
+        <item quantity="other">[Approve %1$d comments?#3004f92e57f104716ece6bb82b05acd3:1]</item>
+    </plurals>
+    <plurals name="approve_x_replies_dialog_title">
+        <item quantity="one">[Approve this reply?#66bada05f6d1aa893b8ad2dfaeea9c5e:1]</item>
+        <item quantity="other">[Approve these replies?#9214ced1133da82d82c8505be0a772fc:1]</item>
+    </plurals>
+    <plurals name="attachment_card_hosted_by">
+        <item quantity="one">[Hosted by %1$s#ae3aecbdbbbbd062a1c7d68d8fa0b490:1]</item>
+        <item quantity="other">[Hosted by %1$s#3fe266b01cdf09cae9379e41de951da6:1]</item>
+    </plurals>
+    <plurals name="attachment_card_hosted_by_x_y_and_n_others">
+        <item quantity="one">[Hosted by %1$s, %2$s and 1 other#8aca4122cfc8307f9c8a6bb2abe5ebbe:1]</item>
+        <item quantity="other">[Hosted by %1$s, %2$s and %3$d others#5cce86592e56fff03fe34c9d32a461dc:1]</item>
+    </plurals>
+    <plurals name="attribution_story_template_plural_label">
+        <item quantity="one">[%1$s story#07f32ee3b9567fa1e5f9857af8fd7f13:1]</item>
+        <item quantity="other">[%1$s stories#637993eb8e2f58deb233fcd9bef4d56a:1]</item>
+    </plurals>
+    <plurals name="audience_picker_members_section_title">
+        <item quantity="one">[1 person#0b7517543249fc03172f21c457a6d92d:1]</item>
+        <item quantity="other">[%1$d people#3bda9ac32316c30e18b2872008bc81f8:1]</item>
+    </plurals>
+    <plurals name="audio_mix_attribution_abbreviated">
+        <item quantity="one">[%1$s and %2$d other#4b05c4e9f8f9b88f0e5d70335f48328e:1]</item>
+        <item quantity="other">[%1$s and %2$d others#51c4a261d32aac33cf09880b1cd6ec61:1]</item>
+    </plurals>
+    <plurals name="audio_replace_sheet_headline">
+        <item quantity="one">[An audio track in your reel is no longer available.#52ba54ab52ecbb8649c3935dbed591ae:1]</item>
+        <item quantity="other">[Audio tracks in your reel are no longer available.#928f6183122eb7dcfc085b48e8fe8614:1]</item>
+    </plurals>
+    <plurals name="average_time_spent_hours">
+        <item quantity="one">[%1$d hour#b186de5d3ea72b9c3d0dac67eec19250:1]</item>
+        <item quantity="other">[%1$d hours#09627c3fbe73e2127641299a855e408b:1]</item>
+    </plurals>
+    <plurals name="average_time_spent_minutes">
+        <item quantity="one">[%1$d minute#283142ccce987ffa8a9d5db4215c019a:1]</item>
+        <item quantity="other">[%1$d minutes#5cac3d5e88f2e366bf109f4aa034d9d1:1]</item>
+    </plurals>
+    <plurals name="ayt_clips_gallery_max_selection_header">
+        <item quantity="one">[Select 1 photo or video#6c29c22cbd685915d5658c3ef2982184:1]</item>
+        <item quantity="other">[Select %1$d photos or videos#2061749307e479585c1ba3bd53e935d2:1]</item>
+    </plurals>
+    <plurals name="barcelona_community_cards_answers_this_week">
+        <item quantity="one">[%1$s new card ·#108726d035fad2e3cb990f6a1a922f32:1]</item>
+        <item quantity="other">[%1$s new cards ·#9e76bc58174292b504b5ce9b2f5fed8b:1]</item>
+    </plurals>
+    <plurals name="barcelona_community_cards_member_count_footer">
+        <item quantity="one">[%1$s · %2$s member#16574537b1b2614fa4ca35f24ee8a357:1]</item>
+        <item quantity="other">[%1$s · %2$s members#9fcf98c0b3532aded60d541491de7001:1]</item>
+    </plurals>
+    <plurals name="barcelona_expand_replies">
+        <item quantity="one">[%1$s reply#b98fb2afbfaef4c902e2f49be28637b7:1]</item>
+        <item quantity="other">[%1$s replies#2988296e60ee1e579ffc55d318396442:1]</item>
+    </plurals>
+    <plurals name="barcelona_live_chat_card_joined_count">
+        <item quantity="one">[%1$d joined#0ed1c8eca9667fe1479dca2385a82018:1]</item>
+        <item quantity="other">[%1$d joined#0dfe5852037778978424416c08f1e450:1]</item>
+    </plurals>
+    <plurals name="barcelona_magic_word_recs_reply_label">
+        <item quantity="one">[Recommendation added#990778c2ab8461aaf011c886b315e7f1:1]</item>
+        <item quantity="other">[Recommendations added#587a2801295fe145575900019caf8dec:1]</item>
+    </plurals>
+    <plurals name="barcelona_magic_word_recs_summary">
+        <item quantity="one">[%1$d recommendation in replies:#143c938ea71a9e1ab5f58ba5c56b219f:1]</item>
+        <item quantity="other">[%1$d recommendations in replies:#5e941ead23c746d60aa3a9fea1c90343:1]</item>
+    </plurals>
+    <plurals name="barcelona_poll_vote_row_text">
+        <item quantity="one">[%1$d vote#ed70ec5525b178f2d4aa3e8aaeaa0141:1]</item>
+        <item quantity="other">[%1$d votes#20487bcebcac9f6b406b8f0dc5fcf396:1]</item>
+    </plurals>
+    <plurals name="barcelona_post_like_count">
+        <item quantity="one">[%1$s like#d8c45d68e88ae464ff6ef649e74265f9:1]</item>
+        <item quantity="other">[%1$s likes#f4453cfbb427568ccb536438d618b460:1]</item>
+    </plurals>
+    <plurals name="barcelona_search_topic_recent_post_count_label">
+        <item quantity="one">[%1$s recent post#94f80bb33e97b9de33431b57b2272a34:1]</item>
+        <item quantity="other">[%1$s recent posts#27fad2dd96bc9689952d3a2090ab7189:1]</item>
+    </plurals>
+    <plurals name="barcelona_serp_topic_members_label">
+        <item quantity="one">[%1$s member#18708f22f1efde0f57b614f01f3bc090:1]</item>
+        <item quantity="other">[%1$s members#8ac31753ea82351d06f989eedd6f1dde:1]</item>
+    </plurals>
+    <plurals name="basel_bottom_sheet_social_context_text_multiple_users">
+        <item quantity="one">[&lt;b>%1$s&lt;/b> and %2$s other are on Edits#0824e84cfb10ba6505f54d433bdd364b:1]</item>
+        <item quantity="other">[&lt;b>%1$s&lt;/b> and %2$s others are on Edits#e635676515bb9fe3d95e7cc61ee33789:1]</item>
+    </plurals>
+    <plurals name="basel_trimming_screen_time_ruler_second_label">
+        <item quantity="other">[%1$ds#83aad2db51c28ad2ab67986dedfac91b:1]</item>
+    </plurals>
+    <plurals name="basketball_score_card_points">
+        <item quantity="one">[Point#a55ee3f612ddd9bbb261208cdb86d45f:1]</item>
+        <item quantity="other">[Points#fea5eb0fb1df7d4c3ece57033c35e251:1]</item>
+    </plurals>
+    <plurals name="batch_follow_request_confirmation">
+        <item quantity="one">[%1$s follow request confirmed.#c2df8644b8161666ddfedd6a8720df74:1]</item>
+        <item quantity="other">[%1$s follow requests confirmed.#33f3a6b82dbe8c369987dba53c227876:1]</item>
+    </plurals>
+    <plurals name="batch_follow_request_deleted_confirmation">
+        <item quantity="one">[%1$s follow request deleted.#b42050e220fdeb84e2258bbca1d2272a:1]</item>
+        <item quantity="other">[%1$s follow requests deleted.#688b67b147af08e3a7e78e28a500fc85:1]</item>
+    </plurals>
+    <plurals name="batch_fr_confirmation_failed">
+        <item quantity="one">[Your follow request could not be confirmed right now. Try again later.#b74918b92f32207c6f240f0d45e99143:1]</item>
+        <item quantity="other">[Your follow requests could not be confirmed right now. Try again later.#17686afae6eef1d011043c57a439b317:1]</item>
+    </plurals>
+    <plurals name="batch_fr_deletion_completed">
+        <item quantity="one">[Deleted 1 follow request.#4d700df243f3d82e691b69f76b6f6632:1]</item>
+        <item quantity="other">[Deleted %1$s follow requests.#69323b84c0ddffe87b0e72349f002a54:1]</item>
+    </plurals>
+    <plurals name="batch_fr_deletion_failed">
+        <item quantity="one">[Your follow request could not be deleted right now. Try again later.#3b1d3cbb7e4751c9a249631f38cfa291:1]</item>
+        <item quantity="other">[Your follow requests could not be deleted right now. Try again later.#a25a08c88bac19e40ef74f77b94bb492:1]</item>
+    </plurals>
+    <plurals name="batch_fr_deletion_in_progress">
+        <item quantity="one">[1 follow request is being deleted. This may take a while.#47537dbca96a78b3f54b1921365b723a:1]</item>
+        <item quantity="other">[%1$s follow requests are being deleted. This may take a while.#b12ef579f0f19ba7d761ee5e4c2e53af:1]</item>
+    </plurals>
+    <plurals name="batch_non_recip_follow_failed">
+        <item quantity="one">[Your request to follow back this user has failed. Try again later.#b7870b94e8d340dcb012b0220be0ff10:1]</item>
+        <item quantity="other">[Your request to follow back these users has failed. Try again later.#2c48ec812ba48f8131bb5cdb9b768b8e:1]</item>
+    </plurals>
+    <plurals name="batch_non_recip_remove_failed">
+        <item quantity="one">[Your request to remove this follower has failed. Try again later.#417d020955d63e459e49832afbf58427:1]</item>
+        <item quantity="other">[Your request to remove these followers has failed. Try again later.#6fc8c20880bb1c5e1ad3b3324bcc7ab2:1]</item>
+    </plurals>
+    <plurals name="batch_non_recip_remove_success">
+        <item quantity="one">[Removed 1 follower#2f762a831c89535adc8948ca3c45c594:1]</item>
+        <item quantity="other">[Removed %1$s followers#929008df6377ffcc0d89fd5be7900f2c:1]</item>
+    </plurals>
+    <plurals name="blend_midcard_recommended_for_x_and_n_others">
+        <item quantity="one">[for %1$s and &lt;font face=sans-serif-medium>1 other&lt;/font>#0b14929005ea226cddd5cfc25e2bd2b6:1]</item>
+        <item quantity="other">[for %1$s and &lt;font face=sans-serif-medium>%2$s others&lt;/font>#fdb42e7703aaac4f382656e32f9847c3:1]</item>
+    </plurals>
+    <plurals name="blend_participants_x_y_z_and_n_others">
+        <item quantity="one">[&lt;b>%1$s, %2$s, %3$s&lt;/b> and &lt;b>1 other&lt;/b> joined this blend.#48cfa832bd312885aecd9e29966bd029:1]</item>
+        <item quantity="other">[&lt;b>%1$s, %2$s, %3$s&lt;/b> and &lt;b>%4$s other&lt;/b> joined this blend.#a28284eb8f2989b7746aaab42da314f0:1]</item>
+    </plurals>
+    <plurals name="blend_recommended_for_x_and_n_others">
+        <item quantity="one">[Suggested for %1$s and &lt;font face=sans-serif-medium>1 other&lt;/font>#ad92b09df4f5f259236a85c3cf48e62d:1]</item>
+        <item quantity="other">[Suggested for %1$s and &lt;font face=sans-serif-medium>%2$s others&lt;/font>#4a17fb685bef0d41a656659503a477b1:1]</item>
+    </plurals>
+    <plurals name="blend_recommended_for_x_y_and_n_others">
+        <item quantity="one">[Suggested for %1$s, %2$s and &lt;font face=sans-serif-medium>1 other&lt;/font>#f50c3ccfb9f6a58b2f0c263d320c60f9:1]</item>
+        <item quantity="other">[Suggested for %1$s, %2$s and &lt;font face=sans-serif-medium>%3$s others&lt;/font>#dabb5183f2e3bdb84c8f40afdda7957c:1]</item>
+    </plurals>
+    <plurals name="blend_recommended_for_x_y_z_and_n_others">
+        <item quantity="one">[Suggested for %1$s, %2$s, %3$s and &lt;font face=sans-serif-medium>1 other&lt;/font>#2f729675d0ae26fb2300053fa74dd883:1]</item>
+        <item quantity="other">[Suggested for %1$s, %2$s, %3$s and &lt;font face=sans-serif-medium>%4$s others&lt;/font>#3efb47bcb407866204e9b2af23f5e2de:1]</item>
+    </plurals>
+    <plurals name="block_x_accounts_dialog_body">
+        <item quantity="one">"[You selected 1 account. They won't be able to find your profile, posts or story on Instagram.#5be00774a26cd3665e145d390ffa6a1c:1]"</item>
+        <item quantity="other">"[You selected %1$d accounts. They won't be able to find your profile, posts or story on Instagram.#5f763d9254f3e4fd2b799370e9ad6f28:1]"</item>
+    </plurals>
+    <plurals name="block_x_accounts_dialog_primary_button">
+        <item quantity="one">[Block account#fc6b76423a12aecc9f4dda869ce84dc6:1]</item>
+        <item quantity="other">[Block accounts#5a283ef2adceb7ad4e48c6e94413a6cc:1]</item>
+    </plurals>
+    <plurals name="block_x_accounts_dialog_title">
+        <item quantity="one">[Block 1 account?#6001c30030c20b7bd6feed7acf692b47:1]</item>
+        <item quantity="other">[Block %1$d accounts?#df6966c49973e05e4e7e5d7acabb65de:1]</item>
+    </plurals>
+    <plurals name="bloom_saved_reels_count">
+        <item quantity="one">[%1$d reel#96be298cab08a78bd779e4fde4466597:1]</item>
+        <item quantity="other">[%1$d reels#7319da48ea869406e44ac2543a9f91bd:1]</item>
+    </plurals>
+    <plurals name="bottom_sheet_music_note_save_count">
+        <item quantity="one">[%1$d person added this song to Spotify#10c1556d5fbfbf1b44283032746a21e2:1]</item>
+        <item quantity="other">[%1$d people added this song to Spotify#979e57bbd289c081a9d45f18f8a5b934:1]</item>
+    </plurals>
+    <plurals name="bottom_sheet_spotify_note_save_count">
+        <item quantity="one">[%1$d person added songs from your note to Spotify#0ef21f9d764a106982fe6ff6aa30dad0:1]</item>
+        <item quantity="other">[%1$d people added songs from your note to Spotify#4b988a69773171a5ee3c190d2fad997b:1]</item>
+    </plurals>
+    <plurals name="bugreporter_error_not_enough_characters">
+        <item quantity="one">[Enter a description with at least %1$d character#8b316ac29033f70b9b6dc78b07df11bb:1]</item>
+        <item quantity="other">[Enter a description with at least %1$d characters#e02364f9e0125b79024a2a94eaa75af9:1]</item>
+    </plurals>
+    <plurals name="bugreporter_error_not_enough_words">
+        <item quantity="one">[Please enter a description that has at least %1$d word#67555aa6d9c7e00b9c105bb691598588:1]</item>
+        <item quantity="other">[Please enter a description that has at least %1$d words#faf84e3eb423ab71894a980f97f6518d:1]</item>
+    </plurals>
+    <plurals name="bulk_block_confirmation_toast">
+        <item quantity="one">[Account blocked#fbc5a7402c1558e4444713506a6e139a:1]</item>
+        <item quantity="other">[Accounts blocked#d349b29f2dc0cc32d4ef2550cb382c0f:1]</item>
+    </plurals>
+    <plurals name="carrera_review_interests_add_topics_button">
+        <item quantity="one">[Add %1$d topic#1293242045d808d19a8726dd84f07ad1:1]</item>
+        <item quantity="other">[Add %1$d topics#4be0e3a2cc747936e989fc050d61d56e:1]</item>
+    </plurals>
+    <plurals name="ccp_feed_comments_feedback_for_consumers">
+        <item quantity="one">[%1$s comment from Facebook#3b35f391e9be063e2dc1e8e310f0c518:1]</item>
+        <item quantity="other">[%1$s comments from Facebook#4a154730cefaa7ec179470c7251d85de:1]</item>
+    </plurals>
+    <plurals name="ccp_feed_comments_feedback_for_producers">
+        <item quantity="one">[See %1$s comment from Facebook#015747d2ee923a3ea0f3de3d7fa616d6:1]</item>
+        <item quantity="other">[See %1$s comments from Facebook#5a8827601c4e62647fbca1cbd38a39e0:1]</item>
+    </plurals>
+    <plurals name="ccp_feed_likes_and_reaction_feedback_for_consumers">
+        <item quantity="one">[%1$s reaction from Facebook#c9b4fcc911a10b35fbdb9ae83b10616c:1]</item>
+        <item quantity="other">[%1$s reactions from Facebook#7e0f3eddfa0d8eb120486258e82d441c:1]</item>
+    </plurals>
+    <plurals name="ccp_feed_likes_and_reaction_feedback_for_producers">
+        <item quantity="one">[See %1$s reaction from Facebook#72786274189e631e9a99395a6dc3fe8f:1]</item>
+        <item quantity="other">[See %1$s reactions from Facebook#cf59ece8112ce3a66e2bd29c1fcec0b2:1]</item>
+    </plurals>
+    <plurals name="channel_label">
+        <item quantity="one">[Channel#2a951580d4737d41ca0f02c97e590641:1]</item>
+        <item quantity="other">[Channels#a34b762866e9d8a1ee6b9d62073dceb6:1]</item>
+    </plurals>
+    <plurals name="channel_performance_recommended_actions_weekly_goal_completed_subtitle">
+        <item quantity="one">[You completed everything this week. Come back in %1$s day for new recommended actions.#680a9a7b5101997b25d53aa12c8b37df:1]</item>
+        <item quantity="other">[You completed everything this week. Come back in %1$s days for new recommended actions.#b9c773a1fdc9e9a729778299a2b88dc6:1]</item>
+    </plurals>
+    <plurals name="channels_context_line">
+        <item quantity="one">[%1$s • %2$s member#a1aaa5aa839e83377bd59ef0db3d9824:1]</item>
+        <item quantity="other">[%1$s • %2$s members#03a1cf7f871fd9ce4a916fbe5ed9b86a:1]</item>
+    </plurals>
+    <plurals name="channels_context_line_without_type">
+        <item quantity="one">[%1$s member#d71f7f0ad9180f27a40158cf25faf084:1]</item>
+        <item quantity="other">[%1$s members#8398dea3c76f5aa1accd09c656a320f7:1]</item>
+    </plurals>
+    <plurals name="chat_badge">
+        <item quantity="one">[1 chat#a2ed79eb1ed05fe89e467c4228e6d053:1]</item>
+        <item quantity="other">[%1$d chats#11542f06564b88c1af47296a32d392f9:1]</item>
+    </plurals>
+    <plurals name="clips_follow_prompt_followed_by_others_you_know">
+        <item quantity="one">[Followed by &lt;font face=sans-serif-medium>%1$s other&lt;/font> you know#010ff4cdd0d8f7d920c8e61522984de8:1]</item>
+        <item quantity="other">[Followed by &lt;font face=sans-serif-medium>%1$s others&lt;/font> you know#02345e1594b2de9f0e3d4f3b92c3486e:1]</item>
+    </plurals>
+    <plurals name="clips_follow_prompt_mutuals">
+        <item quantity="one">[%1$s mutual#69b6fe50cc2093847f603f05f5b67c67:1]</item>
+        <item quantity="other">[%1$s mutuals#ac35939e2ff1a20634121cf67506a6eb:1]</item>
+    </plurals>
+    <plurals name="clips_hidden_products_attribution_text">
+        <item quantity="one">[%1$d product hidden#42b5589524495a94ccb1b4974d15a1de:1]</item>
+        <item quantity="other">[%1$d products hidden#5fbd09b90796edf4ed5b7dbe8306a1cd:1]</item>
+    </plurals>
+    <plurals name="clips_only_preloading_suggested_fix">
+        <item quantity="one">[1 suggested fix#b5b22b13978560d338a95b142b0405e8:1]</item>
+        <item quantity="other">[%1$d suggested fixes#2bfe6da18b71eee42ca5b13b65713f11:1]</item>
+    </plurals>
+    <plurals name="clips_question_sticker_response_count_text">
+        <item quantity="one">[%1$d response#315b6414636f54a3e615a342be584cdd:1]</item>
+        <item quantity="other">[%1$d responses#829011a0675a2f2fe09ea8fdb45c8bc5:1]</item>
+    </plurals>
+    <plurals name="clips_reshare_series_episode_count">
+        <item quantity="one">[%1$d episode#f5e83231d92814b8a350d553e7bb8082:1]</item>
+        <item quantity="other">[%1$d episodes#1b98b152c29e980478d3848753e2ee76:1]</item>
+    </plurals>
+    <plurals name="clips_snippets_attribution_label">
+        <item quantity="one">[Elements from {username1}#00609d5a9404ece3b96a80935e6e97cc:1]</item>
+        <item quantity="other">[Elements from {username1} and {count} others#707b95619dca881ff4884a027e8130f1:1]</item>
+    </plurals>
+    <plurals name="clips_timeline_auto_mix_clips_remaining">
+        <item quantity="one">[%1$s clip remaining#8856017ada94fce0d1e49dc0caca007e:1]</item>
+        <item quantity="other">[%1$s clips remaining#230adc87560c2592378ac02176ee3acf:1]</item>
+    </plurals>
+    <plurals name="clips_timeline_auto_mix_completed_toast">
+        <item quantity="one">[Audio updated on %1$d clip#94af269b4e6e30ac8c17b616586427f1:1]</item>
+        <item quantity="other">[Audio updated on %1$d clips#cbd667ac9dd6cfe7bc31212aaf95c44a:1]</item>
+    </plurals>
+    <plurals name="clips_timeline_auto_mix_sheet_adjust_volume">
+        <item quantity="one">[Adjust volume on %1$d clip#28b2aac6c2a2811881578d2f80d8b384:1]</item>
+        <item quantity="other">[Adjust volume on %1$d clips#5898803a6ba362ae08d875ce16d0398c:1]</item>
+    </plurals>
+    <plurals name="clips_timeline_auto_mix_sheet_remove_noise">
+        <item quantity="one">[Remove noise on %1$d clip#9d481511eb29257f838fe2cf9fcbde5b:1]</item>
+        <item quantity="other">[Remove noise on %1$d clips#509bf2e55c618c6e40c0933a28eeae12:1]</item>
+    </plurals>
+    <plurals name="clips_timeline_block_pick_count_msg">
+        <item quantity="one">[Pick %1$d item to use this combo#978e33b551cb49cd1e854bd446c576ab:1]</item>
+        <item quantity="other">[Pick %1$d items to use this combo#4a621cac2ca92138fb7e02a3afc6e6c9:1]</item>
+    </plurals>
+    <plurals name="clips_timeline_bottomsheet_suggested_fix">
+        <item quantity="one">[%1$s suggested fix#7be3f3dddc8317e43aedfeb4eefb515a:1]</item>
+        <item quantity="other">[%1$s suggested fixes#58b4aeffa284b7f6dc30901ad11f67f2:1]</item>
+    </plurals>
+    <plurals name="clips_watch_full_video_view_count">
+        <item quantity="one">[%1$s view#74607041bd092477812a91468f2ed689:1]</item>
+        <item quantity="other">[%1$s views#40687a9bc65b8b6fb923eb814d63223c:1]</item>
+    </plurals>
+    <plurals name="collaborators_and_n_others">
+        <item quantity="one">[and &lt;b>%1$s %2$sother&lt;/b>#81beab1687d6f029eec5b3bd53d19cb7:1]</item>
+        <item quantity="other">[and &lt;b>%1$s %2$sothers&lt;/b>#f1910ad3098089d86d97052aa8e2db8a:1]</item>
+    </plurals>
+    <plurals name="collaborators_w_and_n_others">
+        <item quantity="one">[%1$s and &lt;b>%2$s %3$sother&lt;/b>#c9a00f281bbfe6d1ab6e285ac5ca478a:1]</item>
+        <item quantity="other">[%1$s and &lt;b>%2$s %3$sothers&lt;/b>#def1d202894920c81d9b9019299f561e:1]</item>
+    </plurals>
+    <plurals name="collection_post_count">
+        <item quantity="one">[1 post#b816572a1a23ba7fd73839ac4ec61081:1]</item>
+        <item quantity="other">[%1$d posts#470c091d43cd6a4317e36d16856592d0:1]</item>
+    </plurals>
+    <plurals name="comment_badge">
+        <item quantity="one">[1 comment#df26cfe9f5f8a2f0076434521c4423e2:1]</item>
+        <item quantity="other">[%1$d comments#e57c8e78af59f92fb0675fed8e44613e:1]</item>
+    </plurals>
+    <plurals name="comment_prompt_interactive_cta_reply_count">
+        <item quantity="one">[%1$s reply#40c58af26bc366040aab8dee9fba85db:1]</item>
+        <item quantity="other">[%1$s replies#c71c0aaa309e786b7a747b1ddda1ea67:1]</item>
+    </plurals>
+    <plurals name="comment_prompt_reply_count">
+        <item quantity="one">[Reply · %1$s reply#55d8631ffd4f0c06e5f20da457da92d1:1]</item>
+        <item quantity="other">[Reply · %1$s replies#47a42cbd3660d335f1784306b33c7120:1]</item>
+    </plurals>
+    <plurals name="commented_by_x_and_n_others">
+        <item quantity="one">[%1$s and &lt;b>1 other&lt;/b> commented#a93c924bfdc27865ae17bc50721024df:1]</item>
+        <item quantity="other">[%1$s and &lt;b>%2$s others&lt;/b> commented#f99b41f8fddae3907855742294c36a31:1]</item>
+    </plurals>
+    <plurals name="commented_by_x_y_z_and_n_others">
+        <item quantity="one">[%1$s, %2$s, %3$s and &lt;b>1 other&lt;/b> commented#dbc378503e5f6574d5d830617ce4979e:1]</item>
+        <item quantity="other">[%1$s, %2$s, %3$s and &lt;b>%4$s others&lt;/b> commented#f2d62fd3dc67996971665e1e1662298c:1]</item>
+    </plurals>
+    <plurals name="commerce_page_free_returns_within_days">
+        <item quantity="one">[&lt;b>Free returns&lt;/b> within %1$d day#099025d89a3cbac9e4847a810c3c8c9d:1]</item>
+        <item quantity="other">[&lt;b>Free returns&lt;/b> within %1$d days#bdde3c739324b6905c0b39d2a549adc2:1]</item>
+    </plurals>
+    <plurals name="commerce_page_grid_tile_color_count">
+        <item quantity="one">[%1$d color#54b8800cc05a5f42a60ef5b97035c6f6:1]</item>
+        <item quantity="other">[%1$d colors#83ea02ab5433ea744abb2fd715bf3e01:1]</item>
+    </plurals>
+    <plurals name="commerce_page_merchant_follower_count">
+        <item quantity="one">[· %1$s follower#4431cfd1c0e2b83348774599a0cb5ee2:1]</item>
+        <item quantity="other">[· %1$s followers#dc93a5241738809e59e2d664e0365441:1]</item>
+    </plurals>
+    <plurals name="commerce_page_promo_ends_in_days">
+        <item quantity="one">[Ends in %1$d day#9fa3262ef23cdf0bce8b37d98ab1808f:1]</item>
+        <item quantity="other">[Ends in %1$d days#8f9d8fb1250821c97bb9ac8f5ffa68ba:1]</item>
+    </plurals>
+    <plurals name="commerce_page_reviews_count">
+        <item quantity="one">[%1$d review#68bd522caed228a85c9d9865469ee6a7:1]</item>
+        <item quantity="other">[%1$d reviews#77d71ead1e5e452ab06c61e23484c146:1]</item>
+    </plurals>
+    <plurals name="commerce_page_reviews_star_count">
+        <item quantity="one">[%1$d star#ccdfdd1c578488c12534af3bd15c33a6:1]</item>
+        <item quantity="other">[%1$d stars#4e45b7a93458a30bc34e33dadab3848c:1]</item>
+    </plurals>
+    <plurals name="commerce_page_seller_follower_count">
+        <item quantity="one">[%1$s follower#ceb839affe0ee27fc0aa4ad92e9b02d7:1]</item>
+        <item quantity="other">[%1$s followers#4888287142b5ba8262c9a96afc6392c6:1]</item>
+    </plurals>
+    <plurals name="countdown_sticker_day">
+        <item quantity="one">[day#e40c92dad9f53409c4f9dc48264bf2a3:1]</item>
+        <item quantity="other">[days#ef4cba8362cfa03a186a1ff041fa14db:1]</item>
+    </plurals>
+    <plurals name="countdown_sticker_hour">
+        <item quantity="one">[hour#45b1051e26ae7705b5bb2c1f342354bf:1]</item>
+        <item quantity="other">[hours#fafe714a6dd5b6dd2284cb72a8e347af:1]</item>
+    </plurals>
+    <plurals name="countdown_sticker_minute">
+        <item quantity="one">[minute#85f0813b1a0a3d9219b3c5491dcbb77b:1]</item>
+        <item quantity="other">[minutes#79972535135d934cf4c7831471ded7ce:1]</item>
+    </plurals>
+    <plurals name="countdown_sticker_month">
+        <item quantity="one">[month#1bbe2f3135fe872e5ac74ea1441ae03e:1]</item>
+        <item quantity="other">[months#bc058df6f51469110dbe814a3c50f998:1]</item>
+    </plurals>
+    <plurals name="countdown_sticker_second">
+        <item quantity="one">[second#513e9a5f3fe57554a873009a327ffe25:1]</item>
+        <item quantity="other">[seconds#ceb1cd42311778f72f81c1cc40faf737:1]</item>
+    </plurals>
+    <plurals name="countdown_timer_days_remaining">
+        <item quantity="one">[Ends in %1$d day#39ee2a97b425343f00cace1419877680:1]</item>
+        <item quantity="other">[Ends in %1$d days#bbe2337a968475504c5a3a646ed187ec:1]</item>
+    </plurals>
+    <plurals name="cutout_anything_sticker_not_saved_due_to_max_saved_limit_description">
+        <item quantity="one">[You can only save %1$s custom sticker#fb5497e7de315251762ef092e35c4685:1]</item>
+        <item quantity="other">[You can only save %1$s custom stickers#b3f27331f1553981cfc7b69b483e88ff:1]</item>
+    </plurals>
+    <plurals name="cutouts_multi_attribution_sheet_option">
+        <item quantity="one">[View cutout sticker#79bf4a0af3f9206bb5ed04d4ee01731f:1]</item>
+        <item quantity="other">[View cutout stickers#60273647a898ae9d8f6a99021b99faad:1]</item>
+    </plurals>
+    <plurals name="desktop_browser_tasks_count">
+        <item quantity="one">[%1$d browser task#719576175dee80336f7cf3c200daff85:1]</item>
+        <item quantity="other">[%1$d browser tasks#77a31e12b5fba81c91c0d1962fc310ff:1]</item>
+    </plurals>
+    <plurals name="dialog_user_bulk_unblocked_title">
+        <item quantity="one">[%1$d account is unblocked#abcd2678483ab6d3bcd6f07043fedf0d:1]</item>
+        <item quantity="other">[%1$d accounts are unblocked#bbd28055c9379bb42f171c1cea2c65cb:1]</item>
+    </plurals>
+    <plurals name="direct_activity_indicator_seen_by_count">
+        <item quantity="one">[Seen by %1$s#0dc206403009f98e2a288ffab7c3d924:1]</item>
+        <item quantity="other">[Seen by %1$s#43ba3b4b56b598c8dda58dcc3e0811eb:1]</item>
+    </plurals>
+    <plurals name="direct_add_member_dialog_message_without_all">
+        <item quantity="one">[%1$s will see previous messages from this conversation.#f3432927b901ba619b7128949c64c03c:1]</item>
+        <item quantity="other">[They will see previous messages from this conversation.#7c423a267dd5239d5e602e1a288f44db:1]</item>
+    </plurals>
+    <plurals name="direct_blocked_users_in_channel_title">
+        <item quantity="one">[Someone you blocked is in this channel#8f86c05a0cbf75c367ddbcbce295b46f:1]</item>
+        <item quantity="other">[%1$d accounts you blocked are in this channel#67778dd50024fd5c9c31764100dbcfb0:1]</item>
+    </plurals>
+    <plurals name="direct_blocked_users_in_community_chat_title">
+        <item quantity="one">[Someone you blocked is in this chat#ef059804e61488bd5bbb406c69748049:1]</item>
+        <item quantity="other">[%1$d accounts you blocked are in this chat#2dd97ad17b231d2994b7c76bd122927f:1]</item>
+    </plurals>
+    <plurals name="direct_blocked_users_in_group_title">
+        <item quantity="one">[Someone you blocked is in this chat#e51d235af829700a28e96e29ff86ed91:1]</item>
+        <item quantity="other">[%1$d accounts you blocked are in this chat#a57b504ef434c129ed18e43d86bb6a44:1]</item>
+    </plurals>
+    <plurals name="direct_broadcast_chats_max_collaborators_message">
+        <item quantity="one">[You can only have %1$d collaborator in a channel at a time.#5fba7d9772290837dd3fd758d29ac471:1]</item>
+        <item quantity="other">[You can only have %1$d collaborators in a channel at a time.#83c161d6af631b995fc85ed40797ba54:1]</item>
+    </plurals>
+    <plurals name="direct_community_chat_join_requests">
+        <item quantity="one">[Request to join chat (%1$s)#96b9cc269e490d5612c5b7f250dd44bd:1]</item>
+        <item quantity="other">[Requests to join chat (%1$s)#6001c062e03b8a8f1e20d6ed06a5ee94:1]</item>
+    </plurals>
+    <plurals name="direct_community_chat_sticker_subtitle">
+        <item quantity="one">[Community chat • %1$s member#2622c77f0187982e3a50089a2349620e:1]</item>
+        <item quantity="other">[Community chat • %1$s members#971a554cb1dadc8c597cdf7772f08ad2:1]</item>
+    </plurals>
+    <plurals name="direct_community_chat_waitlist">
+        <item quantity="one">[Waitlist (%1$s)#d28bc697bcd7c24ccc0d558831c2240a:1]</item>
+        <item quantity="other">[Waitlist (%1$s)#16f65933cb8ab1113b3a2190ab071d07:1]</item>
+    </plurals>
+    <plurals name="direct_cutout_stickers_deletion_dialog_message">
+        <item quantity="one">"[Any reels and stories that others created with this sticker will be deleted. Reels and stories you created will not be deleted but you won't be able to access or use this sticker again.#fdf98dd0b87b459d60a441f700579fb8:1]"</item>
+        <item quantity="other">"[Any reels and stories that others created with these stickers will be deleted. Reels and stories you created will not be deleted but you won't be able to access or use these stickers again.#5799e250278583a3c057238995694a7e:1]"</item>
+    </plurals>
+    <plurals name="direct_cutout_stickers_deletion_dialog_title">
+        <item quantity="one">[Delete sticker?#cfa903e49bf56eedeb6998441cca7bf3:1]</item>
+        <item quantity="other">[Delete %1$d stickers?#a106f6ef48b961769c9d6a9808903b35:1]</item>
+    </plurals>
+    <plurals name="direct_cutout_stickers_deletion_failed">
+        <item quantity="one">"[Couldn't delete %1$d sticker. Try again.#0329ab5f4aa4a496b889963a8f68ab13:1]"</item>
+        <item quantity="other">"[Couldn't delete %1$d stickers. Try again.#ddedd587b456c27977910d33e36a3b31:1]"</item>
+    </plurals>
+    <plurals name="direct_delete_message_toast">
+        <item quantity="one">[%1$d message deleted for you.#f4876341d2607ea804d76f27a4a31e7c:1]</item>
+        <item quantity="other">[%1$d messages deleted for you.#cd91004eae6476fad1cd787ed36a162c:1]</item>
+    </plurals>
+    <plurals name="direct_digest_is_active_x_hours_ago">
+        <item quantity="one">[Active 1h ago#a84bf9b9d59f675461dc2aa9f108d9f1:1]</item>
+        <item quantity="other">[Active %1$dh ago#30570390ad17fd9584bf968217af0488:1]</item>
+    </plurals>
+    <plurals name="direct_digest_is_active_x_mins_ago">
+        <item quantity="one">[Active 1m ago#a5ba814c9093bfdf2bf4fb9b195db5cb:1]</item>
+        <item quantity="other">[Active %1$dm ago#f70cbb98028c1fbc2d2fe25bb343ea1e:1]</item>
+    </plurals>
+    <plurals name="direct_faq_import_bottom_button_footer">
+        <item quantity="one">[Select up to 1 question#b3fa34861a8b3592b84a8ee4e8c2d695:1]</item>
+        <item quantity="other">[Select up to %1$d questions#85cdc01e664ca5b7286a045680ce6f42:1]</item>
+    </plurals>
+    <plurals name="direct_faq_import_max_limit_reached_message">
+        <item quantity="one">"[You can't import more than 1 question#f73355dc7dc02d149579cfad2c6688f1:1]"</item>
+        <item quantity="other">"[You can't import more than %1$d questions#cee3e586cbfc2d59b6de5aae10523daf:1]"</item>
+    </plurals>
+    <plurals name="direct_feature_limits_blocked_composer_title_days">
+        <item quantity="one">"[You Can't Send Messages for %1$s Day#8e1aced0366e50ced3c136235b3a3507:1]"</item>
+        <item quantity="other">"[You Can't Send Messages for %1$s Days#d2c43a5fcbf65eaecf672678bb0a3953:1]"</item>
+    </plurals>
+    <plurals name="direct_feature_limits_blocked_composer_title_hours">
+        <item quantity="one">"[You Can't Send Messages for %1$s Hour#151a4fb5c8a710dbb23398a746c5a3b6:1]"</item>
+        <item quantity="other">"[You Can't Send Messages for %1$s Hours#398556672b1c6acf0588347ea078e33a:1]"</item>
+    </plurals>
+    <plurals name="direct_fragment_broadcast_chats_members_subtitle">
+        <item quantity="one">[%1$s member#4f6488173c13f16d35fa8190139885ff:1]</item>
+        <item quantity="other">[%1$s members#f36364d65f8c08d55e108241710a1c52:1]</item>
+    </plurals>
+    <plurals name="direct_frequently_asked_questions_headline_in_feed">
+        <item quantity="one">[Frequently asked question#4e3f5018f92f52ba1edb969f6c8dc698:1]</item>
+        <item quantity="other">[Frequently asked questions#69c30539de5e95cfae5a3e315b168266:1]</item>
+    </plurals>
+    <plurals name="direct_inbox_discovery_channels_custom_snippet_social_context">
+        <item quantity="one">[Joined by %1$s + 1 member#9529274ce12e48d7c68dcfdaa0c483e8:1]</item>
+        <item quantity="other">[Joined by %1$s + %2$s members#c14bdc11afb81f9e68ec8e20343accea:1]</item>
+    </plurals>
+    <plurals name="direct_max_recipients_reached_body">
+        <item quantity="other">[The total number of people who can be in a group is %1$s. Please limit the number of people to %1$s, including yourself, to finish creating this group.#4ba936225f325b243bb115b13cd2f6a8:1]</item>
+    </plurals>
+    <plurals name="direct_media_composer_send_button_description">
+        <item quantity="one">[Send#fba9b3159d16ed78ad829919f4e1dbfe:1]</item>
+        <item quantity="other">[Send %1$s#46dcf3fcdbb9eea1fc58d3f1363ea4d5:1]</item>
+    </plurals>
+    <plurals name="direct_members_with_count_in_community_chat">
+        <item quantity="one">[Member (%1$s)#d808b312a9605265056a33be96fa420f:1]</item>
+        <item quantity="other">[Members (%1$s)#d79256cbab79baec4bc0876ccb080870:1]</item>
+    </plurals>
+    <plurals name="direct_message_pending_secondary_title">
+        <item quantity="one">[Expires in %1$s day#2360db408693728019292f865e9f760c:1]</item>
+        <item quantity="other">[Expires in %1$s days#d550083c6a838d542e87ba66c6a898f9:1]</item>
+    </plurals>
+    <plurals name="direct_messages">
+        <item quantity="one">[1 message#531a2104b2418e296f0a9098aa791874:1]</item>
+        <item quantity="other">[%1$d messages#eaf0290d45aff1ca0ba350672d2f5e84:1]</item>
+    </plurals>
+    <plurals name="direct_notification_summary_more_messages">
+        <item quantity="one">[%1$d more message#76814fead229cb4fd4b6a0f6f0c8c203:1]</item>
+        <item quantity="other">[%1$d more messages#d00ceb6958b9d77dd418e3fea127a53b:1]</item>
+    </plurals>
+    <plurals name="direct_pending_group_messages_banner_expired">
+        <item quantity="one">"[%1$s was removed because they didn't follow you within 7 days of being added.#7c8c8f7c3cde52c8a19b183ac4804682:1]"</item>
+        <item quantity="other">"[%1$s were removed because they didn't follow you within 7 days of being added.#76cbe73243d27417920cd96547276158:1]"</item>
+    </plurals>
+    <plurals name="direct_pending_group_messages_banner_pending">
+        <item quantity="one">"[%1$s is pending. They'll be removed in 7 days if they don't follow you. It may help to follow them.#310fb39842f57f50eba35a02794192e4:1]"</item>
+        <item quantity="other">"[%1$s are pending. They'll be removed in 7 days if they don't follow you. It may help to follow them.#6f1cb7ec7f70fbffad4a4ac0b6b847e1:1]"</item>
+    </plurals>
+    <plurals name="direct_pending_requests_action_bar">
+        <item quantity="one">[%1$d request#db7049e3e2c5592f964550c11ccfe673:1]</item>
+        <item quantity="other">[%1$d requests#6317c8ed1723cc1984ac9edb0ae59b9e:1]</item>
+    </plurals>
+    <plurals name="direct_permissions_choice_delete_revamp_bottom_sheet_body">
+        <item quantity="one">[You can also hide new messages in this chat by automatically sending them to the hidden requests folder.#4cbc232126750a44f6c02597e63a2acb:1]</item>
+        <item quantity="other">[You can also hide new messages in these chats by automatically sending them to the hidden requests folder.#9d172bd907e973391ab354c9cfa1756e:1]</item>
+    </plurals>
+    <plurals name="direct_permissions_choice_delete_revamp_bottom_sheet_body_spam">
+        <item quantity="one">[You can also hide new messages in this chat by automatically sending them to the spam folder.#8270bcd6f47df77c6d61bd37b66dc617:1]</item>
+        <item quantity="other">[You can also hide new messages in these chats by automatically sending them to the spam folder.#11e9b05e05b6b869ed45821582890cc4:1]</item>
+    </plurals>
+    <plurals name="direct_permissions_choice_delete_revamp_bottom_sheet_title">
+        <item quantity="one">[Delete message request?#b6c94b88b6768c5bcfeb175076142551:1]</item>
+        <item quantity="other">[Delete message requests?#5ddadc1913ec384ce5c1f7122f6cb437:1]</item>
+    </plurals>
+    <plurals name="direct_permissions_choice_delete_x_chats">
+        <item quantity="one">[Permanently delete chat?#59362d3ae75fc5e6104ee9bd2e396234:1]</item>
+        <item quantity="other">[Permanently delete %1$d chats?#e82aee72cf8c09789e53c96315cd2fbd:1]</item>
+    </plurals>
+    <plurals name="direct_permissions_inviter_follower_count_with_string_parameter">
+        <item quantity="one">[1 follower#b163f2ca80e73b1c71df5d312347a40b:1]</item>
+        <item quantity="other">[%1$s followers#58112075c0540ec189d81e923b6487c3:1]</item>
+    </plurals>
+    <plurals name="direct_poll_message_total_votes_text">
+        <item quantity="one">[%1$s vote#c5684a3a7150c504bb32b06ebb84c1ce:1]</item>
+        <item quantity="other">[%1$s votes#b216ce52e5f1cae2c0da641e5a751642:1]</item>
+    </plurals>
+    <plurals name="direct_scheduled_message_bar_header">
+        <item quantity="one">[%1$d scheduled message#5cfbb640e980ab087c71ef45cf7ea0f2:1]</item>
+        <item quantity="other">[%1$d scheduled messages#c3ec04fab3fe59f0d775114f593b8cb1:1]</item>
+    </plurals>
+    <plurals name="direct_search_see_all_threads">
+        <item quantity="one">[See all %1$d#0c805ba51710a06166cee6b40d13a6d9:1]</item>
+        <item quantity="other">[See all %1$d#94f21ac8b53f558036ef24a5452d0f93:1]</item>
+    </plurals>
+    <plurals name="direct_thread_agents_requests_title">
+        <item quantity="other">[Requests for Muses to join (%1$d)#89ed8c29dc3c463ab33a2a81c4c641f8:1]</item>
+    </plurals>
+    <plurals name="direct_thread_agents_section_title">
+        <item quantity="one">[Muse agents (%1$d)#2f14534024f5070766f506ecbe34d65d:1]</item>
+        <item quantity="other">[Muse agents (%1$d)#8a6942f294908762a3f4c9edbc51f584:1]</item>
+    </plurals>
+    <plurals name="direct_thread_n_new_messages">
+        <item quantity="one">[1 new message#0fb0812720d600c1376fc71f04b3a1d9:1]</item>
+        <item quantity="other">[%1$d new messages#887d86215d4482a09f289b7ea626104a:1]</item>
+    </plurals>
+    <plurals name="direct_thread_n_unwatched_reels">
+        <item quantity="one">[1 unwatched reel#052a3c830bee2b0333b292fdf8b9c018:1]</item>
+        <item quantity="other">[%1$d unwatched reels#a5359767825662add35d1a247e481a04:1]</item>
+    </plurals>
+    <plurals name="direct_threads">
+        <item quantity="one">[1 chat#7e34d4ea601ab887ed1556f3816f837e:1]</item>
+        <item quantity="other">[%1$d chats#c7535bd3ca2b348631fd2786c603f33a:1]</item>
+    </plurals>
+    <plurals name="direct_welcome_message_edit_character_limit_reached_error">
+        <item quantity="one">[The welcome message is limited to 1 character.#feea68da22fc36287958192fe5949830:1]</item>
+        <item quantity="other">[The welcome message is limited to %1$d characters.#e4aef34c46c51f87af6f0292443bcbfa:1]</item>
+    </plurals>
+    <plurals name="distribution_chart_views_text">
+        <item quantity="one">[%1$s view#544974b1aee8a644580d42f4a407086a:1]</item>
+        <item quantity="other">[%1$s views#b3984f7853aebb9f2bfbf148ee82bad1:1]</item>
+    </plurals>
+    <plurals name="dmm_after_viewed_action_log_turn_on_message_expiration_duration_days_for_after_send_messages">
+        <item quantity="one">"[New messages will disappear %1$d day after they're sent.#9eb728dc546c318d2ca3a45a55393af2:1]"</item>
+        <item quantity="other">"[New messages will disappear %1$d days after they're sent.#e51be6a78901077ab363f48d5789177e:1]"</item>
+    </plurals>
+    <plurals name="dmm_after_viewed_action_log_turn_on_message_expiration_duration_days_for_after_viewed_messages">
+        <item quantity="one">[New messages and reactions will disappear %1$d day after everyone has seen them.#791b2ca8f56aebb3dbcb8191820f9c89:1]</item>
+        <item quantity="other">[New messages and reactions will disappear %1$d days after everyone has seen them.#632013a3a648331263d0ac10d857b9dd:1]</item>
+    </plurals>
+    <plurals name="dmm_after_viewed_action_log_turn_on_message_expiration_duration_hours_for_after_send_messages">
+        <item quantity="one">"[New messages will disappear %1$d hour after they're sent.#f91e63e73a519236e435b69d24a2e2b6:1]"</item>
+        <item quantity="other">"[New messages will disappear %1$d hours after they're sent.#e0cc8d0d83637aa1f2590a0df5515f1b:1]"</item>
+    </plurals>
+    <plurals name="dmm_after_viewed_action_log_turn_on_message_expiration_duration_hours_for_after_viewed_messages">
+        <item quantity="one">[New messages and reactions will disappear %1$d hour after everyone has seen them.#a966952efdbe6f56169593ff17f5e2ba:1]</item>
+        <item quantity="other">[New messages and reactions will disappear %1$d hours after everyone has seen them.#f4eb7c1d5a3c39d115559377703ed7ac:1]</item>
+    </plurals>
+    <plurals name="dmm_after_viewed_action_log_turn_on_message_expiration_duration_minutes_for_after_send_messages">
+        <item quantity="one">"[New messages will disappear %1$d minute after they're sent.#52aa819b63b77071ec874ddb682c4b1f:1]"</item>
+        <item quantity="other">"[New messages will disappear %1$d minutes after they're sent.#877526bbedf712812dd1c996dbcb61dd:1]"</item>
+    </plurals>
+    <plurals name="dmm_after_viewed_action_log_turn_on_message_expiration_duration_minutes_for_after_viewed_messages">
+        <item quantity="one">[New messages and reactions will disappear %1$d minute after everyone has seen them.#1d418e017bc24050230b0da15909c8a4:1]</item>
+        <item quantity="other">[New messages and reactions will disappear %1$d minutes after everyone has seen them.#d166732238324871fde54f85085154e9:1]</item>
+    </plurals>
+    <plurals name="dmm_after_viewed_action_log_turn_on_message_expiration_duration_seconds_for_after_send_messages">
+        <item quantity="one">"[New messages will disappear %1$d second after they're sent.#835095df4faa75d8f0ffef8e8296d571:1]"</item>
+        <item quantity="other">"[New messages will disappear %1$d seconds after they're sent.#350ebacfe8576e0948bd0d1c9d19727e:1]"</item>
+    </plurals>
+    <plurals name="dmm_after_viewed_action_log_turn_on_message_expiration_duration_seconds_for_after_viewed_messages">
+        <item quantity="one">[New messages and reactions will disappear %1$d second after everyone has seen them.#b52f4ee85eb9d204a9d8b88696230d9f:1]</item>
+        <item quantity="other">[New messages and reactions will disappear %1$d seconds after everyone has seen them.#3877c08bb24729e8996c341dd9a4280c:1]</item>
+    </plurals>
+    <plurals name="ends_in">
+        <item quantity="one">[Ends in %1$s#1906bf390cfe763033407d4deefa416f:1]</item>
+        <item quantity="other">[Ends in %1$s#05cfafa10c7072e39d2ba52ceb0bd9c9:1]</item>
+    </plurals>
+    <plurals name="ends_on">
+        <item quantity="one">[Ends on %1$s#4369901f17071edfbb06d21b976015d8:1]</item>
+        <item quantity="other">[Ends on %1$s#cdf28a69df3e41563a1286b87fc79620:1]</item>
+    </plurals>
+    <plurals name="event_join_requests_banner_body">
+        <item quantity="one">[%1$d request to join this group chat.#16b3029d9a3db33423b278c929ffe79d:1]</item>
+        <item quantity="other">[%1$d requests to join this group chat.#f64949e7a389a1a6a2737643c874cf74:1]</item>
+    </plurals>
+    <plurals name="feed_products_hidden_row">
+        <item quantity="one">[%1$d product hidden from this post#2ff0f176b46098b28a252353feb4b5d0:1]</item>
+        <item quantity="other">[%1$d products hidden from this post#2e913d6edcd9da2601b3af69972d5a5c:1]</item>
+    </plurals>
+    <plurals name="feed_shopping_pill_shop_products">
+        <item quantity="one">[Shop product#ad8aedf5461db2d2f0d636957c68cd3f:1]</item>
+        <item quantity="other">[Shop products#d132090518b7549297ade37caa9a1ad4:1]</item>
+    </plurals>
+    <plurals name="find_similar_detected_products">
+        <item quantity="one">[%1$d product detected#16b3fa3d27553f23c221a2496a75db1e:1]</item>
+        <item quantity="other">[%1$d products detected#5274cda294ee33e9a2fdbea558c78fa1:1]</item>
+    </plurals>
+    <plurals name="follow_badge">
+        <item quantity="one">[1 follow#ef5db730c5e74a77f85d90dbb943f53d:1]</item>
+        <item quantity="other">[%1$d follows#1be58af000e57510e49a62057bcafde0:1]</item>
+    </plurals>
+    <plurals name="follow_count">
+        <item quantity="one">[1 follow#eed6dc286423c12f5a8289da235dc0be:1]</item>
+        <item quantity="other">[%1$d follows#412d2d7808cdf4e8f248f34b6e5eb541:1]</item>
+    </plurals>
+    <plurals name="followed_by_x_and_n_others">
+        <item quantity="one">[Followed by %1$s and &lt;font face=sans-serif-medium>1 other&lt;/font>#3d42d72e9d5f51826432a5261f3d8421:1]</item>
+        <item quantity="other">[Followed by %1$s and &lt;font face=sans-serif-medium>%2$s others&lt;/font>#b045402a6e1dfa2d4d65c20568670785:1]</item>
+    </plurals>
+    <plurals name="followed_by_x_plus_n">
+        <item quantity="one">[Followed by %1$s +1#682efbea0393a8ff814e50382fcf0300:1]</item>
+        <item quantity="other">[Followed by %1$s +%2$s#b5a2421ca137caa83931c75583f8d66c:1]</item>
+    </plurals>
+    <plurals name="followed_by_x_plus_n_others">
+        <item quantity="one">[Followed by %1$s&lt;font face=sans-serif-medium> +1 other&lt;/font>#2626f2961f09891c4d3807b4fe7ef30e:1]</item>
+        <item quantity="other">[Followed by %1$s&lt;font face=sans-serif-medium> +%2$s others&lt;/font>#1015c3cea9dde227ac0e718285b4993e:1]</item>
+    </plurals>
+    <plurals name="followed_by_x_y_and_n_others">
+        <item quantity="one">[Followed by %1$s, %2$s and &lt;font face=sans-serif-medium>1 other&lt;/font>#1c631901168ca0ee45a577208cf08834:1]</item>
+        <item quantity="other">[Followed by %1$s, %2$s and &lt;font face=sans-serif-medium>%3$s others&lt;/font>#c0148960a0871ed5991ee12939fa3c81:1]</item>
+    </plurals>
+    <plurals name="followed_by_x_y_z_and_n_others">
+        <item quantity="one">[Followed by %1$s, %2$s, %3$s and &lt;font face=sans-serif-medium>1 other&lt;/font>#c115beb3145f6b451c36ea64503efd47:1]</item>
+        <item quantity="other">[Followed by %1$s, %2$s, %3$s and &lt;font face=sans-serif-medium>%4$s others&lt;/font>#f39536dda4f52c0da55e340e2a77adca:1]</item>
+    </plurals>
+    <plurals name="followers_with_count">
+        <item quantity="one">[%1$s follower#95a2dfc05d95773916482e2beeff6368:1]</item>
+        <item quantity="other">[%1$s followers#5b84cceed23d6c113e8e5ac174e643e9:1]</item>
+    </plurals>
+    <plurals name="following_tab_limited_list_footer_text">
+        <item quantity="one">[And &lt;b>%1$s other&lt;/b>#94c6214b4a4ca38b02a93f5db45297c6:1]</item>
+        <item quantity="other">[And &lt;b>%1$s others&lt;/b>#5c854192cad17276d9c7135906ab0e6c:1]</item>
+    </plurals>
+    <plurals name="friend_apps_instants_new_count">
+        <item quantity="one">[%1$d new#18eececaa20bb0408aa7fd03948a4cd0:1]</item>
+        <item quantity="other">[%1$d new#10abc4563ec69cab3e52e33be3313955:1]</item>
+    </plurals>
+    <plurals name="friend_apps_notes_new_count">
+        <item quantity="one">[%1$d new#bc30a0a7205aefe718ee1156efc76268:1]</item>
+        <item quantity="other">[%1$d new#9ad6c1fb894c7b42482ac32f540296f3:1]</item>
+    </plurals>
+    <plurals name="friend_map_event_liked_by_formatted_count">
+        <item quantity="one">[Liked by %1$s#6fda0ae673ead56537c9437f42e2bb78:1]</item>
+        <item quantity="other">[Liked by %1$s#bbb5aefb7f5bda937588978ff4a4a8ac:1]</item>
+    </plurals>
+    <plurals name="friend_map_event_liked_by_username_and_others">
+        <item quantity="one">[Liked by %1$s + %2$s other#a35b0dd204c554c27448e936697a64b7:1]</item>
+        <item quantity="other">[Liked by %1$s + %2$s others#5c1a22cb737d156e09559d9cd618fb25:1]</item>
+    </plurals>
+    <plurals name="full_screen_reel_reshare_attribution_others_label">
+        <item quantity="one">[%1$s and %2$d other#2aa8ac6c5765ffca83d9172ba17f7d70:1]</item>
+        <item quantity="other">[%1$s and %2$d others#ce365368f7a66cfc11c513761c41db40:1]</item>
+    </plurals>
+    <plurals name="gallery_formats_picker_edit_selection_n_photos">
+        <item quantity="one">[%1$d photo#a74ad883095cecbb65e75b63021b3560:1]</item>
+        <item quantity="other">[%1$d photos#a14444e27bc035953d36800cd9e6e360:1]</item>
+    </plurals>
+    <plurals name="gallery_formats_picker_edit_selection_n_photos_one_video">
+        <item quantity="one">[%1$d photo and 1 video#1ec9e4e47e5544464afe8c21197f0981:1]</item>
+        <item quantity="other">[%1$d photos and 1 video#923790f6717c005165a2130da0c51a4a:1]</item>
+    </plurals>
+    <plurals name="gallery_formats_picker_edit_selection_n_videos">
+        <item quantity="one">[%1$d video#5cb6458e23e1e154a4aa27e52b0e08e5:1]</item>
+        <item quantity="other">[%1$d videos#3ad22e7392ea056dd93dee2aa54aa4cb:1]</item>
+    </plurals>
+    <plurals name="gallery_formats_picker_edit_selection_one_photo_n_videos">
+        <item quantity="one">[1 photo and %1$d video#bfe1ab69379d390b7921dc40dcf7e0b7:1]</item>
+        <item quantity="other">[1 photo and %1$d videos#445acb4d91e1b20771c2d22528da124e:1]</item>
+    </plurals>
+    <plurals name="gallery_reframe_replace_x_clips">
+        <item quantity="one">[Replace %1$d clip#92021fb9364597a7650bb3c9c0ada21f:1]</item>
+        <item quantity="other">[Replace %1$d clips#22bb6bfd9135f68d77eaae367f8637cf:1]</item>
+    </plurals>
+    <plurals name="gallery_unplayable_media_some_left_message">
+        <item quantity="one">"[%1$d video can't be edited on this device and was removed. Your other items will still be added.#d6783da4116a5593f19c7edb2628c82c:1]"</item>
+        <item quantity="other">"[%1$d videos can't be edited on this device and were removed. Your other items will still be added.#f2b79ce12150edc8bfa4a08db5288211:1]"</item>
+    </plurals>
+    <plurals name="game_hub_catalog_play_count">
+        <item quantity="one">[%1$s play#d72228f853091c117800f22ac49fbe1f:1]</item>
+        <item quantity="other">[%1$s plays#e38388be86795cf41287148b219812e3:1]</item>
+    </plurals>
+    <plurals name="game_hub_high_score">
+        <item quantity="one">[High score: %1$s point#d7fecdb76aead42d335fff677a63dfcb:1]</item>
+        <item quantity="other">[High score: %1$s points#9a2ecc122feb602d08fc3f1b4c073e9c:1]</item>
+    </plurals>
+    <plurals name="granted_extension_time_hours">
+        <item quantity="one">[%1$d more hour#c09326bb664d1535504e3811e176344f:1]</item>
+        <item quantity="other">[%1$d more hours#b20131df6aca5e2aa5c5a5667506cac7:1]</item>
+    </plurals>
+    <plurals name="granted_extension_time_minutes">
+        <item quantity="one">[%1$d more minute#f15734b069201a373ea24f0c6aa793ea:1]</item>
+        <item quantity="other">[%1$d more minutes#e5eb56a32252682f74a92d5e51e1b21b:1]</item>
+    </plurals>
+    <plurals name="grid_carousel_n_photos_one_video">
+        <item quantity="one">[%1$d photo and 1 video by %2$s at row %3$d, column %4$d#3c46617065d5a31c76243190e3d9087f:1]</item>
+        <item quantity="other">[%1$d photos and 1 video by %2$s at row %3$d, column %4$d#a324884265bcdf9194fcf7ae6d18016e:1]</item>
+    </plurals>
+    <plurals name="grid_carousel_one_photo_n_videos">
+        <item quantity="one">[1 photo and %1$d video by %2$s at row %3$d, column %4$d#e212882bb46e1b0cd58729ad9c4e96a0:1]</item>
+        <item quantity="other">[1 photo and %1$d videos by %2$s at row %3$d, column %4$d#92a4c9f4b0bd927b186e8c73bb1294b6:1]</item>
+    </plurals>
+    <plurals name="group_follower_heading">
+        <item quantity="one">[1 follower#f489f3fdecc7d8cb54d4286cfce74f42:1]</item>
+        <item quantity="other">[%1$s followers#860518c2ba5bdf448d858c460b9dd2bd:1]</item>
+    </plurals>
+    <plurals name="group_link_preview_subscribers">
+        <item quantity="one">[%1$d subscriber#6b7899ea79ece2ebc9a5aaf805e9aea3:1]</item>
+        <item quantity="other">[%1$d subscribers#2806144bcb8b7e088e35f617d7cb30d1:1]</item>
+    </plurals>
+    <plurals name="hall_pass_followers_count">
+        <item quantity="one">[1 follower#26ef26c4892873666b4e7e3af8e388d5:1]</item>
+        <item quantity="other">[%1$d followers#02ab330497f76e57021b0c39fc175081:1]</item>
+    </plurals>
+    <plurals name="hatch_agent_permission_checkout_expires_in_hours">
+        <item quantity="one">[Expires in %1$d hour#1b8b67e784db468cd00e9095bb9d5dfe:1]</item>
+        <item quantity="other">[Expires in %1$d hours#4760bc892292cc98572cc3b2cac86d30:1]</item>
+    </plurals>
+    <plurals name="hatch_agent_permission_checkout_expires_in_minutes">
+        <item quantity="one">[Expires in %1$d minute#ffddd1c11930b0430f65c3a10d60f378:1]</item>
+        <item quantity="other">[Expires in %1$d minutes#49b48d2f6d6b1dafb32ab59719e566a1:1]</item>
+    </plurals>
+    <plurals name="hatch_agent_permission_composer_review">
+        <item quantity="one">[A task needs review#c849896857b3781ccd15cb148b1f0e9e:1]</item>
+        <item quantity="other">[%1$d tasks need review#a710f77696c0997e8768eda9269ba2f6:1]</item>
+    </plurals>
+    <plurals name="hatch_agent_permission_flight_passenger_count">
+        <item quantity="one">[%1$d passenger#679c94786c031a04ad90bf92ff6b6397:1]</item>
+        <item quantity="other">[%1$d passengers#f344bd55979ec9cea56e93697045e9fe:1]</item>
+    </plurals>
+    <plurals name="hatch_agent_permission_pending_card_text">
+        <item quantity="one">[%1$d task needs review#3604e2721c59bdb36fa2ded798120c38:1]</item>
+        <item quantity="other">[%1$d tasks need review#95988b907f7a5174e3a91f89f5ae8855:1]</item>
+    </plurals>
+    <plurals name="hatch_agent_permission_shopify_item_count">
+        <item quantity="one">[%1$d item#6403b925caecce74e04d2bbed8aec42f:1]</item>
+        <item quantity="other">[%1$d items#568158f34d67da33529b881fef5c16ae:1]</item>
+    </plurals>
+    <plurals name="hatch_chat_inbox_unread">
+        <item quantity="one">[%1$d unread message#66d4622666c895a17b7b86d9ce5f3ed9:1]</item>
+        <item quantity="other">[%1$d unread messages#ce11d8990a3c3c99b682dba0b1fae86d:1]</item>
+    </plurals>
+    <plurals name="hatch_connector_catalog_custom_count">
+        <item quantity="one">[%1$d connector#2ad9a38670d965d24f3ad1a6c1b8cd32:1]</item>
+        <item quantity="other">[%1$d connectors#724fcd3f33cdfaf3b15d504513a777f6:1]</item>
+    </plurals>
+    <plurals name="hatch_facepile_one_friend_and_others">
+        <item quantity="one">[%1$s and %2$d other are on Muse.#3fab7763019399f63b51f2c876be5d6a:1]</item>
+        <item quantity="other">[%1$s and %2$d others are on Muse.#b16a56f9f54970d2476ef014b1e33c05:1]</item>
+    </plurals>
+    <plurals name="hatch_facepile_three_friends_and_others">
+        <item quantity="one">[%1$s, %2$s, %3$s and %4$d other are on Muse.#9271c454b8d67245229e8c8581696f06:1]</item>
+        <item quantity="other">[%1$s, %2$s, %3$s and %4$d others are on Muse.#5922044e08321462197af6db644741f7:1]</item>
+    </plurals>
+    <plurals name="hatch_facepile_two_friends_and_others">
+        <item quantity="one">[%1$s, %2$s and %3$d other are on Muse.#6f043bdd6db34691a044d8bef6b51c75:1]</item>
+        <item quantity="other">[%1$s, %2$s and %3$d others are on Muse.#62d5e18582e4eea6b71dff17d7cfe0b0:1]</item>
+    </plurals>
+    <plurals name="hatch_flight_details_carry_on_bags">
+        <item quantity="one">[%1$d carry-on bag#0148602b9bcec46b2493b701f8a8356a:1]</item>
+        <item quantity="other">[%1$d carry-on bags#f7bed4225c513ee3170f28920681c9a2:1]</item>
+    </plurals>
+    <plurals name="hatch_flight_details_checked_bags">
+        <item quantity="one">[%1$d checked bag#f600230a47ed9fd56681fc5f6613bfba:1]</item>
+        <item quantity="other">[%1$d checked bags#cb5e49673826e898a40388fc78f1565e:1]</item>
+    </plurals>
+    <plurals name="hatch_flight_stops">
+        <item quantity="one">[%1$d stop#6d2d9e10d2b3557d3cb93fa96df88d90:1]</item>
+        <item quantity="other">[%1$d stops#8778dfbaa35c3df6229f40f08c4d96eb:1]</item>
+    </plurals>
+    <plurals name="hatch_generic_list_flight_stops">
+        <item quantity="one">[%1$d stop#cc59ddd189416e2ec98bde7e9e0e9312:1]</item>
+        <item quantity="other">[%1$d stops#6f2dac54d1cecca3dfcfafdd0d5e7a1f:1]</item>
+    </plurals>
+    <plurals name="hatch_image_options_multi_selection_message">
+        <item quantity="one">[Option %1$s#c59f17e16aaccc53c7500dbc66a91ae7:1]</item>
+        <item quantity="other">[Options %1$s#2a743113642363d7e25cae01711e7d0f:1]</item>
+    </plurals>
+    <plurals name="hatch_image_options_use_images">
+        <item quantity="one">[Use %1$d image#7d18f1213a1d404499f0130ad8904633:1]</item>
+        <item quantity="other">[Use %1$d images#6da320a6d08f86358e2f899cd8117cf8:1]</item>
+    </plurals>
+    <plurals name="hatch_pdp_returns_free_for_days">
+        <item quantity="one">[Free returns for %1$d day#4787166261abe2baa119f5aab46bdb41:1]</item>
+        <item quantity="other">[Free returns for %1$d days#ff43c6a7d3434755c6be2d666cb4c5c6:1]</item>
+    </plurals>
+    <plurals name="hatch_pdp_returns_window">
+        <item quantity="one">[%1$d-day returns#712cf9d8b7f111343c8b1bf76390864e:1]</item>
+        <item quantity="other">[%1$d-day returns#094075cb3c2a10f25d0605ae0a38ae09:1]</item>
+    </plurals>
+    <plurals name="hatch_permission_expiry_hours">
+        <item quantity="one">[Temporary card expires in %1$d hour#ee731ee8feb3bda858553ca6a5ac64f2:1]</item>
+        <item quantity="other">[Temporary card expires in %1$d hours#810702b36468faf6c275e64e457fc949:1]</item>
+    </plurals>
+    <plurals name="hatch_product_items_count">
+        <item quantity="one">[%1$d item#8ed52bd0fd0f01e5319eb4c5c23496e0:1]</item>
+        <item quantity="other">[%1$d items#f8f3e47b715b8a007f629b66889a5168:1]</item>
+    </plurals>
+    <plurals name="hatch_shopping_cart_item_count">
+        <item quantity="one">[%1$d item#53d27f8e27c3c16bc1259301b0ea533a:1]</item>
+        <item quantity="other">[%1$d items#ead488618f5634343608c3468260d2de:1]</item>
+    </plurals>
+    <plurals name="highlight_unseen_count">
+        <item quantity="one">[1 new highlight#a8aeaeff33712e4927d0a3f225f532c2:1]</item>
+        <item quantity="other">[%1$d new highlights#06a3b0965f6a486325a276fdd8471815:1]</item>
+    </plurals>
+    <plurals name="highlight_update_text">
+        <item quantity="one">[Added to highlight#e18b541b14b0fb5ce5d72003f5f060d1:1]</item>
+        <item quantity="other">[Added to highlights#10eefe784e0c941f9c150453d2d3071e:1]</item>
+    </plurals>
+    <plurals name="horizontal_notification_text">
+        <item quantity="one">[%1$d notification#a62ceb69f175be95a830dea22915d966:1]</item>
+        <item quantity="other">[%1$d notifications#cd152f6981972182c3ecfc10132d3d50:1]</item>
+    </plurals>
+    <plurals name="igd_inbox_thread_batch_deletion_snack_bar_message">
+        <item quantity="one">[Chat deleted.#294d86272162b0c5311132d17ec5f5b0:1]</item>
+        <item quantity="other">[Chats deleted.#a029678e428864a2ddacef3034396fcf:1]</item>
+    </plurals>
+    <plurals name="igds_carousel_dot_position">
+        <item quantity="one">[Page %1$d of %2$d#693d7842696581d5dbd7428305c52d63:1]</item>
+        <item quantity="other">[Page %1$d of %2$d#b59768cc83e849bf342b1ee60ebfacf7:1]</item>
+    </plurals>
+    <plurals name="iglive_audience_mode_close_friends_edit_option_close_friends_added">
+        <item quantity="one">[%1$d person#73063d23b2a7c5454c4c0fa6fadfff8e:1]</item>
+        <item quantity="other">[%1$d people#02ca50a9621975c6f2af22f5e1399b4f:1]</item>
+    </plurals>
+    <plurals name="iglive_chain_preview_main_text_with_guest">
+        <item quantity="one">[%1$s and 1 other is Live#b8aa0279b9f892a65d68996208241ab1:1]</item>
+        <item quantity="other">[%1$s and %2$d others are Live#86e1ddf306e123f1e2741301748cd6a5:1]</item>
+    </plurals>
+    <plurals name="iglive_chain_preview_whos_watching_text">
+        <item quantity="one">[%1$d person is watching#f52fc827eb71027b9d211a0e040933ca:1]</item>
+        <item quantity="other">[%1$d people are watching#b8f7fcd67cba9fc23bafd6e36b22c80f:1]</item>
+    </plurals>
+    <plurals name="iglive_gift_goal_gift_price">
+        <item quantity="one">[%1$d Star#e8f8b9218e9113aac82ee113acaa6ec3:1]</item>
+        <item quantity="other">[%1$d Stars#ba9b6c1562e629548730ae2ca4c9587d:1]</item>
+    </plurals>
+    <plurals name="iglive_leaderboard_facepile_description">
+        <item quantity="one">[%1$s person watching#564dff815c8c53f8757e2960f2ca6027:1]</item>
+        <item quantity="other">[%1$s people watching#60c51daa9fb029b2839c07295ecff2c1:1]</item>
+    </plurals>
+    <plurals name="iglive_presence_text">
+        <item quantity="one">[%1$d follower active now#df975fe0c33b274529860c8a02cfb955:1]</item>
+        <item quantity="other">[%1$d followers active now#127f81a3503785ffba47eb90362aac84:1]</item>
+    </plurals>
+    <plurals name="impression_count">
+        <item quantity="one">[1 impression#3e41093d08ed4b94a7a4c153b1fe2e25:1]</item>
+        <item quantity="other">[%1$d impressions#494743e03dd7f81b7d963b28f741d3d8:1]</item>
+    </plurals>
+    <plurals name="inbox_folder_request_thread_move_dialog_title">
+        <item quantity="one">[Move messages from %1$s into:#6efaa5622288d9322b43e931c99bf65d:1]</item>
+        <item quantity="other">[Move messages from group into:#46d4f4e18cffc02659c3d88a1892e24f:1]</item>
+    </plurals>
+    <plurals name="insights_hidden_products_body">
+        <item quantity="one">"[This product was hidden because it doesn't appear in your content. Next time, add only what you feature so people can tap to shop them. %1$s#bf1f46f86eef189d5f0714943d224c85:1]"</item>
+        <item quantity="other">"[These products were hidden because they don't appear in your content. Next time, add only what you feature so people can tap to shop them. %1$s#92d2e516cf41219bb3eabc64d9b7bad1:1]"</item>
+    </plurals>
+    <plurals name="insights_hidden_products_title">
+        <item quantity="one">[Review product that was hidden#344ed326988cfbb3d53473c23337236d:1]</item>
+        <item quantity="other">[Review products that were hidden#ab94c8949e1d44514e50d984ca196e20:1]</item>
+    </plurals>
+    <plurals name="lead_ad_otp_screen_code_resend_countdown">
+        <item quantity="one">[1 second until a new code can be sent.#13900e11ff33ddf0d057b46ec69d1255:1]</item>
+        <item quantity="other">[%1$d seconds until a new code can be sent.#d8fa2716c9cddfeec27961978bf60f23:1]</item>
+    </plurals>
+    <plurals name="lead_ad_post_submission_otp_screen_code_resend_countdown">
+        <item quantity="one">"[Didn't get a code? You can resend it after 1 second.#c99423e929bfdfdf771e3290da47aba7:1]"</item>
+        <item quantity="other">"[Didn't get a code? You can resend it after %1$d seconds.#3e34ddc8ccbab422adf549c70943076c:1]"</item>
+    </plurals>
+    <plurals name="lead_ad_whatsapp_otp_screen_code_resend_countdown">
+        <item quantity="one">"[Didn't get a code? You can resend it after 1 second or choose another verification method.#2d59a9f2c4f5df54b5755f395d55bedc:1]"</item>
+        <item quantity="other">"[Didn't get a code? You can resend it after %1$d seconds or choose another verification method.#467c39cf6216769edd46ff06345df67a:1]"</item>
+    </plurals>
+    <plurals name="lead_ads_multi_submit_continue_with_businesses_button">
+        <item quantity="one">[Continue with %1$d business#efc267fc04d06587ac1ff7b426d775a5:1]</item>
+        <item quantity="other">[Continue with %1$d businesses#51a4bb8244a49fa49c40e5dc64cce50b:1]</item>
+    </plurals>
+    <plurals name="lead_gen_consumer_form_discard_confirmation_steps_left">
+        <item quantity="one">[%1$d more step to finish#686e28e158dd8616088ae5c6649d1f98:1]</item>
+        <item quantity="other">[%1$d more steps to finish#c6323f3d1a35625fc084a4f887be5e12:1]</item>
+    </plurals>
+    <plurals name="like_badge">
+        <item quantity="one">[1 like#6224368d6cb5a86c2e16b7db2c6cb17a:1]</item>
+        <item quantity="other">[%1$d likes#5161d833e5b83e561a3e6d7a6a0ec494:1]</item>
+    </plurals>
+    <plurals name="like_count">
+        <item quantity="one">[1 like#597ce6cdbce975ece4c73d7a4098b87a:1]</item>
+        <item quantity="other">[%1$d likes#5c2b0a378eeb6654a36e849bd1ded741:1]</item>
+    </plurals>
+    <plurals name="liked_by_x_and_n_others">
+        <item quantity="one">[Liked by %1$s and &lt;font face=sans-serif-medium>1 other&lt;/font>#fbc4a41b09b6f713a4aad4ac993bb231:1]</item>
+        <item quantity="other">[Liked by %1$s and &lt;font face=sans-serif-medium>%2$s others&lt;/font>#b57ae3a63dac93d7c6035d0acbb3f5c4:1]</item>
+    </plurals>
+    <plurals name="liked_by_x_plus_n">
+        <item quantity="one">[Liked by %1$s +1#8961859399b4fa85cc0eb96cb84e2b15:1]</item>
+        <item quantity="other">[Liked by %1$s +%2$s#d7c5ae02971c34b7da9bf6801cdacbe2:1]</item>
+    </plurals>
+    <plurals name="liked_by_x_y_and_n_others">
+        <item quantity="one">[Liked by %1$s, %2$s and &lt;font face=sans-serif-medium>1 other&lt;/font>#0ec4dff9ac66f342aad5cf000038785c:1]</item>
+        <item quantity="other">[Liked by %1$s, %2$s and &lt;font face=sans-serif-medium>%3$s others&lt;/font>#a7b8b6a0c539a61486e2cc5ef686b6c1:1]</item>
+    </plurals>
+    <plurals name="liked_by_x_y_z_and_n_others">
+        <item quantity="one">[Liked by %1$s, %2$s, %3$s and &lt;font face=sans-serif-medium>1 other&lt;/font>#c8f8a951697bd3f3a85cedb97d84f1a9:1]</item>
+        <item quantity="other">[Liked by %1$s, %2$s, %3$s and &lt;font face=sans-serif-medium>%4$s others&lt;/font>#cb9f535cd664597a20e028fbc9b46ede:1]</item>
+    </plurals>
+    <plurals name="limits_plus_reminder_day_unit">
+        <item quantity="one">[day#92b8a8c564a790f2a75cb3183e0be340:1]</item>
+        <item quantity="other">[days#1966ba5f4a945a58a0f96bad6ff4ecaa:1]</item>
+    </plurals>
+    <plurals name="limits_plus_reminder_week_unit">
+        <item quantity="one">[week#2acb9b8ef4ad1bc5fd41401ae76818bd:1]</item>
+        <item quantity="other">[weeks#d71842dac8be4d819ac18670f1564873:1]</item>
+    </plurals>
+    <plurals name="limits_plus_when_row_subtext_day">
+        <item quantity="one">[In 1 day#7de6d88e6d8ce0b18e6e6a3eeaa49e59:1]</item>
+        <item quantity="other">[In %1$d days#5d5acd31571a84e3aa930641f96e07d4:1]</item>
+    </plurals>
+    <plurals name="limits_plus_when_row_subtext_week">
+        <item quantity="one">[In 1 week#51f15c47b466ac7470b86675b350b910:1]</item>
+        <item quantity="other">[In %1$d weeks#dce37b7a087ad62ba0c497af2de2129b:1]</item>
+    </plurals>
+    <plurals name="live_in_reels_watching_now_social_context">
+        <item quantity="one">[%1$s watching now#9914db0cd36074d445a4cc44bd12ae4f:1]</item>
+        <item quantity="other">[%1$s watching now#46d1a8f53309db235c39760f22ef27de:1]</item>
+    </plurals>
+    <plurals name="live_preview_in_reels_viewer_count_social_context">
+        <item quantity="one">[%1$s person is watching now#38391710e424f8ac61d43f8bc57d1aad:1]</item>
+        <item quantity="other">[%1$s people are watching now#27cabbefd8ed2dfd01074fd66d98e5d9:1]</item>
+    </plurals>
+    <plurals name="live_question_like_count">
+        <item quantity="one">[1 like#88b101d30fcf732eabf1f0bc056c4ca5:1]</item>
+        <item quantity="other">[%1$d likes#174e72b58d3111379305c03a11daff73:1]</item>
+    </plurals>
+    <plurals name="live_serp_tile_viewer_description">
+        <item quantity="one">[%1$s, %2$d viewer#6a0f04d0e59339c6cad39709f537ae5d:1]</item>
+        <item quantity="other">[%1$s, %2$d viewers#38c6a159b38f5ae62877c18bc51222dd:1]</item>
+    </plurals>
+    <plurals name="location_list_title">
+        <item quantity="one">[%1$d place#ad614bb48c89c58e83421afa47c15146:1]</item>
+        <item quantity="other">[%1$d places#2febc3a70ee76261a60c866ed619eb7b:1]</item>
+    </plurals>
+    <plurals name="longform_upload_action_share_without_clips">
+        <item quantity="one">[Share without it#7793e48206808e888e8e51496ce9e791:1]</item>
+        <item quantity="other">[Share without them#3702a5243c2d437d7427ab95223e8d77:1]</item>
+    </plurals>
+    <plurals name="longform_upload_failed_clips_mismatch">
+        <item quantity="one">"[%1$d clip has footage that isn't in this video. %2$s#9cd9a71718cbabecef8c087bbb50a32d:1]"</item>
+        <item quantity="other">"[%1$d clips have footage that isn't in this video. %2$s#5a70476d8a2adebbe09be0520bca4ce4:1]"</item>
+    </plurals>
+    <plurals name="longform_upload_failed_reels_unavailable">
+        <item quantity="one">"[Couldn't add %1$d reel#e47d246d09e8a79d448079bdcfc376bb:1]"</item>
+        <item quantity="other">"[Couldn't add %1$d reels#e15672a7391edfca4840c6e6291ae089:1]"</item>
+    </plurals>
+    <plurals name="longform_upload_posted_reels_linked">
+        <item quantity="one">[%1$d reel shared#5057c451ec79ac0e2c61421917134584:1]</item>
+        <item quantity="other">[%1$d reels shared#86a657e943a00d14b82d47f709ab0855:1]</item>
+    </plurals>
+    <plurals name="longform_upload_uploading_video_with_reels">
+        <item quantity="one">[Uploading your video and %1$d reel#f5f5676dd3707a10ec6718be07c625be:1]</item>
+        <item quantity="other">[Uploading your video and %1$d reels#c5e4bacd76c1d246256190757ece3ac6:1]</item>
+    </plurals>
+    <plurals name="loot_canvas_item_detail_added_by_friends">
+        <item quantity="one">[Added by %1$d friend#e8a73dafadcf407c7e59d9dd6b63c9be:1]</item>
+        <item quantity="other">[Added by %1$d friends#f69dbd6198cc918013f0c80cbe9c0eee:1]</item>
+    </plurals>
+    <plurals name="loot_inventory_added_by_count">
+        <item quantity="one">[Added by %1$d person#b5616239c4cfdd9fc336ac38bb34e857:1]</item>
+        <item quantity="other">[Added by %1$d people#6db757becb495116a28e746c5e9f1f1c:1]</item>
+    </plurals>
+    <plurals name="madrid_connections_follow_all">
+        <item quantity="one">[Follow all (%1$d)#1f97f0877eae4aad8d35c3568c85a14f:1]</item>
+        <item quantity="other">[Follow all (%1$d)#514cb8bfc9cddca5117811e1f995641c:1]</item>
+    </plurals>
+    <plurals name="madrid_connections_follow_selected">
+        <item quantity="one">[Follow (%1$d)#269f976b5889554c71d306e61d720a4c:1]</item>
+        <item quantity="other">[Follow (%1$d)#c5bafaf967871a1a4eaf7fd2eba7c903:1]</item>
+    </plurals>
+    <plurals name="madrid_ig_request_mutual_connections_count">
+        <item quantity="one">[%1$d mutual connection#11085571ffdacecc6ebf0ac118c7ca20:1]</item>
+        <item quantity="other">[%1$d mutual connections#da461bec24ef0624a0b0cb7633012c28:1]</item>
+    </plurals>
+    <plurals name="madrid_ig_request_mutual_followers_count">
+        <item quantity="one">[%1$d follower in common#71ddd7ce2e49d200c4a322d221a1edb8:1]</item>
+        <item quantity="other">[%1$d followers in common#3399bca0024df2fc9511c5033dc65e3e:1]</item>
+    </plurals>
+    <plurals name="madrid_ig_request_mutual_followers_with_name">
+        <item quantity="one">[%1$s and %2$d other#b5bb073e0af8984c504a9647ac326858:1]</item>
+        <item quantity="other">[%1$s and %2$d others#89f2ea110a1e26b89d36f422e548fe22:1]</item>
+    </plurals>
+    <plurals name="media_event_sheet_liked_by_count">
+        <item quantity="one">[%1$s person#eace06f02026e62346c08aac147e4696:1]</item>
+        <item quantity="other">[%1$s people#a107cace24c9fb9e017d6adb7a715c8b:1]</item>
+    </plurals>
+    <plurals name="media_event_sheet_liked_by_username_and_others">
+        <item quantity="one">[%1$s and %2$s other#640278ddc66101a82436ec8fd77efcc1:1]</item>
+        <item quantity="other">[%1$s and %2$s others#d4a805d91bc704945e0d75739064657b:1]</item>
+    </plurals>
+    <plurals name="meta_one_edit_link_time_remaining">
+        <item quantity="one">[Meta One · %1$d min left to edit#cf1e70183408ca98b44796ceac221943:1]</item>
+        <item quantity="other">[Meta One · %1$d min left to edit#98367188060b614a883b7b23c73d6cee:1]</item>
+    </plurals>
+    <plurals name="meta_one_upgrade_dialog_current_links">
+        <item quantity="one">[%1$d link#dd3f1846668412a0f767bee6544301f7:1]</item>
+        <item quantity="other">[%1$d links#c1e7cdc192a528d207d172490c9b9dcf:1]</item>
+    </plurals>
+    <plurals name="meta_one_upgrade_dialog_more_links">
+        <item quantity="one">[%1$d more link#6bba348d3617509a0dce48193b1ed163:1]</item>
+        <item quantity="other">[%1$d more links#d3e70e31bb860b222d01d321a819e3f4:1]</item>
+    </plurals>
+    <plurals name="meta_verified_edit_link_time_remaining">
+        <item quantity="one">[%1$d min left to edit#c1198a940ff543c37dc7c76d508f52c6:1]</item>
+        <item quantity="other">[%1$d min left to edit#04c35b644c630b954065d47b70ac5d91:1]</item>
+    </plurals>
+    <plurals name="moonshot_camera_new_instants_count">
+        <item quantity="one">[%1$d new#3726a6dfe123b31ddd7a8bdddfbd5a68:1]</item>
+        <item quantity="other">[%1$d new#02f990be0a3eeecb5fb4e7a319281009:1]</item>
+    </plurals>
+    <plurals name="msys_add_friend_banner_subtitle">
+        <item quantity="one">[%1$d mutual friend#b5516de851e74190e28e4935ca6eb89c:1]</item>
+        <item quantity="other">[%1$d mutual friends#6a456bfe436fa00cbfdf49902c79d570:1]</item>
+    </plurals>
+    <plurals name="msys_ds_4xu0wn">
+        <item quantity="one">[Sent a photo#0c489d9a55d586d3de70497b575783ec:1]</item>
+        <item quantity="other">[Sent %1$d photos#e649c05a595f8931b364b2e41e9b66de:1]</item>
+    </plurals>
+    <plurals name="msys_ds_FqxrU">
+        <item quantity="one">[%1$d new friend#8c8592425a79f43db76c4a457013a7be:1]</item>
+        <item quantity="other">[%1$d new friends#11653b4b72d25bfc1c84f2d327660a30:1]</item>
+    </plurals>
+    <plurals name="msys_ds_Tey2G">
+        <item quantity="one">[%1$s sent a photo#083898ee819b6ddbf7185aca8b7f1e1d:1]</item>
+        <item quantity="other">[%1$s sent %2$d photos#946efe280b276b5f45a6d67f087410d1:1]</item>
+    </plurals>
+    <plurals name="msys_ds_l81ip">
+        <item quantity="one">[You sent a photo#f04d4db79c75aebcdfc46122926f29f7:1]</item>
+        <item quantity="other">[You sent %1$d photos#f4d357fc51526a5dc5832988b01c3ec8:1]</item>
+    </plurals>
+    <plurals name="msys_ds_lceem">
+        <item quantity="one">[%1$s sent a photo.#07912e0bc830e5d52733eec501441547:1]</item>
+        <item quantity="other">[%1$s sent %2$d photos.#2a235079c831d8e19e2e9ba4209eac2c:1]</item>
+    </plurals>
+    <plurals name="msys_frx_report_confirmation_title_multiple_participants">
+        <item quantity="one">[Report chat with %1$s, %2$s and %3$d other?#aea4fa5cc5557886aa524c1e854827c2:1]</item>
+        <item quantity="other">[Report chat with %1$s, %2$s and %3$d others?#021b9451019ce59484a0f97884522824:1]</item>
+    </plurals>
+    <plurals name="msys_gcu_countdown_banner_duration_in_days">
+        <item quantity="one">[in %1$d day#6a6e17afab5162aaa2ed23a8f9445fdc:1]</item>
+        <item quantity="other">[in %1$d days#6fe96def719a982c9a229d1fceeb4710:1]</item>
+    </plurals>
+    <plurals name="msys_gcu_countdown_banner_duration_in_hours">
+        <item quantity="one">[in %1$d hour#668e420df3a404f54084442f4748831c:1]</item>
+        <item quantity="other">[in %1$d hours#a8c64cb581f6beb838d5741540046415:1]</item>
+    </plurals>
+    <plurals name="msys_group_invite_unconnected_members_context_line">
+        <item quantity="one">[You are not connected to %1$d member#1112be5384ffdd361de4ab974b5cbaad:1]</item>
+        <item quantity="other">[You are not connected to %1$d members#6208055e3f1e2452c8fd5ee640ad9f7e:1]</item>
+    </plurals>
+    <plurals name="msys_homebase_authorize_newly_enabled_admin_message">
+        <item quantity="one">[%1$s created a Homebase for this chat. The next %2$d message will be shared with AI to create events and tasks.#9f178bb2b0e3c814414b60dced943392:1]</item>
+        <item quantity="other">[%1$s created a Homebase for this chat. The next %2$d messages will be shared with AI to create events and tasks.#cbd736331847108373e8952978b10a93:1]</item>
+    </plurals>
+    <plurals name="msys_homebase_authorize_reauthorized_admin_message">
+        <item quantity="one">[%1$s resumed Homebase AI message sharing for the next %2$d message in this chat.#b90ad134b71e709ff37e570030d9b1db:1]</item>
+        <item quantity="other">[%1$s resumed Homebase AI message sharing for the next %2$d messages in this chat.#872866170576682ca154bf4d9982cf2b:1]</item>
+    </plurals>
+    <plurals name="msys_homebase_daily_summary_n_months">
+        <item quantity="one">[%1$d month#997bfb7f81a9949587b13dd916f3efc9:1]</item>
+        <item quantity="other">[%1$d months#3e88669ff8d1d8304cf7bc43ecafc1c0:1]</item>
+    </plurals>
+    <plurals name="msys_homebase_daily_summary_n_weeks">
+        <item quantity="one">[%1$d week#56cd8077d0752645b27f75aea8282f1e:1]</item>
+        <item quantity="other">[%1$d weeks#938728feeba1650f6cc722bb645f6374:1]</item>
+    </plurals>
+    <plurals name="msys_homebase_local_authorize_newly_enabled_admin_message">
+        <item quantity="one">[You created a Homebase for this chat. The next %1$d message will be shared with AI to create events and tasks.#f532407e36ab4a44f7fc888f6df2b3a1:1]</item>
+        <item quantity="other">[You created a Homebase for this chat. The next %1$d messages will be shared with AI to create events and tasks.#e554a598ce758c3f280ebfdfb1987b5c:1]</item>
+    </plurals>
+    <plurals name="msys_homebase_local_authorize_reauthorized_admin_message">
+        <item quantity="one">[You resumed Homebase AI message sharing for the next %1$d message in this chat.#aa280977539ccb5f1b9db7ce54ab7d5a:1]</item>
+        <item quantity="other">[You resumed Homebase AI message sharing for the next %1$d messages in this chat.#1755d1687b24ea334e047b979d1b0515:1]</item>
+    </plurals>
+    <plurals name="msys_jewel_aggregate_message_request_body">
+        <item quantity="one">[You have a new message request#e72fe07f8ae36f5388d1dd89468c788e:1]</item>
+        <item quantity="other">[You have %1$d new message requests#258266a724d17301d5fdbefaa619cb3a:1]</item>
+    </plurals>
+    <plurals name="msys_local_user_added_many_participants_to_group">
+        <item quantity="one">[You added %1$s and %2$d other to the group.#9633d3e9454c7f75757eaa1356c65dd1:1]</item>
+        <item quantity="other">[You added %1$s and %2$d others to the group.#fb364e2f041f681530c96f6d54bc7c57:1]</item>
+    </plurals>
+    <plurals name="msys_local_user_removed_many_patricipants_from_group">
+        <item quantity="one">[You removed %1$s and %2$d other from the group.#a391af22e9066a3529c139ea96c26c9a:1]</item>
+        <item quantity="other">[You removed %1$s and %2$d others from the group.#bb479b48b6f38976c157da4c1d832334:1]</item>
+    </plurals>
+    <plurals name="msys_lsrtc__call__unnamed_raised_hands">
+        <item quantity="one">[%1$d raised hand#4d42b2519d84da78c06f8ac938bf123c:1]</item>
+        <item quantity="other">[%1$d raised hands#6757895c89fcbd2128bac8bd99ee9819:1]</item>
+    </plurals>
+    <plurals name="msys_lsrtc__rooms__pending_join_requests">
+        <item quantity="one">[%1$d person waiting to join#e694cb06a9eb2a65484e4ad366d9e5e1:1]</item>
+        <item quantity="other">[%1$d people waiting to join#4ecc628ba00dbe9b92bbb5d4bb6e6b57:1]</item>
+    </plurals>
+    <plurals name="msys_magic_word_changed_by_theme_multiple">
+        <item quantity="one">[%1$d word effect from %2$s were added %3$s#ac5c45f7a1eb726cf375bbc646939b46:1]</item>
+        <item quantity="other">[%1$d word effects from %2$s were added %3$s#645320748cf566c77917835aa9caf170:1]</item>
+    </plurals>
+    <plurals name="msys_magic_word_changed_with_adding_and_removing_by_local_user">
+        <item quantity="one">[You changed %1$d word effect.#592f0e4347858720be667e1d46ef71a2:1]</item>
+        <item quantity="other">[You changed %1$d word effects.#54ca5ee481891b53c382284ea1f36d48:1]</item>
+    </plurals>
+    <plurals name="msys_magic_word_changed_with_adding_and_removing_by_other_user">
+        <item quantity="one">[%1$s changed %2$d word effect.#92602725c3314c4af65b00a63ca07ced:1]</item>
+        <item quantity="other">[%1$s changed %2$d word effects.#3de56476ff710f7c0f3ff104c5bb515d:1]</item>
+    </plurals>
+    <plurals name="msys_magic_word_changed_with_multiple_adding_by_local_user">
+        <item quantity="one">[You set %1$d word effect %2$s#bce035c0be850268a4abe93c8fea29cd:1]</item>
+        <item quantity="other">[You set %1$d word effects %2$s#0968b6d8c9fe36c3564f55cb806db750:1]</item>
+    </plurals>
+    <plurals name="msys_magic_word_changed_with_multiple_adding_by_other_user">
+        <item quantity="one">[%1$s set %2$d word effect %3$s#8e0befadedf28a8bfbe268ed6e50345e:1]</item>
+        <item quantity="other">[%1$s set %2$d word effects %3$s#9c0a23497be3185d80c56c90362cba16:1]</item>
+    </plurals>
+    <plurals name="msys_magic_word_changed_with_multiple_removing_by_local_user">
+        <item quantity="one">[You removed %1$d word effect.#9dccb0caf9e2c7a0fbd1917ee1302131:1]</item>
+        <item quantity="other">[You removed %1$d word effects.#81e0f50ee3248938a6a50f121c886f31:1]</item>
+    </plurals>
+    <plurals name="msys_magic_word_changed_with_multiple_removing_by_other_user">
+        <item quantity="one">[%1$s removed %2$d word effect.#e3cab1875140829bb759fdfed55da862:1]</item>
+        <item quantity="other">[%1$s removed %2$d word effects.#3e9b22d79eb5ae163ff03669411764a7:1]</item>
+    </plurals>
+    <plurals name="msys_n_days">
+        <item quantity="one">[%1$d day#6f5d711f784d5e292e801bf974aec7a7:1]</item>
+        <item quantity="other">[%1$d days#9cc63e8cd9c403c9d10e072b2edb368b:1]</item>
+    </plurals>
+    <plurals name="msys_n_hours">
+        <item quantity="one">[%1$d hour#fff5d156353c91cb46e2e324241271a3:1]</item>
+        <item quantity="other">[%1$d hours#78cb16c612faa5c914078bfea87ec61e:1]</item>
+    </plurals>
+    <plurals name="msys_n_minutes">
+        <item quantity="one">[%1$d minute#327420973158cb325fc7e6b9d5a4c60d:1]</item>
+        <item quantity="other">[%1$d minutes#8327c15e569c0b2716de8abfcf069ff0:1]</item>
+    </plurals>
+    <plurals name="msys_n_seconds">
+        <item quantity="one">[%1$d second#f30599705bfb5481f8b88c64dc5af705:1]</item>
+        <item quantity="other">[%1$d seconds#0f72b5e74b72f21464bfe36f4ccfa994:1]</item>
+    </plurals>
+    <plurals name="msys_notification_n_days_ago">
+        <item quantity="one">[%1$d day ago#e61c79126cd42cb30ae45bfe5887d4ba:1]</item>
+        <item quantity="other">[%1$d days ago#e458a5bd6b4a413eef8aaeaa132705e0:1]</item>
+    </plurals>
+    <plurals name="msys_notification_n_hours_ago">
+        <item quantity="one">[%1$d hour ago#448a358c562aa1ac8407e89652b7dfbd:1]</item>
+        <item quantity="other">[%1$d hours ago#2e2a69a90c0cd4f918a5681a2e2da672:1]</item>
+    </plurals>
+    <plurals name="msys_notification_n_minutes_ago">
+        <item quantity="one">[%1$d minute ago#707f93d27dd7975ec0c148c6cc362070:1]</item>
+        <item quantity="other">[%1$d minutes ago#b45edb4bf9127cfc1747c5d4f00931c8:1]</item>
+    </plurals>
+    <plurals name="msys_notification_n_seconds_ago">
+        <item quantity="one">[%1$d second ago#a4f251c3fe2c9af785ca0acab451638f:1]</item>
+        <item quantity="other">[%1$d seconds ago#77a0f979033c60a883d84b942d3564e9:1]</item>
+    </plurals>
+    <plurals name="msys_participant_added_local_user_and_many_participants_to_group">
+        <item quantity="one">[%1$s added you and %2$d other to the group.#ebc8bea93ddf2e3d5bdd9e8385509502:1]</item>
+        <item quantity="other">[%1$s added you and %2$d others to the group.#386fd99a6252b5e739ea265039e4a6a5:1]</item>
+    </plurals>
+    <plurals name="msys_participant_added_many_other_participants_to_group">
+        <item quantity="one">[%1$s added %2$s and %3$d other to the group.#c7f580412fd78f2b145b93fb371bcae5:1]</item>
+        <item quantity="other">[%1$s added %2$s and %3$d others to the group.#4431d213f063e89eef351aa2224d0803:1]</item>
+    </plurals>
+    <plurals name="msys_participant_removed_local_user_and_many_users_from_group">
+        <item quantity="one">[%1$s removed you and %2$d other from the group.#2c3ebeb2aafa30ce6a1f40e10705994d:1]</item>
+        <item quantity="other">[%1$s removed you and %2$d others from the group.#347214ec03ce32bdc4dc54257a8d7dab:1]</item>
+    </plurals>
+    <plurals name="msys_participant_removed_many_other_participants_from_group">
+        <item quantity="one">[%1$s removed %2$s and %3$d other from the group.#f42a162e567b4a9d22ce555e7789b87e:1]</item>
+        <item quantity="other">[%1$s removed %2$s and %3$d others from the group.#fa9be85a481540bff0293ad25d4f30d5:1]</item>
+    </plurals>
+    <plurals name="msys_people_will_see_chat_history">
+        <item quantity="one">[This person will be able to see the chat history#63d9ab5e4040c5f15a8481022834e22b:1]</item>
+        <item quantity="other">[These people will be able to see the chat history#0b661e820b5f5a167184bd64eb844a5b:1]</item>
+    </plurals>
+    <plurals name="msys_pinned_banner_storytelling_prompt_count">
+        <item quantity="one">[%1$d prompt#2816fae2687b58548077f9daa67b6f0d:1]</item>
+        <item quantity="other">[%1$d prompts#31247eaa4b5acb8fc6f86dd74d445808:1]</item>
+    </plurals>
+    <plurals name="msys_pinned_banner_storytelling_response_count">
+        <item quantity="one">[%1$d response#e3d49af2df32b624ba2e737b71c6dfdd:1]</item>
+        <item quantity="other">[%1$d responses#9532352f4575b64453e333140b8471ce:1]</item>
+    </plurals>
+    <plurals name="msys_shared_album_local_user_added_to_album">
+        <item quantity="one">[You added %1$d item to %2$s.#4ef6b77fb068eda7b4b54af1d9494f1a:1]</item>
+        <item quantity="other">[You added %1$d items to %2$s.#7436f7f38dbef38638b23b78891dcec1:1]</item>
+    </plurals>
+    <plurals name="msys_shared_album_local_user_removed_album_content">
+        <item quantity="one">[You removed %1$d item from %2$s.#2ab72599d49a08d693853888c70e9bd0:1]</item>
+        <item quantity="other">[You removed %1$d items from %2$s.#c14212c58c310ee578ef3373926c04df:1]</item>
+    </plurals>
+    <plurals name="msys_shared_album_participant_added_to_album">
+        <item quantity="one">[%1$s added %2$d item to %3$s.#ba742027c2c34f170360a5636069b4ff:1]</item>
+        <item quantity="other">[%1$s added %2$d items to %3$s.#f04920029c5e1f5aad11d967f8639374:1]</item>
+    </plurals>
+    <plurals name="msys_shared_album_participant_removed_album_content">
+        <item quantity="one">[%1$s removed %2$d item from %3$s.#50efe93d6b9964130a3eaa6f322313ee:1]</item>
+        <item quantity="other">[%1$s removed %2$d items from %3$s.#e7c43f971f419172b86b2ebb3d1ccc87:1]</item>
+    </plurals>
+    <plurals name="msys_unknown_user_add_local_user_and_many_participants_to_group">
+        <item quantity="one">[You and %1$d other were added to the group.#cbf759b24fe96693cad2b59879eaeb82:1]</item>
+        <item quantity="other">[You and %1$d others were added to the group.#315a6b91b471e941c3f205f743e456ad:1]</item>
+    </plurals>
+    <plurals name="msys_unknown_user_added_many_participants_to_group">
+        <item quantity="one">[%1$s and %2$d other were added to the group.#06f3b32ab138077434477b8fe222218c:1]</item>
+        <item quantity="other">[%1$s and %2$d others were added to the group.#8d8fcccd4f81521a8e2bea4ce4d5fc03:1]</item>
+    </plurals>
+    <plurals name="msys_unknown_user_removed_local_user_and_many_participants_from_group">
+        <item quantity="one">[You and %1$d other were removed from the group.#8ba4a46285c0cf4b15ea556b867e6890:1]</item>
+        <item quantity="other">[You and %1$d others were removed from the group.#b5fb0f6c61346749ce2634cfafef0b69:1]</item>
+    </plurals>
+    <plurals name="msys_unknown_user_removed_many_participants_from_group">
+        <item quantity="one">[%1$s and %2$d other were removed from the group.#a39cdfa5fb30de0639a953b87f34d288:1]</item>
+        <item quantity="other">[%1$s and %2$d others were removed from the group.#e77901bac11c04828faad4179c1f9603:1]</item>
+    </plurals>
+    <plurals name="msys_you_added_people">
+        <item quantity="one">[You added %1$d person#cec8c70fecee1a025deac8422394149d:1]</item>
+        <item quantity="other">[You added %1$d people#69117130451e6a43191fe5352c6a0e94:1]</item>
+    </plurals>
+    <plurals name="msys_you_added_people_with_names">
+        <item quantity="one">[You added %1$s, %2$s and another person#e6907559bb60fd93333520838ba36555:1]</item>
+        <item quantity="other">[You added %1$s, %2$s and %3$d more people#0f8ffbdf79deda9afdaa3382ebb1653c:1]</item>
+    </plurals>
+    <plurals name="msys_you_sent_photos">
+        <item quantity="one">[You sent a photo.#12c771e755fb60b41d23abe548a93fa5:1]</item>
+        <item quantity="other">[You sent %1$d photos.#ee3ba212be4f00acffbe0494d37c20aa:1]</item>
+    </plurals>
+    <plurals name="multi_author_story_view_count_nux_photo_title_plural">
+        <item quantity="one">[Your photo is in the %1$s story and one other.#4dbeef904a795fee28de90f39d629ca0:1]</item>
+        <item quantity="other">[Your photo is in the %1$s story and %2$s others.#633f27f78ab4ce9ffbc0491af256af78:1]</item>
+    </plurals>
+    <plurals name="multi_author_story_view_count_nux_video_title_plural">
+        <item quantity="one">[Your video is in the %1$s story and one other.#beb414e6c44d05191adeb929abe49416:1]</item>
+        <item quantity="other">[Your video is in the %1$s story and %2$s others.#d75106492b365d105c4f0a0e321e796a:1]</item>
+    </plurals>
+    <plurals name="multi_effects_with_title_styled">
+        <item quantity="one">[&lt;b>%1$s&lt;/b> and %3$s other effect#ded86a3b4ff2ffb7439b1fee0a9f6eb1:1]</item>
+        <item quantity="other">[&lt;b>%1$s&lt;/b> and %3$s other effects#8127568273a7d41d1e14cf85a77a04fa:1]</item>
+    </plurals>
+    <plurals name="multi_select_count">
+        <item quantity="one">[%1$d selected#0e369e5382e2fd817b4153b87c545bd1:1]</item>
+        <item quantity="other">[%1$d selected#d6a3f102a0b8ec3d237d63c1177e062a:1]</item>
+    </plurals>
+    <plurals name="multi_select_dialog_delete_channel_title">
+        <item quantity="one">[Delete %1$d channel?#5de3e5d77810b8804f6087a368f51712:1]</item>
+        <item quantity="other">[Delete %1$d channels?#9560951697f5c720c7a81e1336451e2d:1]</item>
+    </plurals>
+    <plurals name="multi_select_dialog_delete_chat_title">
+        <item quantity="one">[Delete %1$d chat?#19946b2a71a29305ccad13d5e1c91521:1]</item>
+        <item quantity="other">[Delete %1$d chats?#c15b840cb994663b62d2fa5749c03977:1]</item>
+    </plurals>
+    <plurals name="multi_select_footer_button_accept">
+        <item quantity="one">[Accept (%1$d)#777c59e140811e6f6d0e58eec7f548f5:1]</item>
+        <item quantity="other">[Accept (%1$d)#0916d70698b735893dfe8f325385df26:1]</item>
+    </plurals>
+    <plurals name="multi_select_footer_button_delete">
+        <item quantity="one">[Delete (%1$d)#b49d8be53150ee13eb9fa7ba77e09e1f:1]</item>
+        <item quantity="other">[Delete (%1$d)#b1e911480a0bd361b07e4c3570f91ed7:1]</item>
+    </plurals>
+    <plurals name="multi_select_footer_button_folder_general">
+        <item quantity="one">[General (%1$d)#4650faa17b023153e7fe0ac8f2f35228:1]</item>
+        <item quantity="other">[General (%1$d)#a90559ec1c648ba9b2106b141376c3f2:1]</item>
+    </plurals>
+    <plurals name="multi_select_footer_button_folder_primary">
+        <item quantity="one">[Primary (%1$d)#e93273bbdf1f72e8c4d20b10e6bf9530:1]</item>
+        <item quantity="other">[Primary (%1$d)#3cc2ca3033b650f891990b9230c43d06:1]</item>
+    </plurals>
+    <plurals name="n_people_follow_p_feedback_row">
+        <item quantity="one">[&lt;font face=sans-serif-medium>1 person&lt;/font> follows %1$s#087bf264d11c0f1e65dad65b0078e41e:1]</item>
+        <item quantity="other">[&lt;font face=sans-serif-medium>%1$s people&lt;/font> follow %2$s#7fe6479d060b987ed5c193457f19283e:1]</item>
+    </plurals>
+    <plurals name="name_with_count">
+        <item quantity="one">[%1$s#1cfc584eed60feafe88991cc4beacde5:1]</item>
+        <item quantity="other">[%1$s +%2$d#e3d792b12a923cc45f1822b9aea6ab30:1]</item>
+    </plurals>
+    <plurals name="new_leads_count">
+        <item quantity="one">[You received 1 new lead.#41338ddcbe3e87ee04dcbde0f084506f:1]</item>
+        <item quantity="other">[You received %1$d new leads.#230bb5aa001ccecdfbc384964eae5eab:1]</item>
+    </plurals>
+    <plurals name="new_post_badge">
+        <item quantity="one">[1 new post#32bc96df8287fa76086358879589ba88:1]</item>
+        <item quantity="other">[New posts#4dd9a1c3fd00459b33603b0fed502d83:1]</item>
+    </plurals>
+    <plurals name="note_tray_friend_map_entrypoint_nearby_label">
+        <item quantity="one">[%1$s + %2$d nearby#508963057f3a5771cf79267afccdfd8b:1]</item>
+        <item quantity="other">[%1$s + %2$d nearby#799bb8599bd6a39b71453dbc752f4856:1]</item>
+    </plurals>
+    <plurals name="note_tray_friend_map_entrypoint_sharing_label">
+        <item quantity="one">[%1$s + 1 other#a9df9fbbad277bb6fdd9a42b5da4a71f:1]</item>
+        <item quantity="other">[%1$s + %2$d others#98299a215d12b7068653538711275132:1]</item>
+    </plurals>
+    <plurals name="notes_comments_count_label">
+        <item quantity="one">[%1$d comment#a8cf3ee30471308db98ba9c9bbf2c727:1]</item>
+        <item quantity="other">[%1$d comments#ecda1f526212ac13e465b5995d788bbf:1]</item>
+    </plurals>
+    <plurals name="notes_dsp_self_note_save_count_text">
+        <item quantity="one">[Added to music apps by %1$d friend#a10c30b8ce2776ea8fba733f45176d2f:1]</item>
+        <item quantity="other">[Added to music apps by %1$d friends#dab3b3af1111bbb2dcf7a68932cef2d6:1]</item>
+    </plurals>
+    <plurals name="notes_poll_response_count_label">
+        <item quantity="one">[%1$d response#d0353941599eee70f0ac316681569148:1]</item>
+        <item quantity="other">[%1$d responses#590ee66ad86a6fecfe89ed096db58b94:1]</item>
+    </plurals>
+    <plurals name="notes_view_comments_count_label">
+        <item quantity="one">[View %1$d comment#954ca6396d87dd18a50f2b4d2b361824:1]</item>
+        <item quantity="other">[View %1$d comments#dc77abc1ca89fd287d07c4813cfa1d67:1]</item>
+    </plurals>
+    <plurals name="notification_badge">
+        <item quantity="one">[1 notification#9b599f9e537837761b94d6959cd60cd9:1]</item>
+        <item quantity="other">[%1$d notifications#85582ca723f0391567e847fc735ab801:1]</item>
+    </plurals>
+    <plurals name="num_collections_formatted">
+        <item quantity="one">[1 product collection#81521de69e2e8a10ba6d09c41175b5b4:1]</item>
+        <item quantity="other">[%1$d product collections#98b78d6813a82cd5b2c48fafc5749de1:1]</item>
+    </plurals>
+    <plurals name="num_products_formatted">
+        <item quantity="one">[1 product#76b0632d53287a993426d0c56cfacb43:1]</item>
+        <item quantity="other">[%1$d products#6fdb7cc1f8b8142a3662940feb56bd84:1]</item>
+    </plurals>
+    <plurals name="number_of_comments">
+        <item quantity="one">[%1$s comment#2a41dcc344485b1ffeb4ed37fbd86142:1]</item>
+        <item quantity="other">[%1$s comments#c11efe927d37a9460b258f56329d8ab3:1]</item>
+    </plurals>
+    <plurals name="number_of_likes">
+        <item quantity="one">[%1$s like#001746c24ba7e5bf699af54c0381e466:1]</item>
+        <item quantity="other">[%1$s likes#8486e3233c7c54b4df77257bafe4b949:1]</item>
+    </plurals>
+    <plurals name="number_of_plays">
+        <item quantity="one">[%1$s play#ea1d8f1d63dbae28cfab38727133d884:1]</item>
+        <item quantity="other">[%1$s plays#49bc5cc14eb037917ce8599faf9a37f2:1]</item>
+    </plurals>
+    <plurals name="number_of_posts">
+        <item quantity="one">[%1$s post#d174d41184c96c9e0604422f19ceffc4:1]</item>
+        <item quantity="other">[%1$s posts#11b5df619d6aa3d6083e326716267b2a:1]</item>
+    </plurals>
+    <plurals name="number_of_public_posts">
+        <item quantity="one">[%1$s public post#946c9166194f7a85d198b0bd2249cfd1:1]</item>
+        <item quantity="other">[%1$s public posts#a59cd56d1a076a72aa2561be908bb0ff:1]</item>
+    </plurals>
+    <plurals name="number_of_reactions">
+        <item quantity="one">[%1$s like or reaction#9478f18adc53cfa977fe8f923f5ce2c0:1]</item>
+        <item quantity="other">[%1$s likes and reactions#2a91aaab379ef70e5f4679c891b6b901:1]</item>
+    </plurals>
+    <plurals name="number_of_shares">
+        <item quantity="one">[%1$s share#a6e68fc2d2fe153191ca53bb49889d0d:1]</item>
+        <item quantity="other">[%1$s shares#046b27dee0393357e6e6f4f8e300c8a2:1]</item>
+    </plurals>
+    <plurals name="number_of_views">
+        <item quantity="one">[%1$s view#51d43181f3c9624e4897dfa6882c9f1c:1]</item>
+        <item quantity="other">[%1$s views#a9ba5e4516026f88ce35abdbabe729d7:1]</item>
+    </plurals>
+    <plurals name="on_this_day_subtitle">
+        <item quantity="one">[1 year ago today.#35043208b02cff87d126b972293d5085:1]</item>
+        <item quantity="other">[%1$d years ago today.#683b02787359dc747f9a750e4d494c4a:1]</item>
+    </plurals>
+    <plurals name="on_x_countries">
+        <item quantity="one">[On (1 Country)#de321fd88aebbdd8c28a45bfe1d74928:1]</item>
+        <item quantity="other">[On (%1$d Countries)#3c3a51f6dc171a1e33d4f079d2f37a45:1]</item>
+    </plurals>
+    <plurals name="our_story_people_count">
+        <item quantity="one">[%1$d person#5f75a2e83f2384958760df6285280a09:1]</item>
+        <item quantity="other">[%1$d people#5bfc25582f25fb149b9fe925bbf6c232:1]</item>
+    </plurals>
+    <plurals name="partnered_with_x_and_n_others">
+        <item quantity="one">[Partnered with %1$s and &lt;font face=sans-serif-medium>1 other&lt;/font>#62dbf2b55e0b57620de9fa6b640c1ff4:1]</item>
+        <item quantity="other">[Partnered with %1$s and &lt;font face=sans-serif-medium>%2$s others&lt;/font>#38f20b0f9121c01da9901787a67ffb91:1]</item>
+    </plurals>
+    <plurals name="pending_group_adds_others_not_added_plurals_toast">
+        <item quantity="one">"[%1$s and %2$d other weren't added.#f13867d159e60d41d3ca63e7c5ccde18:1]"</item>
+        <item quantity="other">"[%1$s and %2$d others weren't added.#ddd7b748f69169fcf9461038bb6e71e1:1]"</item>
+    </plurals>
+    <plurals name="pending_promoted_posts">
+        <item quantity="one">[You have 1 pending ad.#ac371690dcbaaf7df0126d2fea3ab31e:1]</item>
+        <item quantity="other">[You have %1$d pending ads.#83d268dd49f65d3264757fe5e6929b51:1]</item>
+    </plurals>
+    <plurals name="personal_dictionary_description_too_long_error">
+        <item quantity="one">[Descriptions can be up to %1$d character.#4234d46ccd6ec245655837a86988ae21:1]</item>
+        <item quantity="other">[Descriptions can be up to %1$d characters.#6983893ebb25956c5421509b3f09451b:1]</item>
+    </plurals>
+    <plurals name="personal_dictionary_keyword_limit_error">
+        <item quantity="one">[You can add up to %1$d keyword.#7a4a25a19070e90c02b81d8f8ed7b39f:1]</item>
+        <item quantity="other">[You can add up to %1$d keywords.#4b579bec2b54a38a3b0aab391643c45d:1]</item>
+    </plurals>
+    <plurals name="personal_dictionary_keyword_too_long_error">
+        <item quantity="one">[Keywords can be up to %1$d character.#4e5024d694d16883512a63b02bd5d652:1]</item>
+        <item quantity="other">[Keywords can be up to %1$d characters.#224be769f57761b8ec0f145ae2c1da70:1]</item>
+    </plurals>
+    <plurals name="personal_dictionary_keyword_too_short_error">
+        <item quantity="one">[Keywords must be at least %1$d character.#66e78a821526b459f03fd0ce017e87b1:1]</item>
+        <item quantity="other">[Keywords must be at least %1$d characters.#255715d8fa2fed472c5da72c64653e2c:1]</item>
+    </plurals>
+    <plurals name="plus_n_followers">
+        <item quantity="one">[+%1$s follower#ad7f793f7da1641391ef877307bffcf7:1]</item>
+        <item quantity="other">[+%1$s followers#03cc6f3fbe65c21f65220d233bd20c7e:1]</item>
+    </plurals>
+    <plurals name="pocket_install_sheet_social_context_multiple">
+        <item quantity="one">[%1$s and %2$d other are on Pocket#05bb8bab6f24470d5e5f4d89bbb02dd5:1]</item>
+        <item quantity="other">[%1$s and %2$d others are on Pocket#a02b3be53af711a092bf05ca212ed75c:1]</item>
+    </plurals>
+    <plurals name="post_live_broadcaster_user_pay_summary_info">
+        <item quantity="one">[You earned an estimated %1$s from 1 badge.#6d4df8a7f716f53e6a37be2a95a34942:1]</item>
+        <item quantity="other">[You earned an estimated %1$s from %2$s badges.#641ef14b4134d60fc1eff80b146a0146:1]</item>
+    </plurals>
+    <plurals name="post_live_viewer_count">
+        <item quantity="one">[%1$s viewed your live video.#040e1d201d78914cbafd89bc82a10cb9:1]</item>
+        <item quantity="other">[%1$s, %2$s, +%3$d others viewed your live video.#dfc13f31f15384e81d25c83e30065ab6:1]</item>
+    </plurals>
+    <plurals name="post_live_viewer_user_pay_summary_info">
+        <item quantity="one">[You bought a badge. %1$s will see a list of everyone who bought badges.#d817949a2c5c0cad7c19d84dd1698f9b:1]</item>
+        <item quantity="other">[You bought %2$d badges. %1$s will see a list of everyone who bought badges.#c27b938a0a1293419493904fec3e2109:1]</item>
+    </plurals>
+    <plurals name="preferred_languages_add_sheet_add_button">
+        <item quantity="one">[Add language#6ebef06a04afb7f53d46e6fef201f152:1]</item>
+        <item quantity="other">[Add languages#04766d992a97df6be513d03f3c78d87a:1]</item>
+    </plurals>
+    <plurals name="preloads_montage_threads_badge_headline">
+        <item quantity="one">[You have %1$d unread notification on Threads#4669a69c707c8e80cd46f3afd2de3d72:1]</item>
+        <item quantity="other">[You have %1$d unread notifications on Threads#e5ee00a836c0e8fda08997af4fa702fd:1]</item>
+    </plurals>
+    <plurals name="premium_reactions_likes_sheet_header">
+        <item quantity="one">[Includes 1 premium reaction.#be8153190e1622cb6b1b1bc7caea6cdd:1]</item>
+        <item quantity="other">[Includes %1$s premium reactions.#d8aa8ac4ccc3dee9080351c79797cf27:1]</item>
+    </plurals>
+    <plurals name="premium_reactions_likes_sheet_header_crossposted">
+        <item quantity="one">[Includes 1 premium reaction from Instagram, %2$s reactions from Facebook, and %3$s views from both apps.#41d7934122e7e82f123744b23cd51e36:1]</item>
+        <item quantity="other">[Includes %1$s premium reactions from Instagram, %2$s reactions from Facebook, and %3$s views from both apps.#17f7fc16ba6d68b7d09da896dab85521:1]</item>
+    </plurals>
+    <plurals name="premium_reactions_likes_sheet_header_crossposted_no_fb_reactions">
+        <item quantity="one">[Includes %1$s premium reaction and %2$s views from Facebook.#60e0acaab39698d29ce78dfbf199138b:1]</item>
+        <item quantity="other">[Includes %1$s premium reactions and %2$s views from Facebook.#fd71b0718bc55455f245a7c6f82190f4:1]</item>
+    </plurals>
+    <plurals name="product_tag_relevance_tip_composer_alert">
+        <item quantity="one">[This product may not show on your reel. %1$s#f0b57cbfe27c686b1ed60bbf7219452b:1]</item>
+        <item quantity="other">[These products may not show on your reel. %1$s#c253c1dd6c268915ae73fd4e92ebdb95:1]</item>
+    </plurals>
+    <plurals name="product_tag_relevance_tip_composer_alert_enforced">
+        <item quantity="one">[This product will not show on your reel. %1$s#d7e59f4a0d73c433b73924408569fc20:1]</item>
+        <item quantity="other">[These products will not show on your reel. %1$s#f5f741a1b6392b0fa8c60232985a58fe:1]</item>
+    </plurals>
+    <plurals name="product_tag_relevance_tip_composer_upsell">
+        <item quantity="one">[Unlock a product link on this reel. %1$s#0d23dbbbb3890ec70c2bdea1c2cbe677:1]</item>
+        <item quantity="other">[Unlock product links on this reel. %1$s#1a96350c96f35010e2ee495cd60b4baf:1]</item>
+    </plurals>
+    <plurals name="product_tag_relevance_tip_details_footer">
+        <item quantity="one">"[You can still share, but this product may not show. We'll check again when you make changes.#52d9871b72717b587fcfc9103111e768:1]"</item>
+        <item quantity="other">"[You can still share, but these products may not show. We'll check again when you make changes.#766a6eed9f76951f40e2e034922ca2c6:1]"</item>
+    </plurals>
+    <plurals name="product_tag_relevance_tip_details_footer_enforced">
+        <item quantity="one">"[You can still share, but this product will not show. We'll check again when you make changes.#413d51f691c26624b521122e2e82f457:1]"</item>
+        <item quantity="other">"[You can still share, but these products will not show. We'll check again when you make changes.#2f51998d86de75d6d1700a78a59c63c4:1]"</item>
+    </plurals>
+    <plurals name="product_tag_relevance_tip_details_link_subtitle">
+        <item quantity="one">[The product link only shows up when the product clearly appears in your video.#89a030bb8fab63bb6c0478c8f3485903:1]</item>
+        <item quantity="other">[Product links only show up when the products clearly appear in your video.#a60dd90ea0c71be2f19a4a63b2b2a3cf:1]</item>
+    </plurals>
+    <plurals name="product_tag_relevance_tip_details_link_title">
+        <item quantity="one">[Product link may not show on this reel#cc4f6c2cc3f8ca496db01df9e00b60fb:1]</item>
+        <item quantity="other">[Product links may not show on this reel#60b8549f97ae17a5d1d6ed32880e50d9:1]</item>
+    </plurals>
+    <plurals name="product_tag_relevance_tip_details_link_title_enforced">
+        <item quantity="one">[Product link will not show on this reel#9f1dd60f2c3244dd41ea01a22f9d353d:1]</item>
+        <item quantity="other">[Product links will not show on this reel#686e6a45a375d842e23a9e20902f7510:1]</item>
+    </plurals>
+    <plurals name="product_tagging_post_product_limit_reached">
+        <item quantity="one">[You can only add up to %1$d product. Remove a product to add a new one.#5e4b6218f7cae29b5736d3628b97d743:1]</item>
+        <item quantity="other">[You can only add up to %1$d products. Remove a product to add a new one.#891a264397b550ec9a102b0392ff962b:1]</item>
+    </plurals>
+    <plurals name="product_tagging_suggested_products">
+        <item quantity="one">[Suggestion available#bff9122e5178625887fee10cb154ea2f:1]</item>
+        <item quantity="other">[Suggestions available#6470da55efa19e296b9effee326d1795:1]</item>
+    </plurals>
+    <plurals name="profile_header_followers_lc">
+        <item quantity="one">[follower#403d6eb77b380c278f4ae9525b84a0e6:1]</item>
+        <item quantity="other">[followers#4dcd215c3dc8e77d1f6906b7b6a7b8f7:1]</item>
+    </plurals>
+    <plurals name="profile_picture_update_text">
+        <item quantity="other">[New profile picture#d54430bfcd29d184a9935afb7f67128e:1]</item>
+    </plurals>
+    <plurals name="profile_user_list_follower_with_count">
+        <item quantity="one">[%1$s Follower#d0994cef6525a0f21822374887eb5b1c:1]</item>
+        <item quantity="other">[%1$s followers#5b84cceed23d6c113e8e5ac174e643e9:1]</item>
+    </plurals>
+    <plurals name="profile_user_list_group_profile_admins_with_count">
+        <item quantity="one">[%1$s Admin#9255751b0364d82c63dafaa75a652b70:1]</item>
+        <item quantity="other">[%1$s Admins#b9fbee8414d000a7fb01d72251677769:1]</item>
+    </plurals>
+    <plurals name="profile_user_list_group_profile_blocked_with_count">
+        <item quantity="other">[%1$s Blocked#d5552344920dafd9f3cebc4d44f36fe3:1]</item>
+    </plurals>
+    <plurals name="profile_user_list_group_profile_members_with_count">
+        <item quantity="one">[%1$s Member#46966b6ecf83df36aae6225fdc21139c:1]</item>
+        <item quantity="other">[%1$s Members#0b1acac9e0fa9ddd4fd17243c0b91ec9:1]</item>
+    </plurals>
+    <plurals name="promote_ad_tools_n_ads_overlay">
+        <item quantity="one">[%1$d ad#33be9b73a2349f8f2ddad7dd91b392d2:1]</item>
+        <item quantity="other">[%1$d ads#2971ca9715f2285f2516d4078baa8c6b:1]</item>
+    </plurals>
+    <plurals name="prompt_used_by_people">
+        <item quantity="one">[&lt;b>%1$s&lt;/b> and &lt;b>1 other&lt;/b> added to this#c7ee91dd089a24b6e1622d1bfdba7388:1]</item>
+        <item quantity="other">[&lt;b>%1$s&lt;/b> and &lt;b>%2$s others&lt;/b> added to this#d05526035c2a5bfe9da69f20df83c6f1:1]</item>
+    </plurals>
+    <plurals name="quick_snap_archive_delete_confirmation_title">
+        <item quantity="one">[Delete instant?#56e80692bc45c60281dcd4707b1ae189:1]</item>
+        <item quantity="other">[Delete %1$d instants?#31e7ca9d9b33eea1dbe0aaae0d2af370:1]</item>
+    </plurals>
+    <plurals name="quick_snap_archive_shared_with_people_count">
+        <item quantity="one">[%1$d person#04ee1159bf7aac355464395fb0e3adc9:1]</item>
+        <item quantity="other">[%1$d people#b71b1fb9e5459cce23f0724b5aa7c2c6:1]</item>
+    </plurals>
+    <plurals name="quick_snap_archive_video_duration_seconds">
+        <item quantity="other">[%1$ds#4c56d117ae4dd70d480529cdb991b504:1]</item>
+    </plurals>
+    <plurals name="quick_snap_camera_mention_chip_count">
+        <item quantity="one">[%1$d person#a5fa5806b1b640c0e9650a50c036e8dd:1]</item>
+        <item quantity="other">[%1$d people#7164f7e647c22496adf59a9b18154813:1]</item>
+    </plurals>
+    <plurals name="quick_snap_camera_mention_limit_toast">
+        <item quantity="one">[You can mention up to %1$d person#90479da23eabe8a13898316e9218f97a:1]</item>
+        <item quantity="other">[You can mention up to %1$d people#1e406c49be87b941cb7b26ca249b4f54:1]</item>
+    </plurals>
+    <plurals name="quick_snap_corner_stack_arc_text_instants">
+        <item quantity="one">[%1$s INSTANT#1645c84f113cb4d0814d2f5d8b092958:1]</item>
+        <item quantity="other">[%1$s INSTANTS#f0fe8cac8aec1afb7c9015b36dd47ef8:1]</item>
+    </plurals>
+    <plurals name="quick_snap_corner_stack_arc_text_new">
+        <item quantity="one">[%1$s NEW#854b37eac954f9f6459ffe2b81ea99b4:1]</item>
+        <item quantity="other">[%1$s NEW#4ab0e28293d2e261fa7a1c95098eb934:1]</item>
+    </plurals>
+    <plurals name="quick_snap_moods_v2_other_participant_content_description">
+        <item quantity="one">[Used by %1$d other person#943f80c67b45f1c7b7e4596a1d75899e:1]</item>
+        <item quantity="other">[Used by %1$d other people#f5a5933fb3d61349be49e4cebb5ba3e0:1]</item>
+    </plurals>
+    <plurals name="quick_snap_viewer_mention_chip_count">
+        <item quantity="one">[%1$d person#a5fa5806b1b640c0e9650a50c036e8dd:1]</item>
+        <item quantity="other">[%1$d people#7164f7e647c22496adf59a9b18154813:1]</item>
+    </plurals>
+    <plurals name="quiz_voter_count_on_surfaces">
+        <item quantity="one">[%1$s response · Answer#6cc6d737c3e010593f8105cc20b35d6e:1]</item>
+        <item quantity="other">[%1$s responses · Answer#d73cb6dca5b151cfd28e5783e3d85263:1]</item>
+    </plurals>
+    <plurals name="quiz_voter_count_on_surfaces_voted_viewer">
+        <item quantity="one">[%1$s response · View#08013c8fcd69500cbc56db754d214d23:1]</item>
+        <item quantity="other">[%1$s responses · View#204724649bcd54e9c54b9c50dc8a7c27:1]</item>
+    </plurals>
+    <plurals name="recipient_picker_close_friends_count">
+        <item quantity="one">[1 person#b9e7f06cdb5096b8643f9d290d4ba507:1]</item>
+        <item quantity="other">[%1$s people#19939e9ea4df91c8180d4e0b4ff3300a:1]</item>
+    </plurals>
+    <plurals name="reel_dashboard_poll_result_option_tally_label">
+        <item quantity="one">[vote for %1$s#bdd2c737f207b923f0a91be0dfed1929:1]</item>
+        <item quantity="other">[votes for %1$s#635469e9cc6f638dfdcc47c4ae9425eb:1]</item>
+    </plurals>
+    <plurals name="reel_dashboard_slider_results_summary">
+        <item quantity="one">[1 person answered. This is the average answer.#49a21d53db84908994b5435dbdadc127:1]</item>
+        <item quantity="other">[%1$d people answered. This is the average answer.#dea4a6a04b0ca4766451719bc51b3949:1]</item>
+    </plurals>
+    <plurals name="reel_netego_threads_in_stories_likes">
+        <item quantity="one">[%1$s like#6383ad6e69f5f7ee70ad74ea519f65ec:1]</item>
+        <item quantity="other">[%1$s likes#0110079585dfa718b09fbe4fca3c091e:1]</item>
+    </plurals>
+    <plurals name="reel_netego_threads_in_stories_replies">
+        <item quantity="one">[%1$s reply#161232b8f863968fbbdd0c4ab53efe87:1]</item>
+        <item quantity="other">[%1$s replies#80e3e8cb72645412cb3830ecaa96ab5c:1]</item>
+    </plurals>
+    <plurals name="reel_products_hidden_snackbar_message">
+        <item quantity="one">"[%1$d product is hidden because it doesn't appear in your reel.#6157da505b36e19a7cbac3100426a9b0:1]"</item>
+        <item quantity="other">"[%1$d products are hidden because they don't appear in your reel.#bd8945f094ad30166424bcec0b7a8886:1]"</item>
+    </plurals>
+    <plurals name="reel_story_digest_header_button_accessibility_label">
+        <item quantity="one">[1 more story#637829786344cf054c3e35ee48c78e8f:1]</item>
+        <item quantity="other">[%1$d more stories#1fdad0eb229ebe525052611f5032f44e:1]</item>
+    </plurals>
+    <plurals name="reel_story_digest_header_button_label">
+        <item quantity="one">[1 more#0d3248bf2e5f982a5335c6618117685a:1]</item>
+        <item quantity="other">[%1$d more#fd60ed5c078dd2effe3a479ad52a95cc:1]</item>
+    </plurals>
+    <plurals name="reel_story_friend_digest_attribution_label_with_count">
+        <item quantity="one">[1 more story#0ec9a155f4b118cc97d6af6a92760c2e:1]</item>
+        <item quantity="other">[%1$d more stories#fc7a91bd4651164b362de5afe0f3b48b:1]</item>
+    </plurals>
+    <plurals name="remove_spam_followers_title_plu">
+        <item quantity="one">[Remove 1 follower?#d27559ec8047e6855eaddf9a1986ef68:1]</item>
+        <item quantity="other">[Remove %1$s followers?#a6da20d6c28be2a2843ea132f99273c8:1]</item>
+    </plurals>
+    <plurals name="remove_x_non_recip_followers_confirmation">
+        <item quantity="one">[Remove 1 follower?#2353b71248cdd1c682a06c39e57bc489:1]</item>
+        <item quantity="other">[Remove %1$s followers?#264ceae02535207268feff9dc7206453:1]</item>
+    </plurals>
+    <plurals name="removed_spam_followers_async_title">
+        <item quantity="one">[%1$s follower is being removed#397f446e91614c7281ddef0c94c50ade:1]</item>
+        <item quantity="other">[%1$s followers are being removed#7f41708201e86802182b2de60fa03896:1]</item>
+    </plurals>
+    <plurals name="removed_spam_followers_sync_title">
+        <item quantity="one">[Removed %1$s follower.#64b7ba7f808abf97199ba15ff01ddc94:1]</item>
+        <item quantity="other">[Removed %1$s followers.#eec1c9f82918e16623b5160ab742bdda:1]</item>
+    </plurals>
+    <plurals name="reposted_by_x_and_n_others">
+        <item quantity="one">[Reposted by %1$s and &lt;font face=sans-serif-medium>1 other&lt;/font>#0d644b75a5c5ec3e2d0a2246b84367f4:1]</item>
+        <item quantity="other">[Reposted by %1$s and &lt;font face=sans-serif-medium>%2$s others&lt;/font>#e86c84128d59c03637177bd249453d81:1]</item>
+    </plurals>
+    <plurals name="reshare_metadata_text">
+        <item quantity="one">[%1$s reshare#30f8cf59eb69418cbd444cc79d83d948:1]</item>
+        <item quantity="other">[%1$s reshares#e34163fa2108e110c2738b8edfd4eb0d:1]</item>
+    </plurals>
+    <plurals name="restrict_group_chat_warning_message_user_overflow">
+        <item quantity="one">[%1$s, %2$s and %3$d other account you restricted#7134b20a64cc13345ff58b7ab5d2e887:1]</item>
+        <item quantity="other">[%1$s, %2$s and %3$d other accounts you restricted#3c6f738397a44b55eeae62625da958cd:1]</item>
+    </plurals>
+    <plurals name="rff_message_sender_footer_text">
+        <item quantity="one">[You sent 1 recommendation.#c49a4b3fe4f8a1f595c79d3c4f13dbcb:1]</item>
+        <item quantity="other">[You sent %1$d recommendations.#def0a6af9757dc51cf1157521693ca0e:1]</item>
+    </plurals>
+    <plurals name="rff_message_sent_confirmation">
+        <item quantity="one">[%1$d recommendation sent.#798b8baf8ab21290c4d932810e21ce8d:1]</item>
+        <item quantity="other">[%1$d recommendations sent.#9226fbde78e244a1f8ba1d2ea83bfb09:1]</item>
+    </plurals>
+    <plurals name="riff_error_not_saved_due_to_max_saved_limit_description">
+        <item quantity="one">[You can only save %1$s custom sticker#0b93279020959afffae51d9de31bb83e:1]</item>
+        <item quantity="other">[You can only save %1$s custom stickers#b3f27331f1553981cfc7b69b483e88ff:1]</item>
+    </plurals>
+    <plurals name="row_comment_combined_crosspost_threads_only">
+        <item quantity="one">[See %1$s reply on Threads#955bb01000add198c27bc39b63900c76:1]</item>
+        <item quantity="other">[See %1$s replies on Threads#0e5161069a03635a376555ac2338cbc7:1]</item>
+    </plurals>
+    <plurals name="saved_collection_add_collaborator_dialog_title_more_than_two_users_username_text">
+        <item quantity="one">[%1$s, %2$s, and %3$d other#1472f81ab10c4cf8a6e1c7237a4adf03:1]</item>
+        <item quantity="other">[%1$s, %2$s, and %3$d others#281ef92836a0bd3bd68ca96671512296:1]</item>
+    </plurals>
+    <plurals name="search_social_context_new_post">
+        <item quantity="one">[New post#9b9af51dd14fed3fb17ef48ec65a676b:1]</item>
+        <item quantity="other">[New posts#c4c28a825f14a30b886f467a4e1fe8fa:1]</item>
+    </plurals>
+    <plurals name="search_social_context_x_new_post">
+        <item quantity="one">[1 new post#654a7b4070c391fa427f7cff63184c8c:1]</item>
+        <item quantity="other">[%1$s new posts#32a98162ece3635b5a2bcef7f4e7b74c:1]</item>
+    </plurals>
+    <plurals name="segmented_video_block_blacklist_subtitle">
+        <item quantity="one">[1 video was blocked in some countries.#1144d012ce3973af71afd8737bfea48b:1]</item>
+        <item quantity="other">[%1$d videos were blocked in some countries.#6105527782cef7603f37abdb6839d2fd:1]</item>
+    </plurals>
+    <plurals name="segmented_video_block_global_subtitle">
+        <item quantity="one">[1 video was blocked.#dc83c883f523409f342da89b924bbecd:1]</item>
+        <item quantity="other">[%1$d videos were blocked#ea462f6a07d4ae2648680e8bf19b3aea:1]</item>
+    </plurals>
+    <plurals name="segmented_video_block_whitelist_subtitle">
+        <item quantity="one">[1 video is only available in some countries.#f9d199e0ee4accd795628b2546872998:1]</item>
+        <item quantity="other">[%1$d videos are only available in some countries.#241fdc033cfb25bb1c1eb895c1a9c07d:1]</item>
+    </plurals>
+    <plurals name="selection_max_reached">
+        <item quantity="one">[You can only choose 1 comment at a time.#06f4831827376b45dd49f05cc2518eb2:1]</item>
+        <item quantity="other">[You can only choose %1$d comments at a time.#a2e19bb6ab8f111113b1ef8bb7c67b58:1]</item>
+    </plurals>
+    <plurals name="series_insights_episode_likes_content_description">
+        <item quantity="one">[Episode %1$d, %2$s like#f3f74b209e502df3142faae4a8acb452:1]</item>
+        <item quantity="other">[Episode %1$d, %2$s likes#38ae96881354676fb4f8570e006145b9:1]</item>
+    </plurals>
+    <plurals name="series_insights_episode_views_content_description">
+        <item quantity="one">[Episode %1$d, %2$s view#aeaa1bf68d9adde53a77b0d8fa353443:1]</item>
+        <item quantity="other">[Episode %1$d, %2$s views#b4690769c80fa0eef8428f5eb4127ec9:1]</item>
+    </plurals>
+    <plurals name="settings_panavision_public_bottom_sheet_follow_request_label">
+        <item quantity="one">[All pending follow requests will be automatically approved unless you delete them now. Review %1$s pending follow request.#d2ae79644b3e3926d2eae946d16b4893:1]</item>
+        <item quantity="other">[All pending follow requests will be automatically approved unless you delete them now. Review %1$s pending follow requests.#343086a134d3700d0ad30a9b260f5d45:1]</item>
+    </plurals>
+    <plurals name="sfd_comment_sheet_more_comments">
+        <item quantity="one">[%1$s more comment#4c8bac27c9cad80fac0fe980630d72f3:1]</item>
+        <item quantity="other">[%1$s more comments#042c483ce922566b633f8956f7b9edf6:1]</item>
+    </plurals>
+    <plurals name="share_count_text">
+        <item quantity="one">[%1$s share#ab2f3763da0c27e4057b84e88c953f71:1]</item>
+        <item quantity="other">[%1$s shares#fa43a3376cfb2307181b37999452775e:1]</item>
+    </plurals>
+    <plurals name="sharesheet_creator_guidance_bottomsheet_subtitle">
+        <item quantity="one">[We found an opportunity to improve your reel before sharing it to Instagram.#3a72ae6db966a4355b25299249277a72:1]</item>
+        <item quantity="other">[We found %1$d opportunities to improve your reel before sharing it on Instagram.#afd606c8bfa3d7efbdcf8a7b775c471e:1]</item>
+    </plurals>
+    <plurals name="sharesheet_creator_guidance_bottomsheet_title">
+        <item quantity="one">[Suggested fix#5ff0370ba811d2be54a04e735ca44305:1]</item>
+        <item quantity="other">[Suggested fixes#5c9cc6272ab6ce5f0decfb28217e4279:1]</item>
+    </plurals>
+    <plurals name="shop_selector_product_count_label">
+        <item quantity="one">[%1$s product#eab5d894b4bff0343e91c74bff9f3cfd:1]</item>
+        <item quantity="other">[%1$s products#241248af57c24d7d8690606b8747ec22:1]</item>
+    </plurals>
+    <plurals name="shopping_cart_count_content_description">
+        <item quantity="one">[1 item in your cart#698b1f321f0e73e9841fe002b45ae313:1]</item>
+        <item quantity="other">[%1$d items in your cart#a60a400d298e53b4bb66296a76b7c998:1]</item>
+    </plurals>
+    <plurals name="short_drama_episode_count">
+        <item quantity="one">[%1$d episode#6c001bc22f994e5fb09f8aebcf883d0c:1]</item>
+        <item quantity="other">[%1$d episodes#ed39eb5bcc1b1e91fab3285ab4300da2:1]</item>
+    </plurals>
+    <plurals name="short_drama_feed_series_attribution_from_others">
+        <item quantity="one">[From %1$s and %2$d other#d2d8d84b5b696da4a59562f665a3dd58:1]</item>
+        <item quantity="other">[From %1$s and %2$d others#c84153218a335478a42648a420156d77:1]</item>
+    </plurals>
+    <plurals name="short_drama_select_reels_added_episodes">
+        <item quantity="one">[Added %1$d episode to series.#e9a29d7cdcaea4604a1c4c0c3130b2f4:1]</item>
+        <item quantity="other">[Added %1$d episodes to series.#0971fdb6d6d2593a4f9cf3e0a4afe352:1]</item>
+    </plurals>
+    <plurals name="short_drama_select_reels_remaining_capacity_reached">
+        <item quantity="one">[You can only add up to %1$d more episode to this series.#2fd35f6d0d50795a2f478b3a3f2f24ce:1]</item>
+        <item quantity="other">[You can only add up to %1$d more episodes to this series.#818fd6c6a5890840750872d23265192b:1]</item>
+    </plurals>
+    <plurals name="sidechat_summarize_message">
+        <item quantity="one">[Summarize my %1$d unread message#67862545dd0bc3c09018eecc779d5b5f:1]</item>
+        <item quantity="other">[Summarize my %1$d unread messages#586bb4522402eeee114f2c2ce849d28f:1]</item>
+    </plurals>
+    <plurals name="spam_follow_requests_subtitle">
+        <item quantity="one">[%1$s follow request#6c4d10b25e7b26a6ea28b23e60d04e8a:1]</item>
+        <item quantity="other">[%1$s follow requests#1eabc13eb29260f55ab0a4249fb8387a:1]</item>
+    </plurals>
+    <plurals name="standalone_fundraiser_sticker_social_context">
+        <item quantity="one">[%1$s donated · %2$s raised#6db101d53f8f87143a0922ffe6e5d17b:1]</item>
+        <item quantity="other">[%1$s donated · %2$s raised#ff4d2130db743e2de9de197da24750c6:1]</item>
+    </plurals>
+    <plurals name="standalone_fundraiser_with_cohost_label">
+        <item quantity="one">[&lt;b>%1$s&lt;/b> and &lt;b>1 other&lt;/b>#5864a7d229f956ec8d7dc79440d45972:1]</item>
+        <item quantity="other">[&lt;b>%1$s&lt;/b> and &lt;b>%2$s others&lt;/b>#1217c9fc0dc67f7397c225ec48e59ccc:1]</item>
+    </plurals>
+    <plurals name="starts">
+        <item quantity="one">[Starts %1$s#087a97bd694a46a29bd271ebd919879c:1]</item>
+        <item quantity="other">[Starts %1$s#075364328bd36fd1ed18ff0635a6ca9d:1]</item>
+    </plurals>
+    <plurals name="starts_in">
+        <item quantity="one">[Starts in %1$s#7968c09153604fe9e424be97f2aecc0d:1]</item>
+        <item quantity="other">[Starts in %1$s#23584306104590afed103200c3a22a0e:1]</item>
+    </plurals>
+    <plurals name="starts_on">
+        <item quantity="one">[Starts on %1$s#a1c6d2d5200a3cd403c1309f0bb81933:1]</item>
+        <item quantity="other">[Starts on %1$s#1b61f22b8ce63ee9c3db55fe11d99378:1]</item>
+    </plurals>
+    <plurals name="status_task_schedule_interval_hours">
+        <item quantity="one">[Every %1$d hour#e8df0c0484d1d76bfaa16511e4c467fc:1]</item>
+        <item quantity="other">[Every %1$d hours#4e3ecccad98092f40029160a36ca1281:1]</item>
+    </plurals>
+    <plurals name="status_task_schedule_interval_minutes">
+        <item quantity="one">[Every %1$d minute#85a5ab7abc76aa1a3acf3137af3b73a1:1]</item>
+        <item quantity="other">[Every %1$d minutes#5154b5fcd16e987a2cfbcd2126e4eb9f:1]</item>
+    </plurals>
+    <plurals name="status_task_schedule_interval_seconds">
+        <item quantity="one">[Every %1$d second#021d2414c5c0a4778be61d79100f1fa0:1]</item>
+        <item quantity="other">[Every %1$d seconds#6f865fb333246d73e4ac27c973cb41a8:1]</item>
+    </plurals>
+    <plurals name="sticker_category_card_previews_description">
+        <item quantity="one">[%1$s, showing %2$d preview#e6e7b47621b994a96a71fea759c2d824:1]</item>
+        <item quantity="other">[%1$s, showing %2$d previews#a4de6226bafd8444d9a27e41ad04d307:1]</item>
+    </plurals>
+    <plurals name="sticker_count_limit">
+        <item quantity="one">[You cannot add this sticker more than once per story#5527992589d1b0910deee7f219cba447:1]</item>
+        <item quantity="other">[You cannot add this sticker more than %1$d times per story#23cd9687f2bc1d662c8fcd45b9fbecc0:1]</item>
+    </plurals>
+    <plurals name="stories_inapp_notification_title_and_others">
+        <item quantity="one">[%1$s and %2$d other#6c16538f1cb1aceeac221e6aa58f1d21:1]</item>
+        <item quantity="other">[%1$s and %2$d others#5f526376bba67b2d0f9085ba8627fb43:1]</item>
+    </plurals>
+    <plurals name="story_chaining_midcard_more_authors">
+        <item quantity="one">[%1$d other#af84fdcc5373b298682cf864a388973c:1]</item>
+        <item quantity="other">[%1$d others#9e98355ffe335fa346028b393cdbb301:1]</item>
+    </plurals>
+    <plurals name="story_count_label">
+        <item quantity="one">[%1$d story#cf724d50f33936d7bae24d5ebd2bfa4c:1]</item>
+        <item quantity="other">[%1$d stories#fe8a5a6c3a9fec35754639369c4b6320:1]</item>
+    </plurals>
+    <plurals name="story_drafts_confirmation_title">
+        <item quantity="one">[Delete draft?#074287072b237772c4238f6c0649e975:1]</item>
+        <item quantity="other">[Delete drafts?#9c02ed6ead8b8a2f3671aacf4f9e2e56:1]</item>
+    </plurals>
+    <plurals name="story_superlike_viewer_text_for_heart_count">
+        <item quantity="one">[%1$d super heart#1935d5c53387814c4cc108063e139e09:1]</item>
+        <item quantity="other">[%1$d super hearts#ecfae0db4f9c881a0466319519fbaed8:1]</item>
+    </plurals>
+    <plurals name="suggested_product_pill_subtitle_suggestions">
+        <item quantity="one">[%1$d suggestion#fb99f296bfc4fb2672e83859d76795e3:1]</item>
+        <item quantity="other">[%1$d suggestions#8833f500a85835b906aa18bd87c9a296:1]</item>
+    </plurals>
+    <plurals name="support_unread_messages_count">
+        <item quantity="one">[1 unread#a7fa065dc2c6dae222fed98f9263df4d:1]</item>
+        <item quantity="other">[%1$d unread#a715cfceb62af130297907f64d8381f7:1]</item>
+    </plurals>
+    <plurals name="switcher_unpacked_notifs_birthday_reminder_string">
+        <item quantity="one">[%1$d birthday reminder#45ab4afe4de91f235f5d85bfdfa6d406:1]</item>
+        <item quantity="other">[%1$d birthday reminders#24fb44356a97c505a2c3cecb7df76767:1]</item>
+    </plurals>
+    <plurals name="switcher_unpacked_notifs_birthday_reminder_string_with_extras">
+        <item quantity="one">[%1$d birthday reminder and %2$d more#d3aaeb6371f46df78a13649c0200eca0:1]</item>
+        <item quantity="other">[%1$d birthday reminders and %2$d more#8603f0917c761b42a257cc2f3899221c:1]</item>
+    </plurals>
+    <plurals name="switcher_unpacked_notifs_chat_string">
+        <item quantity="one">[%1$d chat#c31f6b7a5915fe1bc75a9c8c72bce3ce:1]</item>
+        <item quantity="other">[%1$d chats#c222d5eabec249bfdf5a40316fc9de80:1]</item>
+    </plurals>
+    <plurals name="switcher_unpacked_notifs_chat_string_with_extras">
+        <item quantity="one">[%1$d chat and %2$d more#e988f16c3b2c68d063b3297a3bbca845:1]</item>
+        <item quantity="other">[%1$d chats and %2$d more#87bb918ed83a38328fa170ad1c6002b6:1]</item>
+    </plurals>
+    <plurals name="switcher_unpacked_notifs_comment_string">
+        <item quantity="one">[%1$d comment#f20336f0c8ebda7ccf2d278c42d0530a:1]</item>
+        <item quantity="other">[%1$d comments#72ef43af15ae1b558cfdbe1e4a39be82:1]</item>
+    </plurals>
+    <plurals name="switcher_unpacked_notifs_comment_string_with_extras">
+        <item quantity="one">[%1$d comment and %2$d more#8a9eac140a93f622c3c951c707c749a1:1]</item>
+        <item quantity="other">[%1$d comments and %2$d more#e35a8ccc0579f9e676d61e08982cc4c4:1]</item>
+    </plurals>
+    <plurals name="switcher_unpacked_notifs_follow_string">
+        <item quantity="one">[%1$d follow#5f48e4597fec04c7b9d0da3e4cbf412a:1]</item>
+        <item quantity="other">[%1$d follows#35f82ef3e28b70fce8a8c58bb8fbe85c:1]</item>
+    </plurals>
+    <plurals name="switcher_unpacked_notifs_follow_string_with_extras">
+        <item quantity="one">[%1$d follow and %2$d more#f4fbe81881c842a4200934dc05c4d322:1]</item>
+        <item quantity="other">[%1$d follows and %2$d more#d59d7c7c3df04d8bc15d4c0c768fe487:1]</item>
+    </plurals>
+    <plurals name="switcher_unpacked_notifs_friend_request_string">
+        <item quantity="one">[%1$d friend request#474aff0e6b1cb88321175d2c60735d49:1]</item>
+        <item quantity="other">[%1$d friend requests#5c35bc8c2ca6c8a4960254d1bf6398d9:1]</item>
+    </plurals>
+    <plurals name="switcher_unpacked_notifs_friend_request_string_with_extras">
+        <item quantity="one">[%1$d friend request and %2$d more#65d0f413ff7c83ea06be2863f301ecc8:1]</item>
+        <item quantity="other">[%1$d friend requests and %2$d more#6295dde213a3dabf20f6e656118fd656:1]</item>
+    </plurals>
+    <plurals name="switcher_unpacked_notifs_friend_update_string">
+        <item quantity="one">[%1$d friend update#26ee4906478dbe2fb0d2ccc47ebfee46:1]</item>
+        <item quantity="other">[%1$d friend updates#9897f1859394180aaa531483edf312b0:1]</item>
+    </plurals>
+    <plurals name="switcher_unpacked_notifs_friend_update_string_with_extras">
+        <item quantity="one">[%1$d friend update and %2$d more#6370f6df5e02d5e96b0aa20ab0be1b27:1]</item>
+        <item quantity="other">[%1$d friend updates and %2$d more#60919afc7e494c09374877c3f1380cce:1]</item>
+    </plurals>
+    <plurals name="switcher_unpacked_notifs_group_update_string">
+        <item quantity="one">[%1$d group update#c3d33b9877e9e64cca39fe9bf304519c:1]</item>
+        <item quantity="other">[%1$d group updates#6b3398356919881655b978415ba5e013:1]</item>
+    </plurals>
+    <plurals name="switcher_unpacked_notifs_group_update_string_with_extras">
+        <item quantity="one">[%1$d group update and %2$d more#7d64171d23f6b8fdb927d8fac7724f35:1]</item>
+        <item quantity="other">[%1$d group updates and %2$d more#b5f0e753211e01e85e84c168bc526123:1]</item>
+    </plurals>
+    <plurals name="switcher_unpacked_notifs_like_string">
+        <item quantity="one">[%1$d like#112b64e411bce1eb96266fb790a57dd7:1]</item>
+        <item quantity="other">[%1$d likes#719b574bdc50aa8decaf59f30dc79aa6:1]</item>
+    </plurals>
+    <plurals name="switcher_unpacked_notifs_like_string_with_extras">
+        <item quantity="one">[%1$d like and %2$d more#13a594854a059999e26e735fc0d7dde9:1]</item>
+        <item quantity="other">[%1$d likes and %2$d more#3b55534140988eb57a5ce1415c870e4a:1]</item>
+    </plurals>
+    <plurals name="switcher_unpacked_notifs_reaction_string">
+        <item quantity="one">[%1$d reaction#35e4074498b90ae4adf868c6c1de3171:1]</item>
+        <item quantity="other">[%1$d reactions#f48365cd672f90f95209fc198e74df73:1]</item>
+    </plurals>
+    <plurals name="switcher_unpacked_notifs_reaction_string_with_extras">
+        <item quantity="one">[%1$d reaction and %2$d more#92a4ae0582c1126dc74801b731f41838:1]</item>
+        <item quantity="other">[%1$d reactions and %2$d more#9c8d2ab4d2c16d9ecaaa610cf4b01ca8:1]</item>
+    </plurals>
+    <plurals name="tagged_accounts_plural">
+        <item quantity="one">[tagged account:#ae2ca10db0ecdc2a000dcaccf6f4826b:1]</item>
+        <item quantity="other">[tagged accounts:#3fb91b0f9d43a463ca02f200fda4e8be:1]</item>
+    </plurals>
+    <plurals name="template_eligibility_blocked_many">
+        <item quantity="other">"[Some tools in this reel aren't supported in templates: %1$s, %2$s and %3$d more. Remove them and try again.#3d6b8cf4ecff3f57864d627bec0bea7c:1]"</item>
+    </plurals>
+    <plurals name="template_eligibility_unsupported_many">
+        <item quantity="other">"[Some tools in this reel aren't supported in templates: %1$s, %2$s and %3$d more.#9765bd6e79a20e64dde589f959421368:1]"</item>
+    </plurals>
+    <plurals name="text_format_language_filter_number_of_fonts">
+        <item quantity="one">[%1$d font#d44297369f405b95b6adcdbcd1babe2b:1]</item>
+        <item quantity="other">[%1$d fonts#dae572598abb7c11f8f96ae0cfb19e77:1]</item>
+    </plurals>
+    <plurals name="thread_title_suffix_n_others">
+        <item quantity="one">[… and 1 other#2d2691e0314ac2cee9f0034f5348a339:1]</item>
+        <item quantity="other">[… and %1$d others#2ff9e0757aebd09267a3ce86a49d251e:1]</item>
+    </plurals>
+    <plurals name="thread_title_x_and_n_others">
+        <item quantity="one">[%1$s and 1 other#69d662a683fcd2a3f62f2ec9237edc80:1]</item>
+        <item quantity="other">[%1$s and %2$d others#98582663ffa2644fac186096ad8c09da:1]</item>
+    </plurals>
+    <plurals name="thread_title_x_y_and_n_others">
+        <item quantity="one">[%1$s, %2$s and 1 other#614508d242f091448b65b44828facb13:1]</item>
+        <item quantity="other">[%1$s, %2$s and %3$s others#ede6a977a01de2adfbca2b11ea3d0d12:1]</item>
+    </plurals>
+    <plurals name="thread_title_x_y_z_and_n_others">
+        <item quantity="one">[%1$s, %2$s and 1 other#4ea64ee89e5adfc30673430d9c6cc314:1]</item>
+        <item quantity="other">[%1$s, %2$s, %3$s and %4$s others#828fa641838fe2aa02e219d4c1cf03ca:1]</item>
+    </plurals>
+    <plurals name="timestamp_date_at_time">
+        <item quantity="one">[%1$s at %2$s#2fad30450e3d72e0e974dbad149ef65e:1]</item>
+        <item quantity="other">[%1$s at %2$s#f6a17fc6e9cc90bf08bac80780931321:1]</item>
+    </plurals>
+    <plurals name="timestamp_today_at">
+        <item quantity="one">[today at %1$s#f990f38e3f7ace4dd9fbda4362e54519:1]</item>
+        <item quantity="other">[today at %1$s#8d947875306acf0c7127a19fdac5f528:1]</item>
+    </plurals>
+    <plurals name="timestamp_tomorrow_at">
+        <item quantity="one">[tomorrow at %1$s#b5e2053aa804e61773f9d82e0140d249:1]</item>
+        <item quantity="other">[tomorrow at %1$s#1bf2e5ea2a2e9d7cd90974b38244bc0e:1]</item>
+    </plurals>
+    <plurals name="trending_midcard_participant_count">
+        <item quantity="one">[+%1$s story#760b72f4b781c497836937397a197262:1]</item>
+        <item quantity="other">[+%1$s stories#b86bcf32a82857cced78ddae21818df5:1]</item>
+    </plurals>
+    <plurals name="trending_sheet_story_count">
+        <item quantity="one">[%1$s story#a20de25a3b624f7e3e7762cb26504c0f:1]</item>
+        <item quantity="other">[%1$s stories#7b104008195d12a2754f5ce5b1d97cb0:1]</item>
+    </plurals>
+    <plurals name="tt_daily_limit_near_body_blocking">
+        <item quantity="one">[You have %1$d more minute today to use %2$s.#12b4075cf71a13ff2ac75af69296348f:1]</item>
+        <item quantity="other">[You have %1$d more minutes today to use %2$s.#988a0a5be3b506a6652032c3fe40d273:1]</item>
+    </plurals>
+    <plurals name="tt_daily_limit_request_more_time_minutes">
+        <item quantity="one">[Ask for %1$d more minute#74af9934de5e1cde0763ca92e50b6196:1]</item>
+        <item quantity="other">[Ask for %1$d more minutes#8b53d4bedaf5c9762682147f3c13ee63:1]</item>
+    </plurals>
+    <plurals name="tt_duration_hours">
+        <item quantity="one">[%1$d hour#011c1e0d2af2ce3a8566e1a0d57f18c7:1]</item>
+        <item quantity="other">[%1$d hours#5beb3b1d6fc68108d927d6693e4eccba:1]</item>
+    </plurals>
+    <plurals name="tt_duration_minutes">
+        <item quantity="one">[%1$d minute#c79c1b4477a466c3404908fb165ffa6f:1]</item>
+        <item quantity="other">[%1$d minutes#c1f9ed39524d12e9501d16b1f3352aef:1]</item>
+    </plurals>
+    <plurals name="tt_night_mode_near_body">
+        <item quantity="one">[Additional late-night restrictions will start in %1$d minute.#0c5c3b57979738c4203dea3792c8f897:1]</item>
+        <item quantity="other">[Additional late-night restrictions will start in %1$d minutes.#58715b7542a7afff8cc1512cb3fbd508:1]</item>
+    </plurals>
+    <plurals name="twinbox_accept_request_dialog_title">
+        <item quantity="one">[Allow message?#34e035e6a6e2fcf62115975b6f24adfd:1]</item>
+        <item quantity="other">[Allow messages?#9535508ec993c8a4f5f21beee14ed1f4:1]</item>
+    </plurals>
+    <plurals name="unfollow_flagged_accounts_async_title">
+        <item quantity="one">[Unfollowing %1$s account#d7a36bcd509bdb4b3d90c759ede38b92:1]</item>
+        <item quantity="other">[Unfollowing %1$s accounts#8a3848ae2dd6f9aa452aca55b5f7fe62:1]</item>
+    </plurals>
+    <plurals name="unfollow_flagged_accounts_sync_title">
+        <item quantity="one">[Unfollowed %1$s accounts.#500177dbe4ec545f4971920c89730188:1]</item>
+        <item quantity="other">[Unfollowed %1$s accounts.#5b13dcfdf35e0c26fc77ab7cdd7eca61:1]</item>
+    </plurals>
+    <plurals name="unfollow_flagged_accounts_title_plu">
+        <item quantity="one">[Unfollow %1$s flagged account?#306c12aa032afb2de6aa3c36385c6627:1]</item>
+        <item quantity="other">[Unfollow %1$s flagged accounts?#c02a8c82d0c9a84439ef9ef1364a21af:1]</item>
+    </plurals>
+    <plurals name="unfollow_x_following_failed">
+        <item quantity="one">[Your request to unfollow this user has failed. Try again later.#8d6a477d6621abfcad6e13daf4024cce:1]</item>
+        <item quantity="other">[Your request to unfollow these users has failed. Try again later.#db8c8a65042fd7bb78a7ae2996accbb1:1]</item>
+    </plurals>
+    <plurals name="unfollow_x_following_success">
+        <item quantity="one">[Unfollowed 1 account#2e25374ebb2bb2c986d5f74afc3fd314:1]</item>
+        <item quantity="other">[Unfollowed %1$s accounts#0b466f658e672d98a568a9005e3b3630:1]</item>
+    </plurals>
+    <plurals name="unified_feedback_comments_from_fb">
+        <item quantity="one">[%1$s comment#0328d9c2180fdac88c561ee10944911b:1]</item>
+        <item quantity="other">[%1$s comments#db1f88b9a8cae07214e6f8765c160dee:1]</item>
+    </plurals>
+    <plurals name="unified_feedback_plays_from_fb">
+        <item quantity="one">[%1$s play#0bef5789507ebac7bf6b86ac7337362b:1]</item>
+        <item quantity="other">[%1$s plays#4c7b2de711f6f13b0e040110fddf3900:1]</item>
+    </plurals>
+    <plurals name="unified_feedback_reactions_from_fb">
+        <item quantity="one">[%1$s reaction#3e34aa9a8b01d23c7eda871472902082:1]</item>
+        <item quantity="other">[%1$s reactions#abcb9b31ce59ba720f0ce77a95238903:1]</item>
+    </plurals>
+    <plurals name="unified_feedback_views_from_fb">
+        <item quantity="one">[%1$s view#eae6c7a945d2602fcb9791b45118bfa0:1]</item>
+        <item quantity="other">[%1$s views#80bedd97618ecf9b6afeabadf29e225b:1]</item>
+    </plurals>
+    <plurals name="unseen_like_notification">
+        <item quantity="one">[You have 1 new like#71d071d515bf6579860eeb7554f6d828:1]</item>
+        <item quantity="other">[You have %1$d new likes#cfe59af7ffb8d4d4ea1d1398dc1fbb9c:1]</item>
+    </plurals>
+    <plurals name="updated_days_ago_label">
+        <item quantity="one">[Updated %1$d day ago#a1389e30d46e9ea7c7115165da23a853:1]</item>
+        <item quantity="other">[Updated %1$d days ago#1d47d26e9a40adbab15365101efae34e:1]</item>
+    </plurals>
+    <plurals name="updated_hours_ago_label">
+        <item quantity="one">[Updated %1$d hour ago#79325307e27a46c87d1113b7736124f7:1]</item>
+        <item quantity="other">[Updated %1$d hours ago#67e7ddafa00ee7ea6726f50faa6b76e7:1]</item>
+    </plurals>
+    <plurals name="updated_mins_ago_label">
+        <item quantity="one">[Updated %1$d minute ago#49b9723429329c9a47d1ef54a68cc019:1]</item>
+        <item quantity="other">[Updated %1$d minutes ago#35335848b9c2273273ae3fbddefae3c8:1]</item>
+    </plurals>
+    <plurals name="user_pay_badges_thanks_sticker_list_supporters_title">
+        <item quantity="one">[1 supporter#4a065e0cd6b073637f8ec26995984566:1]</item>
+        <item quantity="other">[%1$d supporters#a1f258f24871551f568b8c35ab9504b7:1]</item>
+    </plurals>
+    <plurals name="user_pay_badges_thanks_sticker_notified_supporters_number">
+        <item quantity="one">[1 badges supporter from your most recent live video will be notified when you share this story. View#8d53a60bc07dda47aaaf2761610054c2:1]</item>
+        <item quantity="other">[%1$d badges supporters from your most recent live video will be notified when you share this story. View#4b527143378c8fc4278977f0287bc1b8:1]</item>
+    </plurals>
+    <plurals name="videocall_join_multiple_blocked_user_message">
+        <item quantity="one">"[This call includes %1$s, %2$s and 1 other who you've blocked.#d359575754abd19c87591fbc0211081e:1]"</item>
+        <item quantity="other">"[This call includes %1$s, %2$s and %3$d others who you've blocked.#f4785797ef8e8316427c3d0a436d0a51:1]"</item>
+    </plurals>
+    <plurals name="view_count">
+        <item quantity="one">[1 view#7b90dd5859a4c404218f28c8a6988509:1]</item>
+        <item quantity="other">[%1$d views#0b62a50673c8e0f4f307feccb9a626bd:1]</item>
+    </plurals>
+    <plurals name="view_x_more_replies">
+        <item quantity="one">[View %1$d more reply#c9ef8ce89c0aa47d0e33b64ab8299a16:1]</item>
+        <item quantity="other">[View %1$d more replies#c2397f5c835bb89e976239ff711f0076:1]</item>
+    </plurals>
+    <plurals name="view_x_previous_replies">
+        <item quantity="one">[View %1$d previous reply#3fc452a253ea2344dd3e34e1876e3a0e:1]</item>
+        <item quantity="other">[View %1$d previous replies#1493ddec7c90e396257c3e29eb644864:1]</item>
+    </plurals>
+    <plurals name="voter_count_on_surfaces">
+        <item quantity="one">[%1$s response · Vote#54fef40639c0c11d926009e91e08661f:1]</item>
+        <item quantity="other">[%1$s responses · Vote#55090a7e6c12d93afe59ce3b0a463561:1]</item>
+    </plurals>
+    <plurals name="voter_count_on_surfaces_voted_viewer">
+        <item quantity="one">[%1$s response · View#b5894dc6ab346e233f768b2aaa1669f5:1]</item>
+        <item quantity="other">[%1$s responses · View#8f468348d800164a4e192717572c363a:1]</item>
+    </plurals>
+    <plurals name="voters_count">
+        <item quantity="one">[%1$s response#594e020af6f468adf8f66e7d6ed2702a:1]</item>
+        <item quantity="other">[%1$s responses#58f8656744e869d5b91c4e8a15fd8a88:1]</item>
+    </plurals>
+    <plurals name="x_and_n_others_follow_p">
+        <item quantity="one">[%1$s and &lt;font face=sans-serif-medium>1 other&lt;/font> follow %2$s#20931070e6867efd804e1db160e7ad89:1]</item>
+        <item quantity="other">[%1$s and &lt;font face=sans-serif-medium>%2$s others&lt;/font> follow %3$s#a7e7d6fa24307585058c03e2dccedf52:1]</item>
+    </plurals>
+    <plurals name="x_and_n_others_replied">
+        <item quantity="one">[%1$s and &lt;b>1 other&lt;/b> replied#99700c83a3ce5989b760546f2c675ef5:1]</item>
+        <item quantity="other">[%1$s and &lt;b>%2$s others&lt;/b> replied#df3adc34a897b36f4c33021b90cd5e9c:1]</item>
+    </plurals>
+    <plurals name="x_and_n_others_replied_with_action">
+        <item quantity="one">[%1$s and &lt;b>1 other&lt;/b> replied · &lt;b>Reply&lt;/b>#544ac408eb79f94dc601a4534e65d1e5:1]</item>
+        <item quantity="other">[%1$s and &lt;b>%2$s others&lt;/b> replied · &lt;b>Reply&lt;/b>#2ffeac547b1f092f451e8909aa8cf35a:1]</item>
+    </plurals>
+    <plurals name="x_and_n_others_voted">
+        <item quantity="one">[%1$s and &lt;b>1 other&lt;/b> voted#42cba7f5372cbe8ee2a2b6630441a13e:1]</item>
+        <item quantity="other">[%1$s and &lt;b>%2$s others&lt;/b> voted#8c711dc77476662d8e2d76875d656928:1]</item>
+    </plurals>
+    <plurals name="x_and_n_others_voted_on_surfaces">
+        <item quantity="one">[%1$s and &lt;b>1 other&lt;/b> voted · &lt;b>Vote&lt;/b>#d80213e23fc9917d7b592c586d41d567:1]</item>
+        <item quantity="other">[%1$s and &lt;b>%2$s others&lt;/b> voted · &lt;b>Vote&lt;/b>#89f54fd90aadf667afa8118b3e689d88:1]</item>
+    </plurals>
+    <plurals name="x_and_n_others_voted_on_surfaces_voted_viewer">
+        <item quantity="one">[%1$s and &lt;b>1 other&lt;/b> voted · &lt;b>View&lt;/b>#aabda815ceb7d99d4950d06c3a97fc8b:1]</item>
+        <item quantity="other">[%1$s and &lt;b>%2$s others&lt;/b> voted · &lt;b>View&lt;/b>#5d918458169ccd4558d6104bb03c6ea4:1]</item>
+    </plurals>
+    <plurals name="x_brand_partners">
+        <item quantity="one">[%1$d brand partner#bf2f459704461db3549c1f4dc56ff9fd:1]</item>
+        <item quantity="other">[%1$d brand partners#56494c044c589ee73a8cc373c09fdbab:1]</item>
+    </plurals>
+    <plurals name="x_chats_started">
+        <item quantity="one">[1 chat started#8777aa5743f66d4f4ef43373d13b2538:1]</item>
+        <item quantity="other">[%1$s chats started#0505acca9c7941661d30edf9af67fff2:1]</item>
+    </plurals>
+    <plurals name="x_comments_deleted">
+        <item quantity="one">[Comment deleted.#b95734c8993b220bbdbd3ae77480196d:1]</item>
+        <item quantity="other">[%1$d comments deleted.#543b4f48caeace04b2acc3954d3e6288:1]</item>
+    </plurals>
+    <plurals name="x_days">
+        <item quantity="one">[%1$s day#0141cd9d92d18ddcb020efc6810d6f03:1]</item>
+        <item quantity="other">[%1$s days#d55aee970f1b8ba7036f5b4cdb77dab8:1]</item>
+    </plurals>
+    <plurals name="x_days_ago">
+        <item quantity="one">[%1$s day ago#7f08211fc5b8e683df710eee7272eb4f:1]</item>
+        <item quantity="other">[%1$s days ago#5fd0188427e01baea7fd0839d0eb3515:1]</item>
+    </plurals>
+    <plurals name="x_days_left">
+        <item quantity="one">[%1$s day left#f3834222904fd3fef2a16f669ed180b5:1]</item>
+        <item quantity="other">[%1$s days left#49b7d34f1bd6f721194300afc4bc288c:1]</item>
+    </plurals>
+    <plurals name="x_hours">
+        <item quantity="one">[%1$s hour#62811d89fb108cb8528f83d5226a3514:1]</item>
+        <item quantity="other">[%1$s hours#91a9a9e9270856e0cd353b05ad1d6098:1]</item>
+    </plurals>
+    <plurals name="x_hours_ago">
+        <item quantity="one">[%1$s hour ago#c7679f4183b95b0e9a0fff4bdb01bb83:1]</item>
+        <item quantity="other">[%1$s hours ago#7dad4186244f896bdcc878ab81e92441:1]</item>
+    </plurals>
+    <plurals name="x_hours_left">
+        <item quantity="one">[%1$s hour left#853991892144a3c469503dcb7ee25272:1]</item>
+        <item quantity="other">[%1$s hours left#75df58911f077db12f8f8c8f27597cfe:1]</item>
+    </plurals>
+    <plurals name="x_locations">
+        <item quantity="one">[%1$d location#8a9d270e4928638c30b6029ae03d7bda:1]</item>
+        <item quantity="other">[%1$d locations#e47dbb8de27ea5e8a0111a088ed740be:1]</item>
+    </plurals>
+    <plurals name="x_minutes">
+        <item quantity="one">[%1$s minute#4c32b7dace52ab84deb2982c3e574d08:1]</item>
+        <item quantity="other">[%1$s minutes#490571a6bbc38fd4eb436ec39c5e51d6:1]</item>
+    </plurals>
+    <plurals name="x_minutes_ago">
+        <item quantity="one">[%1$s minute ago#605715b3a220b024c18fc0cde62b6ede:1]</item>
+        <item quantity="other">[%1$s minutes ago#69786ffef3a8d0613835e5a705d1970f:1]</item>
+    </plurals>
+    <plurals name="x_minutes_left">
+        <item quantity="one">[%1$s minute left#ea1a04522acbd5e7f864b3e6656ef770:1]</item>
+        <item quantity="other">[%1$s minutes left#d6cb401851044c7022b08a209370eac1:1]</item>
+    </plurals>
+    <plurals name="x_new_post">
+        <item quantity="one">[1 new post#940a886ebbae0c9b7c6d7ab672a1c472:1]</item>
+        <item quantity="other">[%1$d new posts#8c11928b1d83c308fb6e8ebe50d80587:1]</item>
+    </plurals>
+    <plurals name="x_people">
+        <item quantity="one">[1 person#03f66a2d25264f460c7868fafacbb33c:1]</item>
+        <item quantity="other">[%1$d people#a073d26a4e06d3ed41c47b5d178b9f89:1]</item>
+    </plurals>
+    <plurals name="x_replies_deleted">
+        <item quantity="one">[Reply deleted.#f4a3639c8bc82f4e2a2667ffef883188:1]</item>
+        <item quantity="other">[%1$d replies deleted.#1fbbb622bf88a58b6967a2be74f43a14:1]</item>
+    </plurals>
+    <plurals name="x_seconds">
+        <item quantity="one">[%1$s second#de6f362dd9458d10c1568952a6ba770a:1]</item>
+        <item quantity="other">[%1$s seconds#0e95c0729baffce751512391ddaf6cb3:1]</item>
+    </plurals>
+    <plurals name="x_seconds_ago">
+        <item quantity="one">[%1$s second ago#17f5eedd816804c77fc8d6d91054b5cd:1]</item>
+        <item quantity="other">[%1$s seconds ago#2aacece0600aa7bf54cd3d332628dc47:1]</item>
+    </plurals>
+    <plurals name="x_seconds_left">
+        <item quantity="one">[%1$s second left#243c40e8e2a69348a5efc0caac92457c:1]</item>
+        <item quantity="other">[%1$s seconds left#62545383f7e9177910a256c75538de01:1]</item>
+    </plurals>
+    <plurals name="x_selected">
+        <item quantity="one">[1 selected#6bac17b45b4f60cccd857b043e9de561:1]</item>
+        <item quantity="other">[%1$d selected#4d84ec80eea629e5ae799ad5c47c87a5:1]</item>
+    </plurals>
+    <plurals name="x_weeks">
+        <item quantity="one">[%1$s week#7c98cbf625f559cc49101194c0895951:1]</item>
+        <item quantity="other">[%1$s weeks#959748e5ccb39d2f463d0e95d34e1b17:1]</item>
+    </plurals>
+    <plurals name="x_weeks_ago">
+        <item quantity="one">[%1$s week ago#21790d3c9e42d7f02689064dd5e8173f:1]</item>
+        <item quantity="other">[%1$s weeks ago#acc12030d62e2843fae9bc409c6af1e5:1]</item>
+    </plurals>
+    <plurals name="x_weeks_left">
+        <item quantity="one">[%1$s week left#62705b6dd4e3703dfe78de2ca8c193dd:1]</item>
+        <item quantity="other">[%1$s weeks left#cd53b312da5580619b9d7b4f733e017b:1]</item>
+    </plurals>
+    <plurals name="x_y_and_n_others_replied">
+        <item quantity="one">[%1$s, %2$s and &lt;b>1 other&lt;/b> replied#0ef622916745448b568c249258dbfe82:1]</item>
+        <item quantity="other">[%1$s, %2$s and &lt;b>%3$s others&lt;/b> replied#24d96c820934d3cd265eae3233f8009e:1]</item>
+    </plurals>
+    <plurals name="x_y_and_n_others_replied_with_action">
+        <item quantity="one">[%1$s, %2$s and &lt;b>1 other&lt;/b> replied · &lt;b>Reply&lt;/b>#8f86e3f175f0e1b14600262fff554a21:1]</item>
+        <item quantity="other">[%1$s, %2$s and &lt;b>%3$s others&lt;/b> replied · &lt;b>Reply&lt;/b>#6eda41d5022d323dc13ab41ce27a87f9:1]</item>
+    </plurals>
+    <plurals name="x_y_and_n_others_voted">
+        <item quantity="one">[%1$s, %2$s and &lt;b>1 other&lt;/b> voted#c996e2864fd66af18f4c59c70bfaac28:1]</item>
+        <item quantity="other">[%1$s, %2$s and &lt;b>%3$s others&lt;/b> voted#f1b3a9d446a23b4e634079f380f05be0:1]</item>
+    </plurals>
+    <plurals name="x_y_and_n_others_voted_on_surfaces">
+        <item quantity="one">[%1$s, %2$s and &lt;b>1 other&lt;/b> voted · &lt;b>Vote&lt;/b>#59581dd95a67cfbf8fcefb7e2a2cba2f:1]</item>
+        <item quantity="other">[%1$s, %2$s and &lt;b>%3$s others&lt;/b> voted · &lt;b>Vote&lt;/b>#5f8187358cd57bb8216b35c84c939141:1]</item>
+    </plurals>
+    <plurals name="x_y_and_n_others_voted_on_surfaces_voted_viewer">
+        <item quantity="one">[%1$s, %2$s and &lt;b>1 other&lt;/b> voted · &lt;b>View&lt;/b>#bce95dc526d0ad99f916d8d9503d8acf:1]</item>
+        <item quantity="other">[%1$s, %2$s and &lt;b>%3$s others&lt;/b> voted · &lt;b>View&lt;/b>#d71943578d3df18c3dd5d5a6a87c476d:1]</item>
+    </plurals>
+    <plurals name="x_y_z_and_n_others_follow_p">
+        <item quantity="one">[%1$s, %2$s, %3$s and &lt;font face=sans-serif-medium>1 other&lt;/font> follow %4$s#aaf97715fee379fa92ce04d5f5bb06c9:1]</item>
+        <item quantity="other">[%1$s, %2$s, %3$s and &lt;font face=sans-serif-medium>%4$s others&lt;/font> follow %5$s#1d63d7cb56098bf97029f99a554906b2:1]</item>
+    </plurals>
+    <plurals name="xmds_bottom_section_f3_header_text">
+        <item quantity="one">[Other profile#4b9c6807db572accfdbc3fdaade1b859:1]</item>
+        <item quantity="other">[Other profiles#d67fea746021b937339e16deed3edcf5:1]</item>
+    </plurals>
+    <plurals name="xpost_continuity_post_reply_count_subtitle">
+        <item quantity="one">[This post has %1$s reply on Threads#d14020235f41063939f05b9688a2e353:1]</item>
+        <item quantity="other">[This post has %1$s replies on Threads#5b8da3d2a1ee425fac98a2c53efb48d8:1]</item>
+    </plurals>
+    <plurals name="xpost_continuity_reel_reply_count_subtitle">
+        <item quantity="one">[This reel has %1$s reply on Threads#389253f67ebd54c3d924615860f78db7:1]</item>
+        <item quantity="other">[This reel has %1$s replies on Threads#612b1db42ef1edfddfd354bc2e5089d8:1]</item>
+    </plurals>
+    <plurals name="xpost_continuity_reply_count_title">
+        <item quantity="one">[See %1$s reply on Threads#658e7a410331ebc7f9975bf1c3a73fb9:1]</item>
+        <item quantity="other">[See %1$s replies on Threads#161e3c610d05388a4d29307ec0b091b3:1]</item>
+    </plurals>
+    <plurals name="xpost_continuity_social_proof_others">
+        <item quantity="one">[%1$s and 1 other replied on Threads#797e7851ab4dda4dddbe1eae85bd0764:1]</item>
+        <item quantity="other">[%1$s and %2$d others replied on Threads#e300800b99f293451024f131d7aae106:1]</item>
+    </plurals>
+    <plurals name="zar_confirm_birthday_label_with_age">
+        <item quantity="one">[Birthday (%1$d year old)#6b2401565a07e8014c0ef802af4a0726:1]</item>
+        <item quantity="other">[Birthday (%1$d years old)#65e9afdb61e0476a603d13bfd1dcf126:1]</item>
+    </plurals>
+    <plurals name="zar_facepile_count_only">
+        <item quantity="one">[%1$d person you follow is already on Facebook.#b18dee425883e79899341e8d4e4b1d01:1]</item>
+        <item quantity="other">[%1$d people you follow are already on Facebook.#e34c9ccb0642db3f06c4d7dbdef9e84c:1]</item>
+    </plurals>
+    <plurals name="zar_facepile_names_and_others">
+        <item quantity="one">[%1$s and %2$d other you follow are already on Facebook.#40846a37c70c803c55f7ec7de3144c2a:1]</item>
+        <item quantity="other">[%1$s and %2$d others you follow are already on Facebook.#a360d6cc9e941f4dd4577339148dad76:1]</item>
+    </plurals>
+    <plurals name="zari_a11y_post_preview">
+        <item quantity="one">[Post from %1$s, %2$s, %3$d reaction#a49806feef6c5c1c8c287e93e83203f0:1]</item>
+        <item quantity="other">[Post from %1$s, %2$s, %3$d reactions#899508de0122333f290a1fa0328f9577:1]</item>
+    </plurals>
+</resources>

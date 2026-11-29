@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "sdkVersion": 1,
+  "identifier": "72b6720c-7466-4f8f-815b-28031f3aad63",
+  "displayName": "Negative flicker",
+  "description": "AE strobe/invert adjustment, 133% zoom and opacity ramp over the hard cut. Strobe duration 70ms, period150ms; schedule scales with transition duration.",
+  "iglu": {
+    "behavior": {
+      "type": "transition",
+      "durationMs": 333,
+      "curve": "linear"
+    },
+    "customization": [
+      {
+        "name": "duration",
+        "default": 0.33333333333333337,
+        "min": 0.1,
+        "max": 5.0,
+        "displayName": "Duration",
+        "displayMethod": "time"
+      },
+      {
+        "name": "intensity",
+        "default": 1,
+        "min": 0,
+        "max": 1,
+        "displayName": "Intensity"
+      }
+    ]
+  },
+  "ios": {
+    "previewAsset": {
+      "handle": "AQAHdcS1kzTY"
+    }
+  },
+  "android": {
+    "previewAsset": {
+      "key": "4dcf06ff",
+      "handle": "AQAEEzpqaKVA",
+      "md5": "aab1395f81cba5fc0c6801decf0266da"
+    }
+  }
+}

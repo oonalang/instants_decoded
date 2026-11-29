@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "sdkVersion": 1,
+  "identifier": "487E9031-9BFF-4F3C-94B5-6AEFD20E5E40",
+  "displayName": "‣kitty 🎀",
+  "description": "[IG Edits] Video effect name. With \"kitty\", the creator gets a cute cat ear and red bow, a little nose and whiskers tracked to the face.",
+  "iglu": {
+    "legacyId": 3255
+  },
+  "assets": [
+    {
+      "name": "kitty_face_texture.png",
+      "assetHash": "9966ab9fb88d99465ef4cbcbcdf9730bed94714e6a56a0c81e2d0740caf782b3",
+      "hubAssetId": "29113517385005713"
+    },
+    {
+      "name": "kitty_ears.png",
+      "assetHash": "cbd427bccc4e2942c51432461d109a360beabc9f522d4c8804f45979c8d90bed",
+      "hubAssetId": "1146609751246455"
+    },
+    {
+      "name": "kitty_lut.png",
+      "assetHash": "47537f8291e85a201818782a46b94a84a7847567f33c0126970878f89e63d98a",
+      "hubAssetId": "1999521650740009"
+    },
+    {
+      "name": "kitty_glitter.png",
+      "assetHash": "bf4ce74aa2a49d53053549d87e91fc82d4a583770307040d70e3f385921852f1",
+      "hubAssetId": "1440243041404553"
+    },
+    {
+      "name": "kitty_nose.png",
+      "assetHash": "03eb8ca62c31048b244d3af3853ebf788115765afb401049105eef4cd381c8f9",
+      "hubAssetId": "1131016256493840"
+    }
+  ],
+  "ios": {
+    "previewAsset": {
+      "handle": "AQAISknGIIqz"
+    }
+  },
+  "android": {
+    "previewAsset": {
+      "key": "36c76b5a",
+      "handle": "AQAD5Lr8NaiG",
+      "md5": "1179e139273783ee5263d90996129948"
+    }
+  },
+  "desktop": {
+    "previewAsset": {
+      "handle": "GJQh-TKhbSJxxyoGAHdooDYAn2ZObhQoAAAD"
+    }
+  }
+}

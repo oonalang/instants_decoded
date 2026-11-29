@@ -1,0 +1,19 @@
+.class public abstract LX/034W;
+.super Ljava/lang/Object;
+.source ""
+
+
+# direct methods
+.method public static final A00(LX/0F1p;Lkotlin/jvm/functions/Function3;)LX/0F1p;
+    .locals 1
+
+    new-instance v0, LX/0349;
+
+    invoke-direct {v0, p1}, LX/0349;-><init>(Lkotlin/jvm/functions/Function3;)V
+
+    invoke-interface {p0, v0}, LX/0F1p;->Gq4(LX/0F1p;)LX/0F1p;
+
+    move-result-object v0
+
+    return-object v0
+.end method

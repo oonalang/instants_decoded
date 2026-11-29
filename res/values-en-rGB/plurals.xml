@@ -1,0 +1,207 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="ai_chat_messages_count_text">
+        <item quantity="one">1 message</item>
+        <item quantity="other">%1$s messages</item>
+    </plurals>
+    <plurals name="anonymous_likers_message">
+        <item quantity="one">See 1 like on {original_post}.</item>
+        <item quantity="other">See %1$d likes on the {original_post}.</item>
+    </plurals>
+    <plurals name="barcelona_live_chat_card_joined_count">
+        <item quantity="one">%1$d joined</item>
+        <item quantity="other">%1$d joined</item>
+    </plurals>
+    <plurals name="batch_fr_confirmation_failed">
+        <item quantity="one">Your follow request could not be confirmed at this time. Please try again later.</item>
+        <item quantity="other">Your follow requests could not be confirmed at this time. Please try again later.</item>
+    </plurals>
+    <plurals name="batch_fr_deletion_failed">
+        <item quantity="one">Your follow request could not be deleted at this time. Please try again later.</item>
+        <item quantity="other">Your follow requests could not be deleted at this time. Please try again later.</item>
+    </plurals>
+    <plurals name="commerce_page_grid_tile_color_count">
+        <item quantity="one">%1$d colour</item>
+        <item quantity="other">%1$d colours</item>
+    </plurals>
+    <plurals name="direct_blocked_users_in_community_chat_title">
+        <item quantity="one">"Someone that you've blocked is in this chat"</item>
+        <item quantity="other">"%1$d accounts you've blocked are in this chat"</item>
+    </plurals>
+    <plurals name="direct_blocked_users_in_group_title">
+        <item quantity="one">Someone you blocked is in this chat</item>
+        <item quantity="other">"%1$d accounts you've blocked are in this chat"</item>
+    </plurals>
+    <plurals name="direct_cutout_stickers_deletion_dialog_message">
+        <item quantity="one">"Any reels and stories that others created with this sticker will be deleted. Reels and stories that you created will not be deleted, but you won't be able to access or use this sticker again."</item>
+        <item quantity="other">"Any reels and stories that others created with these stickers will be deleted. Reels and stories that you created will not be deleted, but you won't be able to access or use these stickers again."</item>
+    </plurals>
+    <plurals name="direct_feature_limits_blocked_composer_title_days">
+        <item quantity="one">"You can't send messages for %1$s day"</item>
+        <item quantity="other">"You can't send messages for %1$s days"</item>
+    </plurals>
+    <plurals name="direct_feature_limits_blocked_composer_title_hours">
+        <item quantity="one">"You can't send messages for %1$s hour"</item>
+        <item quantity="other">"You can't send messages for %1$s hours"</item>
+    </plurals>
+    <plurals name="dmm_after_viewed_action_log_turn_on_message_expiration_duration_seconds_for_after_send_messages">
+        <item quantity="one">"New messages will disappear %1$d second after they're sent."</item>
+        <item quantity="other">"New messages will disappear %1$d seconds after they've been sent."</item>
+    </plurals>
+    <plurals name="exo_controls_fastforward_by_amount_description">
+        <item quantity="one">Fast-forward %d second</item>
+        <item quantity="other">Fast-forward %d seconds</item>
+    </plurals>
+    <plurals name="exo_controls_rewind_by_amount_description">
+        <item quantity="one">Rewind %d second</item>
+        <item quantity="other">Rewind %d seconds</item>
+    </plurals>
+    <plurals name="friend_apps_instants_new_count">
+        <item quantity="other">%1$d new</item>
+    </plurals>
+    <plurals name="friend_apps_notes_new_count">
+        <item quantity="other">%1$d new</item>
+    </plurals>
+    <plurals name="hatch_agent_permission_composer_review">
+        <item quantity="one">A task needs your review</item>
+        <item quantity="other">%1$d tasks need to be reviewed</item>
+    </plurals>
+    <plurals name="hatch_agent_permission_pending_card_text">
+        <item quantity="one">%1$d task needs review</item>
+        <item quantity="other">%1$d tasks need to be reviewed</item>
+    </plurals>
+    <plurals name="hatch_pdp_returns_free_for_days">
+        <item quantity="one">Free returns for %1$d d</item>
+        <item quantity="other">Free returns for %1$d days</item>
+    </plurals>
+    <plurals name="iglive_chain_preview_main_text_with_guest">
+        <item quantity="one">%1$s and 1 other are live</item>
+        <item quantity="other">%1$s and %2$d others are live</item>
+    </plurals>
+    <plurals name="iglive_gift_goal_gift_price">
+        <item quantity="one">%1$d star</item>
+        <item quantity="other">%1$d Stars</item>
+    </plurals>
+    <plurals name="insights_hidden_products_body">
+        <item quantity="one">"This product was hidden because it doesn't appear in your content. Next time, only add what you feature so that people can tap to shop them. %1$s"</item>
+        <item quantity="other">"These products were hidden because they don't appear in your content. Next time, only add what you feature so that people can tap to shop them. %1$s"</item>
+    </plurals>
+    <plurals name="multi_author_story_view_count_nux_photo_title_plural">
+        <item quantity="one">Your photo is in the %1$s story and one other story.</item>
+        <item quantity="other">Your photo is in the %1$s story and %2$s others.</item>
+    </plurals>
+    <plurals name="multi_author_story_view_count_nux_video_title_plural">
+        <item quantity="one">Your video is in the %1$s story and one other story.</item>
+        <item quantity="other">Your video is in the %1$s story and %2$s others.</item>
+    </plurals>
+    <plurals name="on_x_countries">
+        <item quantity="one">On (1 country)</item>
+        <item quantity="other">On (%1$d countries)</item>
+    </plurals>
+    <plurals name="premium_reactions_likes_sheet_header_crossposted">
+        <item quantity="one">Includes 1 premium reaction from Instagram, %2$s reactions from Facebook and %3$s views from both apps.</item>
+        <item quantity="other">Includes %1$s premium reactions from Instagram, %2$s reactions from Facebook, %3$s views from both apps.</item>
+    </plurals>
+    <plurals name="product_tag_relevance_tip_composer_alert">
+        <item quantity="one">This product may not appear on your reel. %1$s</item>
+        <item quantity="other">These products may not appear on your reel. %1$s</item>
+    </plurals>
+    <plurals name="product_tag_relevance_tip_composer_alert_enforced">
+        <item quantity="one">This product will not appear on your reel. %1$s</item>
+        <item quantity="other">These products will not appear on your reel. %1$s</item>
+    </plurals>
+    <plurals name="product_tag_relevance_tip_details_footer">
+        <item quantity="one">"You can still share, but this product may not appear. We'll check again when you make changes."</item>
+        <item quantity="other">"You can still share, but these products may not appear. We'll check again when you make changes."</item>
+    </plurals>
+    <plurals name="product_tag_relevance_tip_details_footer_enforced">
+        <item quantity="one">"You can still share, but this product will not show. We'll check again when you make changes."</item>
+        <item quantity="other">"You can still share, but these products will not appear. We'll check again when you make changes."</item>
+    </plurals>
+    <plurals name="product_tag_relevance_tip_details_link_subtitle">
+        <item quantity="one">The product link only shows up when the product clearly appears in your video.</item>
+        <item quantity="other">Product links only appear when the products clearly appear in your video.</item>
+    </plurals>
+    <plurals name="product_tag_relevance_tip_details_link_title">
+        <item quantity="one">Product link may not appear on this reel</item>
+        <item quantity="other">Product links may not appear on this reel</item>
+    </plurals>
+    <plurals name="product_tag_relevance_tip_details_link_title_enforced">
+        <item quantity="one">Product link will not appear on this reel</item>
+        <item quantity="other">No product links will appear on this reel</item>
+    </plurals>
+    <plurals name="profile_user_list_follower_with_count">
+        <item quantity="one">%1$s follower</item>
+        <item quantity="other">%1$s followers</item>
+    </plurals>
+    <plurals name="profile_user_list_group_profile_admins_with_count">
+        <item quantity="one">%1$s admin</item>
+        <item quantity="other">%1$s admins</item>
+    </plurals>
+    <plurals name="profile_user_list_group_profile_blocked_with_count">
+        <item quantity="other">%1$s blocked</item>
+    </plurals>
+    <plurals name="profile_user_list_group_profile_members_with_count">
+        <item quantity="one">%1$s member</item>
+        <item quantity="other">%1$s members</item>
+    </plurals>
+    <plurals name="quick_snap_corner_stack_arc_text_new">
+        <item quantity="one">%1$s NEW</item>
+        <item quantity="other">%1$s NEW</item>
+    </plurals>
+    <plurals name="restrict_group_chat_warning_message_user_overflow">
+        <item quantity="one">%1$s, %2$s and %3$d other account that you restricted</item>
+        <item quantity="other">%1$s, %2$s and %3$d other accounts that you restricted</item>
+    </plurals>
+    <plurals name="saved_collection_add_collaborator_dialog_title_more_than_two_users_username_text">
+        <item quantity="one">%1$s, %2$s and %3$d other</item>
+        <item quantity="other">%1$s, %2$s and %3$d others</item>
+    </plurals>
+    <plurals name="segmented_video_block_blacklist_subtitle">
+        <item quantity="one">1 video has been blocked in some countries.</item>
+        <item quantity="other">%1$d videos have been blocked in some countries.</item>
+    </plurals>
+    <plurals name="segmented_video_block_global_subtitle">
+        <item quantity="one">1 video has been blocked.</item>
+        <item quantity="other">%1$d videos have been blocked</item>
+    </plurals>
+    <plurals name="sharesheet_creator_guidance_bottomsheet_subtitle">
+        <item quantity="one">"We've found an opportunity to improve your reel before sharing it to Instagram."</item>
+        <item quantity="other">"We've found %1$d opportunities to improve your reel before sharing it on Instagram."</item>
+    </plurals>
+    <plurals name="shopping_cart_count_content_description">
+        <item quantity="one">1 item in your basket</item>
+        <item quantity="other">%1$d items in your basket</item>
+    </plurals>
+    <plurals name="sidechat_summarize_message">
+        <item quantity="one">Summarise my %1$d unread message</item>
+        <item quantity="other">Summarise my %1$d unread messages</item>
+    </plurals>
+    <plurals name="starts">
+        <item quantity="other">Begins %1$s</item>
+    </plurals>
+    <plurals name="status_task_schedule_interval_seconds">
+        <item quantity="one">Every %1$d sec</item>
+        <item quantity="other">Every %1$d seconds</item>
+    </plurals>
+    <plurals name="user_pay_badges_thanks_sticker_notified_supporters_number">
+        <item quantity="one">1 supporter with badges from your most recent live video will be notified when you share this story. View</item>
+        <item quantity="other">%1$d supporters with badges from your most recent live video will be notified when you share this story. View</item>
+    </plurals>
+    <plurals name="x_new_post">
+        <item quantity="one">1 new post</item>
+        <item quantity="other">%1$d new posts</item>
+    </plurals>
+    <plurals name="x_selected">
+        <item quantity="one">1 selected</item>
+        <item quantity="other">%1$d selected</item>
+    </plurals>
+    <plurals name="zar_facepile_count_only">
+        <item quantity="one">%1$d person that you follow is already on Facebook.</item>
+        <item quantity="other">%1$d people you follow are already on Facebook.</item>
+    </plurals>
+    <plurals name="zar_facepile_names_and_others">
+        <item quantity="one">%1$s and %2$d other that you follow are already on Facebook.</item>
+        <item quantity="other">%1$s and %2$d others that you follow are already on Facebook.</item>
+    </plurals>
+</resources>

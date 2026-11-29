@@ -1,0 +1,1884 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="add_mentioned_users_success_message">
+        <item quantity="other">Idinagdag ang mga mention.</item>
+    </plurals>
+    <plurals name="agent_permission_requested_time_days">
+        <item quantity="other">%1$d araw na ang nakalipas</item>
+    </plurals>
+    <plurals name="agent_permission_requested_time_hours">
+        <item quantity="other">%1$d oras ang nakalipas</item>
+    </plurals>
+    <plurals name="agent_permission_requested_time_minutes">
+        <item quantity="other">%1$d minuto ang nakalipas</item>
+    </plurals>
+    <plurals name="ai_character_memory_settings_delete_confirmation_body">
+        <item quantity="other">Mananatili sa chat ang iyong mga orihinal na message, na maaari pa ring banggitin ng AI.</item>
+    </plurals>
+    <plurals name="ai_chat_messages_count_text">
+        <item quantity="other">%1$s (na) Message</item>
+    </plurals>
+    <plurals name="ai_home_chats_count">
+        <item quantity="one">%1$s message</item>
+        <item quantity="other">%1$s na message</item>
+    </plurals>
+    <plurals name="ai_memory_settings_delete_confirmation_body">
+        <item quantity="other">Mananatili ang iyong mga orihinal na message sa chat, na maaari pa ring i-reference ng Meta AI.</item>
+    </plurals>
+    <plurals name="ai_restyle_preset_usage_count_with_effect_label">
+        <item quantity="one">Effect • Ginamit sa %1$s story</item>
+        <item quantity="other">Effect • Ginamit sa %1$s na story</item>
+    </plurals>
+    <plurals name="ai_restyle_preset_usage_count_without_effect_label">
+        <item quantity="one">Ginamit sa %1$s story</item>
+        <item quantity="other">Ginamit sa %1$s na story</item>
+    </plurals>
+    <plurals name="ai_subscription_multiple_delete_popup_title">
+        <item quantity="other">I-delete ang %1$d (na) update?</item>
+    </plurals>
+    <plurals name="alt_text_popup_description">
+        <item quantity="other">Ilarawan ang iyong mga larawan para sa mga taong may kapansanan sa paningin.</item>
+    </plurals>
+    <plurals name="anonymous_comments_message">
+        <item quantity="one">Tingnan ang %1$d comment sa {original_post}.</item>
+        <item quantity="other">Tingnan ang %1$d na comment sa {original_post}.</item>
+    </plurals>
+    <plurals name="anonymous_likers_message">
+        <item quantity="other">Tingnan ang %1$d (na) like sa {original_post}.</item>
+    </plurals>
+    <plurals name="approve_x_comments_dialog_body">
+        <item quantity="one">Pinili mo ang %1$d comment. Kung aaprubahan mo ang isang reply, maaaprubahan din ang orihinal na comment.</item>
+        <item quantity="other">Pinili mo ang %1$d na comment. Kung aaprubahan mo ang isang reply, maaaprubahan din ang orihinal na comment.</item>
+    </plurals>
+    <plurals name="approve_x_comments_dialog_primary_button">
+        <item quantity="other">Aprubahan Ang Mga Comment</item>
+    </plurals>
+    <plurals name="approve_x_comments_dialog_title">
+        <item quantity="one">Aprubahan ang %1$d Comment?</item>
+        <item quantity="other">Aprubahan ang %1$d na Comment?</item>
+    </plurals>
+    <plurals name="approve_x_replies_dialog_title">
+        <item quantity="other">Aprubahan ang mga reply na ito?</item>
+    </plurals>
+    <plurals name="attachment_card_hosted_by">
+        <item quantity="other">Iho-host ni %1$s</item>
+    </plurals>
+    <plurals name="attachment_card_hosted_by_x_y_and_n_others">
+        <item quantity="other">Hino-host nina %1$s, %2$s at ng %3$d iba pa</item>
+    </plurals>
+    <plurals name="attribution_story_template_plural_label">
+        <item quantity="one">%1$s story</item>
+        <item quantity="other">%1$s na story</item>
+    </plurals>
+    <plurals name="audience_picker_members_section_title">
+        <item quantity="one">%1$d tao</item>
+        <item quantity="other">%1$d na tao</item>
+    </plurals>
+    <plurals name="audio_mix_attribution_abbreviated">
+        <item quantity="other">%1$s at %2$d pang iba</item>
+    </plurals>
+    <plurals name="audio_replace_sheet_headline">
+        <item quantity="other">Hindi na available ang mga audio track sa iyong reel.</item>
+    </plurals>
+    <plurals name="average_time_spent_hours">
+        <item quantity="other">%1$d (na) oras</item>
+    </plurals>
+    <plurals name="average_time_spent_minutes">
+        <item quantity="other">%1$d (na) minuto</item>
+    </plurals>
+    <plurals name="ayt_clips_gallery_max_selection_header">
+        <item quantity="other">Pumili ng %1$d na litrato o video</item>
+    </plurals>
+    <plurals name="barcelona_community_cards_answers_this_week">
+        <item quantity="other">%1$s na bagong card ·</item>
+    </plurals>
+    <plurals name="barcelona_community_cards_member_count_footer">
+        <item quantity="other">%1$s · %2$s na member</item>
+    </plurals>
+    <plurals name="barcelona_expand_replies">
+        <item quantity="one">%1$s reply</item>
+        <item quantity="other">%1$s na reply</item>
+    </plurals>
+    <plurals name="barcelona_live_chat_card_joined_count">
+        <item quantity="other">%1$d na ang sumali</item>
+    </plurals>
+    <plurals name="barcelona_magic_word_recs_reply_label">
+        <item quantity="other">Nadagdag ang mga rekomendasyon</item>
+    </plurals>
+    <plurals name="barcelona_magic_word_recs_summary">
+        <item quantity="other">%1$d na rekomendasyon sa mga reply:</item>
+    </plurals>
+    <plurals name="barcelona_poll_vote_row_text">
+        <item quantity="one">%1$d boto</item>
+        <item quantity="other">%1$d na boto</item>
+    </plurals>
+    <plurals name="barcelona_post_like_count">
+        <item quantity="one">%1$s like</item>
+        <item quantity="other">%1$s na like</item>
+    </plurals>
+    <plurals name="barcelona_search_topic_recent_post_count_label">
+        <item quantity="other">%1$s (na) kamakailang post</item>
+    </plurals>
+    <plurals name="barcelona_serp_topic_members_label">
+        <item quantity="other">%1$s (na) member</item>
+    </plurals>
+    <plurals name="basel_bottom_sheet_social_context_text_multiple_users">
+        <item quantity="other">Si &lt;b>%1$s&lt;/b> at ang %2$s pang iba ay nasa Edits</item>
+    </plurals>
+    <plurals name="basketball_score_card_points">
+        <item quantity="other">Puntos</item>
+    </plurals>
+    <plurals name="batch_follow_request_confirmation">
+        <item quantity="other">Na-confirm ang %1$s (na) request para i-follow.</item>
+    </plurals>
+    <plurals name="batch_follow_request_deleted_confirmation">
+        <item quantity="other">Na-delete ang %1$s (na) request para i-follow.</item>
+    </plurals>
+    <plurals name="batch_fr_confirmation_failed">
+        <item quantity="other">Hindi ma-confirm ang iyong mga follow request. Pakisubukan muli mamaya.</item>
+    </plurals>
+    <plurals name="batch_fr_deletion_completed">
+        <item quantity="one">Dinelete ang %1$s follow request.</item>
+        <item quantity="other">Dinelete ang %1$s na follow request.</item>
+    </plurals>
+    <plurals name="batch_fr_deletion_failed">
+        <item quantity="other">Hindi maaaring i-delete sa ngayon ang iyong mga follow request. Pakisubukan muli later.</item>
+    </plurals>
+    <plurals name="batch_fr_deletion_in_progress">
+        <item quantity="one">%1$s request para i-follow ang dine-delete. Posibleng magtagal ito.</item>
+        <item quantity="other">%1$s na request para i-follow ang dine-delete. Posibleng magtagal ito.</item>
+    </plurals>
+    <plurals name="batch_non_recip_follow_failed">
+        <item quantity="other">Hindi nagtagumpay ang iyong request na i-follow rin ang mga user na ito. Subukan ulit later.</item>
+    </plurals>
+    <plurals name="batch_non_recip_remove_failed">
+        <item quantity="other">Hindi nagtagumpay ang iyong request na alisin ang mga follower na ito. Subukan ulit later.</item>
+    </plurals>
+    <plurals name="batch_non_recip_remove_success">
+        <item quantity="other">Alisin ang %1$s mga follower</item>
+    </plurals>
+    <plurals name="blend_midcard_recommended_for_x_and_n_others">
+        <item quantity="other">para kay %1$s at &lt;font face=sans-serif-medium>%2$s pang iba&lt;/font></item>
+    </plurals>
+    <plurals name="blend_participants_x_y_z_and_n_others">
+        <item quantity="other">Sina &lt;b>%1$s, %2$s, %3$s&lt;/b> at &lt;b>%4$s na iba pang &lt;/b> ay sumali sa blend na ito.</item>
+    </plurals>
+    <plurals name="blend_recommended_for_x_and_n_others">
+        <item quantity="other">Sina-suggest para kay %1$s at &lt;font face=sans-serif-medium>%2$s pang iba&lt;/font></item>
+    </plurals>
+    <plurals name="blend_recommended_for_x_y_and_n_others">
+        <item quantity="other">Sina-suggest para kina %1$s, %2$s at &lt;font face=sans-serif-medium>%3$s pang iba&lt;/font></item>
+    </plurals>
+    <plurals name="blend_recommended_for_x_y_z_and_n_others">
+        <item quantity="other">Sina-suggest para kina %1$s, %2$s, %3$s at sa &lt;font face=sans-serif-medium>%4$s (na) iba pa&lt;/font></item>
+    </plurals>
+    <plurals name="block_x_accounts_dialog_body">
+        <item quantity="one">Pinili mo ang %1$d account. Hindi nila mahahanap ang iyong profile, mga post o story sa Instagram.</item>
+        <item quantity="other">Pinili mo ang %1$d na account. Hindi nila mahahanap ang iyong profile, mga post o story sa Instagram.</item>
+    </plurals>
+    <plurals name="block_x_accounts_dialog_primary_button">
+        <item quantity="other">I-block ang mga Account</item>
+    </plurals>
+    <plurals name="block_x_accounts_dialog_title">
+        <item quantity="one">I-block ang %1$d account?</item>
+        <item quantity="other">I-block ang %1$d na account?</item>
+    </plurals>
+    <plurals name="bottom_sheet_music_note_save_count">
+        <item quantity="one">Idinagdag ng %1$d tao ang kantang ito sa Spotify</item>
+        <item quantity="other">Idinagdag ng %1$d na tao ang kantang ito sa Spotify</item>
+    </plurals>
+    <plurals name="bottom_sheet_spotify_note_save_count">
+        <item quantity="one">Idinagdag ng %1$d tao ang mga kantang mula sa iyong note sa Spotify</item>
+        <item quantity="other">Idinagdag ng %1$d na tao ang mga kantang mula sa iyong note sa Spotify</item>
+    </plurals>
+    <plurals name="bugreporter_error_not_enough_characters">
+        <item quantity="one">Mag-enter ng deskripsyon na may hindi bababa sa %1$d character</item>
+        <item quantity="other">Mag-enter ng deskripsyon na may hindi bababa sa %1$d na character</item>
+    </plurals>
+    <plurals name="bugreporter_error_not_enough_words">
+        <item quantity="other">Pakilagay ang paglalarawan na may hindi bababa sa %1$d na mga salita</item>
+    </plurals>
+    <plurals name="bulk_block_confirmation_toast">
+        <item quantity="other">Na-block ang mga account</item>
+    </plurals>
+    <plurals name="carrera_review_interests_add_topics_button">
+        <item quantity="other">Magdagdag ng %1$d (na) topic</item>
+    </plurals>
+    <plurals name="ccp_feed_comments_feedback_for_consumers">
+        <item quantity="one">%1$s comment na mula sa Facebook</item>
+        <item quantity="other">%1$s na comment na mula sa Facebook</item>
+    </plurals>
+    <plurals name="ccp_feed_comments_feedback_for_producers">
+        <item quantity="one">Tingnan ang %1$s comment na mula sa Facebook</item>
+        <item quantity="other">Tingnan ang %1$s na comment na mula sa Facebook</item>
+    </plurals>
+    <plurals name="ccp_feed_likes_and_reaction_feedback_for_consumers">
+        <item quantity="one">%1$s reaksyon na mula sa Facebook</item>
+        <item quantity="other">%1$s na reaksyon na mula sa Facebook</item>
+    </plurals>
+    <plurals name="ccp_feed_likes_and_reaction_feedback_for_producers">
+        <item quantity="other">Tingnan ang %1$s (na) reaction mula sa Facebook</item>
+    </plurals>
+    <plurals name="channel_label">
+        <item quantity="other">Mga Channel</item>
+    </plurals>
+    <plurals name="channel_performance_recommended_actions_weekly_goal_completed_subtitle">
+        <item quantity="one">Natapos mo na lahat ngayong linggo. Bumalik sa loob ng %1$s araw para sa mga bagong inirerekomendang aksyon.</item>
+        <item quantity="other">Natapos mo na lahat ngayong linggo. Bumalik sa loob ng %1$s na araw para sa mga bagong inirerekomendang aksyon.</item>
+    </plurals>
+    <plurals name="channels_context_line_without_type">
+        <item quantity="one">%1$s member</item>
+        <item quantity="other">%1$s na member</item>
+    </plurals>
+    <plurals name="chat_badge">
+        <item quantity="one">%1$d chat</item>
+        <item quantity="other">%1$d na chat</item>
+    </plurals>
+    <plurals name="clips_follow_prompt_followed_by_others_you_know">
+        <item quantity="other">Fina-follow ng &lt;font face=sans-serif-medium>%1$s pang iba&lt;/font> na kilala mo</item>
+    </plurals>
+    <plurals name="clips_follow_prompt_mutuals">
+        <item quantity="one">%1$s mutual</item>
+        <item quantity="other">%1$s na mutual</item>
+    </plurals>
+    <plurals name="clips_hidden_products_attribution_text">
+        <item quantity="one">%1$d produkto ang naka-hide</item>
+        <item quantity="other">%1$d na produkto ang naka-hide</item>
+    </plurals>
+    <plurals name="clips_only_preloading_suggested_fix">
+        <item quantity="one">%1$d sina-suggest na mga fix</item>
+        <item quantity="other">%1$d na sina-suggest na mga fix</item>
+    </plurals>
+    <plurals name="clips_question_sticker_response_count_text">
+        <item quantity="other">%1$d mga sagot</item>
+    </plurals>
+    <plurals name="clips_reshare_series_episode_count">
+        <item quantity="other">%1$d episode</item>
+    </plurals>
+    <plurals name="clips_snippets_attribution_label">
+        <item quantity="other">Mga element mula kay {username1} at {count} pang iba</item>
+    </plurals>
+    <plurals name="clips_timeline_auto_mix_clips_remaining">
+        <item quantity="one">%1$s clip ang natitira</item>
+        <item quantity="other">%1$s na clip ang natitira</item>
+    </plurals>
+    <plurals name="clips_timeline_auto_mix_completed_toast">
+        <item quantity="other">Na-update na ang audio sa %1$d na clip</item>
+    </plurals>
+    <plurals name="clips_timeline_auto_mix_sheet_adjust_volume">
+        <item quantity="one">I-adjust ang volume sa %1$d clip</item>
+        <item quantity="other">I-adjust ang volume sa %1$d na clip</item>
+    </plurals>
+    <plurals name="clips_timeline_auto_mix_sheet_remove_noise">
+        <item quantity="one">Alisin ang ingay sa %1$d clip</item>
+        <item quantity="other">Alisin ang ingay sa %1$d na clip</item>
+    </plurals>
+    <plurals name="clips_timeline_block_pick_count_msg">
+        <item quantity="one">Pumili ng %1$d item para magamit ang combo na ito</item>
+        <item quantity="other">Pumili ng %1$d na item para magamit ang combo na ito</item>
+    </plurals>
+    <plurals name="clips_timeline_bottomsheet_suggested_fix">
+        <item quantity="other">%1$s na sina-suggest na mga fix</item>
+    </plurals>
+    <plurals name="clips_watch_full_video_view_count">
+        <item quantity="other">%1$s na view</item>
+    </plurals>
+    <plurals name="collaborators_and_n_others">
+        <item quantity="other">at ang &lt;b>%1$s %2$spang iba&lt;/b></item>
+    </plurals>
+    <plurals name="collaborators_w_and_n_others">
+        <item quantity="other">Si %1$s at ang &lt;b>%2$s %3$spang iba&lt;/b></item>
+    </plurals>
+    <plurals name="collection_post_count">
+        <item quantity="other">%1$d (na) post</item>
+    </plurals>
+    <plurals name="comment_badge">
+        <item quantity="one">%1$d comment</item>
+        <item quantity="other">%1$d na comment</item>
+    </plurals>
+    <plurals name="comment_prompt_interactive_cta_reply_count">
+        <item quantity="one">%1$s reply</item>
+        <item quantity="other">%1$s na reply</item>
+    </plurals>
+    <plurals name="comment_prompt_reply_count">
+        <item quantity="other">Reply · %1$s (na) reply</item>
+    </plurals>
+    <plurals name="commented_by_x_and_n_others">
+        <item quantity="other">Nag-comment si %1$s at &lt;b>%2$s pang iba&lt;/b></item>
+    </plurals>
+    <plurals name="commented_by_x_y_z_and_n_others">
+        <item quantity="other">Nag-somment sina %1$s, %2$s, %3$s at &lt;b>%4$s pang iba&lt;/b></item>
+    </plurals>
+    <plurals name="commerce_page_free_returns_within_days">
+        <item quantity="other">&lt;b>Libreng pagsasauli&lt;/b> sa loob ng %1$d araw</item>
+    </plurals>
+    <plurals name="commerce_page_grid_tile_color_count">
+        <item quantity="one">%1$d kulay</item>
+        <item quantity="other">%1$d na kulay</item>
+    </plurals>
+    <plurals name="commerce_page_merchant_follower_count">
+        <item quantity="one">· %1$s follower</item>
+        <item quantity="other">· %1$s na follower</item>
+    </plurals>
+    <plurals name="commerce_page_promo_ends_in_days">
+        <item quantity="one">Matatapos sa loob ng %1$d araw</item>
+        <item quantity="other">Matatapos sa loob ng %1$d na araw</item>
+    </plurals>
+    <plurals name="commerce_page_reviews_count">
+        <item quantity="other">%1$d review</item>
+    </plurals>
+    <plurals name="commerce_page_reviews_star_count">
+        <item quantity="one">%1$d star</item>
+        <item quantity="other">%1$d na star</item>
+    </plurals>
+    <plurals name="commerce_page_seller_follower_count">
+        <item quantity="one">%1$s follower</item>
+        <item quantity="other">%1$s na follower</item>
+    </plurals>
+    <plurals name="countdown_sticker_day">
+        <item quantity="other">araw</item>
+    </plurals>
+    <plurals name="countdown_sticker_hour">
+        <item quantity="other">oras</item>
+    </plurals>
+    <plurals name="countdown_sticker_minute">
+        <item quantity="other">minuto</item>
+    </plurals>
+    <plurals name="countdown_sticker_month">
+        <item quantity="other">buwan</item>
+    </plurals>
+    <plurals name="countdown_sticker_second">
+        <item quantity="other">segundo</item>
+    </plurals>
+    <plurals name="countdown_timer_days_remaining">
+        <item quantity="one">Matatapos sa loob ng %1$d araw</item>
+        <item quantity="other">Matatapos sa loob ng %1$d na araw</item>
+    </plurals>
+    <plurals name="cutout_anything_sticker_not_saved_due_to_max_saved_limit_description">
+        <item quantity="other">%1$s custom stickers lang ang pwede mong i-save</item>
+    </plurals>
+    <plurals name="cutouts_multi_attribution_sheet_option">
+        <item quantity="other">Tingnan ang mga cutout sticker</item>
+    </plurals>
+    <plurals name="desktop_browser_tasks_count">
+        <item quantity="other">%1$d (na) task sa browser</item>
+    </plurals>
+    <plurals name="dialog_user_bulk_unblocked_title">
+        <item quantity="one">%1$d account ang na-unblock</item>
+        <item quantity="other">%1$d na account ang na-unblock</item>
+    </plurals>
+    <plurals name="direct_activity_indicator_seen_by_count">
+        <item quantity="other">Nakita ng %1$s</item>
+    </plurals>
+    <plurals name="direct_add_member_dialog_message_without_all">
+        <item quantity="other">Makikita nila ang mga nakaraang message sa pag-uusap na ito.</item>
+    </plurals>
+    <plurals name="direct_blocked_users_in_channel_title">
+        <item quantity="other">%1$d accounts na binlock mo ang nasa channel</item>
+    </plurals>
+    <plurals name="direct_blocked_users_in_community_chat_title">
+        <item quantity="other">Nasa chat na ito ang %1$d na mga account na iyong na-block</item>
+    </plurals>
+    <plurals name="direct_blocked_users_in_group_title">
+        <item quantity="one">Ang %1$d account na binlock mo ay nasa chat na ito</item>
+        <item quantity="other">Ang %1$d na account na binlock mo ay nasa chat na ito</item>
+    </plurals>
+    <plurals name="direct_broadcast_chats_max_collaborators_message">
+        <item quantity="one">Maaari ka lang magkaroon ng %1$d collaborator nang sabay-sabay sa isang channel.</item>
+        <item quantity="other">Maaari ka lang magkaroon ng %1$d na collaborator nang sabay-sabay sa isang channel.</item>
+    </plurals>
+    <plurals name="direct_community_chat_join_requests">
+        <item quantity="other">Mga request para sumali sa chat (%1$s)</item>
+    </plurals>
+    <plurals name="direct_community_chat_sticker_subtitle">
+        <item quantity="one">Community chat • %1$s member</item>
+        <item quantity="other">Community chat • %1$s na member</item>
+    </plurals>
+    <plurals name="direct_cutout_stickers_deletion_dialog_message">
+        <item quantity="other">Made-delete ang anumang reel at story na ginawa ng iba gamit ang mga sticker na ito. Ang mga reel at story na ginawa mo ay hindi made-delete pero hindi mo maa-access o magagamit muli ang mga sticker na ito.</item>
+    </plurals>
+    <plurals name="direct_cutout_stickers_deletion_dialog_title">
+        <item quantity="one">I-delete ang %1$d sticker?</item>
+        <item quantity="other">I-delete ang %1$d na sticker?</item>
+    </plurals>
+    <plurals name="direct_cutout_stickers_deletion_failed">
+        <item quantity="one">Hindi ma-delete ang %1$d sticker. Subukang muli.</item>
+        <item quantity="other">Hindi ma-delete ang %1$d na sticker. Subukang muli.</item>
+    </plurals>
+    <plurals name="direct_delete_message_toast">
+        <item quantity="one">%1$d message ang dinelete para sa iyo.</item>
+        <item quantity="other">%1$d na message ang dinelete para sa iyo.</item>
+    </plurals>
+    <plurals name="direct_digest_is_active_x_hours_ago">
+        <item quantity="other">Online %1$d (na) oras ang nakalipas</item>
+    </plurals>
+    <plurals name="direct_digest_is_active_x_mins_ago">
+        <item quantity="other">Aktibo %1$dm ang nakalipas</item>
+    </plurals>
+    <plurals name="direct_faq_import_bottom_button_footer">
+        <item quantity="one">Pumili ng hanggang %1$d tanong</item>
+        <item quantity="other">Pumili ng hanggang %1$d na tanong</item>
+    </plurals>
+    <plurals name="direct_faq_import_max_limit_reached_message">
+        <item quantity="one">Hindi ka pwedeng mag-import ng higit sa %1$d tanong</item>
+        <item quantity="other">Hindi ka pwedeng mag-import ng higit sa %1$d na tanong</item>
+    </plurals>
+    <plurals name="direct_feature_limits_blocked_composer_title_days">
+        <item quantity="one">Hindi Ka Maaaring Magpadala ng mga Message ng %1$s Araw</item>
+        <item quantity="other">Hindi Ka Maaaring Magpadala ng mga Message ng %1$s na Araw</item>
+    </plurals>
+    <plurals name="direct_feature_limits_blocked_composer_title_hours">
+        <item quantity="one">Hindi Ka Maaaring Magpadala ng mga Message ng %1$s Oras</item>
+        <item quantity="other">Hindi Ka Maaaring Magpadala ng mga Message ng %1$s na Oras</item>
+    </plurals>
+    <plurals name="direct_fragment_broadcast_chats_members_subtitle">
+        <item quantity="one">%1$s member</item>
+        <item quantity="other">%1$s na member</item>
+    </plurals>
+    <plurals name="direct_frequently_asked_questions_headline_in_feed">
+        <item quantity="other">Mga madalas itanong</item>
+    </plurals>
+    <plurals name="direct_inbox_discovery_channels_custom_snippet_social_context">
+        <item quantity="one">Sinalihan ni %1$s + %2$s member</item>
+        <item quantity="other">Sinalihan ni %1$s + %2$s na member</item>
+    </plurals>
+    <plurals name="direct_max_recipients_reached_body">
+        <item quantity="other">Ang kabuuang bilang ng mga tao na maaaring makasali sa grupong ito ay %1$s. Mangyaring limitahan ang bilang ng mga tao sa %1$s, kabilang ang iyong sarili, para tapusin ang paggawa sa grupong ito.</item>
+    </plurals>
+    <plurals name="direct_media_composer_send_button_description">
+        <item quantity="other">Ipadala ang %1$s</item>
+    </plurals>
+    <plurals name="direct_message_pending_secondary_title">
+        <item quantity="one">Mag-e-expire sa loob ng %1$s araw</item>
+        <item quantity="other">Mag-e-expire sa loob ng %1$s na araw</item>
+    </plurals>
+    <plurals name="direct_messages">
+        <item quantity="one">%1$d message</item>
+        <item quantity="other">%1$d na message</item>
+    </plurals>
+    <plurals name="direct_notification_summary_more_messages">
+        <item quantity="other">%1$d pang mensahe</item>
+    </plurals>
+    <plurals name="direct_pending_group_messages_banner_expired">
+        <item quantity="other">Inalis sina %1$s dahil hindi ka nila na-follow sa loob ng 7 araw matapos silang i-add.</item>
+    </plurals>
+    <plurals name="direct_pending_group_messages_banner_pending">
+        <item quantity="other">Pending sina %1$s. Aalisin sila sa loob ng 7 araw kung hindi ka nila ipa-follow. Maaaring makatulong kung ipa-follow mo rin sila.</item>
+    </plurals>
+    <plurals name="direct_pending_requests_action_bar">
+        <item quantity="one">%1$d request</item>
+        <item quantity="other">%1$d na request</item>
+    </plurals>
+    <plurals name="direct_permissions_choice_delete_revamp_bottom_sheet_body">
+        <item quantity="other">Pwede mo ring itago ang mga bagong message sa mga chat na ito sa pamamagitan ng awtomatikong pagpapadala ng mga ito sa folder ng mga itinagong request.</item>
+    </plurals>
+    <plurals name="direct_permissions_choice_delete_revamp_bottom_sheet_body_spam">
+        <item quantity="other">Puwede mo ring i-hide ang mga bagong message sa mga chat na ito sa pamamagitan ng awtomatikong pagpapadala ng mga ito sa spam folder.</item>
+    </plurals>
+    <plurals name="direct_permissions_choice_delete_revamp_bottom_sheet_title">
+        <item quantity="other">I-delete ang mga message request?</item>
+    </plurals>
+    <plurals name="direct_permissions_choice_delete_x_chats">
+        <item quantity="one">Permanenteng i-delete ang %1$d chat?</item>
+        <item quantity="other">Permanenteng i-delete ang %1$d na chat?</item>
+    </plurals>
+    <plurals name="direct_permissions_inviter_follower_count_with_string_parameter">
+        <item quantity="one">%1$s follower</item>
+        <item quantity="other">%1$s na follower</item>
+    </plurals>
+    <plurals name="direct_poll_message_total_votes_text">
+        <item quantity="other">%1$s (na) boto</item>
+    </plurals>
+    <plurals name="direct_scheduled_message_bar_header">
+        <item quantity="one">%1$d naka-schedule na message</item>
+        <item quantity="other">%1$d na naka-schedule na message</item>
+    </plurals>
+    <plurals name="direct_search_see_all_threads">
+        <item quantity="other">Tingnan lahat %1$d</item>
+    </plurals>
+    <plurals name="direct_thread_agents_requests_title">
+        <item quantity="other">Mga request para sumali ang mga Muse (%1$d)</item>
+    </plurals>
+    <plurals name="direct_thread_agents_section_title">
+        <item quantity="other">Mga Muse agent (%1$d)</item>
+    </plurals>
+    <plurals name="direct_thread_n_new_messages">
+        <item quantity="other">%1$d (na) bagong message</item>
+    </plurals>
+    <plurals name="direct_thread_n_unwatched_reels">
+        <item quantity="one">%1$d hindi pa napapanood na reel</item>
+        <item quantity="other">%1$d na hindi pa napapanood na reel</item>
+    </plurals>
+    <plurals name="direct_threads">
+        <item quantity="one">%1$d chat</item>
+        <item quantity="other">%1$d na chat</item>
+    </plurals>
+    <plurals name="direct_welcome_message_edit_character_limit_reached_error">
+        <item quantity="one">Limitado sa %1$d character ang pang-welcome na message.</item>
+        <item quantity="other">Limitado sa %1$d na character ang pang-welcome na message.</item>
+    </plurals>
+    <plurals name="distribution_chart_views_text">
+        <item quantity="one">%1$s view</item>
+        <item quantity="other">%1$s na view</item>
+    </plurals>
+    <plurals name="dmm_after_viewed_action_log_turn_on_message_expiration_duration_days_for_after_send_messages">
+        <item quantity="one">Mawawala ang mga bagong message sa loob ng %1$d araw pagkatapos maipadala ang mga ito.</item>
+        <item quantity="other">Mawawala ang mga bagong message nsa loob ng %1$d na araw pagkatapos maipadala ang mga ito.</item>
+    </plurals>
+    <plurals name="dmm_after_viewed_action_log_turn_on_message_expiration_duration_days_for_after_viewed_messages">
+        <item quantity="other">Mawawala ang mga bagong message at reaksyon sa loob ng %1$d na araw pagkatapos makita ng lahat ang mga ito.</item>
+    </plurals>
+    <plurals name="dmm_after_viewed_action_log_turn_on_message_expiration_duration_hours_for_after_send_messages">
+        <item quantity="one">Mawawala ang mga bagong message sa loob ng %1$d oras pagkatapos maipadala ang mga ito.</item>
+        <item quantity="other">Mawawala ang mga bagong message sa loob ng %1$d na oras pagkatapos maipadala ang mga ito.</item>
+    </plurals>
+    <plurals name="dmm_after_viewed_action_log_turn_on_message_expiration_duration_hours_for_after_viewed_messages">
+        <item quantity="other">Mawawala ang mga bagong message at reaksyon sa loob ng %1$d na oras pagkatapos makita ng lahat ang mga ito.</item>
+    </plurals>
+    <plurals name="dmm_after_viewed_action_log_turn_on_message_expiration_duration_minutes_for_after_send_messages">
+        <item quantity="one">Mawawala ang mga bagong message sa loob ng %1$d minuto pagkatapos maipadala ang mga ito.</item>
+        <item quantity="other">Mawawala ang mga bagong message sa loob ng %1$d na minuto pagkatapos maipadala ang mga ito.</item>
+    </plurals>
+    <plurals name="dmm_after_viewed_action_log_turn_on_message_expiration_duration_minutes_for_after_viewed_messages">
+        <item quantity="other">Mawawala ang mga bagong message at reaksyon sa loob ng %1$d na minuto pagkatapos makita ng lahat ang mga ito.</item>
+    </plurals>
+    <plurals name="dmm_after_viewed_action_log_turn_on_message_expiration_duration_seconds_for_after_send_messages">
+        <item quantity="one">Mawawala ang mga bagong message sa loob ng %1$d segundo pagkatapos maipadala ang mga ito.</item>
+        <item quantity="other">Mawawala ang mga bagong message sa loob ng %1$d na segundo pagkatapos maipadala ang mga ito.</item>
+    </plurals>
+    <plurals name="dmm_after_viewed_action_log_turn_on_message_expiration_duration_seconds_for_after_viewed_messages">
+        <item quantity="other">Mawawala ang mga bagong message at reaksyon sa loob ng %1$d na segundo pagkatapos makita ng lahat ang mga ito.</item>
+    </plurals>
+    <plurals name="ends_in">
+        <item quantity="other">Matatapos sa loob ng %1$s</item>
+    </plurals>
+    <plurals name="ends_on">
+        <item quantity="other">Matatapos sa %1$s</item>
+    </plurals>
+    <plurals name="event_join_requests_banner_body">
+        <item quantity="other">%1$d (na) request para sumali sa group chat na ito.</item>
+    </plurals>
+    <plurals name="exo_controls_fastforward_by_amount_description">
+        <item quantity="one">I-fast forward nang %d segundo</item>
+        <item quantity="other">I-fast forward nang %d na segundo</item>
+    </plurals>
+    <plurals name="exo_controls_rewind_by_amount_description">
+        <item quantity="one">I-rewind nang %d segundo</item>
+        <item quantity="other">I-rewind nang %d na segundo</item>
+    </plurals>
+    <plurals name="feed_products_hidden_row">
+        <item quantity="other">%1$d na produkto ang naka-hide sa post na ito</item>
+    </plurals>
+    <plurals name="feed_shopping_pill_shop_products">
+        <item quantity="other">Mamili ng mga produkto</item>
+    </plurals>
+    <plurals name="find_similar_detected_products">
+        <item quantity="other">%1$d (na) produkto ang na-detect</item>
+    </plurals>
+    <plurals name="follow_badge">
+        <item quantity="other">%1$d Follows</item>
+    </plurals>
+    <plurals name="follow_count">
+        <item quantity="other">%1$d Follows</item>
+    </plurals>
+    <plurals name="followed_by_x_and_n_others">
+        <item quantity="other">Pina-follow ni %1$s at &lt;font face=sans-serif-medium>%2$s pang iba&lt;/font></item>
+    </plurals>
+    <plurals name="followed_by_x_plus_n">
+        <item quantity="other">Pina-follow ni %1$s +%2$s</item>
+    </plurals>
+    <plurals name="followed_by_x_plus_n_others">
+        <item quantity="other">Pina-follow ni %1$s&lt;font face=sans-serif-medium> +%2$s pang iba &lt;/font></item>
+    </plurals>
+    <plurals name="followed_by_x_y_and_n_others">
+        <item quantity="other">Pina-follow nina %1$s, %2$s at ng &lt;font face=sans-serif-medium>%3$s pang iba&lt;/font></item>
+    </plurals>
+    <plurals name="followed_by_x_y_z_and_n_others">
+        <item quantity="other">Pina-follow nina %1$s, %2$s, %3$s at ng &lt;font face=sans-serif-medium>%4$s pang iba&lt;/font></item>
+    </plurals>
+    <plurals name="followers_with_count">
+        <item quantity="one">%1$s follower</item>
+        <item quantity="other">%1$s na follower</item>
+    </plurals>
+    <plurals name="following_tab_limited_list_footer_text">
+        <item quantity="other">At &lt;b>%1$s pang iba&lt;/b></item>
+    </plurals>
+    <plurals name="friend_apps_instants_new_count">
+        <item quantity="other">%1$d na bago</item>
+    </plurals>
+    <plurals name="friend_apps_notes_new_count">
+        <item quantity="other">%1$d na bago</item>
+    </plurals>
+    <plurals name="friend_map_event_liked_by_formatted_count">
+        <item quantity="other">Na-like ng %1$s</item>
+    </plurals>
+    <plurals name="friend_map_event_liked_by_username_and_others">
+        <item quantity="other">Na-like ni %1$s + ng %2$s pang iba</item>
+    </plurals>
+    <plurals name="full_screen_reel_reshare_attribution_others_label">
+        <item quantity="other">%1$s at %2$d pang iba</item>
+    </plurals>
+    <plurals name="gallery_formats_picker_edit_selection_n_photos">
+        <item quantity="one">%1$d litrato</item>
+        <item quantity="other">%1$d na litrato</item>
+    </plurals>
+    <plurals name="gallery_formats_picker_edit_selection_n_photos_one_video">
+        <item quantity="one">%1$d litrato at 1 video</item>
+        <item quantity="other">%1$d na litrato at 1 video</item>
+    </plurals>
+    <plurals name="gallery_formats_picker_edit_selection_n_videos">
+        <item quantity="one">%1$d video</item>
+        <item quantity="other">%1$d na video</item>
+    </plurals>
+    <plurals name="gallery_formats_picker_edit_selection_one_photo_n_videos">
+        <item quantity="one">1 litrato at %1$d video</item>
+        <item quantity="other">1 litrato at %1$d na video</item>
+    </plurals>
+    <plurals name="gallery_reframe_replace_x_clips">
+        <item quantity="one">Palitan ang %1$d clip</item>
+        <item quantity="other">Palitan ang %1$d na clip</item>
+    </plurals>
+    <plurals name="gallery_unplayable_media_some_left_message">
+        <item quantity="other">%1$d na video ang hindi puwedeng i-edit sa device na ito at inalis. Idaragdag pa rin ang iba mo pang mga item.</item>
+    </plurals>
+    <plurals name="game_hub_catalog_play_count">
+        <item quantity="other">%1$s na pag-play</item>
+    </plurals>
+    <plurals name="game_hub_high_score">
+        <item quantity="other">High score: %1$s na puntos</item>
+    </plurals>
+    <plurals name="granted_extension_time_hours">
+        <item quantity="other">%1$d pang oras</item>
+    </plurals>
+    <plurals name="granted_extension_time_minutes">
+        <item quantity="other">%1$d pang minuto</item>
+    </plurals>
+    <plurals name="grid_carousel_n_photos_one_video">
+        <item quantity="other">%1$d (na) litrato at 1 video ni/ng %2$s sa Row %3$d, Column %4$d</item>
+    </plurals>
+    <plurals name="grid_carousel_one_photo_n_videos">
+        <item quantity="other">1 litrato at %1$d (na) video ni/ng %2$s sa Row %3$d, Column %4$d</item>
+    </plurals>
+    <plurals name="group_follower_heading">
+        <item quantity="other">%1$s na follower</item>
+    </plurals>
+    <plurals name="group_link_preview_subscribers">
+        <item quantity="one">%1$d subscriber</item>
+        <item quantity="other">%1$d na subscriber</item>
+    </plurals>
+    <plurals name="hall_pass_followers_count">
+        <item quantity="other">%1$d (na) follower</item>
+    </plurals>
+    <plurals name="hatch_agent_permission_checkout_expires_in_hours">
+        <item quantity="other">Mag-e-expire sa loob ng %1$d oras</item>
+    </plurals>
+    <plurals name="hatch_agent_permission_checkout_expires_in_minutes">
+        <item quantity="one">Mag-e-expire sa loob ng %1$d minuto</item>
+        <item quantity="other">Mag-e-expire sa loob ng %1$d na minuto</item>
+    </plurals>
+    <plurals name="hatch_agent_permission_composer_review">
+        <item quantity="other">%1$d na task ang nangangailangan ng pagsusuri</item>
+    </plurals>
+    <plurals name="hatch_agent_permission_flight_passenger_count">
+        <item quantity="one">%1$d pasahero</item>
+        <item quantity="other">%1$d na pasahero</item>
+    </plurals>
+    <plurals name="hatch_agent_permission_pending_card_text">
+        <item quantity="one">%1$d task ang nangangailangan ng pagsusuri</item>
+        <item quantity="other">%1$d na task ang nangangailangan ng pagsusuri</item>
+    </plurals>
+    <plurals name="hatch_agent_permission_shopify_item_count">
+        <item quantity="other">%1$d item</item>
+    </plurals>
+    <plurals name="hatch_chat_inbox_unread">
+        <item quantity="one">%1$d hindi pa nababasang message</item>
+        <item quantity="other">%1$d na hindi pa nababasang message</item>
+    </plurals>
+    <plurals name="hatch_connector_catalog_custom_count">
+        <item quantity="other">%1$d na connector</item>
+    </plurals>
+    <plurals name="hatch_facepile_one_friend_and_others">
+        <item quantity="other">Nasa Muse si %1$s at %2$d pang iba.</item>
+    </plurals>
+    <plurals name="hatch_facepile_three_friends_and_others">
+        <item quantity="other">Nasa Muse sina %1$s, %2$s, %3$s at %4$d pang iba.</item>
+    </plurals>
+    <plurals name="hatch_facepile_two_friends_and_others">
+        <item quantity="other">Nasa Muse sina %1$s, %2$s at %3$d pang iba.</item>
+    </plurals>
+    <plurals name="hatch_flight_details_carry_on_bags">
+        <item quantity="one">%1$d carry-on bag</item>
+        <item quantity="other">%1$d na carry-on bag</item>
+    </plurals>
+    <plurals name="hatch_flight_details_checked_bags">
+        <item quantity="one">%1$d na-check na bag</item>
+        <item quantity="other">%1$d na na-check na bag</item>
+    </plurals>
+    <plurals name="hatch_flight_stops">
+        <item quantity="one">%1$d stop</item>
+        <item quantity="other">%1$d na stop</item>
+    </plurals>
+    <plurals name="hatch_generic_list_flight_stops">
+        <item quantity="other">%1$d na stop</item>
+    </plurals>
+    <plurals name="hatch_image_options_multi_selection_message">
+        <item quantity="other">Mga opsyon %1$s</item>
+    </plurals>
+    <plurals name="hatch_image_options_use_images">
+        <item quantity="one">Gumamit ng %1$d larawan</item>
+        <item quantity="other">Gumamit ng %1$d na larawan</item>
+    </plurals>
+    <plurals name="hatch_pdp_returns_free_for_days">
+        <item quantity="one">Libreng pagsasauli sa loob ng %1$d araw</item>
+        <item quantity="other">Libreng pagsasauli sa loob ng %1$d na araw</item>
+    </plurals>
+    <plurals name="hatch_pdp_returns_window">
+        <item quantity="other">%1$d araw ng pagsasauli</item>
+    </plurals>
+    <plurals name="hatch_permission_expiry_hours">
+        <item quantity="one">Mag-e-expire ang temporaryong card sa loob ng %1$d oras</item>
+        <item quantity="other">Mag-e-expire ang temporaryong card sa loob ng %1$d na oras</item>
+    </plurals>
+    <plurals name="hatch_product_items_count">
+        <item quantity="other">%1$d na item</item>
+    </plurals>
+    <plurals name="hatch_shopping_cart_item_count">
+        <item quantity="one">%1$d item</item>
+        <item quantity="other">%1$d na item</item>
+    </plurals>
+    <plurals name="highlight_unseen_count">
+        <item quantity="other">%1$d (na) bagong highlight</item>
+    </plurals>
+    <plurals name="highlight_update_text">
+        <item quantity="other">Idinagdag sa mga highlight</item>
+    </plurals>
+    <plurals name="horizontal_notification_text">
+        <item quantity="one">%1$d notification</item>
+        <item quantity="other">%1$d na notification</item>
+    </plurals>
+    <plurals name="igd_inbox_thread_batch_deletion_snack_bar_message">
+        <item quantity="other">Na-delete ang mga chat.</item>
+    </plurals>
+    <plurals name="igds_carousel_dot_position">
+        <item quantity="other">Page %1$d ng %2$d</item>
+    </plurals>
+    <plurals name="iglive_audience_mode_close_friends_edit_option_close_friends_added">
+        <item quantity="one">%1$d tao</item>
+        <item quantity="other">%1$d na tao</item>
+    </plurals>
+    <plurals name="iglive_chain_preview_main_text_with_guest">
+        <item quantity="other">Live sina %1$s at %2$d pang iba</item>
+    </plurals>
+    <plurals name="iglive_chain_preview_whos_watching_text">
+        <item quantity="one">%1$d (na) tao ang nanonood</item>
+        <item quantity="other">%1$d tao ang nanonood</item>
+    </plurals>
+    <plurals name="iglive_gift_goal_gift_price">
+        <item quantity="one">%1$d mga Star</item>
+        <item quantity="other">%1$d na mga Star</item>
+    </plurals>
+    <plurals name="iglive_leaderboard_facepile_description">
+        <item quantity="one">%1$s tao ang nanonood</item>
+        <item quantity="other">%1$s na tao ang nanonood</item>
+    </plurals>
+    <plurals name="iglive_presence_text">
+        <item quantity="other">%1$d (na) follower ang online ngayon</item>
+    </plurals>
+    <plurals name="impression_count">
+        <item quantity="other">%1$d (na) impression</item>
+    </plurals>
+    <plurals name="inbox_folder_request_thread_move_dialog_title">
+        <item quantity="other">Ilipat ang mga message mula group sa:</item>
+    </plurals>
+    <plurals name="insights_hidden_products_body">
+        <item quantity="other">Nakatago ang mga produktong ito dahil hindi lumalabas ang mga ito sa iyong content. Sa susunod, idagdag lang kung ano ang iyong fini-feature para ma-tap ng mga tao para bilhin ang mga ito. %1$s</item>
+    </plurals>
+    <plurals name="insights_hidden_products_title">
+        <item quantity="other">Suriin ang mga produktong itinago</item>
+    </plurals>
+    <plurals name="lead_ad_otp_screen_code_resend_countdown">
+        <item quantity="other">%1$d na segundo hanggang sa makapagpadala ng bagong code.</item>
+    </plurals>
+    <plurals name="lead_ad_post_submission_otp_screen_code_resend_countdown">
+        <item quantity="one">Hindi nakakuha ng code? Puwede mo itong muling ipadala pagkatapos ng %1$d segundo.</item>
+        <item quantity="other">Hindi nakakuha ng code? Puwede mo itong muling ipadala pagkatapos ng %1$d na segundo.</item>
+    </plurals>
+    <plurals name="lead_ad_whatsapp_otp_screen_code_resend_countdown">
+        <item quantity="other">Hindi nakakuha ng code? Puwede mo itong ipadala muli pagkatapos ng %1$d na segundo o pumili ng ibang verification method.</item>
+    </plurals>
+    <plurals name="lead_ads_multi_submit_continue_with_businesses_button">
+        <item quantity="other">Magpatuloy sa %1$d negosyo</item>
+    </plurals>
+    <plurals name="lead_gen_consumer_form_discard_confirmation_steps_left">
+        <item quantity="other">%1$d pang mga hakbang para makumpleto</item>
+    </plurals>
+    <plurals name="like_badge">
+        <item quantity="other">%1$d (na) Like</item>
+    </plurals>
+    <plurals name="like_count">
+        <item quantity="other">%1$d (na) like</item>
+    </plurals>
+    <plurals name="liked_by_x_and_n_others">
+        <item quantity="other">Ni-like ni %1$s at ng &lt;font face=sans-serif-medium>%2$s pang iba&lt;/font></item>
+    </plurals>
+    <plurals name="liked_by_x_plus_n">
+        <item quantity="other">Ni-like ni %1$s +%2$s</item>
+    </plurals>
+    <plurals name="liked_by_x_y_and_n_others">
+        <item quantity="other">Ni-like nina %1$s, %2$s at ng &lt;font face=sans-serif-medium>%3$s pang iba&lt;/font></item>
+    </plurals>
+    <plurals name="liked_by_x_y_z_and_n_others">
+        <item quantity="other">Ni-like nina %1$s, %2$s, %3$s at ng &lt;font face=sans-serif-medium>%4$s pang iba&lt;/font></item>
+    </plurals>
+    <plurals name="limits_plus_reminder_day_unit">
+        <item quantity="other">araw</item>
+    </plurals>
+    <plurals name="limits_plus_reminder_week_unit">
+        <item quantity="other">linggo</item>
+    </plurals>
+    <plurals name="limits_plus_when_row_subtext_day">
+        <item quantity="one">Sa loob ng %1$d araw</item>
+        <item quantity="other">Sa loob ng %1$d na araw</item>
+    </plurals>
+    <plurals name="limits_plus_when_row_subtext_week">
+        <item quantity="other">Sa loob ng %1$d (na) linggo</item>
+    </plurals>
+    <plurals name="live_in_reels_watching_now_social_context">
+        <item quantity="other">%1$s ang nanonood ngayon</item>
+    </plurals>
+    <plurals name="live_preview_in_reels_viewer_count_social_context">
+        <item quantity="one">%1$s tao ang nanonood ngayon</item>
+        <item quantity="other">%1$s na tao ang nanonood ngayon</item>
+    </plurals>
+    <plurals name="live_question_like_count">
+        <item quantity="other">%1$d (na) like</item>
+    </plurals>
+    <plurals name="live_serp_tile_viewer_description">
+        <item quantity="one">%1$s, %2$d tumitingin</item>
+        <item quantity="other">%1$s, %2$d na tumitingin</item>
+    </plurals>
+    <plurals name="location_list_title">
+        <item quantity="one">%1$d lugar</item>
+        <item quantity="other">%1$d na lugar</item>
+    </plurals>
+    <plurals name="longform_upload_failed_reels_unavailable">
+        <item quantity="one">Hindi maidagdag ang %1$d reel</item>
+        <item quantity="other">Hindi maidagdag ang %1$d na reel</item>
+    </plurals>
+    <plurals name="longform_upload_posted_reels_linked">
+        <item quantity="other">%1$d na reel ang na-share</item>
+    </plurals>
+    <plurals name="longform_upload_uploading_video_with_reels">
+        <item quantity="one">Ina-upload ang iyong video at %1$d reel</item>
+        <item quantity="other">Ina-upload ang iyong video at %1$d na reel</item>
+    </plurals>
+    <plurals name="loot_canvas_item_detail_added_by_friends">
+        <item quantity="one">Idinagdag ng %1$d kaibigan</item>
+        <item quantity="other">Idinagdag ng %1$d na kaibigan</item>
+    </plurals>
+    <plurals name="loot_inventory_added_by_count">
+        <item quantity="one">Idinagdag ng %1$d tao</item>
+        <item quantity="other">Idinagdag ng %1$d na tao</item>
+    </plurals>
+    <plurals name="madrid_connections_follow_all">
+        <item quantity="other">I-follow ang lahat (%1$d)</item>
+    </plurals>
+    <plurals name="madrid_connections_follow_selected">
+        <item quantity="other">I-follow (%1$d)</item>
+    </plurals>
+    <plurals name="madrid_ig_request_mutual_connections_count">
+        <item quantity="one">%1$d mutual na koneksyon</item>
+        <item quantity="other">%1$d na mutual na koneksyon</item>
+    </plurals>
+    <plurals name="madrid_ig_request_mutual_followers_count">
+        <item quantity="one">%1$d kaparehong follower</item>
+        <item quantity="other">%1$d na kaparehong follower</item>
+    </plurals>
+    <plurals name="madrid_ig_request_mutual_followers_with_name">
+        <item quantity="other">%1$s at %2$d pang iba</item>
+    </plurals>
+    <plurals name="media_event_sheet_liked_by_count">
+        <item quantity="one">%1$s tao</item>
+        <item quantity="other">%1$s na tao</item>
+    </plurals>
+    <plurals name="media_event_sheet_liked_by_username_and_others">
+        <item quantity="other">%1$s at %2$s pang iba</item>
+    </plurals>
+    <plurals name="meta_one_edit_link_time_remaining">
+        <item quantity="other">Meta One · %1$d min ang natitira para i-edit</item>
+    </plurals>
+    <plurals name="meta_one_upgrade_dialog_current_links">
+        <item quantity="other">%1$d na link</item>
+    </plurals>
+    <plurals name="meta_one_upgrade_dialog_more_links">
+        <item quantity="other">%1$d pang link</item>
+    </plurals>
+    <plurals name="meta_verified_edit_link_time_remaining">
+        <item quantity="one">%1$d minuto ang natitira para mag-edit</item>
+        <item quantity="other">%1$d na minuto ang natitira para mag-edit</item>
+    </plurals>
+    <plurals name="moonshot_camera_new_instants_count">
+        <item quantity="other">%1$d na bago</item>
+    </plurals>
+    <plurals name="msys_add_friend_banner_subtitle">
+        <item quantity="one">%1$d mutual friend</item>
+        <item quantity="other">%1$d na mutual friend</item>
+    </plurals>
+    <plurals name="msys_ds_4xu0wn">
+        <item quantity="one">Nagpadala ng %1$d litrato</item>
+        <item quantity="other">Nagpadala ng %1$d na litrato</item>
+    </plurals>
+    <plurals name="msys_ds_FqxrU">
+        <item quantity="other">%1$d (na) bagong friend</item>
+    </plurals>
+    <plurals name="msys_ds_Tey2G">
+        <item quantity="one">Nagpadala si %1$s ng %2$d litrato</item>
+        <item quantity="other">Nagpadala si %1$s ng %2$d na litrato</item>
+    </plurals>
+    <plurals name="msys_ds_l81ip">
+        <item quantity="one">Nagpadala ka ng %1$d litrato</item>
+        <item quantity="other">Nagpadala ka ng %1$d na litrato</item>
+    </plurals>
+    <plurals name="msys_ds_lceem">
+        <item quantity="one">Nagpadala si %1$s ng %2$d litrato.</item>
+        <item quantity="other">Nagpadala si %1$s ng %2$d na litrato.</item>
+    </plurals>
+    <plurals name="msys_frx_report_confirmation_title_multiple_participants">
+        <item quantity="other">I-report ang chat kina %1$s, %2$s at %3$d pang iba?</item>
+    </plurals>
+    <plurals name="msys_gcu_countdown_banner_duration_in_days">
+        <item quantity="one">sa loob ng %1$d araw</item>
+        <item quantity="other">sa loob ng %1$d na araw</item>
+    </plurals>
+    <plurals name="msys_gcu_countdown_banner_duration_in_hours">
+        <item quantity="one">sa loob ng %1$d oras</item>
+        <item quantity="other">sa loob ng %1$d na oras</item>
+    </plurals>
+    <plurals name="msys_group_invite_unconnected_members_context_line">
+        <item quantity="other">Hindi ka connected sa %1$d members</item>
+    </plurals>
+    <plurals name="msys_homebase_authorize_newly_enabled_admin_message">
+        <item quantity="one">Gumawa si %1$s ng Homebase para sa chat na ito. Ang susunod na %2$d message ay ise-share sa AI para gumawa ng mga event at task.</item>
+        <item quantity="other">Gumawa si %1$s ng Homebase para sa chat na ito. Ang susunod na %2$d na message ay ise-share sa AI para gumawa ng mga event at task.</item>
+    </plurals>
+    <plurals name="msys_homebase_authorize_reauthorized_admin_message">
+        <item quantity="one">Itinuloy ni %1$s ang pag-share ng Homebase AI message para sa susunod na %2$d message sa chat na ito.</item>
+        <item quantity="other">Itinuloy ni %1$s ang pag-share ng Homebase AI message para sa susunod na %2$d na message sa chat na ito.</item>
+    </plurals>
+    <plurals name="msys_homebase_daily_summary_n_months">
+        <item quantity="one">%1$d buwan</item>
+        <item quantity="other">%1$d na buwan</item>
+    </plurals>
+    <plurals name="msys_homebase_daily_summary_n_weeks">
+        <item quantity="one">%1$d linggo</item>
+        <item quantity="other">%1$d na linggo</item>
+    </plurals>
+    <plurals name="msys_homebase_local_authorize_newly_enabled_admin_message">
+        <item quantity="one">Gumawa ka ng Homebase para sa chat na ito. Ang susunod na %1$d message ay ise-share sa AI para gumawa ng mga event at task.</item>
+        <item quantity="other">Gumawa ka ng Homebase para sa chat na ito. Ang susunod na %1$d na message ay ise-share sa AI para gumawa ng mga event at task.</item>
+    </plurals>
+    <plurals name="msys_homebase_local_authorize_reauthorized_admin_message">
+        <item quantity="one">Itinuloy mo ang pag-share ng Homebase AI message para sa susunod na %1$d message sa chat na ito.</item>
+        <item quantity="other">Itinuloy mo ang pag-share ng Homebase AI message para sa susunod na %1$d na message sa chat na ito.</item>
+    </plurals>
+    <plurals name="msys_jewel_aggregate_message_request_body">
+        <item quantity="one">Mayroon kang %1$d bagong message request</item>
+        <item quantity="other">Mayroon kang %1$d na bagong message request</item>
+    </plurals>
+    <plurals name="msys_local_user_added_many_participants_to_group">
+        <item quantity="other">Idinagdag mo si %1$s at %2$d pang iba sa group.</item>
+    </plurals>
+    <plurals name="msys_local_user_removed_many_patricipants_from_group">
+        <item quantity="other">Inalis mo si %1$s at %2$d pang iba sa group.</item>
+    </plurals>
+    <plurals name="msys_lsrtc__call__unnamed_raised_hands">
+        <item quantity="other">%1$d ang nagtaas ng kamay</item>
+    </plurals>
+    <plurals name="msys_lsrtc__rooms__pending_join_requests">
+        <item quantity="one">%1$d tao ang naghihintay na sumali</item>
+        <item quantity="other">%1$d na tao ang naghihintay na sumali</item>
+    </plurals>
+    <plurals name="msys_magic_word_changed_by_theme_multiple">
+        <item quantity="other">%1$d word effects mula sa %2$s ang idinagdag %3$s</item>
+    </plurals>
+    <plurals name="msys_magic_word_changed_with_adding_and_removing_by_local_user">
+        <item quantity="other">Binago mo ang %1$d word effects.</item>
+    </plurals>
+    <plurals name="msys_magic_word_changed_with_adding_and_removing_by_other_user">
+        <item quantity="other">Binago ni %1$s ang %2$d word effects.</item>
+    </plurals>
+    <plurals name="msys_magic_word_changed_with_multiple_adding_by_local_user">
+        <item quantity="other">Sinet mo ang %1$d word effects %2$s</item>
+    </plurals>
+    <plurals name="msys_magic_word_changed_with_multiple_adding_by_other_user">
+        <item quantity="other">Na-set ni %1$s ang %2$d word effects %3$s</item>
+    </plurals>
+    <plurals name="msys_magic_word_changed_with_multiple_removing_by_local_user">
+        <item quantity="other">Inalis mo ang %1$d word effects.</item>
+    </plurals>
+    <plurals name="msys_magic_word_changed_with_multiple_removing_by_other_user">
+        <item quantity="other">Inalis ni %1$s ang %2$d word effects.</item>
+    </plurals>
+    <plurals name="msys_n_days">
+        <item quantity="one">%1$d araw</item>
+        <item quantity="other">%1$d na araw</item>
+    </plurals>
+    <plurals name="msys_n_hours">
+        <item quantity="one">%1$d oras</item>
+        <item quantity="other">%1$d na oras</item>
+    </plurals>
+    <plurals name="msys_n_minutes">
+        <item quantity="one">%1$d minuto</item>
+        <item quantity="other">%1$d na minuto</item>
+    </plurals>
+    <plurals name="msys_n_seconds">
+        <item quantity="one">%1$d segundo</item>
+        <item quantity="other">%1$d na segundo</item>
+    </plurals>
+    <plurals name="msys_notification_n_days_ago">
+        <item quantity="other">%1$d (na) araw ang nakalipas</item>
+    </plurals>
+    <plurals name="msys_notification_n_hours_ago">
+        <item quantity="other">%1$d (na) oras ang nakalipas</item>
+    </plurals>
+    <plurals name="msys_notification_n_minutes_ago">
+        <item quantity="other">%1$d (na) minuto ang nakalipas</item>
+    </plurals>
+    <plurals name="msys_notification_n_seconds_ago">
+        <item quantity="other">%1$d (na) segundo ang nakalipas</item>
+    </plurals>
+    <plurals name="msys_participant_added_local_user_and_many_participants_to_group">
+        <item quantity="other">Idinagdag ka at ang %1$s pang iba ni %2$d sa group.</item>
+    </plurals>
+    <plurals name="msys_participant_added_many_other_participants_to_group">
+        <item quantity="other">Idinagdag ni %1$s si %2$s at %3$d pang iba sa group.</item>
+    </plurals>
+    <plurals name="msys_participant_removed_local_user_and_many_users_from_group">
+        <item quantity="other">Inalis ka at ang %2$d pang iba ni %1$s sa group.</item>
+    </plurals>
+    <plurals name="msys_participant_removed_many_other_participants_from_group">
+        <item quantity="other">Si %2$s at ang %3$d pang iba ay inalis ni %1$s sa group.</item>
+    </plurals>
+    <plurals name="msys_people_will_see_chat_history">
+        <item quantity="other">Makikita ng mga taong ito ang history ng chat</item>
+    </plurals>
+    <plurals name="msys_pinned_banner_storytelling_prompt_count">
+        <item quantity="other">%1$d na mga prompt</item>
+    </plurals>
+    <plurals name="msys_pinned_banner_storytelling_response_count">
+        <item quantity="other">%1$d na mga sagot</item>
+    </plurals>
+    <plurals name="msys_shared_album_local_user_added_to_album">
+        <item quantity="one">Nagdagdag ka ng %1$d item sa %2$s.</item>
+        <item quantity="other">Nagdagdag ka ng %1$d na item sa %2$s.</item>
+    </plurals>
+    <plurals name="msys_shared_album_local_user_removed_album_content">
+        <item quantity="one">Nag-alis ka ng %1$d item mula sa %2$s.</item>
+        <item quantity="other">Nag-alis ka ng %1$d na item mula sa %2$s.</item>
+    </plurals>
+    <plurals name="msys_shared_album_participant_added_to_album">
+        <item quantity="one">Nagdagdag si %1$s ng %2$d item sa %3$s.</item>
+        <item quantity="other">Nagdagdag si %1$s ng %2$d na item sa %3$s.</item>
+    </plurals>
+    <plurals name="msys_shared_album_participant_removed_album_content">
+        <item quantity="one">Inalis ni %1$s ang %2$d item mula sa %3$s.</item>
+        <item quantity="other">Inalis ni %1$s ang %2$d na item mula sa %3$s.</item>
+    </plurals>
+    <plurals name="msys_unknown_user_add_local_user_and_many_participants_to_group">
+        <item quantity="other">Idinagdag ka at ang %1$d pang iba sa group.</item>
+    </plurals>
+    <plurals name="msys_unknown_user_added_many_participants_to_group">
+        <item quantity="other">Idinagdag si %1$s at %2$d pang iba sa group.</item>
+    </plurals>
+    <plurals name="msys_unknown_user_removed_local_user_and_many_participants_from_group">
+        <item quantity="other">Inalis ka at ang %1$d pang iba sa group.</item>
+    </plurals>
+    <plurals name="msys_unknown_user_removed_many_participants_from_group">
+        <item quantity="other">Inalis si %1$s at ang %2$d pang iba sa group.</item>
+    </plurals>
+    <plurals name="msys_you_added_people">
+        <item quantity="one">Idinagdag mo ang %1$d tao</item>
+        <item quantity="other">Idinagdag mo ang %1$d na tao</item>
+    </plurals>
+    <plurals name="msys_you_added_people_with_names">
+        <item quantity="other">Idinagdag mo sina %1$s, %2$s at %3$d pang tao</item>
+    </plurals>
+    <plurals name="msys_you_sent_photos">
+        <item quantity="one">Nagpadala ka ng %1$d litrato.</item>
+        <item quantity="other">Nagpadala ka ng %1$d na litrato.</item>
+    </plurals>
+    <plurals name="multi_author_story_view_count_nux_photo_title_plural">
+        <item quantity="other">Ang iyong litrato ay nasa kuwento ni %1$s at ang %2$s (na) iba pa.</item>
+    </plurals>
+    <plurals name="multi_author_story_view_count_nux_video_title_plural">
+        <item quantity="other">Ang iyong video ay nasa kuwento ni %1$s at sa %2$s (na) iba pa.</item>
+    </plurals>
+    <plurals name="multi_effects_with_title_styled">
+        <item quantity="other">&lt;b>%1$s&lt;/b> at %3$s iba pang effect</item>
+    </plurals>
+    <plurals name="multi_select_count">
+        <item quantity="other">%1$d Ang Pinili</item>
+    </plurals>
+    <plurals name="multi_select_dialog_delete_channel_title">
+        <item quantity="one">I-delete ang %1$d channel?</item>
+        <item quantity="other">I-delete ang %1$d na channel?</item>
+    </plurals>
+    <plurals name="multi_select_dialog_delete_chat_title">
+        <item quantity="other">I-delete ang %1$d chat?</item>
+    </plurals>
+    <plurals name="multi_select_footer_button_accept">
+        <item quantity="other">Tanggapin (%1$d)</item>
+    </plurals>
+    <plurals name="multi_select_footer_button_delete">
+        <item quantity="other">I-delete (%1$d)</item>
+    </plurals>
+    <plurals name="n_people_follow_p_feedback_row">
+        <item quantity="one">&lt;font face=sans-serif-medium>%1$s tao &lt;/font> ang nagpa-follow kay %2$s</item>
+        <item quantity="other">&lt;font face=sans-serif-medium>%1$s na tao &lt;/font> ang nagpa-follow kay %2$s</item>
+    </plurals>
+    <plurals name="new_leads_count">
+        <item quantity="one">Nakatanggap ka ng %1$d bagong lead.</item>
+        <item quantity="other">Nakatanggap ka ng %1$d na bagong lead.</item>
+    </plurals>
+    <plurals name="new_post_badge">
+        <item quantity="other">Mga bagong post</item>
+    </plurals>
+    <plurals name="note_tray_friend_map_entrypoint_nearby_label">
+        <item quantity="other">Malapit si %1$s + %2$d (na) iba pa</item>
+    </plurals>
+    <plurals name="note_tray_friend_map_entrypoint_sharing_label">
+        <item quantity="other">Si %1$s + %2$d (na) iba pa</item>
+    </plurals>
+    <plurals name="notes_comments_count_label">
+        <item quantity="other">%1$d na comment</item>
+    </plurals>
+    <plurals name="notes_dsp_self_note_save_count_text">
+        <item quantity="one">Idinagdag sa mga music app ng %1$d kaibigan</item>
+        <item quantity="other">Idinagdag sa mga music app ng %1$d na kaibigan</item>
+    </plurals>
+    <plurals name="notes_poll_response_count_label">
+        <item quantity="other">%1$d sagot</item>
+    </plurals>
+    <plurals name="notes_view_comments_count_label">
+        <item quantity="other">Tingnan ang %1$d na comment</item>
+    </plurals>
+    <plurals name="notification_badge">
+        <item quantity="other">%1$d (na) Notification</item>
+    </plurals>
+    <plurals name="num_collections_formatted">
+        <item quantity="one">%1$d product collection</item>
+        <item quantity="other">%1$d na product collection</item>
+    </plurals>
+    <plurals name="number_of_comments">
+        <item quantity="other">%1$s (na) komento</item>
+    </plurals>
+    <plurals name="number_of_likes">
+        <item quantity="one">%1$s like</item>
+        <item quantity="other">%1$s na like</item>
+    </plurals>
+    <plurals name="number_of_plays">
+        <item quantity="one">%1$s pag-play</item>
+        <item quantity="other">%1$s na pag-play</item>
+    </plurals>
+    <plurals name="number_of_posts">
+        <item quantity="one">%1$s post</item>
+        <item quantity="other">%1$s na post</item>
+    </plurals>
+    <plurals name="number_of_public_posts">
+        <item quantity="other">%1$s (na) pampublikong litrato</item>
+    </plurals>
+    <plurals name="number_of_reactions">
+        <item quantity="other">%1$s (na) like at reaksyon</item>
+    </plurals>
+    <plurals name="on_this_day_subtitle">
+        <item quantity="other">%1$d (na) taon ang nakalipas sa araw na ito.</item>
+    </plurals>
+    <plurals name="on_x_countries">
+        <item quantity="other">Sa (%1$d (na) Bansa)</item>
+    </plurals>
+    <plurals name="our_story_people_count">
+        <item quantity="one">%1$d tao</item>
+        <item quantity="other">%1$d na tao</item>
+    </plurals>
+    <plurals name="partnered_with_x_and_n_others">
+        <item quantity="other">Nakipag-partner kay%1$s at &lt;font face=sans-serif-medium>%2$spang iba &lt;/font></item>
+    </plurals>
+    <plurals name="pending_group_adds_others_not_added_plurals_toast">
+        <item quantity="other">Hindi naidagdag si %1$s at %2$d pang iba.</item>
+    </plurals>
+    <plurals name="pending_promoted_posts">
+        <item quantity="one">Mayroon kang %1$d pending ads.</item>
+        <item quantity="other">Mayroon kang %1$d na pending ads.</item>
+    </plurals>
+    <plurals name="personal_dictionary_description_too_long_error">
+        <item quantity="other">Puwedeng hanggang %1$d na character ang mga deskripsyon.</item>
+    </plurals>
+    <plurals name="personal_dictionary_keyword_limit_error">
+        <item quantity="other">Puwede kang magdagdag ng hanggang %1$d na keyword.</item>
+    </plurals>
+    <plurals name="personal_dictionary_keyword_too_long_error">
+        <item quantity="other">Puwedeng hanggang %1$d na character ang mga keyword.</item>
+    </plurals>
+    <plurals name="personal_dictionary_keyword_too_short_error">
+        <item quantity="other">Dapat na hindi bababa sa %1$d (na) character ang mga keyword.</item>
+    </plurals>
+    <plurals name="plus_n_followers">
+        <item quantity="other">+%1$s (na) follower</item>
+    </plurals>
+    <plurals name="pocket_install_sheet_social_context_multiple">
+        <item quantity="one">Nasa Pocket si %1$s at %2$d iba pa</item>
+        <item quantity="other">Nasa Pocket si %1$s at %2$d na iba pa</item>
+    </plurals>
+    <plurals name="post_live_broadcaster_user_pay_summary_info">
+        <item quantity="one">Nakakuha ka ng tinatayang %1$s mula sa %2$s badge.</item>
+        <item quantity="other">Nakakuha ka ng tinatayang %1$s mula sa %2$s na badge.</item>
+    </plurals>
+    <plurals name="post_live_viewer_count">
+        <item quantity="other">Pinanood nina %1$s, %2$s, +%3$d pang iba ang iyong live na video.</item>
+    </plurals>
+    <plurals name="post_live_viewer_user_pay_summary_info">
+        <item quantity="other">Bumili ka ng %2$d (na) badge. Makakakita si %1$s ng listahan ng lahat ng bumili ng mga badge.</item>
+    </plurals>
+    <plurals name="preferred_languages_add_sheet_add_button">
+        <item quantity="other">Magdagdag ng mga wika</item>
+    </plurals>
+    <plurals name="preloads_montage_threads_badge_headline">
+        <item quantity="one">Mayroon kang %1$d hindi pa nababasang notification sa Threads</item>
+        <item quantity="other">Mayroon kang %1$d na hindi pa nababasang notification sa Threads</item>
+    </plurals>
+    <plurals name="premium_reactions_likes_sheet_header">
+        <item quantity="other">May %1$s na premium na reaksyon.</item>
+    </plurals>
+    <plurals name="premium_reactions_likes_sheet_header_crossposted">
+        <item quantity="other">May %1$s premium na reaksyon mula sa Instagram, %2$s na reaksyon mula sa Facebook, at %3$s na view mula sa parehong app.</item>
+    </plurals>
+    <plurals name="premium_reactions_likes_sheet_header_crossposted_no_fb_reactions">
+        <item quantity="other">May kasamang %1$s premium na reaksyon at %2$s na view mula sa Facebook.</item>
+    </plurals>
+    <plurals name="product_tag_relevance_tip_composer_alert">
+        <item quantity="other">Maaaring hindi lumabas ang mga produktong ito sa iyong reel. %1$s</item>
+    </plurals>
+    <plurals name="product_tag_relevance_tip_composer_alert_enforced">
+        <item quantity="other">Hindi lalabas ang mga produktong ito sa iyong reel. %1$s</item>
+    </plurals>
+    <plurals name="product_tag_relevance_tip_composer_upsell">
+        <item quantity="other">I-unlock ang mga link ng produkto sa reel na ito. %1$s</item>
+    </plurals>
+    <plurals name="product_tag_relevance_tip_details_footer">
+        <item quantity="other">Puwede ka pa ring mag-share, pero maaaring hindi lumabas ang mga produktong ito. Susuriin namin ulit kapag may binago ka.</item>
+    </plurals>
+    <plurals name="product_tag_relevance_tip_details_footer_enforced">
+        <item quantity="other">Puwede mo pa ring i-share, pero hindi lalabas ang mga produktong ito. Titiyakin naming muli kapag gumawa ka ng mga pagbabago.</item>
+    </plurals>
+    <plurals name="product_tag_relevance_tip_details_link_subtitle">
+        <item quantity="other">Lumalabas lang ang mga link ng produkto kapag malinaw na nakikita ang mga produkto sa iyong video.</item>
+    </plurals>
+    <plurals name="product_tag_relevance_tip_details_link_title">
+        <item quantity="other">Maaaring hindi ipakita ang mga link ng produkto sa reel na ito</item>
+    </plurals>
+    <plurals name="product_tag_relevance_tip_details_link_title_enforced">
+        <item quantity="other">Hindi lalabas ang mga link ng produkto sa reel na ito</item>
+    </plurals>
+    <plurals name="product_tagging_post_product_limit_reached">
+        <item quantity="one">Puwede ka lang magdagdag ng hanggang %1$d produkto. Mag-alis ng produkto para magdagdag ng bago.</item>
+        <item quantity="other">Puwede ka lang magdagdag ng hanggang %1$d na produkto. Mag-alis ng produkto para magdagdag ng bago.</item>
+    </plurals>
+    <plurals name="product_tagging_suggested_products">
+        <item quantity="other">Available ang mga suggestion</item>
+    </plurals>
+    <plurals name="profile_header_followers_lc">
+        <item quantity="other">(na) follower</item>
+    </plurals>
+    <plurals name="profile_picture_update_text">
+        <item quantity="other">Bagong profile picture</item>
+    </plurals>
+    <plurals name="profile_user_list_follower_with_count">
+        <item quantity="one">%1$s follower</item>
+        <item quantity="other">%1$s na follower</item>
+    </plurals>
+    <plurals name="profile_user_list_group_profile_admins_with_count">
+        <item quantity="other">%1$s (na) Admin</item>
+    </plurals>
+    <plurals name="profile_user_list_group_profile_blocked_with_count">
+        <item quantity="other">%1$s (na) Naka-block</item>
+    </plurals>
+    <plurals name="profile_user_list_group_profile_members_with_count">
+        <item quantity="other">%1$s (na) Miyembro</item>
+    </plurals>
+    <plurals name="promote_ad_tools_n_ads_overlay">
+        <item quantity="other">%1$d (na) ad</item>
+    </plurals>
+    <plurals name="prompt_used_by_people">
+        <item quantity="other">Nagdagdag dito sina &lt;b>%1$s&lt;/b> at ang &lt;b>%2$s pang iba&lt;/b></item>
+    </plurals>
+    <plurals name="quick_snap_archive_delete_confirmation_title">
+        <item quantity="one">I-delete ang %1$d instant?</item>
+        <item quantity="other">I-delete ang %1$d na instant?</item>
+    </plurals>
+    <plurals name="quick_snap_archive_shared_with_people_count">
+        <item quantity="other">%1$d tao</item>
+    </plurals>
+    <plurals name="quick_snap_camera_mention_chip_count">
+        <item quantity="other">%1$d na tao</item>
+    </plurals>
+    <plurals name="quick_snap_camera_mention_limit_toast">
+        <item quantity="one">Puwede kang mag-mention ng hanggang %1$d tao</item>
+        <item quantity="other">Puwede kang mag-mention ng hanggang %1$d na tao</item>
+    </plurals>
+    <plurals name="quick_snap_corner_stack_arc_text_instants">
+        <item quantity="other">%1$s na MGA INSTANT</item>
+    </plurals>
+    <plurals name="quick_snap_corner_stack_arc_text_new">
+        <item quantity="other">%1$s na BAGO</item>
+    </plurals>
+    <plurals name="quick_snap_moods_v2_other_participant_content_description">
+        <item quantity="other">Ginamit ng %1$d iba pang tao</item>
+    </plurals>
+    <plurals name="quick_snap_viewer_mention_chip_count">
+        <item quantity="other">%1$d na tao</item>
+    </plurals>
+    <plurals name="quiz_voter_count_on_surfaces">
+        <item quantity="one">%1$s tugon · Sagot</item>
+        <item quantity="other">%1$s na tugon · Sagot</item>
+    </plurals>
+    <plurals name="quiz_voter_count_on_surfaces_voted_viewer">
+        <item quantity="one">%1$s sagot · Tingnan</item>
+        <item quantity="other">%1$s na sagot · Tingnan</item>
+    </plurals>
+    <plurals name="recipient_picker_close_friends_count">
+        <item quantity="one">%1$s tao</item>
+        <item quantity="other">%1$s na tao</item>
+    </plurals>
+    <plurals name="reel_dashboard_poll_result_option_tally_label">
+        <item quantity="other">boto para sa %1$s</item>
+    </plurals>
+    <plurals name="reel_dashboard_slider_results_summary">
+        <item quantity="other">%1$d (na) tao ang sumagot. Ito ang average na sagot.</item>
+    </plurals>
+    <plurals name="reel_netego_threads_in_stories_likes">
+        <item quantity="other">%1$s (na) like</item>
+    </plurals>
+    <plurals name="reel_netego_threads_in_stories_replies">
+        <item quantity="other">%1$s (na) reply</item>
+    </plurals>
+    <plurals name="reel_products_hidden_snackbar_message">
+        <item quantity="one">%1$d produkto ang naka-hide dahil hindi lumalabas ang mga ito sa iyong reel.</item>
+        <item quantity="other">%1$d na produkto ang naka-hide dahil hindi lumalabas ang mga ito sa iyong reel.</item>
+    </plurals>
+    <plurals name="reel_story_digest_header_button_accessibility_label">
+        <item quantity="other">%1$d pang story</item>
+    </plurals>
+    <plurals name="reel_story_digest_header_button_label">
+        <item quantity="other">%1$d pa</item>
+    </plurals>
+    <plurals name="reel_story_friend_digest_attribution_label_with_count">
+        <item quantity="other">%1$d pang story</item>
+    </plurals>
+    <plurals name="remove_spam_followers_title_plu">
+        <item quantity="other">Alisin ang %1$s (na) follower?</item>
+    </plurals>
+    <plurals name="remove_x_non_recip_followers_confirmation">
+        <item quantity="other">Alising ang %1$s mga follower?</item>
+    </plurals>
+    <plurals name="removed_spam_followers_async_title">
+        <item quantity="other">Inaalis ang %1$s (na) follower</item>
+    </plurals>
+    <plurals name="removed_spam_followers_sync_title">
+        <item quantity="other">Inalis ang %1$s (na) mga follower.</item>
+    </plurals>
+    <plurals name="reposted_by_x_and_n_others">
+        <item quantity="other">Ni-repost ni %1$s at ng &lt;font face=sans-serif-medium>%2$s pang iba&lt;/font></item>
+    </plurals>
+    <plurals name="reshare_metadata_text">
+        <item quantity="one">%1$s reshare</item>
+        <item quantity="other">%1$s na reshare</item>
+    </plurals>
+    <plurals name="restrict_group_chat_warning_message_user_overflow">
+        <item quantity="one">%1$s, %2$s at %3$d iba pang account na nilimitahan mo</item>
+        <item quantity="other">%1$s, %2$s at %3$d na iba pang account na nilimitahan mo</item>
+    </plurals>
+    <plurals name="rff_message_sender_footer_text">
+        <item quantity="other">Nagpadala ka ng mga rekomendasyon sa %1$d.</item>
+    </plurals>
+    <plurals name="rff_message_sent_confirmation">
+        <item quantity="other">Nagpadala ng %1$d na rekomendasyon.</item>
+    </plurals>
+    <plurals name="riff_error_not_saved_due_to_max_saved_limit_description">
+        <item quantity="other">%1$s custom stickers lang ang pwede mong i-save</item>
+    </plurals>
+    <plurals name="row_comment_combined_crosspost_threads_only">
+        <item quantity="other">Tingnan ang %1$s (na) reply sa Threads</item>
+    </plurals>
+    <plurals name="saved_collection_add_collaborator_dialog_title_more_than_two_users_username_text">
+        <item quantity="other">%1$s, %2$s, at %3$d pang iba</item>
+    </plurals>
+    <plurals name="search_social_context_new_post">
+        <item quantity="other">Mga bagong post</item>
+    </plurals>
+    <plurals name="search_social_context_x_new_post">
+        <item quantity="one">%1$s bagong post</item>
+        <item quantity="other">%1$s na bagong post</item>
+    </plurals>
+    <plurals name="segmented_video_block_blacklist_subtitle">
+        <item quantity="one">%1$d video ang naka-block sa ilang bansa.</item>
+        <item quantity="other">%1$d na video ang naka-block sa ilang bansa.</item>
+    </plurals>
+    <plurals name="segmented_video_block_global_subtitle">
+        <item quantity="other">%1$d na Video ang Naka-block</item>
+    </plurals>
+    <plurals name="segmented_video_block_whitelist_subtitle">
+        <item quantity="one">Ang %1$d video ay available lang sa ilang bansa.</item>
+        <item quantity="other">Ang %1$d na video ay available lang sa ilang bansa.</item>
+    </plurals>
+    <plurals name="selection_max_reached">
+        <item quantity="other">Maaari ka lang pumili ng %1$d (na) komento sa isang pagkakataon.</item>
+    </plurals>
+    <plurals name="series_insights_episode_likes_content_description">
+        <item quantity="one">Episode %1$d, %2$s like</item>
+        <item quantity="other">Episode %1$d, %2$s na like</item>
+    </plurals>
+    <plurals name="series_insights_episode_views_content_description">
+        <item quantity="one">Episode %1$d, %2$s view</item>
+        <item quantity="other">Episode %1$d, %2$s na view</item>
+    </plurals>
+    <plurals name="settings_panavision_public_bottom_sheet_follow_request_label">
+        <item quantity="one">Awtomatikong maaaprubahan ang lahat ng naka-pending na request sa pag-follow maliban kung ide-delete mo ang mga ito ngayon. Suriin ang %1$s pending na follow request.</item>
+        <item quantity="other">Awtomatikong maaaprubahan ang lahat ng naka-pending na request sa pag-follow maliban kung ide-delete mo ang mga ito ngayon. Suriin ang %1$s na pending na follow request.</item>
+    </plurals>
+    <plurals name="sfd_comment_sheet_more_comments">
+        <item quantity="other">%1$s pang comment</item>
+    </plurals>
+    <plurals name="share_count_text">
+        <item quantity="other">%1$s na mga share</item>
+    </plurals>
+    <plurals name="sharesheet_creator_guidance_bottomsheet_subtitle">
+        <item quantity="other">Nakahanap kami ng %1$d (na) pagkakataon para pagandahin ang iyong reel bago ito i-share sa Instagram.</item>
+    </plurals>
+    <plurals name="sharesheet_creator_guidance_bottomsheet_title">
+        <item quantity="other">Mga sina-suggest na fix</item>
+    </plurals>
+    <plurals name="shop_selector_product_count_label">
+        <item quantity="one">%1$s product</item>
+        <item quantity="other">%1$s na product</item>
+    </plurals>
+    <plurals name="shopping_cart_count_content_description">
+        <item quantity="one">%1$d item sa iyong cart</item>
+        <item quantity="other">%1$d na item sa iyong cart</item>
+    </plurals>
+    <plurals name="short_drama_episode_count">
+        <item quantity="other">%1$d (na) episode</item>
+    </plurals>
+    <plurals name="short_drama_feed_series_attribution_from_others">
+        <item quantity="one">Mula kay %1$s at %2$d iba pa</item>
+        <item quantity="other">Mula kay %1$s at %2$d na iba pa</item>
+    </plurals>
+    <plurals name="short_drama_select_reels_added_episodes">
+        <item quantity="other">Nagdagdag ng %1$d episode sa series.</item>
+    </plurals>
+    <plurals name="short_drama_select_reels_remaining_capacity_reached">
+        <item quantity="other">Puwede ka lang magdagdag ng hanggang %1$d pang episode sa series na ito.</item>
+    </plurals>
+    <plurals name="sidechat_summarize_message">
+        <item quantity="one">I-summarize ang aking %1$d hindi pa nababasang message</item>
+        <item quantity="other">I-summarize ang aking %1$d na hindi pa nababasang message</item>
+    </plurals>
+    <plurals name="spam_follow_requests_subtitle">
+        <item quantity="other">%1$s (na) request para i-follow</item>
+    </plurals>
+    <plurals name="standalone_fundraiser_sticker_social_context">
+        <item quantity="other">%1$s ang nag-donate · %2$s ang nakalap</item>
+    </plurals>
+    <plurals name="standalone_fundraiser_with_cohost_label">
+        <item quantity="other">&lt;b>%1$s&lt;/b> at &lt;b>%2$s others&lt;/b></item>
+    </plurals>
+    <plurals name="starts">
+        <item quantity="other">Magsisimula %1$s</item>
+    </plurals>
+    <plurals name="starts_in">
+        <item quantity="other">Magsisimula sa loob ng %1$s</item>
+    </plurals>
+    <plurals name="starts_on">
+        <item quantity="other">Magsisimula sa%1$s</item>
+    </plurals>
+    <plurals name="status_task_schedule_interval_hours">
+        <item quantity="other">Kada %1$d oras</item>
+    </plurals>
+    <plurals name="status_task_schedule_interval_minutes">
+        <item quantity="other">Kada %1$d minuto</item>
+    </plurals>
+    <plurals name="status_task_schedule_interval_seconds">
+        <item quantity="other">Kada %1$d na segundo</item>
+    </plurals>
+    <plurals name="sticker_category_card_previews_description">
+        <item quantity="other">%1$s, nagpapakita ng %2$d na mga preview</item>
+    </plurals>
+    <plurals name="sticker_count_limit">
+        <item quantity="other">Hindi mo maaaring ilagay ang sticker na ito ng mahigit sa %1$d (na) beses kada story</item>
+    </plurals>
+    <plurals name="stories_inapp_notification_title_and_others">
+        <item quantity="other">%1$s at %2$d pang iba</item>
+    </plurals>
+    <plurals name="story_chaining_midcard_more_authors">
+        <item quantity="other">%1$d pang iba</item>
+    </plurals>
+    <plurals name="story_count_label">
+        <item quantity="other">%1$d na mga story</item>
+    </plurals>
+    <plurals name="story_drafts_confirmation_title">
+        <item quantity="other">I-delete ang mga draft?</item>
+    </plurals>
+    <plurals name="story_superlike_viewer_text_for_heart_count">
+        <item quantity="other">%1$d super heart</item>
+    </plurals>
+    <plurals name="suggested_product_pill_subtitle_suggestions">
+        <item quantity="other">%1$d suggestion</item>
+    </plurals>
+    <plurals name="support_unread_messages_count">
+        <item quantity="other">%1$d ang hindi pa nababasa</item>
+    </plurals>
+    <plurals name="switcher_unpacked_notifs_birthday_reminder_string">
+        <item quantity="one">%1$d birthday reminder</item>
+        <item quantity="other">%1$d na birthday reminder</item>
+    </plurals>
+    <plurals name="switcher_unpacked_notifs_birthday_reminder_string_with_extras">
+        <item quantity="one">%1$d birthday reminder at %2$d pa</item>
+        <item quantity="other">%1$d na birthday reminder at %2$d pa</item>
+    </plurals>
+    <plurals name="switcher_unpacked_notifs_chat_string">
+        <item quantity="one">%1$d chat</item>
+        <item quantity="other">%1$d na chat</item>
+    </plurals>
+    <plurals name="switcher_unpacked_notifs_chat_string_with_extras">
+        <item quantity="one">%1$d chat at %2$d pa</item>
+        <item quantity="other">%1$d na chat at %2$d pa</item>
+    </plurals>
+    <plurals name="switcher_unpacked_notifs_comment_string">
+        <item quantity="one">%1$d comment</item>
+        <item quantity="other">%1$d na comment</item>
+    </plurals>
+    <plurals name="switcher_unpacked_notifs_comment_string_with_extras">
+        <item quantity="one">%1$d comment at %2$d pa</item>
+        <item quantity="other">%1$d na comment at %2$d pa</item>
+    </plurals>
+    <plurals name="switcher_unpacked_notifs_follow_string">
+        <item quantity="one">%1$d follow</item>
+        <item quantity="other">%1$d na follow</item>
+    </plurals>
+    <plurals name="switcher_unpacked_notifs_follow_string_with_extras">
+        <item quantity="one">%1$d follow at %2$d pa</item>
+        <item quantity="other">%1$d na follow at %2$d pa</item>
+    </plurals>
+    <plurals name="switcher_unpacked_notifs_friend_request_string">
+        <item quantity="other">%1$d (na) friend request</item>
+    </plurals>
+    <plurals name="switcher_unpacked_notifs_friend_request_string_with_extras">
+        <item quantity="other">%1$d (na) friend request at %2$d pa</item>
+    </plurals>
+    <plurals name="switcher_unpacked_notifs_friend_update_string">
+        <item quantity="one">%1$d update sa kaibigan</item>
+        <item quantity="other">%1$d na update sa kaibigan</item>
+    </plurals>
+    <plurals name="switcher_unpacked_notifs_friend_update_string_with_extras">
+        <item quantity="one">%1$d update sa kaibigan at %2$d pa</item>
+        <item quantity="other">%1$d na update sa kaibigan at %2$d pa</item>
+    </plurals>
+    <plurals name="switcher_unpacked_notifs_group_update_string">
+        <item quantity="one">%1$d update sa group</item>
+        <item quantity="other">%1$d na update sa group</item>
+    </plurals>
+    <plurals name="switcher_unpacked_notifs_group_update_string_with_extras">
+        <item quantity="one">%1$d update sa group at %2$d pa</item>
+        <item quantity="other">%1$d na update sa group at %2$d pa</item>
+    </plurals>
+    <plurals name="switcher_unpacked_notifs_like_string">
+        <item quantity="one">%1$d like</item>
+        <item quantity="other">%1$d na like</item>
+    </plurals>
+    <plurals name="switcher_unpacked_notifs_like_string_with_extras">
+        <item quantity="one">%1$d like at %2$d pa</item>
+        <item quantity="other">%1$d na like at %2$d pa</item>
+    </plurals>
+    <plurals name="switcher_unpacked_notifs_reaction_string">
+        <item quantity="one">%1$d reaksyon</item>
+        <item quantity="other">%1$d na reaksyon</item>
+    </plurals>
+    <plurals name="switcher_unpacked_notifs_reaction_string_with_extras">
+        <item quantity="one">%1$d reaksyon at %2$d pa</item>
+        <item quantity="other">%1$d na reaksyon at %2$d pa</item>
+    </plurals>
+    <plurals name="tagged_accounts_plural">
+        <item quantity="other">mga naka-tag na account:</item>
+    </plurals>
+    <plurals name="template_eligibility_blocked_many">
+        <item quantity="other">Hindi sinusuportahan ang ilang tool sa reel na ito sa mga template: %1$s, %2$s at %3$d pa. Alisin ang mga ito at subukang muli.</item>
+    </plurals>
+    <plurals name="template_eligibility_unsupported_many">
+        <item quantity="other">Hindi sinusuportahan ang ilang tool sa reel na ito sa mga template: %1$s, %2$s at %3$d pa.</item>
+    </plurals>
+    <plurals name="text_format_language_filter_number_of_fonts">
+        <item quantity="other">%1$d (na) font</item>
+    </plurals>
+    <plurals name="thread_title_suffix_n_others">
+        <item quantity="other">… at %1$d iba pa</item>
+    </plurals>
+    <plurals name="thread_title_x_and_n_others">
+        <item quantity="other">Sina %1$s at %2$d na iba pa</item>
+    </plurals>
+    <plurals name="thread_title_x_y_and_n_others">
+        <item quantity="other">Sina %1$s, %2$s at ang %3$s (na) iba pa</item>
+    </plurals>
+    <plurals name="thread_title_x_y_z_and_n_others">
+        <item quantity="other">%1$s, %2$s, %3$s at %4$s pang iba</item>
+    </plurals>
+    <plurals name="timestamp_date_at_time">
+        <item quantity="other">%1$s nang %2$s</item>
+    </plurals>
+    <plurals name="timestamp_today_at">
+        <item quantity="other">ngayong araw nang %1$s</item>
+    </plurals>
+    <plurals name="timestamp_tomorrow_at">
+        <item quantity="other">bukas nang %1$s</item>
+    </plurals>
+    <plurals name="trending_midcard_participant_count">
+        <item quantity="other">+%1$s story</item>
+    </plurals>
+    <plurals name="trending_sheet_story_count">
+        <item quantity="other">%1$s na story</item>
+    </plurals>
+    <plurals name="tt_daily_limit_near_body_blocking">
+        <item quantity="other">Mayroon kang %1$d pang minuto ngayong araw para gamitin ang %2$s.</item>
+    </plurals>
+    <plurals name="tt_daily_limit_request_more_time_minutes">
+        <item quantity="other">Humingi ng %1$d pang minuto</item>
+    </plurals>
+    <plurals name="tt_duration_hours">
+        <item quantity="other">%1$d (na) oras</item>
+    </plurals>
+    <plurals name="tt_duration_minutes">
+        <item quantity="other">%1$d (na) minuto</item>
+    </plurals>
+    <plurals name="tt_night_mode_near_body">
+        <item quantity="other">Magsisimula ang karagdagang paghihigpit sa paggamit sa gabi sa loob ng %1$d (na) minuto.</item>
+    </plurals>
+    <plurals name="twinbox_accept_request_dialog_title">
+        <item quantity="other">Payagan ang mga message?</item>
+    </plurals>
+    <plurals name="unfollow_flagged_accounts_async_title">
+        <item quantity="one">Ina-unfollow ang %1$s account</item>
+        <item quantity="other">Ina-unfollow ang %1$s na account</item>
+    </plurals>
+    <plurals name="unfollow_flagged_accounts_sync_title">
+        <item quantity="one">Na-unfollow ang %1$s account.</item>
+        <item quantity="other">Na-unfollow ang %1$s na account.</item>
+    </plurals>
+    <plurals name="unfollow_flagged_accounts_title_plu">
+        <item quantity="one">I-unfollow ang %1$s na-flag na account?</item>
+        <item quantity="other">I-unfollow ang %1$s na na-flag na account?</item>
+    </plurals>
+    <plurals name="unfollow_x_following_failed">
+        <item quantity="other">Hindi nagtagumpay ang iyong request na i-unfollow ang mga user na ito. Subukan ulit mamaya.</item>
+    </plurals>
+    <plurals name="unfollow_x_following_success">
+        <item quantity="one">Nag-unfollow ng %1$s account</item>
+        <item quantity="other">Nag-unfollow ng %1$s na account</item>
+    </plurals>
+    <plurals name="unified_feedback_comments_from_fb">
+        <item quantity="other">%1$s (na) comment</item>
+    </plurals>
+    <plurals name="unified_feedback_views_from_fb">
+        <item quantity="other">%1$s (na) panonood</item>
+    </plurals>
+    <plurals name="unseen_like_notification">
+        <item quantity="one">Mayroon kang %1$d bagong like</item>
+        <item quantity="other">Mayroon kang %1$d na bagong like</item>
+    </plurals>
+    <plurals name="updated_days_ago_label">
+        <item quantity="one">Inupdate %1$d araw ang nakalipas</item>
+        <item quantity="other">Inupdate %1$d na araw ang nakalipas</item>
+    </plurals>
+    <plurals name="updated_hours_ago_label">
+        <item quantity="one">Inupdate %1$d oras ang nakalipas</item>
+        <item quantity="other">Inupdate %1$d na oras ang nakalipas</item>
+    </plurals>
+    <plurals name="updated_mins_ago_label">
+        <item quantity="one">Inupdate %1$d minuto ang nakalipas</item>
+        <item quantity="other">Inupdate %1$d na minuto ang nakalipas</item>
+    </plurals>
+    <plurals name="user_pay_badges_thanks_sticker_list_supporters_title">
+        <item quantity="one">%1$d supporter</item>
+        <item quantity="other">%1$d na supporter</item>
+    </plurals>
+    <plurals name="user_pay_badges_thanks_sticker_notified_supporters_number">
+        <item quantity="one">%1$d badge supporter mula sa iyong pinakabagong live na video ang mano-notify kapag na-share mo ang story na ito.</item>
+        <item quantity="other">%1$d na badge supporter mula sa iyong pinakabagong live na video ang mano-notify kapag na-share mo ang story na ito.</item>
+    </plurals>
+    <plurals name="videocall_join_multiple_blocked_user_message">
+        <item quantity="other">Kasama sa tawag na ito sina %1$s, %2$s at %3$d pang iba na na-block mo.</item>
+    </plurals>
+    <plurals name="view_count">
+        <item quantity="one">%1$d view</item>
+        <item quantity="other">%1$d na view</item>
+    </plurals>
+    <plurals name="view_x_more_replies">
+        <item quantity="other">Tingnan ang %1$d pang reply</item>
+    </plurals>
+    <plurals name="view_x_previous_replies">
+        <item quantity="other">Tingnan ang %1$d (na) naunang reply</item>
+    </plurals>
+    <plurals name="voter_count_on_surfaces">
+        <item quantity="one">%1$s sagot · Bumoto</item>
+        <item quantity="other">%1$s na sagot · Bumoto</item>
+    </plurals>
+    <plurals name="voter_count_on_surfaces_voted_viewer">
+        <item quantity="one">%1$s sagot · View</item>
+        <item quantity="other">%1$s na sagot · View</item>
+    </plurals>
+    <plurals name="voters_count">
+        <item quantity="one">%1$s tugon</item>
+        <item quantity="other">%1$s na tugon</item>
+    </plurals>
+    <plurals name="x_and_n_others_follow_p">
+        <item quantity="other">Pina-follow ni %1$s at &lt;font face=sans-serif-medium>%2$s pang iba &lt;/font> si %3$s</item>
+    </plurals>
+    <plurals name="x_and_n_others_replied">
+        <item quantity="other">Nag-reply si %1$s at ang &lt;b>%2$s (na) iba pa&lt;/b></item>
+    </plurals>
+    <plurals name="x_and_n_others_replied_with_action">
+        <item quantity="other">Nag-reply si %1$s at ang &lt;b>%2$s (na) iba pa&lt;/b> · &lt;b>Mag-reply&lt;/b></item>
+    </plurals>
+    <plurals name="x_and_n_others_voted">
+        <item quantity="other">Bumoto si %1$s at ang &lt;b>%2$s pa&lt;/b></item>
+    </plurals>
+    <plurals name="x_and_n_others_voted_on_surfaces">
+        <item quantity="other">Bumoto si %1$s at ang &lt;b>%2$s (na) iba pa&lt;/b> · &lt;b>Bumoto&lt;/b></item>
+    </plurals>
+    <plurals name="x_and_n_others_voted_on_surfaces_voted_viewer">
+        <item quantity="other">Bumoto si %1$s at ang &lt;b>%2$s (na) iba pa&lt;/b> · &lt;b>Tingnan&lt;/b></item>
+    </plurals>
+    <plurals name="x_brand_partners">
+        <item quantity="other">%1$d (na) brand partner</item>
+    </plurals>
+    <plurals name="x_chats_started">
+        <item quantity="one">Sinimulan ang %1$s chat</item>
+        <item quantity="other">Sinimulan ang %1$s na chat</item>
+    </plurals>
+    <plurals name="x_comments_deleted">
+        <item quantity="other">%1$d (na) comment ang dinelete.</item>
+    </plurals>
+    <plurals name="x_days">
+        <item quantity="other">%1$s (na) araw</item>
+    </plurals>
+    <plurals name="x_days_ago">
+        <item quantity="other">%1$s (na) araw ang nakalipas</item>
+    </plurals>
+    <plurals name="x_days_left">
+        <item quantity="one">%1$s araw ang natitira</item>
+        <item quantity="other">%1$s na araw ang natitira</item>
+    </plurals>
+    <plurals name="x_hours">
+        <item quantity="other">%1$s (na) oras</item>
+    </plurals>
+    <plurals name="x_hours_ago">
+        <item quantity="other">%1$s (na) oras ang nakalipas</item>
+    </plurals>
+    <plurals name="x_hours_left">
+        <item quantity="one">%1$s oras ang natitira</item>
+        <item quantity="other">%1$s na oras ang natitira</item>
+    </plurals>
+    <plurals name="x_locations">
+        <item quantity="other">%1$d (na) lokasyon</item>
+    </plurals>
+    <plurals name="x_minutes">
+        <item quantity="other">%1$s (na) minuto</item>
+    </plurals>
+    <plurals name="x_minutes_ago">
+        <item quantity="other">%1$s (na) minuto ang nakalipas</item>
+    </plurals>
+    <plurals name="x_minutes_left">
+        <item quantity="one">%1$s minuto ang natitira</item>
+        <item quantity="other">%1$s na minuto ang natitira</item>
+    </plurals>
+    <plurals name="x_new_post">
+        <item quantity="other">%1$d ang bagong post</item>
+    </plurals>
+    <plurals name="x_people">
+        <item quantity="one">%1$d tao</item>
+        <item quantity="other">%1$d na tao</item>
+    </plurals>
+    <plurals name="x_replies_deleted">
+        <item quantity="other">%1$d reply ang dinelete.</item>
+    </plurals>
+    <plurals name="x_seconds">
+        <item quantity="other">%1$s (na) segundo</item>
+    </plurals>
+    <plurals name="x_seconds_ago">
+        <item quantity="other">%1$s (na) segundo ang nakalipas</item>
+    </plurals>
+    <plurals name="x_seconds_left">
+        <item quantity="one">%1$s segundo ang natitira</item>
+        <item quantity="other">%1$s na segundo ang natitira</item>
+    </plurals>
+    <plurals name="x_selected">
+        <item quantity="other">%1$d ang pinili</item>
+    </plurals>
+    <plurals name="x_weeks">
+        <item quantity="other">%1$s (na) linggo</item>
+    </plurals>
+    <plurals name="x_weeks_ago">
+        <item quantity="other">%1$s (na) linggo ang nakalipas</item>
+    </plurals>
+    <plurals name="x_weeks_left">
+        <item quantity="one">%1$s linggo ang natitira</item>
+        <item quantity="other">%1$s na linggo ang natitira</item>
+    </plurals>
+    <plurals name="x_y_and_n_others_replied">
+        <item quantity="other">Nag-reply sina %1$s, %2$s at ang &lt;b>%3$s (na) iba pa&lt;/b></item>
+    </plurals>
+    <plurals name="x_y_and_n_others_replied_with_action">
+        <item quantity="other">Nag-reply sina %1$s, %2$s at ang &lt;b>%3$s (na) iba pa&lt;/b> · &lt;b>Mag-reply&lt;/b></item>
+    </plurals>
+    <plurals name="x_y_and_n_others_voted">
+        <item quantity="other">Bumoto sina %1$s, %2$s, at ang &lt;b>%3$s pa&lt;/b></item>
+    </plurals>
+    <plurals name="x_y_and_n_others_voted_on_surfaces">
+        <item quantity="other">Bumoto sina %1$s, %2$s at ang &lt;b> %3$s (na) iba pa&lt;/b> · &lt;b>Bumoto&lt;/b></item>
+    </plurals>
+    <plurals name="x_y_and_n_others_voted_on_surfaces_voted_viewer">
+        <item quantity="other">Bumoto sina %1$s, %2$s at ang &lt;b> %3$s (na) iba pa&lt;/b> · &lt;b>Tingnan&lt;/b></item>
+    </plurals>
+    <plurals name="x_y_z_and_n_others_follow_p">
+        <item quantity="other">Pina-follow nina %1$s, %2$s, %3$s at &lt;font face=sans-serif-medium>%4$s pang iba &lt;/font> si %5$s</item>
+    </plurals>
+    <plurals name="xmds_bottom_section_f3_header_text">
+        <item quantity="other">Iba pang mga profile</item>
+    </plurals>
+    <plurals name="xpost_continuity_post_reply_count_subtitle">
+        <item quantity="one">May %1$s reply ang post na ito sa Threads</item>
+        <item quantity="other">May %1$s na reply ang post na ito sa Threads</item>
+    </plurals>
+    <plurals name="xpost_continuity_reel_reply_count_subtitle">
+        <item quantity="one">May %1$s reply ang reel na ito sa Threads</item>
+        <item quantity="other">May %1$s na reply ang reel na ito sa Threads</item>
+    </plurals>
+    <plurals name="xpost_continuity_reply_count_title">
+        <item quantity="one">Tingnan ang %1$s reply sa Threads</item>
+        <item quantity="other">Tingnan ang %1$s na reply sa Threads</item>
+    </plurals>
+    <plurals name="xpost_continuity_social_proof_others">
+        <item quantity="other">Nag-reply si %1$s at %2$d pang iba sa Threads</item>
+    </plurals>
+    <plurals name="zar_confirm_birthday_label_with_age">
+        <item quantity="other">Birthday (%1$d taong gulang)</item>
+    </plurals>
+    <plurals name="zar_facepile_count_only">
+        <item quantity="one">Nasa Facebook na ang %1$d taong fina-follow mo.</item>
+        <item quantity="other">Nasa Facebook na ang %1$d na taong fina-follow mo.</item>
+    </plurals>
+    <plurals name="zar_facepile_names_and_others">
+        <item quantity="other">Nasa Facebook na sina %1$s at %2$d pang fina-follow mo.</item>
+    </plurals>
+    <plurals name="zari_a11y_post_preview">
+        <item quantity="one">Post mula kay %1$s, %2$s, %3$d reaksyon</item>
+        <item quantity="other">Post mula kay %1$s, %2$s, %3$d na reaksyon</item>
+    </plurals>
+</resources>

@@ -1,0 +1,36 @@
+{
+  "schemaVersion": 1,
+  "sdkVersion": 1,
+  "identifier": "fe27edf8-5750-41d3-9507-e91a6ce37a6c",
+  "displayName": "Linear wipe diagonal",
+  "description": "[IG Edits] Transition name. With \"Linear wipe diagonal\", the next clip wipes in diagonally across the current one.",
+  "iglu": {
+    "behavior": {
+      "type": "transition",
+      "durationMs": 700,
+      "curve": "linear"
+    },
+    "customization": [
+      {
+        "name": "duration",
+        "default": 0.7,
+        "min": 0.1,
+        "max": 5.0,
+        "displayName": "Duration",
+        "displayMethod": "time"
+      }
+    ]
+  },
+  "ios": {
+    "previewAsset": {
+      "handle": "AQAGzYgREqqI"
+    }
+  },
+  "android": {
+    "previewAsset": {
+      "key": "b653831e",
+      "handle": "AQBn1H4VWret",
+      "md5": "287cada08ca29f9264e7c4e1c1fb21cb"
+    }
+  }
+}

@@ -1,0 +1,112 @@
+{
+  "schemaVersion": 1,
+  "sdkVersion": 1,
+  "identifier": "12c73a5c-9964-40ec-9f9a-e38dc5151b71",
+  "displayName": "Product Outline No Glow Loop",
+  "description": "[IG Visual Discovery] Treatment name. Traces the selected product outline with a gradual entry, then loops without a surrounding glow.",
+  "iglu": {
+    "behavior": {
+      "type": "fixedIntro",
+      "durationMs": 5000,
+      "curve": "linear"
+    },
+    "customization": [
+      {
+        "name": "thickness",
+        "default": 16,
+        "min": 0,
+        "max": 25
+      },
+      {
+        "name": "softness",
+        "default": 0.6,
+        "min": 0,
+        "max": 1
+      },
+      {
+        "name": "blurRadius",
+        "default": 3.48,
+        "min": 0,
+        "max": 8
+      },
+      {
+        "name": "edgeWidth",
+        "default": 0.25,
+        "min": 0.01,
+        "max": 0.5
+      },
+      {
+        "name": "edgeBlurOffset",
+        "default": 0.6,
+        "min": 0,
+        "max": 1
+      },
+      {
+        "name": "falloffLead",
+        "default": 47,
+        "min": 0,
+        "max": 360
+      },
+      {
+        "name": "falloffTrail",
+        "default": 360,
+        "min": 0,
+        "max": 360
+      },
+      {
+        "name": "radialMod",
+        "default": 1,
+        "min": 1,
+        "max": 4
+      },
+      {
+        "name": "speed",
+        "default": 0.25,
+        "min": 0,
+        "max": 3
+      },
+      {
+        "name": "easeIn",
+        "default": 0.336957,
+        "min": 0,
+        "max": 1
+      },
+      {
+        "name": "easeInPower",
+        "default": 3.77174,
+        "min": 1,
+        "max": 6
+      },
+      {
+        "name": "easeOut",
+        "default": 0.4,
+        "min": 0,
+        "max": 1
+      },
+      {
+        "name": "easeOutPower",
+        "default": 4.1,
+        "min": 1,
+        "max": 6
+      },
+      {
+        "name": "baseOpacity",
+        "default": 0,
+        "min": 0,
+        "max": 1
+      },
+      {
+        "name": "opacity",
+        "default": 0.9,
+        "min": 0,
+        "max": 1
+      },
+      {
+        "name": "lightIntensity",
+        "default": 1.75,
+        "min": 0,
+        "max": 3
+      }
+    ]
+  }
+}

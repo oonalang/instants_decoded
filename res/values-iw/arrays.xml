@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="add_comment_for_non_self_hint_variants">
+        <item>הוספת תגובה ל%1$s</item>
+        <item>התחלת השיחה…</item>
+        <item>מה דעתך על זה?</item>
+    </string-array>
+    <string-array name="add_comment_for_non_self_hint_variants_with_comments">
+        <item>הוספת תגובה ל%1$s</item>
+        <item>הצטפות לשיחה...</item>
+        <item>מה דעתך על זה?</item>
+    </string-array>
+    <string-array name="comments_sorting_options">
+        <item>תגובות מובילות</item>
+        <item>החדשות ביותר תחילה</item>
+    </string-array>
+    <string-array name="exo_controls_playback_speeds">
+        <item>0.25x</item>
+        <item>0.5x</item>
+        <item>0.75x</item>
+        <item>רגילה</item>
+        <item>1.25x</item>
+        <item>1.5x</item>
+        <item>2x</item>
+    </string-array>
+    <string-array name="notes_birthday_blocked_words">
+        <item>זיכרונו לברכה</item>
+        <item>ז\"ל</item>
+        <item>נוח/י על משכבך בשלום</item>
+        <item>נפטר/ה</item>
+        <item>זוכרים באהבה</item>
+        <item>עזבו אותנו בטרם עת</item>
+        <item>נוח על משכבך בשלום</item>
+        <item>לשנוא, שנאה</item>
+        <item>מבאס</item>
+        <item>מבאס</item>
+        <item>😭</item>
+        <item>🥺</item>
+        <item>😢</item>
+        <item>😥</item>
+        <item>😪</item>
+        <item>😓</item>
+        <item>😔</item>
+        <item>☹️</item>
+        <item>😕</item>
+        <item>🙁</item>
+        <item>😟</item>
+        <item>😞</item>
+        <item>🪦</item>
+        <item>💔</item>
+        <item>🕊</item>
+        <item>🤬</item>
+        <item>😡</item>
+        <item>⚰️</item>
+        <item>⚱</item>
+        <item>❤️‍🩹</item>
+    </string-array>
+    <string-array name="notes_birthday_trigger_words">
+        <item>יום הולדת שמח</item>
+        <item>יומולדת שמח</item>
+        <item>יומולדת שמח</item>
+        <item>וייב של יומולדת</item>
+        <item>זה הזמן להביע משאלה</item>
+        <item>המלכה של היום</item>
+        <item>המלך של היום</item>
+        <item>יום ההולדת שלי</item>
+        <item>🎂</item>
+        <item>🎁</item>
+        <item>🎈</item>
+        <item>🥳</item>
+        <item>🎉</item>
+    </string-array>
+    <string-array name="quiz_sticker_answer_row_hint_text">
+        <item>אפשרות 1</item>
+        <item>אפשרות 2</item>
+        <item>אפשרות 3</item>
+        <item>אפשרות 4</item>
+    </string-array>
+    <string-array name="quiz_sticker_answer_row_options">
+        <item>"א'"</item>
+        <item>"ב'"</item>
+        <item>"ג'"</item>
+        <item>"ד'"</item>
+    </string-array>
+</resources>

@@ -1,0 +1,37 @@
+.class public final LX/0gdZ;
+.super Ljava/util/TimerTask;
+.source ""
+
+
+# instance fields
+.field public final synthetic A00:LX/045T;
+
+
+# direct methods
+.method public constructor <init>(LX/045T;)V
+    .locals 0
+
+    iput-object p1, p0, LX/0gdZ;->A00:LX/045T;
+
+    invoke-direct {p0}, Ljava/util/TimerTask;-><init>()V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final run()V
+    .locals 3
+
+    iget-object v2, p0, LX/0gdZ;->A00:LX/045T;
+
+    const/4 v1, 0x7
+
+    new-instance v0, LX/0izp;
+
+    invoke-direct {v0, v1}, LX/0izp;-><init>(I)V
+
+    invoke-virtual {v2, v0}, LX/045T;->A05(Lkotlin/jvm/functions/Function1;)V
+
+    return-void
+.end method

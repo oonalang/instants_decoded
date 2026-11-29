@@ -1,0 +1,824 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:amazon="http://schemas.amazon.com/apk/res/android" xmlns:android="http://schemas.android.com/apk/res/android" android:compileSdkVersion="37" android:compileSdkVersionCodename="17" android:installLocation="auto" android:requiredSplitTypes="" android:splitTypes="" package="com.instagram.moonshot" platformBuildVersionCode="37" platformBuildVersionName="17">
+    <uses-permission android:name="android.permission.INTERNET"/>
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE"/>
+    <uses-permission android:name="android.permission.WAKE_LOCK"/>
+    <uses-permission android:name="android.permission.GET_ACCOUNTS"/>
+    <uses-permission android:name="android.permission.USE_CREDENTIALS"/>
+    <uses-permission android:name="android.permission.RECEIVE_BOOT_COMPLETED"/>
+    <uses-permission android:name="android.permission.VIBRATE"/>
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE"/>
+    <uses-permission android:name="com.google.android.c2dm.permission.RECEIVE"/>
+    <uses-permission android:name="android.permission.BLUETOOTH"/>
+    <uses-permission android:name="android.permission.CAMERA"/>
+    <uses-permission android:name="android.permission.READ_CONTACTS"/>
+    <uses-permission android:name="android.permission.READ_PROFILE"/>
+    <uses-permission android:name="android.permission.ACCESS_FINE_LOCATION"/>
+    <uses-permission android:name="android.permission.ACCESS_COARSE_LOCATION"/>
+    <uses-permission android:name="android.permission.RECORD_AUDIO"/>
+    <uses-permission android:name="android.permission.MODIFY_AUDIO_SETTINGS"/>
+    <uses-permission android:name="android.permission.READ_EXTERNAL_STORAGE"/>
+    <uses-permission android:name="android.permission.READ_MEDIA_IMAGES"/>
+    <uses-permission android:name="android.permission.READ_MEDIA_VIDEO"/>
+    <uses-permission android:name="android.permission.READ_MEDIA_VISUAL_USER_SELECTED"/>
+    <uses-permission android:name="android.permission.WRITE_EXTERNAL_STORAGE"/>
+    <uses-permission android:name="android.permission.ACCESS_MEDIA_LOCATION"/>
+    <uses-permission android:name="android.permission.POST_NOTIFICATIONS"/>
+    <uses-feature android:name="android.hardware.location.gps" android:required="false"/>
+    <uses-feature android:name="android.hardware.location.network" android:required="false"/>
+    <uses-feature android:name="android.hardware.location" android:required="false"/>
+    <uses-feature android:name="android.hardware.microphone" android:required="false"/>
+    <uses-feature android:name="android.hardware.wifi" android:required="false"/>
+    <uses-feature android:name="android.hardware.camera" android:required="false"/>
+    <uses-feature android:name="android.hardware.camera.autofocus" android:required="false"/>
+    <uses-feature android:name="android.hardware.camera.flash" android:required="false"/>
+    <uses-feature android:name="android.hardware.camera.front" android:required="false"/>
+    <uses-feature android:name="android.hardware.screen.portrait" android:required="false"/>
+    <uses-feature android:name="android.hardware.telephony" android:required="false"/>
+    <uses-feature android:name="android.hardware.bluetooth" android:required="false"/>
+    <uses-feature android:glEsVersion="0x20000" android:required="true"/>
+    <supports-gl-texture android:name="GL_OES_compressed_ETC1_RGB8_texture"/>
+    <supports-screens android:largeScreens="true" android:normalScreens="true" android:smallScreens="true" android:xlargeScreens="true"/>
+    <uses-permission android:name="android.permission.DETECT_SCREEN_RECORDING"/>
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE_DATA_SYNC"/>
+    <uses-permission android:name="android.permission.ACCESS_WIFI_STATE"/>
+    <permission android:name="com.instagram.moonshot.permission.SYSTEM_ONLY" android:protectionLevel="signatureOrSystem"/>
+    <uses-permission android:name="android.permission.CREDENTIAL_MANAGER_SET_ALLOWED_PROVIDERS"/>
+    <uses-permission android:name="android.permission.MEDIA_PROJECTION"/>
+    <uses-permission android:name="android.permission.CAPTURE_VIDEO_OUTPUT"/>
+    <uses-permission android:name="android.permission.SYSTEM_ALERT_WINDOW"/>
+    <uses-permission android:name="android.permission.READ_PHONE_STATE"/>
+    <uses-permission android:name="android.permission.CALL_PHONE"/>
+    <permission android:name=".permission.RECEIVE_ADM_MESSAGE" android:protectionLevel="signature"/>
+    <uses-permission android:name=".permission.RECEIVE_ADM_MESSAGE"/>
+    <uses-permission android:name="com.amazon.device.messaging.permission.RECEIVE"/>
+    <uses-permission android:name="android.permission.DETECT_SCREEN_CAPTURE"/>
+    <uses-permission android:name="android.permission.USE_BIOMETRIC"/>
+    <uses-permission android:name="android.permission.USE_FINGERPRINT"/>
+    <uses-permission android:name="com.facebook.appmanager.KNOWN_SIGNED_API_ACCESS"/>
+    <uses-permission android:name="com.google.android.finsky.permission.BIND_GET_INSTALL_REFERRER_SERVICE"/>
+    <permission android:name="com.instagram.moonshot.permission.CROSS_PROCESS_BROADCAST_MANAGER" android:protectionLevel="signature"/>
+    <uses-permission android:name="com.instagram.moonshot.permission.CROSS_PROCESS_BROADCAST_MANAGER"/>
+    <permission android:name="com.instagram.moonshot.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION" android:protectionLevel="signature"/>
+    <uses-permission android:name="com.instagram.moonshot.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"/>
+    <application android:allowBackup="false" android:allowTaskReparenting="true" android:appComponentFactory="androidx.core.app.CoreComponentFactory" android:backupAgent="com.instagram.backup.KeyValueBackupAgent" android:dataExtractionRules="@xml/data_extraction_rules" android:debuggable="false" android:enableOnBackInvokedCallback="true" android:extractNativeLibs="true" android:fullBackupContent="@xml/backup_rules" android:fullBackupOnly="true" android:hardwareAccelerated="true" android:icon="@mipmap/moonshot_launcher_icon" android:label="@string/APKTOOL_RENAMED_0x7f1300ad" android:largeHeap="true" android:name="com.instagram.moonshot.app.MoonshotAppShell" android:networkSecurityConfig="@xml/fb_network_security_config" android:requestLegacyExternalStorage="true" android:resizeableActivity="false" android:supportsRtl="true" android:theme="@style/IgPanorama.Moonshot.SplashScreen">
+        <meta-data android:name="com.facebook.mobileconfig.params_map" android:value="true"/>
+        <meta-data android:name="com.google.android.ALLOW_PHISHING_DETECTION" android:value="false"/>
+        <meta-data android:name="com.facebook.build_rule" android:value="moonshot_multi_bytecode_dextr_splitarsc_noxz_arm64_release_fbsign"/>
+        <meta-data android:name="com.facebook.package_type" android:value="release"/>
+        <meta-data android:name="com.facebook.build_time" android:value="1794861354000L"/>
+        <meta-data android:name="com.facebook.versioncontrol.branch" android:value="master"/>
+        <meta-data android:name="com.facebook.versioncontrol.revision" android:value="MASTER"/>
+        <meta-data android:name="com.facebook.build_id" android:value="1116714332"/>
+        <meta-data android:name="com.google.android.backup.api_key" android:value="unused"/>
+        <meta-data android:name="android.splashscreen.exception_opt_out" android:value="true"/>
+        <provider android:authorities="com.instagram.moonshot.androidx-startup" android:exported="false" android:name="androidx.startup.InitializationProvider">
+            <meta-data android:name="androidx.emoji2.text.EmojiCompatInitializer" android:value="androidx.startup"/>
+            <meta-data android:name="androidx.lifecycle.ProcessLifecycleInitializer" android:value="androidx.startup"/>
+            <meta-data android:name="androidx.profileinstaller.ProfileInstallerInitializer" android:value="androidx.startup"/>
+        </provider>
+        <provider android:authorities="com.instagram.moonshot.fileprovider" android:exported="false" android:grantUriPermissions="true" android:name="androidx.core.content.FileProvider">
+            <meta-data android:name="android.support.FILE_PROVIDER_PATHS" android:resource="@xml/file_provider_paths"/>
+        </provider>
+        <activity android:alwaysRetainTaskState="true" android:clearTaskOnLaunch="false" android:configChanges="keyboardHidden|orientation|screenLayout|screenSize|smallestScreenSize" android:exported="true" android:label="@string/APKTOOL_RENAMED_0x7f1300ad" android:launchMode="singleTop" android:name="com.instagram.moonshot.mainactivity.MoonshotActivity" android:screenOrientation="portrait" android:windowSoftInputMode="adjustNothing">
+            <meta-data android:name="enable-stage" android:value="enable-cold-pretos"/>
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN"/>
+                <category android:name="android.intent.category.LAUNCHER"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <data android:scheme="instants"/>
+                <data android:host="camera"/>
+                <data android:host="archive_detail"/>
+                <data android:host="archive"/>
+                <data android:host="viewer"/>
+                <data android:host="quick_snaps_from_author"/>
+                <data android:host="quick_snap_details"/>
+            </intent-filter>
+        </activity>
+        <activity android:configChanges="keyboard|keyboardHidden|orientation|screenLayout|screenSize" android:exported="false" android:name="com.instagram.inappbrowser.fragments.BrowserLiteInMainProcessIGActivity" android:theme="@style/BrowserFullscreen" android:windowSoftInputMode="adjustResize"/>
+        <service android:exported="false" android:name="com.facebook.browser.lite.BrowserLiteInMainProcessIntentService" android:permission="android.permission.BIND_JOB_SERVICE"/>
+        <service android:exported="false" android:name="instagram.features.creation.location.NearbyVenuesService" android:permission="android.permission.BIND_JOB_SERVICE"/>
+        <service android:enabled="false" android:exported="true" android:label="NotificationService" android:name="com.facebook.rti.push.service.FbnsService" android:process=":mqtt"/>
+        <uses-library android:name="org.apache.http.legacy" android:required="false"/>
+        <receiver android:enabled="false" android:exported="false" android:label="@string/APKTOOL_RENAMED_0x7f1300f1" android:name="com.instagram.quicksnap.appwidget.QuickSnapMediaWidgetProvider">
+            <meta-data android:name="default-state" android:value="false"/>
+            <intent-filter>
+                <action android:name="android.appwidget.action.APPWIDGET_UPDATE"/>
+                <action android:name="com.instagram.quicksnap.appwidget.CREATION_CARD_CLICK"/>
+                <action android:name="com.instagram.quicksnap.appwidget.MEDIA_CARD_CLICK"/>
+                <action android:name="com.instagram.quicksnap.appwidget.WIDGET_PINNED"/>
+            </intent-filter>
+            <meta-data android:name="android.appwidget.provider" android:resource="@xml/quicksnap_media_app_widget_info_moonshot"/>
+        </receiver>
+        <receiver android:enabled="true" android:exported="false" android:name="com.instagram.quicksnap.appwidget.QuickSnapWidgetUpdateReceiver">
+            <intent-filter>
+                <action android:name="com.instagram.quicksnap.appwidget.UPDATE_ALARM"/>
+            </intent-filter>
+        </receiver>
+        <activity android:excludeFromRecents="true" android:exported="true" android:launchMode="singleInstance" android:name="com.instagram.share.handleractivity.ClipsMusicShareHandlerActivity" android:noHistory="true" android:taskAffinity="com.instagram.share.handleractivity.ClipsMusicShareHandlerActivity" android:theme="@style/Theme.DeepLinkSplashScreen">
+            <meta-data android:name="enable-stage" android:value="enable-cold-pretos"/>
+            <intent-filter android:label="@string/APKTOOL_RENAMED_0x7f130157">
+                <action android:name="com.instagram.share.ADD_TO_REEL_MUSIC"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity>
+        <activity android:excludeFromRecents="true" android:exported="true" android:launchMode="singleInstance" android:name="com.instagram.share.handleractivity.NotesMusicShareHandlerActivity" android:noHistory="true" android:taskAffinity="com.instagram.share.handleractivity.NotesMusicShareHandlerActivity" android:theme="@style/Theme.DeepLinkSplashScreen">
+            <meta-data android:name="enable-stage" android:value="enable-cold-pretos"/>
+            <intent-filter>
+                <action android:name="com.instagram.share.ADD_TO_MUSIC_NOTE"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity>
+        <provider android:authorities="com.instagram.moonshot.liteprovider.usdid.UsdidValuesProvider" android:enabled="false" android:exported="true" android:name="com.facebook.usdidsdk.provider.UsdidValuesProvider"/>
+        <activity android:enabled="false" android:name="instagram.features.sponsored.ui.adsfeedback.AdsFeedbackActivity" android:screenOrientation="portrait" android:windowSoftInputMode="adjustResize"/>
+        <activity android:configChanges="keyboardHidden" android:exported="false" android:name="com.instagram.challenge.activity.ChallengeActivity" android:screenOrientation="portrait" android:theme="@style/InstagramTheme.Fullscreen" android:windowSoftInputMode="stateHidden"/>
+        <activity android:exported="false" android:name="com.instagram.urlhandlers.creatoronboarding.CreatorOnboardingUrlHandlerActivity"/>
+        <activity android:exported="false" android:name="com.instagram.urlhandlers.familycenter.FamilyCenterUrlHandlerActivity"/>
+        <activity android:exported="false" android:name="com.instagram.urlhandlers.guardianpairing.GuardianPairingUrlHandlerActivity"/>
+        <activity android:exported="false" android:name="com.instagram.urlhandlers.bloksstepup.BloksStepUpRouterUrlHandlerActivity"/>
+        <activity android:exported="false" android:name="com.instagram.urlhandlers.clipslane.ClipsLaneUrlHandlerActivity"/>
+        <activity android:exported="false" android:name="com.instagram.urlhandlers.crossapptagging.XATUrlHandlerActivity"/>
+        <activity android:exported="false" android:name="com.instagram.urlhandlers.crossapptagging.XATTagsSettingsUrlHandlerActivity"/>
+        <activity android:exported="false" android:name="com.instagram.urlhandlers.subscriptionsdirectinvite.SubscriptionsDirectInviteHandlerActivity"/>
+        <activity android:configChanges="keyboardHidden|orientation|screenLayout|screenSize|smallestScreenSize" android:name="instagram.features.creation.activity.MediaCaptureActivity" android:screenOrientation="locked" android:theme="@style/InstagramTheme.Fullscreen" android:windowSoftInputMode="adjustPan">
+            <meta-data android:name="enable-stage" android:value="enable-cold-pretos"/>
+        </activity>
+        <receiver android:exported="false" android:name="com.instagram.mediapublisher.service.MediaPublisherRetryReceiver"/>
+        <service android:exported="false" android:name="com.instagram.lockscreen.honolulu.logging.HonoluluCameraLoggingService">
+            <intent-filter>
+                <action android:name="com.instagram.lockscreen.honolulu.logging.IHonoluluCameraLoggingService"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </service>
+        <activity android:exported="false" android:name="com.instagram.basel.muse.ui.EditsMuseChatActivity" android:windowSoftInputMode="adjustNothing"/>
+        <service android:directBootAware="false" android:enabled="false" android:exported="false" android:foregroundServiceType="dataSync" android:name="androidx.work.impl.foreground.SystemForegroundService">
+            <meta-data android:name="default-state" android:value="@bool/enable_system_foreground_service_default"/>
+        </service>
+        <meta-data android:name="com.instagram.basel.export-primary-resources" android:value="@array/export_primary_resources"/>
+        <service android:exported="false" android:foregroundServiceType="dataSync" android:name="com.instagram.basel.media.BackgroundMediaService"/>
+        <service android:exported="false" android:name="com.instagram.gallery.scanner.MediaScannerJobService" android:permission="android.permission.BIND_JOB_SERVICE"/>
+        <service android:exported="false" android:name="com.instagram.gallery.scanner.MediaScannerWorkerService"/>
+        <activity android:exported="false" android:name="com.instagram.aistudio.deeplink.UGCAiCreationUrlHandlerActivity"/>
+        <activity android:exported="false" android:name="com.instagram.aistudio.deeplink.UGCThreadUrlHandlerActivity"/>
+        <activity android:exported="false" android:name="com.instagram.aistudio.deeplink.AiHomeUrlHandlerActivity"/>
+        <activity android:exported="false" android:name="com.instagram.aistudio.deeplink.AiSettingsUrlHandlerActivity"/>
+        <activity android:exported="false" android:name="com.instagram.aistudio.deeplink.AiHomeSeeAllUrlHandlerActivity"/>
+        <activity android:exported="false" android:name="com.instagram.aistudio.deeplink.AiGroupChatUrlHandlerActivity"/>
+        <activity android:exported="false" android:name="com.instagram.aistudio.deeplink.AiGroupActivityUrlHandlerActivity"/>
+        <activity android:enabled="false" android:exported="true" android:name="instagram.features.direct.stella.permission.StellaPermissionActivity">
+            <intent-filter>
+                <action android:name="com.instagram.direct.stella.REQUEST_PERMISSION"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <data android:host="wearable_link" android:scheme="instagram"/>
+            </intent-filter>
+        </activity>
+        <receiver android:enabled="true" android:exported="false" android:name="com.google.android.gms.analytics.AnalyticsReceiver"/>
+        <service android:enabled="true" android:exported="false" android:name="com.google.android.gms.analytics.AnalyticsService"/>
+        <service android:enabled="true" android:exported="false" android:name="com.google.android.gms.analytics.AnalyticsJobService" android:permission="android.permission.BIND_JOB_SERVICE"/>
+        <receiver android:exported="false" android:name="com.instagram.cannesicon.receiver.CannesIconAddedReceiver" android:permission="com.instagram.moonshot.permission.CREATE_SHORTCUT">
+            <intent-filter>
+                <action android:name="com.instagram.cannesicon.receiver.CANNES_ICON_ADDED_ACTION"/>
+            </intent-filter>
+        </receiver>
+        <activity android:exported="false" android:name="com.instagram.urlhandlers.teenprojects.TeenProjectsUrlHandlerActivity"/>
+        <activity android:exported="false" android:name="com.instagram.quickpromotion.debug.devtoolv2.QuickPromotionDevToolV2Activity" android:theme="@style/Base.Theme"/>
+        <meta-data android:name="com.google.android.gms.cast.framework.OPTIONS_PROVIDER_CLASS_NAME" android:value="com.instagram.casting.google.AirwaveCastOptionsProvider"/>
+        <receiver android:exported="false" android:name="com.google.android.gms.cast.framework.media.MediaIntentReceiver"/>
+        <service android:exported="false" android:name="com.google.android.gms.cast.framework.ReconnectionService"/>
+        <activity android:exported="false" android:name="com.instagram.urlhandlers.schools.SchoolUrlHandlerActivity"/>
+        <activity android:exported="false" android:name="com.instagram.urlhandlers.schools.SchoolBannerVisibilitySettingUrlHandlerActivity"/>
+        <activity android:exported="false" android:name="com.instagram.urlhandlers.schools.SPPClubsUrlHandlerActivity"/>
+        <activity android:exported="false" android:name="com.instagram.urlhandlers.schools.SchoolPartnershipIntroUrlHandlerActivity"/>
+        <activity android:exported="false" android:name="com.instagram.urlhandlers.schools.ConfirmSchoolClubNominationUrlHandlerActivity"/>
+        <activity android:exported="false" android:name="com.instagram.urlhandlers.igbasel.IgBaselDeeplinkHandlerActivity"/>
+        <activity android:configChanges="keyboard|keyboardHidden|orientation|screenLayout|screenSize|smallestScreenSize" android:exported="false" android:name="instagram.features.direct.fragment.thread.aichats.immersive.AiBotVoiceActivity" android:resizeableActivity="true" android:screenOrientation="portrait" android:supportsPictureInPicture="true" android:theme="@style/InstagramTheme.Fullscreen" android:windowSoftInputMode="adjustResize"/>
+        <activity android:configChanges="keyboard|keyboardHidden|orientation|screenLayout|screenSize|smallestScreenSize" android:exported="false" android:name="instagram.features.direct.ui.drawer.DirectConversationHistoryActivity" android:resizeableActivity="true" android:windowSoftInputMode="adjustResize"/>
+        <activity android:enabled="false" android:excludeFromRecents="true" android:exported="true" android:launchMode="singleInstance" android:name="com.instagram.direct.share.handler.DirectShareHandlerActivity" android:noHistory="true" android:screenOrientation="portrait" android:taskAffinity="com.instagram.android.DirectShareHandlerActivity" android:theme="@style/Theme.DeepLinkSplashScreen">
+            <intent-filter android:label="@string/APKTOOL_RENAMED_0x7f130048">
+                <action android:name="android.intent.action.SEND"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <data android:mimeType="text/plain"/>
+            </intent-filter>
+            <meta-data android:name="android.service.chooser.chooser_target_service" android:value="com.instagram.direct.share.choosertarget.DirectChooserTargetService"/>
+        </activity>
+        <activity android:enabled="false" android:excludeFromRecents="true" android:exported="true" android:launchMode="singleInstance" android:name="com.instagram.direct.share.handler.DirectExternalMediaShareActivity" android:noHistory="true" android:screenOrientation="portrait" android:taskAffinity="com.instagram.android.DirectExternalPhotoShareActivity" android:theme="@style/Theme.DeepLinkSplashScreen"/>
+        <activity-alias android:enabled="false" android:exported="true" android:name="com.instagram.direct.share.handler.DirectExternalMediaShareActivityVideo" android:targetActivity="com.instagram.direct.share.handler.DirectExternalMediaShareActivity">
+            <intent-filter android:label="@string/APKTOOL_RENAMED_0x7f130048">
+                <action android:name="android.intent.action.SEND"/>
+                <action android:name="com.instagram.share.ADD_TO_DIRECT_MESSAGING"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <data android:mimeType="video/*"/>
+            </intent-filter>
+            <meta-data android:name="android.service.chooser.chooser_target_service" android:value="com.instagram.direct.share.choosertarget.DirectChooserTargetService"/>
+        </activity-alias>
+        <activity-alias android:enabled="false" android:exported="true" android:name="com.instagram.direct.share.handler.DirectExternalMediaShareActivityPhoto" android:targetActivity="com.instagram.direct.share.handler.DirectExternalMediaShareActivity">
+            <intent-filter android:label="@string/APKTOOL_RENAMED_0x7f130048">
+                <action android:name="android.intent.action.SEND"/>
+                <action android:name="com.instagram.share.ADD_TO_DIRECT_MESSAGING"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <data android:mimeType="image/*"/>
+            </intent-filter>
+            <meta-data android:name="android.service.chooser.chooser_target_service" android:value="com.instagram.direct.share.choosertarget.DirectChooserTargetService"/>
+        </activity-alias>
+        <activity android:enabled="false" android:excludeFromRecents="true" android:exported="true" android:launchMode="singleInstance" android:name="com.instagram.direct.share.handler.DirectMultipleExternalMediaShareActivity" android:screenOrientation="portrait" android:theme="@style/Theme.DeepLinkSplashScreen">
+            <meta-data android:name="default-state" android:value="false"/>
+            <intent-filter android:label="@string/APKTOOL_RENAMED_0x7f130056">
+                <action android:name="android.intent.action.SEND_MULTIPLE"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <data android:mimeType="image/*"/>
+                <data android:mimeType="video/*"/>
+            </intent-filter>
+            <meta-data android:name="android.service.chooser.chooser_target_service" android:value="com.instagram.direct.share.choosertarget.DirectChooserTargetService"/>
+        </activity>
+        <activity-alias android:enabled="false" android:exported="true" android:name="com.instagram.direct.share.handler.DirectMultipleExternalMediaShareActivityMultiMediaFromMWA" android:targetActivity="com.instagram.direct.share.handler.DirectMultipleExternalMediaShareActivity">
+            <intent-filter android:label="@string/APKTOOL_RENAMED_0x7f130048">
+                <action android:name="com.instagram.share.ADD_TO_DIRECT_MULTIPLE_MESSAGING"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <data android:mimeType="image/*"/>
+                <data android:mimeType="video/*"/>
+            </intent-filter>
+            <meta-data android:name="android.service.chooser.chooser_target_service" android:value="com.instagram.direct.share.choosertarget.DirectChooserTargetService"/>
+        </activity-alias>
+        <service android:enabled="false" android:exported="true" android:label="@string/APKTOOL_RENAMED_0x7f13009f" android:name="com.instagram.direct.share.choosertarget.DirectChooserTargetService" android:permission="android.permission.BIND_CHOOSER_TARGET_SERVICE">
+            <intent-filter>
+                <action android:name="android.service.chooser.ChooserTargetService"/>
+            </intent-filter>
+        </service>
+        <service android:enabled="false" android:exported="true" android:name="androidx.sharetarget.ChooserTargetServiceCompat" android:permission="android.permission.BIND_CHOOSER_TARGET_SERVICE">
+            <intent-filter>
+                <action android:name="android.service.chooser.ChooserTargetService"/>
+            </intent-filter>
+        </service>
+        <receiver android:exported="false" android:name="instagram.features.direct.notifications.impl.internal.DirectNotificationActionReceiver"/>
+        <service android:exported="false" android:name="instagram.features.direct.notifications.impl.internal.DirectNotificationActionService"/>
+        <service android:exported="true" android:name="com.instagram.direct.stella.StellaDirectMessagingService">
+            <meta-data android:name="enable-stage" android:value="enable-cold-pretos"/>
+        </service>
+        <activity android:excludeFromRecents="true" android:exported="false" android:name="instagram.features.direct.stella.internal.StellaMicPermissionActivity" android:taskAffinity="" android:theme="@android:style/Theme.Translucent.NoTitleBar"/>
+        <activity android:configChanges="keyboard|keyboardHidden|orientation|screenLayout|screenSize|smallestScreenSize" android:exported="false" android:name="com.instagram.direct.fragment.thread.bottomsheet.activity.DirectThreadBottomSheetModalActivity" android:resizeableActivity="true" android:theme="@style/IgTranslucentWindow" android:windowSoftInputMode="adjustNothing"/>
+        <service android:enabled="true" android:exported="false" android:name="com.facebook.common.errorreporting.memory.service.jobschedulercompat.igsvc.DumperUploadService" android:permission="android.permission.BIND_JOB_SERVICE">
+            <meta-data android:name="com.facebook.common.jobscheduler.compat.jobIds" android:resource="@array/job_scheduler_memory_dump_upload"/>
+        </service>
+        <receiver android:enabled="false" android:exported="true" android:name="com.instagram.notifications.push.fbns.IgPushSdkFbnsReceiverShim">
+            <intent-filter>
+                <category android:name="com.instagram.moonshot"/>
+                <action android:name="com.facebook.rti.fbns.intent.RECEIVE"/>
+            </intent-filter>
+        </receiver>
+        <activity android:exported="false" android:name="com.instagram.urlhandlers.media.MediaExternalUrlHandlerActivity"/>
+        <service android:directBootAware="true" android:exported="false" android:name="com.google.mlkit.common.internal.MlKitComponentDiscoveryService">
+            <meta-data android:name="com.google.firebase.components:com.google.mlkit.vision.face.internal.FaceRegistrar" android:value="com.google.firebase.components.ComponentRegistrar"/>
+            <meta-data android:name="com.google.firebase.components:com.google.mlkit.vision.barcode.internal.BarcodeRegistrar" android:value="com.google.firebase.components.ComponentRegistrar"/>
+            <meta-data android:name="com.google.firebase.components:com.google.mlkit.vision.text.internal.TextRegistrar" android:value="com.google.firebase.components.ComponentRegistrar"/>
+            <meta-data android:name="com.google.firebase.components:com.google.mlkit.vision.common.internal.VisionCommonRegistrar" android:value="com.google.firebase.components.ComponentRegistrar"/>
+            <meta-data android:name="com.google.firebase.components:com.google.mlkit.common.internal.CommonComponentRegistrar" android:value="com.google.firebase.components.ComponentRegistrar"/>
+        </service>
+        <activity android:configChanges="keyboardHidden|orientation|screenLayout|screenSize|smallestScreenSize" android:exported="false" android:name="com.facebook.smartcapture.view.SelfieCaptureActivity" android:screenOrientation="portrait" android:theme="@style/SmartCapture.Selfie"/>
+        <activity android:configChanges="keyboardHidden|orientation|screenLayout|screenSize|smallestScreenSize" android:exported="false" android:name="com.facebook.smartcapture.view.SelfieCapturePermissionsActivity" android:screenOrientation="portrait" android:theme="@style/SmartCapture.Selfie"/>
+        <activity android:configChanges="keyboardHidden|orientation|screenLayout|screenSize|smallestScreenSize" android:exported="false" android:name="com.facebook.smartcapture.view.SelfieOnboardingActivity" android:screenOrientation="portrait" android:theme="@style/SmartCapture.Selfie"/>
+        <activity android:configChanges="keyboardHidden|orientation|screenLayout|screenSize|smallestScreenSize" android:exported="false" android:name="com.facebook.smartcapture.view.SelfieDataInformationActivity" android:screenOrientation="portrait" android:theme="@style/SmartCapture.Selfie"/>
+        <activity android:configChanges="keyboardHidden|orientation|screenLayout|screenSize|smallestScreenSize" android:exported="false" android:name="com.facebook.smartcapture.view.TranslucentSelfieCaptureActivity" android:screenOrientation="portrait" android:theme="@style/SmartCapture.Selfie.Translucent"/>
+        <activity android:configChanges="keyboardHidden|orientation|screenLayout|screenSize|smallestScreenSize" android:exported="false" android:name="com.facebook.smartcapture.view.TranslucentSelfieCapturePermissionsActivity" android:screenOrientation="portrait" android:theme="@style/SmartCapture.Selfie.Translucent"/>
+        <activity android:configChanges="keyboardHidden|orientation|screenSize" android:name="com.instagram.caa.registration.transition.CaaRegTransitionScreenActivity" android:theme="@style/Theme.AppCompat.DayNight.NoActionBar" android:windowSoftInputMode="stateHidden">
+            <meta-data android:name="enable-stage" android:value="enable-cold-pretos"/>
+        </activity>
+        <activity android:exported="false" android:name="com.facebook.fxcropapp.ig.IgCropActivity" android:theme="@style/InstagramTheme.Fullscreen"/>
+        <service android:exported="false" android:name="com.instagram.util.offline.BackgroundPrefetchJobService" android:permission="android.permission.BIND_JOB_SERVICE"/>
+        <activity android:exported="false" android:name="com.instagram.urlhandlers.horizonweb.HorizonWebUrlHandlerActivity"/>
+        <activity android:configChanges="keyboardHidden|orientation|screenSize" android:exported="false" android:launchMode="singleTask" android:name="com.instagram.fxcal.browser.FxChromeCustomTabsActivity"/>
+        <activity android:configChanges="keyboardHidden|orientation|screenSize" android:exported="false" android:launchMode="singleTask" android:name="com.instagram.fx.fetchwebauthdata.FxIgFetchWebAuthDataActivity"/>
+        <receiver android:exported="true" android:name="com.instagram.appcomponentmanager.IgAppComponentReceiver" android:process=":pretosproc">
+            <meta-data android:name="enable-stage" android:value="enable-cold-pretos"/>
+            <intent-filter android:priority="999">
+                <action android:name="android.intent.action.MY_PACKAGE_REPLACED"/>
+                <action android:name="com.instagram.android.intent.action.MY_PACKAGE_REPLACED"/>
+            </intent-filter>
+        </receiver>
+        <service android:exported="false" android:name="com.facebook.appcomponentmanager.AppComponentManagerService" android:permission="android.permission.BIND_JOB_SERVICE" android:process=":pretosproc">
+            <meta-data android:name="coldpretos.whitelisted" android:value="true"/>
+        </service>
+        <receiver android:exported="false" android:name="com.instagram.analytics.uploadscheduler.AnalyticsUploadAlarmReceiver"/>
+        <service android:exported="false" android:name="androidx.work.multiprocess.RemoteWorkManagerService"/>
+        <receiver android:enabled="false" android:exported="true" android:name="com.facebook.secure.usdid.signing.CrossSigningBroadcastReceiver">
+            <intent-filter>
+                <action android:name="com.facebook.usdid.CROSS_SIGN"/>
+            </intent-filter>
+        </receiver>
+        <service android:enabled="false" android:exported="true" android:name="com.facebook.secure.usdid.signing.CrossSigningService">
+            <intent-filter>
+                <action android:name="com.facebook.usdid.CROSS_SIGN_SERVICE"/>
+            </intent-filter>
+        </service>
+        <activity android:configChanges="keyboard|keyboardHidden|orientation|screenLayout|screenSize|smallestScreenSize" android:exported="false" android:name="com.instagram.business.promote.activity.PromoteActivity" android:theme="@style/IgTranslucentWindow" android:windowSoftInputMode="stateAlwaysHidden"/>
+        <activity android:exported="false" android:name="com.instagram.urlhandlers.twofacsettingsexternal.TwoFacSettingsExternalUrlHandlerActivity"/>
+        <receiver android:enabled="false" android:exported="true" android:name="com.facebook.odinusecases.devicestatesnapshot.ig4a.PreloadsFbnsUnlockSignalReceiver">
+            <meta-data android:name="default-state" android:value="false"/>
+            <intent-filter>
+                <action android:name="com.facebook.oxygen.services.fbns.SYS_ENTER"/>
+            </intent-filter>
+        </receiver>
+        <receiver android:exported="false" android:name="com.instagram.notifications.local.LocalNotificationAlarmReceiver">
+            <intent-filter>
+                <action android:name="com.instagram.android.LOCAL_NOTIFICATION_EVENT"/>
+            </intent-filter>
+        </receiver>
+        <receiver android:exported="false" android:name="com.instagram.notifications.local.LocalNotificationBootReceiver">
+            <intent-filter>
+                <action android:name="android.intent.action.BOOT_COMPLETED"/>
+                <action android:name="com.instagram.android.intent.action.BOOT_COMPLETED"/>
+            </intent-filter>
+        </receiver>
+        <receiver android:enabled="true" android:exported="false" android:name="com.instagram.zero.dogfooding.notification.IgZeroDogfoodingNotificationActionReceiver"/>
+        <receiver android:enabled="true" android:exported="false" android:name="com.instagram.zero.dogfooding.notification.IgDogfoodingBroadcastReceiver"/>
+        <activity android:exported="false" android:name="com.instagram.quickpromotion.debug.devtool.QuickPromotionIGInternalSettingsActivity" android:theme="@style/Base.Theme"/>
+        <service android:enabled="true" android:exported="false" android:name="com.instagram.notifications.push.fcm.IgFirebaseMessagingService">
+            <intent-filter>
+                <action android:name="com.google.firebase.INSTANCE_ID_EVENT"/>
+            </intent-filter>
+        </service>
+        <service android:enabled="true" android:exported="false" android:name="com.instagram.notifications.push.fcm.FcmListenerService">
+            <intent-filter>
+                <action android:name="com.google.firebase.MESSAGING_EVENT"/>
+            </intent-filter>
+        </service>
+        <service android:enabled="false" android:exported="true" android:name="com.instagram.notifications.push.fcm.GetFCMTokenAndRegisterWithServerGCMService" android:permission="com.google.android.gms.permission.BIND_NETWORK_TASK_SERVICE">
+            <meta-data android:name="com.facebook.common.jobscheduler.compat.jobIds" android:resource="@array/fcm_refresh_push_token_job_service_ids"/>
+            <intent-filter>
+                <action android:name="com.google.android.gms.gcm.ACTION_TASK_READY"/>
+            </intent-filter>
+        </service>
+        <service android:exported="false" android:name="com.instagram.notifications.push.fcm.GetFCMTokenAndRegisterWithServerLollipopService" android:permission="android.permission.BIND_JOB_SERVICE">
+            <meta-data android:name="com.facebook.common.jobscheduler.compat.jobIds" android:resource="@array/fcm_refresh_push_token_job_service_ids"/>
+        </service>
+        <service android:exported="false" android:name="com.instagram.notifications.push.fcm.RegisterPushPeriodicJobService" android:permission="android.permission.BIND_JOB_SERVICE">
+            <meta-data android:name="com.facebook.common.jobscheduler.compat.jobIds" android:resource="@array/register_push_periodic_job_service_ids"/>
+        </service>
+        <service android:enabled="true" android:exported="false" android:name="com.facebook.pushlite.tokenprovider.fcm.PushLiteFcmListenerService">
+            <intent-filter>
+                <action android:name="com.google.firebase.MESSAGING_EVENT"/>
+            </intent-filter>
+        </service>
+        <service android:enabled="true" android:exported="false" android:name="com.facebook.pushlite.tokenprovider.fcm.PushLiteFirebaseMessagingService">
+            <intent-filter>
+                <action android:name="com.google.firebase.INSTANCE_ID_EVENT"/>
+            </intent-filter>
+        </service>
+        <activity android:enabled="false" android:name="com.instagram.common.resources.downloadable.impl.WaitingForStringsActivity" android:theme="@style/Theme.Instagram"/>
+        <activity android:enabled="false" android:exported="true" android:launchMode="singleTask" android:name="com.instagram.settings.activity.NotificationSettingsHandlerActivity" android:permission="com.instagram.moonshot.permission.SYSTEM_ONLY" android:screenOrientation="portrait">
+            <meta-data android:name="default-state" android:value="@bool/enable_system_foreground_service_default"/>
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN"/>
+                <category android:name="android.intent.category.NOTIFICATION_PREFERENCES"/>
+            </intent-filter>
+        </activity>
+        <receiver android:enabled="false" android:exported="false" android:name="com.facebook.oxygen.preloads.sdk.firstparty.settings.wa.ITA">
+            <meta-data android:name="default-state" android:value="false"/>
+        </receiver>
+        <service android:exported="false" android:name="com.facebook.rp.platform.metaai.rsys.service.MetaAICallDismissalService" android:permission="com.facebook.permission.prod.FB_APP_COMMUNICATION"/>
+        <activity android:configChanges="keyboardHidden|orientation|screenSize" android:name="com.instagram.nux.activity.SignedOutFragmentActivity" android:screenOrientation="portrait" android:theme="@style/Theme.AppCompat.DayNight.NoActionBar" android:windowSoftInputMode="stateHidden">
+            <meta-data android:name="enable-stage" android:value="enable-cold-pretos"/>
+        </activity>
+        <activity android:configChanges="keyboardHidden|orientation|screenSize" android:name="com.instagram.nux.activity.SessionlessNuxActivity" android:screenOrientation="portrait" android:theme="@style/Theme.AppCompat.DayNight.NoActionBar" android:windowSoftInputMode="stateHidden">
+            <meta-data android:name="enable-stage" android:value="enable-cold-pretos"/>
+        </activity>
+        <activity android:configChanges="keyboard|keyboardHidden|orientation|screenLayout|screenSize|smallestScreenSize" android:name="com.instagram.nux.activity.BloksSignedOutFragmentActivity" android:screenOrientation="portrait" android:theme="@style/Theme.AppCompat.DayNight.NoActionBar" android:windowSoftInputMode="stateHidden">
+            <meta-data android:name="enable-stage" android:value="enable-cold-pretos"/>
+        </activity>
+        <activity android:configChanges="keyboard|keyboardHidden|orientation|screenLayout|screenSize|smallestScreenSize" android:name="com.instagram.nux.activity.BloksMaaLoggedInSwitcherActivity" android:theme="@style/Theme.Translucent" android:windowSoftInputMode="stateHidden">
+            <meta-data android:name="enable-stage" android:value="enable-cold-pretos"/>
+        </activity>
+        <receiver android:exported="false" android:name="com.instagram.registrationpush.RegistrationPushAlarmReceiver"/>
+        <receiver android:exported="false" android:name="com.instagram.registrationpush.RegistrationPushActionReceiver"/>
+        <activity android:exported="false" android:name="com.instagram.urlhandlers.igme.IgMeExternalUrlHandlerActivity"/>
+        <activity android:configChanges="keyboardHidden|orientation|screenLayout|uiMode|screenSize|smallestScreenSize" android:excludeFromRecents="true" android:exported="true" android:launchMode="singleTask" android:name="com.instagram.basel.share.BaselShareHandlerActivity" android:noHistory="true" android:theme="@style/IgPanorama.Basel.SplashScreen">
+            <meta-data android:name="enable-stage" android:value="enable-cold-pretos"/>
+        </activity>
+        <activity-alias android:enabled="true" android:excludeFromRecents="true" android:exported="true" android:launchMode="singleTask" android:name="com.instagram.basel.share.BaselShareHandlerActivityAlias" android:targetActivity="com.instagram.basel.share.BaselShareHandlerActivity" android:theme="@style/IgPanorama.Basel.SplashScreen">
+            <meta-data android:name="enable-stage" android:value="enable-cold-pretos"/>
+            <intent-filter android:label="@string/APKTOOL_RENAMED_0x7f13000e">
+                <action android:name="android.intent.action.SEND"/>
+                <action android:name="android.intent.action.SEND_MULTIPLE"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <data android:mimeType="image/*"/>
+                <data android:mimeType="video/*"/>
+            </intent-filter>
+        </activity-alias>
+        <activity android:exported="false" android:name="com.instagram.business.activity.FbConnectPageActivity" android:screenOrientation="portrait"/>
+        <activity android:exported="false" android:name="com.instagram.business.activity.BusinessConversionActivity" android:screenOrientation="portrait" android:windowSoftInputMode="adjustNothing"/>
+        <activity android:configChanges="keyboardHidden|orientation|screenLayout|screenSize|smallestScreenSize" android:exported="false" android:name="com.facebook.smartcapture.view.PermissionsActivity" android:screenOrientation="portrait" android:theme="@style/SmartCapture.Id"/>
+        <activity android:configChanges="keyboardHidden|orientation|screenLayout|screenSize|smallestScreenSize" android:exported="false" android:hardwareAccelerated="true" android:name="com.facebook.smartcapture.view.IdCaptureActivity" android:screenOrientation="portrait" android:theme="@style/SmartCapture.Id"/>
+        <activity android:configChanges="keyboardHidden|orientation|screenLayout|screenSize|smallestScreenSize" android:exported="false" android:name="com.facebook.smartcapture.view.PhotoReviewActivity" android:screenOrientation="portrait" android:theme="@style/SmartCapture.Id"/>
+        <activity android:configChanges="keyboardHidden|orientation|screenLayout|screenSize|smallestScreenSize" android:exported="false" android:name="com.facebook.smartcapture.view.TranslucentPermissionsActivity" android:screenOrientation="portrait" android:theme="@style/SmartCapture.Id.Translucent"/>
+        <activity android:configChanges="keyboardHidden|orientation|screenLayout|screenSize|smallestScreenSize" android:exported="false" android:hardwareAccelerated="true" android:name="com.facebook.smartcapture.view.TranslucentIdCaptureActivity" android:screenOrientation="portrait" android:theme="@style/SmartCapture.Id.Translucent"/>
+        <activity android:configChanges="keyboardHidden|orientation|screenLayout|screenSize|smallestScreenSize" android:exported="false" android:name="com.facebook.smartcapture.view.TranslucentPhotoReviewActivity" android:screenOrientation="portrait" android:theme="@style/SmartCapture.Id.Translucent"/>
+        <activity android:configChanges="keyboard|keyboardHidden|orientation|screenLayout|screenSize|smallestScreenSize" android:exported="false" android:name="com.instagram.onboardingx.activity.OnBoardingExperienceTransparentModalActivity" android:resizeableActivity="true" android:theme="@style/IgTranslucentWindow" android:windowSoftInputMode="adjustNothing"/>
+        <activity android:enabled="false" android:launchMode="singleTask" android:name="com.instagram.bugreporter.BugReporterActivity" android:windowSoftInputMode="adjustResize"/>
+        <activity android:enabled="false" android:launchMode="singleTask" android:name="com.instagram.bugreporter.composer.failedreport.FailedBugReportActivity" android:windowSoftInputMode="adjustResize"/>
+        <activity android:enabled="false" android:launchMode="singleTask" android:name="com.instagram.bugreporter.composer.successreport.SuccessBugReportActivity" android:windowSoftInputMode="adjustResize"/>
+        <activity android:enabled="false" android:launchMode="singleTask" android:name="com.instagram.bugreporter.composer.uploadprogress.UploadProgressActivity" android:windowSoftInputMode="adjustResize"/>
+        <receiver android:exported="false" android:name="com.instagram.bugreporter.notification.BugReportUploadFailedNotificationDismissedReceiver"/>
+        <activity android:exported="false" android:name="com.instagram.urlhandlers.profilecard.ProfilecardUrlHandlerActivity"/>
+        <activity android:exported="false" android:name="com.instagram.urlhandler.ReelExternalUrlHandlerActivity"/>
+        <activity android:exported="false" android:name="com.instagram.urlhandlers.accounts.AccountLoginUrlHandlerActivity"/>
+        <activity android:enabled="false" android:exported="true" android:name="com.instagram.bloks.extensions.plugins.bkigactionwarequestotp.BloksWhatsAppCodeReceiverActivity" android:theme="@android:style/Theme.Translucent.NoTitleBar">
+            <intent-filter>
+                <action android:name="com.whatsapp.otp.OTP_RETRIEVED"/>
+            </intent-filter>
+        </activity>
+        <receiver android:enabled="false" android:exported="true" android:name="com.instagram.bloks.extensions.plugins.bkigactionwarequestotp.BloksWhatsAppCodeReceiver">
+            <intent-filter>
+                <action android:name="com.whatsapp.otp.OTP_RETRIEVED"/>
+            </intent-filter>
+        </receiver>
+        <activity android:configChanges="keyboard|keyboardHidden|orientation|screenLayout|screenSize|smallestScreenSize" android:exported="false" android:name="com.instagram.shortdrama.iap.ui.ShortDramaPurchaseHostActivity" android:theme="@style/IgTranslucentWindow"/>
+        <activity android:exported="false" android:name="com.instagram.hatch.IgHatchActivity" android:screenOrientation="portrait" android:windowSoftInputMode="adjustNothing"/>
+        <provider android:authorities="com.instagram.moonshot.hatch.chat.files" android:exported="false" android:grantUriPermissions="true" android:name="com.meta.hatch.ui.chat.view.HatchComposerFileProvider">
+            <meta-data android:name="android.support.FILE_PROVIDER_PATHS" android:resource="@xml/hatch_composer_files"/>
+        </provider>
+        <activity android:exported="false" android:name="com.meta.hatch.ui.chat.actions.HatchConnectorAuthActivity" android:theme="@android:style/Theme.Translucent.NoTitleBar"/>
+        <provider android:authorities="com.instagram.moonshot.hatch.files" android:exported="false" android:grantUriPermissions="true" android:name="com.meta.hatch.ui.chat.actions.HatchFileProvider">
+            <meta-data android:name="android.support.FILE_PROVIDER_PATHS" android:resource="@xml/hatch_action_file_paths"/>
+        </provider>
+        <receiver android:enabled="true" android:exported="false" android:name="com.instagram.notifications.actions.NotificationActionReceiver"/>
+        <service android:exported="false" android:name="com.instagram.notifications.actions.ActionHandlerIntentService"/>
+        <activity android:configChanges="keyboard|keyboardHidden|orientation|screenLayout|screenSize" android:enabled="false" android:name="com.facebook.oxygen.preloads.integration.install.ig4a.barcelonafullscreen.BarcelonaCustomInstallActivity"/>
+        <activity android:configChanges="keyboard|keyboardHidden|orientation|screenLayout|screenSize" android:exported="false" android:launchMode="singleTask" android:name="com.instagram.canvas.CanvasActivity" android:theme="@style/IgTranslucentWindow" android:windowSoftInputMode="adjustResize"/>
+        <receiver android:exported="false" android:name="com.instagram.pendingmedia.service.impl.RetryUploadingBroadcastReceiver"/>
+        <receiver android:enabled="false" android:exported="false" android:name="com.instagram.jobscheduler.SchedulerNetworkChangeReceiver">
+            <meta-data android:name="default-state" android:value="false"/>
+            <intent-filter>
+                <action android:name="android.net.conn.CONNECTIVITY_CHANGE"/>
+                <action android:name="com.instagram.android.net.conn.CONNECTIVITY_CHANGE"/>
+            </intent-filter>
+        </receiver>
+        <service android:exported="false" android:name="com.instagram.jobscheduler.bgfetch.scheduler.IgBgFetchSchedulerService" android:permission="android.permission.BIND_JOB_SERVICE"/>
+        <service android:exported="false" android:name="com.instagram.jobscheduler.bgfetch.scheduler.IgBgFetchTaskLifeService" android:stopWithTask="false"/>
+        <receiver android:enabled="true" android:exported="false" android:name="com.instagram.metacasper.receiverfeatures.SystemEventReceiver">
+            <intent-filter>
+                <action android:name="com.instagram.stateupdate.SYS_ENTER"/>
+                <action android:name="com.instagram.stateupdate.SYS_EXIT"/>
+            </intent-filter>
+        </receiver>
+        <receiver android:enabled="false" android:exported="true" android:name="com.instagram.metacasper.receiverfeatures.IgFbClientSignalStaticBroadcastReceiver">
+            <meta-data android:name="default-state" android:value="false"/>
+            <intent-filter>
+                <action android:name="com.facebook.stateupdate.SYS_ENTER"/>
+            </intent-filter>
+        </receiver>
+        <receiver android:enabled="false" android:exported="true" android:name="com.instagram.metacasper.receiverfeatures.IgPreloadsFbnsClientSignalStaticBroadcastReceiver">
+            <meta-data android:name="default-state" android:value="false"/>
+            <intent-filter>
+                <action android:name="com.facebook.oxygen.services.fbns.SYS_ENTER"/>
+            </intent-filter>
+        </receiver>
+        <receiver android:enabled="true" android:exported="false" android:name="com.instagram.barcelona.notification.whisper.WhisperPushDeleteReceiver"/>
+        <service android:exported="false" android:name="com.instagram.publisher.TransactionRevivalJobService" android:permission="android.permission.BIND_JOB_SERVICE"/>
+        <service android:exported="false" android:name="com.instagram.publisher.HeartbeatJobService" android:permission="android.permission.BIND_JOB_SERVICE"/>
+        <service android:exported="false" android:name="com.instagram.publisher.CopypastaUploadRetryService"/>
+        <receiver android:enabled="false" android:exported="true" android:name="com.instagram.publisher.CopypastaConnectivityChangeReceiver">
+            <meta-data android:name="default-state" android:value="false"/>
+            <intent-filter>
+                <action android:name="android.net.conn.CONNECTIVITY_CHANGE"/>
+                <action android:name="com.instagram.android.net.conn.CONNECTIVITY_CHANGE"/>
+            </intent-filter>
+        </receiver>
+        <receiver android:exported="false" android:name="com.instagram.publisher.CopypastaUploadRetryService$RetryAlarmBroadcastReceiver"/>
+        <activity android:configChanges="orientation|screenLayout|screenSize" android:exported="false" android:launchMode="singleTask" android:name="com.instagram.leadads.activity.LeadAdsActivity" android:theme="@style/IgTranslucentWindow" android:windowSoftInputMode="stateAlwaysHidden|adjustPan"/>
+        <receiver android:exported="false" android:name="com.facebook.errorreporting.lacrima.detector.broadcast.SecureShutdownBootBroadcastReceiver">
+            <intent-filter>
+                <action android:name="android.intent.action.ACTION_SHUTDOWN"/>
+                <action android:name="com.instagram.android.intent.action.ACTION_SHUTDOWN"/>
+                <action android:name="android.intent.action.BOOT_COMPLETED"/>
+                <action android:name="com.instagram.android.intent.action.BOOT_COMPLETED"/>
+            </intent-filter>
+        </receiver>
+        <receiver android:exported="false" android:name="com.facebook.errorreporting.lacrima.detector.broadcast.ProtectedLockScreenBroadcastReceiver">
+            <intent-filter>
+                <action android:name="android.intent.action.ACTION_SCREEN_ON"/>
+                <action android:name="android.intent.action.ACTION_SCREEN_OFF"/>
+            </intent-filter>
+        </receiver>
+        <receiver android:exported="false" android:name="com.facebook.errorreporting.lacrima.detector.broadcast.PublicLockScreenBroadcastReceiver">
+            <intent-filter>
+                <action android:name="com.instagram.android.intent.action.ACTION_SCREEN_ON"/>
+                <action android:name="com.instagram.android.intent.action.ACTION_SCREEN_OFF"/>
+            </intent-filter>
+        </receiver>
+        <activity android:configChanges="orientation|screenLayout|screenSize" android:exported="false" android:name="com.instagram.neko.playables.activity.PlayableAdActivity" android:theme="@style/IgTranslucentWindow"/>
+        <service android:exported="false" android:name="com.facebook.voltron.download.scheduledinstaller.OxygenScheduledInstallerJobService" android:permission="android.permission.BIND_JOB_SERVICE"/>
+        <activity android:exported="false" android:name="com.google.android.play.core.common.PlayCoreDialogWrapperActivity" android:stateNotNeeded="true" android:theme="@style/Theme.PlayCore.Transparent"/>
+        <service android:exported="false" android:name="com.instagram.notifications.push.GCMJobService" android:permission="android.permission.BIND_JOB_SERVICE"/>
+        <service android:exported="false" android:name="com.instagram.notifications.push.IgPushRegistrationService" android:permission="android.permission.BIND_JOB_SERVICE"/>
+        <amazon:enable-feature android:name="com.amazon.device.messaging" android:required="false"/>
+        <service android:exported="false" android:name="com.instagram.notifications.push.ADMMessageLegacyHandler"/>
+        <service android:exported="false" android:name="com.instagram.notifications.push.ADMMessageJobHandler" android:permission="android.permission.BIND_JOB_SERVICE"/>
+        <receiver android:enabled="false" android:exported="true" android:name="com.instagram.notifications.push.ADMMessageHandler$Receiver" android:permission="com.amazon.device.messaging.permission.SEND">
+            <meta-data android:name="default-state" android:value="false"/>
+            <intent-filter>
+                <action android:name="com.amazon.device.messaging.intent.REGISTRATION"/>
+                <action android:name="com.amazon.device.messaging.intent.RECEIVE"/>
+                <category android:name="com.instagram.moonshot"/>
+            </intent-filter>
+        </receiver>
+        <service android:exported="false" android:name="com.instagram.notifications.push.BloksNotificationService"/>
+        <receiver android:exported="false" android:name="com.instagram.notifications.push.ClearNotificationReceiver"/>
+        <receiver android:exported="false" android:name="com.instagram.push.InstagramAppUpgradeEventReceiver">
+            <intent-filter>
+                <action android:name="android.intent.action.MY_PACKAGE_REPLACED"/>
+                <action android:name="com.instagram.android.intent.action.MY_PACKAGE_REPLACED"/>
+            </intent-filter>
+        </receiver>
+        <receiver android:enabled="false" android:exported="true" android:name="com.instagram.push.FbnsInitBroadcastReceiver">
+            <meta-data android:name="default-state" android:value="false"/>
+            <intent-filter>
+                <action android:name="android.intent.action.USER_PRESENT"/>
+                <action android:name="com.instagram.android.intent.action.USER_PRESENT"/>
+                <action android:name="android.intent.action.BOOT_COMPLETED"/>
+                <action android:name="com.instagram.android.intent.action.BOOT_COMPLETED"/>
+                <action android:name="android.net.conn.CONNECTIVITY_CHANGE"/>
+                <action android:name="com.instagram.android.net.conn.CONNECTIVITY_CHANGE"/>
+                <action android:name="com.facebook.rti.intent.ACTION_FBNS_STARTED"/>
+                <action android:name="com.facebook.rti.intent.ACTION_FBNS_STOPPED"/>
+            </intent-filter>
+        </receiver>
+        <service android:exported="false" android:name="com.facebook.pushlite.PushLiteFallbackJobService"/>
+        <service android:exported="false" android:name="com.facebook.pushlite.PushLiteLollipopJobService" android:permission="android.permission.BIND_JOB_SERVICE">
+            <meta-data android:name="com.facebook.common.jobscheduler.compat.jobIds" android:resource="@array/jobscheduler_pushlite_job_ids"/>
+        </service>
+        <service android:enabled="false" android:exported="true" android:name="com.facebook.pushlite.PushLiteGCMJobService" android:permission="com.google.android.gms.permission.BIND_NETWORK_TASK_SERVICE">
+            <meta-data android:name="com.facebook.common.jobscheduler.compat.jobIds" android:resource="@array/jobscheduler_pushlite_job_ids"/>
+            <intent-filter>
+                <action android:name="com.google.android.gms.gcm.ACTION_TASK_READY"/>
+            </intent-filter>
+        </service>
+        <receiver android:enabled="false" android:exported="false" android:name="com.instagram.ui.widget.profileqrcode.QRCodeAppWidgetProvider">
+            <meta-data android:name="default-state" android:value="false"/>
+            <intent-filter>
+                <action android:name="android.appwidget.action.APPWIDGET_UPDATE"/>
+                <action android:name="com.instagram.qrcode.appwidget.QR_CODE_CLICK"/>
+            </intent-filter>
+            <meta-data android:name="android.appwidget.provider" android:resource="@xml/qrcode_app_widget_info"/>
+        </receiver>
+        <receiver android:exported="false" android:name="com.instagram.util.share.ShareUtil$ChosenComponentReceiver"/>
+        <service android:exported="false" android:isolatedProcess="true" android:name="com.facebook.browser.helium.preload.AppZygoteWarmerService" android:process=":zygote_warmer" android:useAppZygote="true"/>
+        <meta-data android:name="org.chromium.content.browser.NUM_SANDBOXED_SERVICES" android:value="2"/>
+        <service android:exported="false" android:isolatedProcess="true" android:name="com.facebook.browser.helium.content.SandboxedProcessService0" android:process=":sandboxed_process0" android:useAppZygote="true"/>
+        <service android:exported="false" android:isolatedProcess="true" android:name="com.facebook.browser.helium.content.SandboxedProcessService1" android:process=":sandboxed_process1"/>
+        <meta-data android:name="org.chromium.content.browser.NUM_PRIVILEGED_SERVICES" android:value="0"/>
+        <service android:exported="false" android:isolatedProcess="true" android:name="org.chromium.content.app.SandboxedProcessService0" android:process=":he_sandboxed_process0" android:useAppZygote="true"/>
+        <service android:exported="false" android:isolatedProcess="true" android:name="org.chromium.content.app.SandboxedProcessService1" android:process=":he_sandboxed_process1"/>
+        <activity android:exported="false" android:launchMode="singleTask" android:name="com.instagram.igoauthaccountlinking.IgOAuthAccountLinkingActivity" android:theme="@style/IgTranslucentWindow"/>
+        <service android:enabled="false" android:name="com.facebook.delayedworker.DelayedWorkerService" android:permission="android.permission.BIND_JOB_SERVICE"/>
+        <receiver android:exported="false" android:name="com.facebook.delayedworker.DelayedWorkerServiceReceiver" android:permission="com.facebook.permission.prod.FB_APP_COMMUNICATION">
+            <intent-filter>
+                <action android:name="com.facebook.intent.action.prod.FOR_DELAYED_WORKER_SERVICE"/>
+            </intent-filter>
+        </receiver>
+        <service android:enabled="true" android:exported="false" android:name="androidx.credentials.playservices.CredentialProviderMetadataHolder">
+            <meta-data android:name="androidx.credentials.CREDENTIAL_PROVIDER_KEY" android:value="androidx.credentials.playservices.CredentialProviderPlayServicesImpl"/>
+        </service>
+        <activity android:configChanges="keyboardHidden|orientation|screenLayout|screenSize" android:enabled="true" android:exported="false" android:fitsSystemWindows="true" android:name="androidx.credentials.playservices.HiddenActivity" android:theme="@style/Theme.Hidden"/>
+        <activity android:exported="false" android:launchMode="singleTask" android:name="com.facebook.oauthaccountlinking.OAuthAccountLinkingActivity"/>
+        <activity android:enabled="false" android:exported="true" android:name="com.spotify.sdk.android.auth.browser.RedirectUriReceiverActivity" android:theme="@android:style/Theme.Translucent.NoTitleBar">
+            <intent-filter android:autoVerify="true">
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <data android:host="instagram.com" android:pathPattern="/spotify-login-callback" android:scheme="https"/>
+            </intent-filter>
+        </activity>
+        <activity android:configChanges="keyboard|keyboardHidden|orientation|screenLayout|screenSize|smallestScreenSize" android:exported="false" android:launchMode="singleTask" android:name="com.spotify.sdk.android.auth.LoginActivity" android:theme="@android:style/Theme.Translucent.NoTitleBar"/>
+        <activity android:configChanges="keyboardHidden|orientation|screenLayout|screenSize|smallestScreenSize" android:exported="false" android:name="libraries.mft.cardscanner.camera.MFTCameraCardScannerActivity" android:screenOrientation="portrait" android:theme="@android:style/Theme.NoTitleBar.Fullscreen"/>
+        <service android:exported="false" android:name="com.google.android.datatransport.runtime.backends.TransportBackendDiscovery">
+            <meta-data android:name="backend:com.google.android.datatransport.cct.CctBackendFactory" android:value="cct"/>
+        </service>
+        <service android:exported="false" android:name="com.google.android.datatransport.runtime.scheduling.jobscheduling.JobInfoSchedulerService" android:permission="android.permission.BIND_JOB_SERVICE"/>
+        <receiver android:exported="false" android:name="com.google.android.datatransport.runtime.scheduling.jobscheduling.AlarmManagerSchedulerBroadcastReceiver"/>
+        <service android:enabled="false" android:exported="false" android:name="androidx.camera.core.impl.MetadataHolderService">
+            <meta-data android:name="default-state" android:value="false"/>
+            <meta-data android:name="androidx.camera.core.impl.MetadataHolderService.DEFAULT_CONFIG_PROVIDER" android:value="androidx.camera.camera2.Camera2Config$DefaultProvider"/>
+        </service>
+        <activity android:exported="false" android:name="com.bloks.foa.screen.genericcontainer.BloksScreenQueryGenericContainerActivity" android:theme="@style/Theme.AppCompat.DayNight"/>
+        <activity android:exported="false" android:name="com.bloks.foa.screen.genericcontainer.BloksScreenQueryGenericContainerTransparentActivity" android:theme="@style/Theme.AppCompat.DayNight.Transparent"/>
+        <activity android:configChanges="keyboard|keyboardHidden|orientation|screenLayout|screenSize" android:exported="false" android:name="com.facebook.oxygen.preloads.integration.install.ig4a.xavfullscreen.XavFbInstallVariantActivity"/>
+        <service android:exported="false" android:name="com.facebook.oxygen.preloads.sdk.firstparty.managedappcache.IsManagedAppCacheService"/>
+        <service android:exported="false" android:name="com.facebook.oxygen.preloads.sdk.firstparty.managedappcache.IsManagedAppCacheJobService" android:permission="android.permission.BIND_JOB_SERVICE"/>
+        <receiver android:enabled="false" android:exported="false" android:name="com.facebook.oxygen.preloads.sdk.firstparty.managedappcache.IsManagedAppFlag">
+            <meta-data android:name="default-state" android:value="false"/>
+            <intent-filter>
+                <action android:name="com.facebook.oxygen.preloads.sdk.firstparty.managedappcache.IsManagedAppFlag"/>
+            </intent-filter>
+        </receiver>
+        <receiver android:enabled="false" android:exported="true" android:name="com.facebook.oxygen.preloads.sdk.firstparty.managedappcache.IsManagedAppReceiver" android:permission="com.facebook.appmanager.ACCESS">
+            <intent-filter>
+                <action android:name="com.facebook.oxygen.preloads.sdk.firstparty.managedappcache.IS_MANAGED_APP_CHANGED"/>
+            </intent-filter>
+        </receiver>
+        <service android:exported="false" android:name="com.instagram.prefetch.PrefetchDebugView" android:stopWithTask="true"/>
+        <service android:exported="false" android:name="com.facebook.video.heroplayer.service.HeroKeepAliveService"/>
+        <receiver android:enabled="false" android:exported="false" android:name="com.facebook.oxygen.preloads.sdk.firstparty.settings.TosAcceptedFlag">
+            <meta-data android:name="default-state" android:value="false"/>
+        </receiver>
+        <activity android:configChanges="keyboardHidden|orientation|screenSize" android:exported="false" android:name="com.instagram.nux.cal.activity.CalActivity" android:screenOrientation="portrait" android:windowSoftInputMode="stateHidden"/>
+        <activity android:exported="false" android:name="com.instagram.simplewebview.SimpleWebViewActivity" android:screenOrientation="portrait">
+            <intent-filter>
+                <action android:name="com.instagram.android.ACTION_LAUNCH_SIMPLE_WEB_VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity>
+        <activity android:excludeFromRecents="true" android:exported="false" android:name="com.google.android.gms.auth.api.signin.internal.SignInHubActivity" android:theme="@android:style/Theme.Translucent.NoTitleBar"/>
+        <service android:enabled="false" android:exported="true" android:name="com.google.android.gms.auth.api.signin.RevocationBoundService" android:permission="com.google.android.gms.auth.api.signin.permission.REVOCATION_NOTIFICATION" android:visibleToInstantApps="true"/>
+        <activity android:configChanges="keyboard|keyboardHidden|orientation|screenLayout|screenSize|smallestScreenSize" android:exported="false" android:name="com.instagram.modal.ModalActivity" android:resizeableActivity="true" android:screenOrientation="behind" android:supportsPictureInPicture="true" android:windowSoftInputMode="adjustNothing"/>
+        <activity android:configChanges="keyboard|keyboardHidden|orientation|screenLayout|screenSize|smallestScreenSize" android:exported="false" android:name="com.instagram.modal.TransparentModalActivity" android:resizeableActivity="true" android:supportsPictureInPicture="true" android:theme="@style/IgTranslucentWindow" android:windowSoftInputMode="adjustNothing"/>
+        <activity android:configChanges="keyboard|keyboardHidden|orientation|screenLayout|screenSize" android:exported="false" android:name="com.instagram.modal.TransparentBackgroundModalActivity" android:resizeableActivity="true" android:theme="@style/IgTransparentBackground" android:windowSoftInputMode="adjustNothing"/>
+        <uses-library android:name="android.ext.adservices" android:required="false"/>
+        <service android:enabled="true" android:exported="false" android:label="MessagingService" android:name="com.facebook.mqtt.service.MqttServiceV2"/>
+        <receiver android:exported="false" android:name="com.facebook.analytics2.fabric.onefabric.OneFabricUploadAlarmReceiver">
+            <intent-filter>
+                <action android:name="com.facebook.analytics2.fabric.ACTION_ONEFABRIC_UPLOAD"/>
+            </intent-filter>
+        </receiver>
+        <service android:exported="false" android:name="com.facebook.analytics2.fabric.onefabric.FFAlarmUploadJobService" android:permission="android.permission.BIND_JOB_SERVICE"/>
+        <receiver android:exported="false" android:name="com.facebook.nobreak.CrashLoop$LastState">
+            <meta-data android:name="crash.loop.exclude" android:value="true"/>
+        </receiver>
+        <receiver android:exported="false" android:name="com.instagram.api.realtimepeak.LauncherSyncBootReceiver">
+            <intent-filter>
+                <action android:name="android.intent.action.BOOT_COMPLETED"/>
+                <action android:name="com.instagram.android.intent.action.BOOT_COMPLETED"/>
+            </intent-filter>
+        </receiver>
+        <receiver android:enabled="false" android:exported="true" android:name="com.instagram.common.analytics.phoneid.InstagramPhoneIdRequestReceiver">
+            <intent-filter>
+                <action android:name="com.facebook.GET_PHONE_ID"/>
+            </intent-filter>
+        </receiver>
+        <provider android:authorities="com.instagram.moonshot.provider.phoneid" android:enabled="false" android:exported="true" android:name="com.instagram.common.analytics.phoneid.AsyncInstagramPhoneIdProvider"/>
+        <service android:exported="false" android:name="com.instagram.util.startup.tracking.TaskLifeDetectingService" android:stopWithTask="false"/>
+        <receiver android:exported="false" android:name="com.instagram.util.startup.appwarmer.KeepWarmReceiver"/>
+        <activity android:configChanges="keyboard|keyboardHidden|orientation|screenSize" android:exported="false" android:name="com.instagram.process.asyncinit.IgSplashScreenActivity"/>
+        <service android:enabled="false" android:exported="true" android:name="com.facebook.analytics2.logger.GooglePlayUploadService" android:permission="com.google.android.gms.permission.BIND_NETWORK_TASK_SERVICE">
+            <meta-data android:name="default-state" android:value="false"/>
+            <intent-filter>
+                <action android:name="com.google.android.gms.gcm.ACTION_TASK_READY"/>
+            </intent-filter>
+        </service>
+        <activity android:exported="false" android:name="com.google.android.gms.common.api.GoogleApiActivity" android:theme="@android:style/Theme.Translucent.NoTitleBar"/>
+        <service android:exported="false" android:name="com.google.firebase.messaging.FirebaseMessagingService">
+            <intent-filter android:priority="-500">
+                <action android:name="com.google.firebase.MESSAGING_EVENT"/>
+            </intent-filter>
+        </service>
+        <service android:directBootAware="true" android:exported="false" android:name="com.google.firebase.components.ComponentDiscoveryService">
+            <meta-data android:name="com.google.firebase.components:com.google.firebase.iid.Registrar" android:value="com.google.firebase.components.ComponentRegistrar"/>
+            <meta-data android:name="com.google.firebase.components:com.google.firebase.dynamicloading.DynamicLoadingRegistrar" android:value="com.google.firebase.components.ComponentRegistrar"/>
+        </service>
+        <receiver android:enabled="false" android:exported="true" android:name="com.google.firebase.iid.FirebaseInstanceIdReceiver" android:permission="com.google.android.c2dm.permission.SEND">
+            <intent-filter>
+                <action android:name="com.google.android.c2dm.intent.RECEIVE"/>
+            </intent-filter>
+        </receiver>
+        <service android:directBootAware="false" android:enabled="false" android:exported="true" android:name="androidx.work.impl.background.systemjob.SystemJobService" android:permission="android.permission.BIND_JOB_SERVICE">
+            <meta-data android:name="default-state" android:value="@bool/enable_system_foreground_service_default"/>
+        </service>
+        <receiver android:directBootAware="false" android:enabled="true" android:exported="false" android:name="androidx.work.impl.utils.ForceStopRunnable$BroadcastReceiver"/>
+        <receiver android:directBootAware="false" android:enabled="false" android:exported="false" android:name="androidx.work.impl.background.systemalarm.RescheduleReceiver">
+            <meta-data android:name="default-state" android:value="false"/>
+            <intent-filter>
+                <action android:name="android.intent.action.BOOT_COMPLETED"/>
+            </intent-filter>
+        </receiver>
+        <receiver android:directBootAware="false" android:enabled="false" android:exported="true" android:name="androidx.work.impl.diagnostics.DiagnosticsReceiver" android:permission="android.permission.DUMP">
+            <intent-filter>
+                <action android:name="androidx.work.diagnostics.REQUEST_DIAGNOSTICS"/>
+            </intent-filter>
+        </receiver>
+        <service android:directBootAware="true" android:exported="false" android:name="androidx.room.MultiInstanceInvalidationService"/>
+        <service android:exported="false" android:name="com.facebook.analytics2.logger.service.LollipopUploadSafeService" android:permission="android.permission.BIND_JOB_SERVICE"/>
+        <service android:exported="false" android:name="com.facebook.analytics2.logger.legacy.uploader.LollipopUploadService" android:permission="android.permission.BIND_JOB_SERVICE"/>
+        <service android:exported="false" android:name="com.facebook.analytics2.logger.legacy.uploader.Analytics2UploadService" android:permission="android.permission.BIND_JOB_SERVICE"/>
+        <service android:exported="false" android:name="com.facebook.analytics2.logger.legacy.uploader.AlarmBasedUploadService"/>
+        <receiver android:exported="false" android:name="com.facebook.analytics2.logger.legacy.uploader.HighPriUploadRetryReceiver"/>
+        <meta-data android:name="com.google.android.gms.version" android:value="@integer/google_play_services_version"/>
+        <uses-library android:name="androidx.window.extensions" android:required="false"/>
+        <uses-library android:name="androidx.window.sidecar" android:required="false"/>
+        <receiver android:directBootAware="false" android:enabled="false" android:exported="true" android:name="androidx.profileinstaller.ProfileInstallReceiver" android:permission="android.permission.DUMP">
+            <intent-filter>
+                <action android:name="androidx.profileinstaller.action.INSTALL_PROFILE"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="androidx.profileinstaller.action.SKIP_FILE"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="androidx.profileinstaller.action.SAVE_PROFILE"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="androidx.profileinstaller.action.BENCHMARK_OPERATION"/>
+            </intent-filter>
+        </receiver>
+        <activity-alias android:enabled="false" android:exported="true" android:name="com.facebook.secure.packagefinder.PackageFinderActivity" android:targetActivity="com.instagram.moonshot.mainactivity.MoonshotActivity">
+            <meta-data android:name="default-state" android:value="false"/>
+            <intent-filter>
+                <action android:name="com.facebook.secure.packagefinder.intent.ACTION_QUERY_PACKAGES"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity-alias>
+        <meta-data android:name="com.android.dynamic.apk.fused.modules" android:value="base,pytorch"/>
+        <meta-data android:name="com.android.stamp.source" android:value="https://play.google.com/store"/>
+        <meta-data android:name="com.android.stamp.type" android:value="STAMP_TYPE_DISTRIBUTION_APK"/>
+        <meta-data android:name="com.android.vending.splits" android:resource="@xml/splits0"/>
+        <meta-data android:name="com.android.vending.derived.apk.id" android:value="1"/>
+    </application>
+    <queries>
+        <package android:name="com.instagram.android"/>
+        <package android:name="com.instagram.android.debug"/>
+        <package android:name="com.google.android.gms.policy_cast_dynamite"/>
+        <package android:name="tech.butterfly.app"/>
+        <package android:name="com.replit.app"/>
+        <package android:name="com.arco.youware"/>
+        <package android:name="com.emergentagent.app"/>
+        <package android:name="dev.a0.android.app"/>
+        <package android:name="com.google.android.apps.labs.language.tailwind"/>
+        <package android:name="com.openai.chatgpt"/>
+        <package android:name="com.google.android.apps.bard"/>
+        <package android:name="com.microsoft.copilot"/>
+        <package android:name="ai.perplexity.app.android"/>
+        <package android:name="com.anthropic.claude"/>
+        <package android:name="ai.replika.app"/>
+        <package android:name="ai.character.app"/>
+        <package android:name="com.quora.poe"/>
+        <package android:name="com.inflection.pi"/>
+        <package android:name="net.dinglisch.android.taskerm"/>
+        <package android:name="com.ifttt.ifttt"/>
+        <package android:name="com.zapier.android"/>
+        <package android:name="com.arlosoft.macrodroid"/>
+        <package android:name="com.llamalab.automate"/>
+        <package android:name="io.homeassistant.companion.android"/>
+        <package android:name="notion.id"/>
+        <package android:name="com.formagrid.airtable"/>
+        <package android:name="com.facebook.aura"/>
+        <intent>
+            <action android:name="android.speech.action.RECOGNIZE_SPEECH"/>
+        </intent>
+        <intent>
+            <action android:name="android.support.customtabs.action.CustomTabsService"/>
+        </intent>
+        <intent>
+            <action android:name="android.intent.action.VIEW"/>
+            <data android:scheme="https"/>
+        </intent>
+        <intent>
+            <action android:name="android.intent.action.DIAL"/>
+            <data android:scheme="tel"/>
+        </intent>
+        <package android:name="com.android.vending"/>
+        <package android:name="com.facebook.orca"/>
+        <package android:name="com.instagram.barcelona"/>
+        <package android:name="com.twitter.android"/>
+        <package android:name="com.whatsapp"/>
+        <intent>
+            <action android:name="android.intent.action.SENDTO"/>
+            <data android:scheme="smsto"/>
+        </intent>
+        <package android:name="com.facebook.appmanager"/>
+        <package android:name="com.facebook.system"/>
+        <package android:name="com.facebook.services"/>
+        <package android:name="com.LogiaGroup.LogiaDeck"/>
+        <intent>
+            <action android:name="android.intent.action.VIEW"/>
+            <category android:name="android.intent.category.BROWSABLE"/>
+            <data android:scheme="http"/>
+        </intent>
+        <intent>
+            <action android:name="android.intent.action.VIEW"/>
+            <category android:name="android.intent.category.BROWSABLE"/>
+            <data android:scheme="https"/>
+        </intent>
+        <package android:name="com.spotify.music"/>
+        <package android:name="com.spotify.music.debug"/>
+        <package android:name="com.spotify.music.canary"/>
+        <package android:name="com.spotify.music.partners"/>
+        <intent>
+            <action android:name="com.spotify.sso.action.START_AUTH_FLOW"/>
+            <data android:mimeType="text/plain"/>
+        </intent>
+        <package android:name="com.google.android.apps.maps"/>
+        <intent>
+            <action android:name="com.facebook.secure.packagefinder.intent.ACTION_QUERY_PACKAGES"/>
+        </intent>
+        <intent>
+            <action android:name="com.facebook.GET_PHONE_ID"/>
+        </intent>
+        <intent>
+            <action android:name="com.facebook.GET_UNIQUE_ID"/>
+        </intent>
+    </queries>
+</manifest>

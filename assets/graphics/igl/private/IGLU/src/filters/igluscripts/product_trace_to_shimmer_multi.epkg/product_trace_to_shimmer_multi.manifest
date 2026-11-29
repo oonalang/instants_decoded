@@ -1,0 +1,196 @@
+{
+  "schemaVersion": 1,
+  "sdkVersion": 1,
+  "identifier": "c6d4361f-a56a-442e-80f6-2e1f6e7b5349",
+  "displayName": "Product Trace To Shimmer Multi",
+  "description": "[IG Visual Discovery] Product highlight effect name. With \"Product Trace To Shimmer Multi\", a trace draws once around every selectable product in a paused reel, then a shimmer sweeps down each.",
+  "iglu": {
+    "behavior": {
+      "type": "fixedIntro",
+      "durationMs": 6000,
+      "curve": "linear"
+    },
+    "customization": [
+      {
+        "name": "thickness",
+        "default": 3.9,
+        "min": 0,
+        "max": 25
+      },
+      {
+        "name": "softness",
+        "default": 0.25,
+        "min": 0,
+        "max": 1
+      },
+      {
+        "name": "blurRadius",
+        "default": 3,
+        "min": 0,
+        "max": 8
+      },
+      {
+        "name": "edgeWidth",
+        "default": 0.25,
+        "min": 0.01,
+        "max": 0.5
+      },
+      {
+        "name": "edgeBlurOffset",
+        "default": 0.6,
+        "min": 0,
+        "max": 1
+      },
+      {
+        "name": "speed",
+        "default": 1,
+        "min": 0,
+        "max": 3
+      },
+      {
+        "name": "falloffLead",
+        "default": 75,
+        "min": 0,
+        "max": 360
+      },
+      {
+        "name": "radialMod",
+        "default": 1,
+        "min": 1,
+        "max": 4
+      },
+      {
+        "name": "easeOut",
+        "default": 0.8,
+        "min": 0,
+        "max": 1
+      },
+      {
+        "name": "baseOpacity",
+        "default": 0,
+        "min": 0,
+        "max": 1
+      },
+      {
+        "name": "traceOpacity",
+        "default": 0.9,
+        "min": 0,
+        "max": 1
+      },
+      {
+        "name": "glowRadius",
+        "default": 5,
+        "min": 0,
+        "max": 60
+      },
+      {
+        "name": "glowStrength",
+        "default": 1,
+        "min": 0,
+        "max": 2
+      },
+      {
+        "name": "shimmerSpeed",
+        "default": 0.21,
+        "min": 0.05,
+        "max": 3
+      },
+      {
+        "name": "waveWidth",
+        "default": 1.5,
+        "min": 0.05,
+        "max": 2
+      },
+      {
+        "name": "waveScaling",
+        "default": 0,
+        "min": -1,
+        "max": 1
+      },
+      {
+        "name": "washOpacity",
+        "default": 0.55,
+        "min": 0,
+        "max": 1
+      },
+      {
+        "name": "washStrength",
+        "default": 0.2,
+        "min": 0,
+        "max": 1
+      },
+      {
+        "name": "type",
+        "default": 0,
+        "min": 0,
+        "max": 1
+      },
+      {
+        "name": "falloff",
+        "default": 6,
+        "min": 0.25,
+        "max": 6
+      },
+      {
+        "name": "washGap",
+        "default": 0.2,
+        "min": 0.05,
+        "max": 1
+      },
+      {
+        "name": "washEaseIn",
+        "default": 0,
+        "min": 0,
+        "max": 1
+      },
+      {
+        "name": "washEaseOut",
+        "default": 1,
+        "min": 0,
+        "max": 1
+      },
+      {
+        "name": "dipAmount",
+        "default": 0.25,
+        "min": 0,
+        "max": 1
+      },
+      {
+        "name": "dipSlope",
+        "default": 0.25,
+        "min": 0.25,
+        "max": 6
+      },
+      {
+        "name": "edgeGain",
+        "default": 1.25,
+        "min": 0,
+        "max": 16
+      },
+      {
+        "name": "edgeLevels",
+        "default": 0.75,
+        "min": 0.25,
+        "max": 4
+      },
+      {
+        "name": "edgeBlur",
+        "default": 1.25,
+        "min": 0,
+        "max": 8
+      },
+      {
+        "name": "edgeAmount",
+        "default": 0.8,
+        "min": 0,
+        "max": 1
+      },
+      {
+        "name": "outlineAmount",
+        "default": 1,
+        "min": 0,
+        "max": 1
+      }
+    ]
+  }
+}

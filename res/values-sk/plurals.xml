@@ -1,0 +1,2402 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="add_mentioned_users_success_message">
+        <item quantity="one">Zmienka bola pridaná.</item>
+        <item quantity="other">Zmienky boli pridané.</item>
+    </plurals>
+    <plurals name="agent_permission_requested_time_days">
+        <item quantity="other">Pred %1$d d</item>
+    </plurals>
+    <plurals name="agent_permission_requested_time_hours">
+        <item quantity="other">Pred %1$d h</item>
+    </plurals>
+    <plurals name="agent_permission_requested_time_minutes">
+        <item quantity="other">Pred %1$d min</item>
+    </plurals>
+    <plurals name="ai_character_memory_settings_delete_confirmation_body">
+        <item quantity="other">Vaša pôvodná AI zostane v čete, na ktorý môže AI postava stále odkazovať.</item>
+    </plurals>
+    <plurals name="ai_chat_messages_count_text">
+        <item quantity="one">1 správa</item>
+        <item quantity="other">Správy: %1$s</item>
+    </plurals>
+    <plurals name="ai_home_chats_count">
+        <item quantity="one">%1$s správa</item>
+        <item quantity="other">Správy: %1$s</item>
+    </plurals>
+    <plurals name="ai_memory_settings_delete_confirmation_body">
+        <item quantity="one">Vaša pôvodná správa zostane v čete, na ktorý môže Meta AI naďalej odkazovať.</item>
+        <item quantity="other">Vaše pôvodné správy zostanú v čete, na ktorý môže Meta AI naďalej odkazovať.</item>
+    </plurals>
+    <plurals name="ai_restyle_preset_usage_count_with_effect_label">
+        <item quantity="one">Efekt • Použitý v %1$s príbehu</item>
+        <item quantity="other">Efekt • Použitý v %1$s príbehoch</item>
+    </plurals>
+    <plurals name="ai_restyle_preset_usage_count_without_effect_label">
+        <item quantity="other">Použité v %1$s príbehoch</item>
+    </plurals>
+    <plurals name="ai_subscription_multiple_delete_popup_title">
+        <item quantity="one">Odstrániť 1 aktualizáciu?</item>
+        <item quantity="other">Odstrániť aktualizácie (%1$d)?</item>
+    </plurals>
+    <plurals name="alt_text_popup_description">
+        <item quantity="one">Opíšte svoju fotku ľuďom s poruchami zraku.</item>
+        <item quantity="other">Opíšte svoje fotky ľuďom s poruchami zraku.</item>
+    </plurals>
+    <plurals name="anonymous_comments_message">
+        <item quantity="one">Zobraziť 1 komentár v: {original_post}.</item>
+        <item quantity="other">Zobraziť komentáre (%1$d) v: {original_post}.</item>
+    </plurals>
+    <plurals name="anonymous_likers_message">
+        <item quantity="one">Zobraziť 1 reakciu Páči sa mi to v: {original_post}.</item>
+        <item quantity="other">Zobraziť reakcie Páči sa mi to (%1$d) v: {original_post}.</item>
+    </plurals>
+    <plurals name="approve_x_comments_dialog_body">
+        <item quantity="one">Vybrali ste 1 komentár. Ak schválite odpoveď, schválite aj pôvodný komentár.</item>
+        <item quantity="other">Vybrali ste %1$d komentárov. Ak schválite odpoveď, schválite aj pôvodný komentár.</item>
+    </plurals>
+    <plurals name="approve_x_comments_dialog_primary_button">
+        <item quantity="one">Schváliť komentár</item>
+        <item quantity="other">Schvaľovať komentáre</item>
+    </plurals>
+    <plurals name="approve_x_comments_dialog_title">
+        <item quantity="one">Schváliť 1 komentár?</item>
+        <item quantity="other">Schváliť %1$d komentárov?</item>
+    </plurals>
+    <plurals name="approve_x_replies_dialog_title">
+        <item quantity="one">Schváliť túto odpoveď?</item>
+        <item quantity="other">Schváliť tieto odpovede?</item>
+    </plurals>
+    <plurals name="attachment_card_hosted_by">
+        <item quantity="other">Usporiadateľ: %1$s</item>
+    </plurals>
+    <plurals name="attachment_card_hosted_by_x_y_and_n_others">
+        <item quantity="one">Usporiadatelia: %1$s, %2$s a %3$d ďalší</item>
+        <item quantity="few">Usporiadatelia: %1$s, %2$s a %3$d ďalší</item>
+        <item quantity="other">Usporiadatelia: %1$s, %2$s a %3$d ďalších</item>
+    </plurals>
+    <plurals name="attribution_story_template_plural_label">
+        <item quantity="one">%1$s príbeh</item>
+        <item quantity="other">Príbehy: %1$s</item>
+    </plurals>
+    <plurals name="audience_picker_members_section_title">
+        <item quantity="one">%1$d osoba</item>
+        <item quantity="few">%1$d ľudia</item>
+        <item quantity="other">%1$d ľudí</item>
+    </plurals>
+    <plurals name="audio_mix_attribution_abbreviated">
+        <item quantity="one">%1$s a %2$d ďalší</item>
+        <item quantity="other">%1$s a ďalšie (%2$d)</item>
+    </plurals>
+    <plurals name="audio_replace_sheet_headline">
+        <item quantity="one">Zvuková stopa vo vašom reele už nie je dostupná.</item>
+        <item quantity="other">Zvukové stopy vo vašom reele už nie sú dostupné.</item>
+    </plurals>
+    <plurals name="average_time_spent_hours">
+        <item quantity="one">%1$d hodina</item>
+        <item quantity="other">%1$d h</item>
+    </plurals>
+    <plurals name="average_time_spent_minutes">
+        <item quantity="one">%1$d minúta</item>
+        <item quantity="other">%1$d min</item>
+    </plurals>
+    <plurals name="ayt_clips_gallery_max_selection_header">
+        <item quantity="one">Vyberte 1 fotku alebo video</item>
+        <item quantity="other">Vyberte fotky alebo videá (najviac %1$d)</item>
+    </plurals>
+    <plurals name="barcelona_community_cards_answers_this_week">
+        <item quantity="one">%1$s nová karta ·</item>
+        <item quantity="few">%1$s nové karty ·</item>
+        <item quantity="other">%1$s nových kariet ·</item>
+    </plurals>
+    <plurals name="barcelona_community_cards_member_count_footer">
+        <item quantity="one">%1$s · %2$s člen</item>
+        <item quantity="few">%1$s · %2$s členovia</item>
+        <item quantity="other">%1$s · %2$s členov</item>
+    </plurals>
+    <plurals name="barcelona_expand_replies">
+        <item quantity="one">%1$s odpoveď</item>
+        <item quantity="other">%1$s odpovedí</item>
+    </plurals>
+    <plurals name="barcelona_live_chat_card_joined_count">
+        <item quantity="other">Pridali sa: %1$d</item>
+    </plurals>
+    <plurals name="barcelona_magic_word_recs_reply_label">
+        <item quantity="other">Odporúčanie pridané</item>
+    </plurals>
+    <plurals name="barcelona_magic_word_recs_summary">
+        <item quantity="one">%1$d odporúčanie v odpovediach:</item>
+        <item quantity="few">%1$d odporúčania v odpovediach:</item>
+        <item quantity="other">%1$d odporúčaní v odpovediach:</item>
+    </plurals>
+    <plurals name="barcelona_poll_vote_row_text">
+        <item quantity="one">%1$d hlas</item>
+        <item quantity="other">Hlasy: %1$d</item>
+    </plurals>
+    <plurals name="barcelona_post_like_count">
+        <item quantity="other">%1$s Páči sa mi to</item>
+    </plurals>
+    <plurals name="barcelona_search_topic_recent_post_count_label">
+        <item quantity="one">%1$s nedávny príspevok</item>
+        <item quantity="other">Nedávne príspevky: %1$s</item>
+    </plurals>
+    <plurals name="barcelona_serp_topic_members_label">
+        <item quantity="one">%1$s člen</item>
+        <item quantity="other">Členovia: %1$s</item>
+    </plurals>
+    <plurals name="basel_bottom_sheet_social_context_text_multiple_users">
+        <item quantity="one">&lt;b>%1$s&lt;/b> a %2$s ďalší sú na Edits</item>
+        <item quantity="other">&lt;b>%1$s&lt;/b> a ďalší (%2$s) sú na Edits</item>
+    </plurals>
+    <plurals name="basel_trimming_screen_time_ruler_second_label">
+        <item quantity="other">%1$d s</item>
+    </plurals>
+    <plurals name="basketball_score_card_points">
+        <item quantity="one">Bod</item>
+        <item quantity="other">Body</item>
+    </plurals>
+    <plurals name="batch_follow_request_confirmation">
+        <item quantity="one">%1$s žiadosť o sledovanie bola potvrdená.</item>
+        <item quantity="other">Žiadosti o sledovanie (%1$s) sa potvrdili.</item>
+    </plurals>
+    <plurals name="batch_follow_request_deleted_confirmation">
+        <item quantity="one">%1$s žiadosť o sledovanie bola odstránená.</item>
+        <item quantity="other">Žiadosti o sledovanie (%1$s) sa odstránili.</item>
+    </plurals>
+    <plurals name="batch_fr_confirmation_failed">
+        <item quantity="one">Vašu žiadosť o sledovanie sa momentálne nepodarilo potvrdiť. Skúste neskôr.</item>
+        <item quantity="other">Vaše žiadosti o sledovanie sa momentálne nepodarilo potvrdiť. Skúste neskôr.</item>
+    </plurals>
+    <plurals name="batch_fr_deletion_completed">
+        <item quantity="one">Odstránila sa 1 žiadosť o sledovanie.</item>
+        <item quantity="other">Odstránili sa žiadosti o sledovanie (%1$s).</item>
+    </plurals>
+    <plurals name="batch_fr_deletion_failed">
+        <item quantity="one">Vašu žiadosť o sledovanie sa momentálne nepodarilo odstrániť. Skúste neskôr.</item>
+        <item quantity="other">Vaše žiadosti o sledovanie sa momentálne nepodarilo odstrániť. Skúste neskôr.</item>
+    </plurals>
+    <plurals name="batch_fr_deletion_in_progress">
+        <item quantity="one">1 žiadosť o sledovanie sa odstraňuje. Môže to chvíľu trvať.</item>
+        <item quantity="other">Odstraňuje sa %1$s žiadostí o sledovanie. Môže to chvíľu trvať.</item>
+    </plurals>
+    <plurals name="batch_non_recip_follow_failed">
+        <item quantity="one">Vaša požiadavka na sledovanie tohto používateľa nebola úspešná. Skúste znova.</item>
+        <item quantity="other">Vaša požiadavka na sledovanie týchto používateľov nebola úspešná. Skúste znova.</item>
+    </plurals>
+    <plurals name="batch_non_recip_remove_failed">
+        <item quantity="one">Vaša požiadavka na odstránenie tohto sledovateľa nebola úspešná. Skúste znova.</item>
+        <item quantity="other">Vaša požiadavka na odstránenie týchto sledovateľov nebola úspešná. Skúste znova.</item>
+    </plurals>
+    <plurals name="batch_non_recip_remove_success">
+        <item quantity="one">Odstránený %1$s sledovateľ</item>
+        <item quantity="few">Odstránení %1$s sledovatelia</item>
+        <item quantity="other">Odstránených %1$s sledovateľov</item>
+    </plurals>
+    <plurals name="blend_midcard_recommended_for_x_and_n_others">
+        <item quantity="one">pre používateľa %1$s a &lt;font face=sans-serif-medium>1 ďalšieho&lt;/font></item>
+        <item quantity="other">pre používateľa %1$s a &lt;font face=sans-serif-medium>%2$s ďalších&lt;/font></item>
+    </plurals>
+    <plurals name="blend_participants_x_y_z_and_n_others">
+        <item quantity="one">&lt;b>%1$s, %2$s, %3$s&lt;/b> a &lt;b>1 ďalší &lt;/b> ste sa pridali k tomuto blendu.</item>
+        <item quantity="other">&lt;b>%1$s, %2$s, %3$s&lt;/b> a &lt;b>ďalší (%4$s)&lt;/b> ste sa pridali k tomuto blendu.</item>
+    </plurals>
+    <plurals name="blend_recommended_for_x_and_n_others">
+        <item quantity="one">Navrhované pre používateľa %1$s a &lt;font face=sans-serif-medium>1 ďalšieho&lt;/font></item>
+        <item quantity="other">Navrhované pre používateľa %1$s a &lt;font face=sans-serif-medium>%2$s ďalších&lt;/font></item>
+    </plurals>
+    <plurals name="blend_recommended_for_x_y_and_n_others">
+        <item quantity="one">Navrhované pre používateľov %1$s, %2$sa &lt;font face=sans-serif-medium>1 ďalšieho&lt;/font></item>
+        <item quantity="other">Navrhované pre používateľa %1$s, %2$s a &lt;font face=sans-serif-medium>%3$s ďalších&lt;/font></item>
+    </plurals>
+    <plurals name="blend_recommended_for_x_y_z_and_n_others">
+        <item quantity="one">Navrhované pre používateľa %1$s, %2$s, %3$s a &lt;font face=sans-serif-medium>1 ďalšieho&lt;/font></item>
+        <item quantity="other">Navrhované pre používateľa %1$s, %2$s, %3$s a &lt;font face=sans-serif-medium>%4$s ďalších&lt;/font></item>
+    </plurals>
+    <plurals name="block_x_accounts_dialog_body">
+        <item quantity="one">Vybrali ste 1 účet. Nenájde váš profil, príspevky ani príbeh na Instagrame.</item>
+        <item quantity="other">Vybrali ste %1$d účtov. Nenájdu váš profil, príspevky ani príbeh na Instagrame.</item>
+    </plurals>
+    <plurals name="block_x_accounts_dialog_primary_button">
+        <item quantity="one">Zablokovať účet</item>
+        <item quantity="other">Zablokovať účty</item>
+    </plurals>
+    <plurals name="block_x_accounts_dialog_title">
+        <item quantity="one">Zablokovať 1 účet?</item>
+        <item quantity="other">Zablokovať %1$d účtov?</item>
+    </plurals>
+    <plurals name="bloom_saved_reels_count">
+        <item quantity="one">%1$d reel</item>
+        <item quantity="other">Reely: %1$d</item>
+    </plurals>
+    <plurals name="bottom_sheet_music_note_save_count">
+        <item quantity="one">%1$d osoba si pridala túto skladbu na Spotify</item>
+        <item quantity="few">%1$d ľudia si pridali túto skladbu na Spotify</item>
+        <item quantity="other">%1$d ľudí si pridalo túto skladbu na Spotify</item>
+    </plurals>
+    <plurals name="bottom_sheet_spotify_note_save_count">
+        <item quantity="one">%1$d osoba si pridala skladby z vašej poznámky na Spotify</item>
+        <item quantity="few">%1$d ľudia si pridali skladby z vašej poznámky na Spotify</item>
+        <item quantity="other">%1$d ľudí si pridalo skladby z vašej poznámky na Spotify</item>
+    </plurals>
+    <plurals name="bugreporter_error_not_enough_characters">
+        <item quantity="one">Zadajte opis s aspoň %1$d znakom.</item>
+        <item quantity="other">Zadajte opis s dĺžkou najmenej %1$d znakov.</item>
+    </plurals>
+    <plurals name="bugreporter_error_not_enough_words">
+        <item quantity="one">Zadajte opis s dĺžkou najmenej %1$d slovo</item>
+        <item quantity="other">Zadajte opis s dĺžkou najmenej %1$d slov</item>
+    </plurals>
+    <plurals name="bulk_block_confirmation_toast">
+        <item quantity="one">Účet je zablokovaný</item>
+        <item quantity="other">Účty sú zablokované</item>
+    </plurals>
+    <plurals name="carrera_review_interests_add_topics_button">
+        <item quantity="one">Pridať %1$d tému</item>
+        <item quantity="other">Pridať témy (%1$d)</item>
+    </plurals>
+    <plurals name="ccp_feed_comments_feedback_for_consumers">
+        <item quantity="one">%1$s komentár z Facebooku</item>
+        <item quantity="other">Komentáre z Facebooku: %1$s</item>
+    </plurals>
+    <plurals name="ccp_feed_comments_feedback_for_producers">
+        <item quantity="one">Pozrite si komentáre (%1$s) z Facebooku</item>
+        <item quantity="other">Pozrite si komentár z Facebooku (%1$s)</item>
+    </plurals>
+    <plurals name="ccp_feed_likes_and_reaction_feedback_for_consumers">
+        <item quantity="one">%1$s reakcia z Facebooku</item>
+        <item quantity="other">Reakcie z Facebooku: %1$s</item>
+    </plurals>
+    <plurals name="ccp_feed_likes_and_reaction_feedback_for_producers">
+        <item quantity="one">Pozrite si %1$s reakciu z Facebooku</item>
+        <item quantity="other">Pozrite si reakcie (%1$s) z Facebooku</item>
+    </plurals>
+    <plurals name="channel_label">
+        <item quantity="one">Kanál</item>
+        <item quantity="other">Kanály</item>
+    </plurals>
+    <plurals name="channel_performance_recommended_actions_weekly_goal_completed_subtitle">
+        <item quantity="one">Tento týždeň ste splnili všetko. Vráťte sa o %1$s deň a pozrite si nové odporúčané kroky.</item>
+        <item quantity="other">Tento týždeň ste splnili všetko. Vráťte sa o %1$s d. a pozrite si nové odporúčané kroky.</item>
+    </plurals>
+    <plurals name="channels_context_line">
+        <item quantity="one">%1$s • %2$s člen</item>
+        <item quantity="few">%1$s • %2$s členovia</item>
+        <item quantity="other">%1$s • %2$s členov</item>
+    </plurals>
+    <plurals name="channels_context_line_without_type">
+        <item quantity="one">%1$s člen</item>
+        <item quantity="few">%1$s členovia</item>
+        <item quantity="other">%1$s členov</item>
+    </plurals>
+    <plurals name="chat_badge">
+        <item quantity="one">1 čet</item>
+        <item quantity="other">Cety: %1$d</item>
+    </plurals>
+    <plurals name="clips_follow_prompt_followed_by_others_you_know">
+        <item quantity="one">Sleduje to &lt;font face=sans-serif-medium>%1$s ďalší&lt;/font>, ktorého poznáte</item>
+        <item quantity="few">Sledujú to &lt;font face=sans-serif-medium>%1$s ďalší&lt;/font>, ktorých poznáte</item>
+        <item quantity="other">Sleduje to &lt;font face=sans-serif-medium>%1$s ďalších&lt;/font>, ktorých poznáte</item>
+    </plurals>
+    <plurals name="clips_follow_prompt_mutuals">
+        <item quantity="one">%1$s spoločný sledovateľ</item>
+        <item quantity="few">%1$s spoloční sledovatelia</item>
+        <item quantity="other">%1$s spoločných sledovateľov</item>
+    </plurals>
+    <plurals name="clips_hidden_products_attribution_text">
+        <item quantity="one">%1$d skrytý produkt</item>
+        <item quantity="few">%1$d skryté produkty</item>
+        <item quantity="other">%1$d skrytých produktov</item>
+    </plurals>
+    <plurals name="clips_only_preloading_suggested_fix">
+        <item quantity="one">%1$d navrhovaná oprava</item>
+        <item quantity="few">%1$d navrhované opravy</item>
+        <item quantity="other">%1$d navrhovaných opráv</item>
+    </plurals>
+    <plurals name="clips_question_sticker_response_count_text">
+        <item quantity="one">%1$d odpoveď</item>
+        <item quantity="few">%1$d odpovede</item>
+        <item quantity="other">%1$d odpovedí</item>
+    </plurals>
+    <plurals name="clips_reshare_series_episode_count">
+        <item quantity="one">%1$d epizóda</item>
+        <item quantity="few">%1$d epizódy</item>
+        <item quantity="other">%1$d epizód</item>
+    </plurals>
+    <plurals name="clips_snippets_attribution_label">
+        <item quantity="one">Element od používateľa {username1}</item>
+        <item quantity="other">Element od používateľa {username1} a {count} ďalších</item>
+    </plurals>
+    <plurals name="clips_timeline_auto_mix_clips_remaining">
+        <item quantity="one">Zostáva %1$s klip</item>
+        <item quantity="few">Zostávajú %1$s klipy</item>
+        <item quantity="other">Zostáva %1$s klipov</item>
+    </plurals>
+    <plurals name="clips_timeline_auto_mix_completed_toast">
+        <item quantity="one">Zvuk sa aktualizoval v %1$d klipe</item>
+        <item quantity="other">Zvuk sa aktualizoval v %1$d klipoch</item>
+    </plurals>
+    <plurals name="clips_timeline_auto_mix_sheet_adjust_volume">
+        <item quantity="one">Upravte hlasitosť v %1$d klipe</item>
+        <item quantity="other">Upraviť hlasitosť v %1$d klipoch</item>
+    </plurals>
+    <plurals name="clips_timeline_auto_mix_sheet_remove_noise">
+        <item quantity="one">Odstrániť šum z %1$d klipu</item>
+        <item quantity="other">Odstrániť šum z %1$d klipov</item>
+    </plurals>
+    <plurals name="clips_timeline_block_pick_count_msg">
+        <item quantity="one">Ak chcete použiť túto kombináciu, vyberte %1$d položku</item>
+        <item quantity="few">Ak chcete použiť túto kombináciu, vyberte %1$d položky</item>
+        <item quantity="other">Ak chcete použiť túto kombináciu, vyberte %1$d položiek</item>
+    </plurals>
+    <plurals name="clips_timeline_bottomsheet_suggested_fix">
+        <item quantity="one">%1$s navrhovaná oprava</item>
+        <item quantity="other">Navrhované opravy: %1$s</item>
+    </plurals>
+    <plurals name="clips_watch_full_video_view_count">
+        <item quantity="one">%1$s pozretie</item>
+        <item quantity="few">%1$s pozretia</item>
+        <item quantity="other">%1$s pozretí</item>
+    </plurals>
+    <plurals name="collaborators_and_n_others">
+        <item quantity="other">a &lt;b>ďalší (%1$s %2$s) &lt;/b></item>
+    </plurals>
+    <plurals name="collaborators_w_and_n_others">
+        <item quantity="one">%1$s a &lt;b>%2$s %3$sďalší&lt;/b></item>
+        <item quantity="other">%1$s, a &lt;b>%3$sďalší (%2$s)&lt;/b></item>
+    </plurals>
+    <plurals name="collection_post_count">
+        <item quantity="one">%1$d príspevok</item>
+        <item quantity="few">%1$d príspevky</item>
+        <item quantity="other">%1$d príspevkov</item>
+    </plurals>
+    <plurals name="comment_badge">
+        <item quantity="one">1 komentár</item>
+        <item quantity="other">Komentáre: %1$d</item>
+    </plurals>
+    <plurals name="comment_prompt_interactive_cta_reply_count">
+        <item quantity="one">%1$s odpoveď</item>
+        <item quantity="few">%1$s odpovede</item>
+        <item quantity="other">%1$s odpovedí</item>
+    </plurals>
+    <plurals name="comment_prompt_reply_count">
+        <item quantity="one">Odpovedať · %1$s odpoveď</item>
+        <item quantity="other">Odpovedať · Odpovede: %1$s</item>
+    </plurals>
+    <plurals name="commented_by_x_and_n_others">
+        <item quantity="one">%1$s a &lt;b>%2$s ďalší&lt;/b> komentovali</item>
+        <item quantity="few">%1$s a &lt;b>%2$s ďalší&lt;/b> komentovali</item>
+        <item quantity="other">%1$s a &lt;b>%2$s ďalších&lt;/b> komentovali</item>
+    </plurals>
+    <plurals name="commented_by_x_y_z_and_n_others">
+        <item quantity="one">%1$s, %2$s, %3$s a &lt;b>%4$s ďalší&lt;/b> komentovali</item>
+        <item quantity="few">%1$s, %2$s, %3$s a &lt;b>%4$s ďalší&lt;/b> komentovali</item>
+        <item quantity="other">%1$s, %2$s, %3$s a &lt;b>%4$s ďalších&lt;/b> komentovali</item>
+    </plurals>
+    <plurals name="commerce_page_free_returns_within_days">
+        <item quantity="one">&lt;b>Vrátenie zdarma&lt;/b> do %1$d dňa</item>
+        <item quantity="other">&lt;b>Bezplatné vrátenie&lt;/b> do %1$d dní</item>
+    </plurals>
+    <plurals name="commerce_page_grid_tile_color_count">
+        <item quantity="one">%1$d farba</item>
+        <item quantity="few">%1$d farby</item>
+        <item quantity="other">%1$d farieb</item>
+    </plurals>
+    <plurals name="commerce_page_merchant_follower_count">
+        <item quantity="one">· %1$s sledovateľ</item>
+        <item quantity="few">· %1$s sledovatelia</item>
+        <item quantity="other">· %1$s sledovateľov</item>
+    </plurals>
+    <plurals name="commerce_page_promo_ends_in_days">
+        <item quantity="one">Končí sa o %1$d deň</item>
+        <item quantity="other">Končí sa o %1$d dní</item>
+    </plurals>
+    <plurals name="commerce_page_reviews_count">
+        <item quantity="one">%1$d recenzia</item>
+        <item quantity="few">%1$d recenzie</item>
+        <item quantity="other">%1$d recenzií</item>
+    </plurals>
+    <plurals name="commerce_page_reviews_star_count">
+        <item quantity="one">%1$d hviezdička</item>
+        <item quantity="few">%1$d hviezdičky</item>
+        <item quantity="other">%1$d hviezdičiek</item>
+    </plurals>
+    <plurals name="commerce_page_seller_follower_count">
+        <item quantity="one">%1$s sledovateľ</item>
+        <item quantity="few">%1$s sledovatelia</item>
+        <item quantity="other">%1$s sledovateľov</item>
+    </plurals>
+    <plurals name="countdown_sticker_day">
+        <item quantity="one">deň</item>
+        <item quantity="other">dni</item>
+    </plurals>
+    <plurals name="countdown_sticker_hour">
+        <item quantity="one">hodina</item>
+        <item quantity="other">hodiny</item>
+    </plurals>
+    <plurals name="countdown_sticker_minute">
+        <item quantity="one">minúta</item>
+        <item quantity="other">minúty</item>
+    </plurals>
+    <plurals name="countdown_sticker_month">
+        <item quantity="one">mesiac</item>
+        <item quantity="other">mesiace</item>
+    </plurals>
+    <plurals name="countdown_sticker_second">
+        <item quantity="one">sekunda</item>
+        <item quantity="other">sekundy</item>
+    </plurals>
+    <plurals name="countdown_timer_days_remaining">
+        <item quantity="one">Končí sa o %1$d deň</item>
+        <item quantity="other">Končí sa o %1$d d.</item>
+    </plurals>
+    <plurals name="cutout_anything_sticker_not_saved_due_to_max_saved_limit_description">
+        <item quantity="one">Maximálny počet vlastných nálepiek, ktoré môžete uložiť, je %1$s</item>
+        <item quantity="other">Maximálny počet vlastných nálepiek, ktoré môžete uložiť, je %1$s.</item>
+    </plurals>
+    <plurals name="cutouts_multi_attribution_sheet_option">
+        <item quantity="one">Zobraziť nálepku s výrezom</item>
+        <item quantity="other">Zobraziť nálepky s výrezom</item>
+    </plurals>
+    <plurals name="desktop_browser_tasks_count">
+        <item quantity="one">%1$d úloha prehliadača</item>
+        <item quantity="other">%1$d úlohy prehliadača</item>
+    </plurals>
+    <plurals name="dialog_user_bulk_unblocked_title">
+        <item quantity="one">%1$d účet je odblokovaný</item>
+        <item quantity="few">%1$d účty sú odblokované</item>
+        <item quantity="other">%1$d účtov je odblokovaných</item>
+    </plurals>
+    <plurals name="direct_activity_indicator_seen_by_count">
+        <item quantity="other">Videli to: %1$s</item>
+    </plurals>
+    <plurals name="direct_add_member_dialog_message_without_all">
+        <item quantity="one">%1$s uvidí predošlé správy v tejto konverzácii.</item>
+        <item quantity="other">Uvidia predošlé správy v tejto konverzácii.</item>
+    </plurals>
+    <plurals name="direct_blocked_users_in_channel_title">
+        <item quantity="one">%1$d účet, ktorý ste zablokovali, je v tomto kanáli</item>
+        <item quantity="few">%1$d účty, ktoré ste zablokovali, sú v tomto kanáli</item>
+        <item quantity="other">%1$d účtov, ktoré ste zablokovali, sú v tomto kanáli</item>
+    </plurals>
+    <plurals name="direct_blocked_users_in_community_chat_title">
+        <item quantity="one">V tomto čete je niekto, koho ste zablokovali</item>
+        <item quantity="other">V tomto čete je %1$d účet, ktorý ste zablokovali</item>
+    </plurals>
+    <plurals name="direct_blocked_users_in_group_title">
+        <item quantity="one">V tomto čete je %1$d účet, ktorý ste zablokovali</item>
+        <item quantity="few">V tomto čete sú %1$d účty, ktoré ste zablokovali</item>
+        <item quantity="other">V tomto čete je %1$d účtov, ktoré ste zablokovali</item>
+    </plurals>
+    <plurals name="direct_broadcast_chats_max_collaborators_message">
+        <item quantity="one">V kanáli môžete mať naraz iba %1$d spolupracovníka.</item>
+        <item quantity="other">V kanáli môžete mať naraz iba %1$d spolupracovníkov.</item>
+    </plurals>
+    <plurals name="direct_community_chat_join_requests">
+        <item quantity="one">Žiadosť o pridanie sa do četu (%1$s)</item>
+        <item quantity="other">Žiadosti o pridanie sa do četu (%1$s)</item>
+    </plurals>
+    <plurals name="direct_community_chat_sticker_subtitle">
+        <item quantity="one">Komunitný čet • %1$s člen</item>
+        <item quantity="few">Komunitný čet • %1$s členovia</item>
+        <item quantity="other">Komunitný čet • %1$s členov</item>
+    </plurals>
+    <plurals name="direct_community_chat_waitlist">
+        <item quantity="other">Poradovník (%1$s)</item>
+    </plurals>
+    <plurals name="direct_cutout_stickers_deletion_dialog_message">
+        <item quantity="one">Odstránia sa všetky reely a príbehy, ktoré s touto nálepkou vytvorili iní ľudia. Reely a príbehy, ktoré ste vytvorili vy, sa neodstránia, no k nálepke už nebudete mať prístup a nebudete ju môcť znova používať.</item>
+        <item quantity="other">Odstránia sa všetky reely a príbehy, ktoré s týmito nálepkami vytvorili iní ľudia. Reely a príbehy, ktoré ste vytvorili vy, sa neodstránia, no k nálepkám už nebudete mať prístup a nebudete ich môcť znova používať.</item>
+    </plurals>
+    <plurals name="direct_cutout_stickers_deletion_dialog_title">
+        <item quantity="one">Chcete odstrániť %1$d nálepku?</item>
+        <item quantity="few">Chcete odstrániť %1$d nálepky?</item>
+        <item quantity="other">Chcete odstrániť %1$d nálepiek?</item>
+    </plurals>
+    <plurals name="direct_cutout_stickers_deletion_failed">
+        <item quantity="one">%1$d nálepku sa nepodarilo odstrániť. Skúste to znova.</item>
+        <item quantity="few">%1$d nálepku sa nepodarilo odstrániť. Skúste to znova.</item>
+        <item quantity="other">%1$d nálepok sa nepodarilo odstrániť. Skúste to znova.</item>
+    </plurals>
+    <plurals name="direct_delete_message_toast">
+        <item quantity="one">%1$d správa odstránená pre vás.</item>
+        <item quantity="few">%1$d správy odstránené pre vás.</item>
+        <item quantity="other">%1$d správ odstránených pre vás.</item>
+    </plurals>
+    <plurals name="direct_digest_is_active_x_hours_ago">
+        <item quantity="one">Používateľ aktívny pred 1 h</item>
+        <item quantity="other">Používateľ aktívny pred %1$d h</item>
+    </plurals>
+    <plurals name="direct_digest_is_active_x_mins_ago">
+        <item quantity="one">Aktívny/-a pred 1 min</item>
+        <item quantity="other">Používateľ aktívny pred %1$d m</item>
+    </plurals>
+    <plurals name="direct_faq_import_bottom_button_footer">
+        <item quantity="one">Vyberte najviac %1$d otázku</item>
+        <item quantity="few">Vyberte najviac %1$d otázky</item>
+        <item quantity="other">Vyberte najviac %1$d otázok</item>
+    </plurals>
+    <plurals name="direct_faq_import_max_limit_reached_message">
+        <item quantity="one">Nemôžete importovať viac než %1$d otázku</item>
+        <item quantity="few">Nemôžete importovať viac než %1$d otázky</item>
+        <item quantity="other">Nemôžete importovať viac než %1$d otázok</item>
+    </plurals>
+    <plurals name="direct_feature_limits_blocked_composer_title_days">
+        <item quantity="one">%1$s deň nemôžete posielať správy</item>
+        <item quantity="few">%1$s dni nemôžete posielať správy</item>
+        <item quantity="other">%1$s dní nemôžete posielať správy</item>
+    </plurals>
+    <plurals name="direct_feature_limits_blocked_composer_title_hours">
+        <item quantity="one">%1$s hodinu nemôžete posielať správy</item>
+        <item quantity="few">%1$s hodiny nemôžete posielať správy</item>
+        <item quantity="other">%1$s hodín nemôžete posielať správy</item>
+    </plurals>
+    <plurals name="direct_fragment_broadcast_chats_members_subtitle">
+        <item quantity="one">%1$s člen</item>
+        <item quantity="other">%1$s členov</item>
+    </plurals>
+    <plurals name="direct_frequently_asked_questions_headline_in_feed">
+        <item quantity="other">Najčastejšie otázky</item>
+    </plurals>
+    <plurals name="direct_inbox_discovery_channels_custom_snippet_social_context">
+        <item quantity="one">Pridali sa %1$s + 1 člen</item>
+        <item quantity="other">Pridali sa %1$s + %2$s členov</item>
+    </plurals>
+    <plurals name="direct_max_recipients_reached_body">
+        <item quantity="other">V skupine môže byť maximálne %1$s ľudí. Ak chcete skupinu vytvoriť, obmedzte počet ľudí na %1$s vrátane vás.</item>
+    </plurals>
+    <plurals name="direct_media_composer_send_button_description">
+        <item quantity="one">Poslať</item>
+        <item quantity="other">Poslať %1$s</item>
+    </plurals>
+    <plurals name="direct_message_pending_secondary_title">
+        <item quantity="one">Vyprší o %1$s deň</item>
+        <item quantity="other">Vyprší o %1$s d.</item>
+    </plurals>
+    <plurals name="direct_messages">
+        <item quantity="one">%1$d správa</item>
+        <item quantity="few">%1$d správy</item>
+        <item quantity="other">%1$d správ</item>
+    </plurals>
+    <plurals name="direct_notification_summary_more_messages">
+        <item quantity="one">%1$d ďalšia správa</item>
+        <item quantity="other">%1$d ďalšie správy</item>
+    </plurals>
+    <plurals name="direct_pending_group_messages_banner_expired">
+        <item quantity="one">Používateľa %1$s sme odstránili, pretože vás nezačal sledovať do 7 dní od pridania.</item>
+        <item quantity="other">Používateľov %1$s sme odstránili, pretože vás nezačali sledovať do 7 dní od pridania.</item>
+    </plurals>
+    <plurals name="direct_pending_group_messages_banner_pending">
+        <item quantity="one">Používateľ %1$s čaká. Ak vás nezačne sledovať, o 7 dní ho odstránime. Môže mu pomôcť, ak ho začnete sledovať.</item>
+        <item quantity="other">%1$s čakajú. Ak vás nezačnú sledovať, o 7 dní ich odstránime. Môže mu pomôcť, ak ich začnete sledovať.</item>
+    </plurals>
+    <plurals name="direct_pending_requests_action_bar">
+        <item quantity="one">%1$d+ žiadosť</item>
+        <item quantity="other">Žiadosti o %1$d</item>
+    </plurals>
+    <plurals name="direct_permissions_choice_delete_revamp_bottom_sheet_body">
+        <item quantity="one">Nové správy v tomto čete môžete skryť aj tak, že ich budete automaticky posielať do priečinka so skrytými žiadosťami.</item>
+        <item quantity="other">Nové správy v týchto četoch môžete skryť aj tak, že ich budete automaticky posielať do priečinka so skrytými žiadosťami.</item>
+    </plurals>
+    <plurals name="direct_permissions_choice_delete_revamp_bottom_sheet_body_spam">
+        <item quantity="one">Nové správy v tomto čete môžete skryť aj tak, že ich budete automaticky posielať do priečinka spamu.</item>
+        <item quantity="other">Nové správy v týchto četoch môžete skryť aj tak, že ich budete automaticky posielať do priečinka spamu.</item>
+    </plurals>
+    <plurals name="direct_permissions_choice_delete_revamp_bottom_sheet_title">
+        <item quantity="one">Odstrániť žiadosť o kontakt?</item>
+        <item quantity="other">Odstrániť žiadosti o kontakt?</item>
+    </plurals>
+    <plurals name="direct_permissions_choice_delete_x_chats">
+        <item quantity="one">Natrvalo odstrániť %1$d čet?</item>
+        <item quantity="few">Natrvalo odstrániť %1$d čety?</item>
+        <item quantity="other">Natrvalo odstrániť %1$d četov?</item>
+    </plurals>
+    <plurals name="direct_permissions_inviter_follower_count_with_string_parameter">
+        <item quantity="one">1 sledovateľ</item>
+        <item quantity="other">Sledovatelia: %1$s</item>
+    </plurals>
+    <plurals name="direct_poll_message_total_votes_text">
+        <item quantity="one">%1$s hlas</item>
+        <item quantity="other">Hlasy: %1$s</item>
+    </plurals>
+    <plurals name="direct_scheduled_message_bar_header">
+        <item quantity="one">%1$d naplánovaná správa</item>
+        <item quantity="few">%1$d naplánované správy</item>
+        <item quantity="other">%1$d naplánovaných správ</item>
+    </plurals>
+    <plurals name="direct_search_see_all_threads">
+        <item quantity="other">Zobraziť všetky (%1$d)</item>
+    </plurals>
+    <plurals name="direct_thread_agents_requests_title">
+        <item quantity="other">Žiadosti Muse o pridanie sa (%1$d)</item>
+    </plurals>
+    <plurals name="direct_thread_agents_section_title">
+        <item quantity="other">Agenti Muse (%1$d)</item>
+    </plurals>
+    <plurals name="direct_thread_n_new_messages">
+        <item quantity="one">%1$d nová správa</item>
+        <item quantity="few">%1$d nové správy</item>
+        <item quantity="other">%1$d nových správ</item>
+    </plurals>
+    <plurals name="direct_thread_n_unwatched_reels">
+        <item quantity="one">1 nepozretý reel</item>
+        <item quantity="other">Nepozreté reely: %1$d</item>
+    </plurals>
+    <plurals name="direct_threads">
+        <item quantity="one">1 čete</item>
+        <item quantity="other">%1$d četov</item>
+    </plurals>
+    <plurals name="direct_welcome_message_edit_character_limit_reached_error">
+        <item quantity="one">Uvítacia správa je obmedzená na 1 znak.</item>
+        <item quantity="other">Uvítacia správa je obmedzená na %1$d znakov.</item>
+    </plurals>
+    <plurals name="distribution_chart_views_text">
+        <item quantity="one">%1$s pozretie</item>
+        <item quantity="other">Pozretia: %1$s</item>
+    </plurals>
+    <plurals name="dmm_after_viewed_action_log_turn_on_message_expiration_duration_days_for_after_send_messages">
+        <item quantity="one">Nové správy zmiznú %1$d deň po odoslaní.</item>
+        <item quantity="few">Nové správy zmiznú %1$d dni po odoslaní.</item>
+        <item quantity="other">Nové správy zmiznú %1$d dní po odoslaní.</item>
+    </plurals>
+    <plurals name="dmm_after_viewed_action_log_turn_on_message_expiration_duration_days_for_after_viewed_messages">
+        <item quantity="one">Nové správy a reakcie zmiznú %1$d deň po tom, čo ich videli všetci.</item>
+        <item quantity="other">Nové správy a reakcie zmiznú %1$d dní po tom, čo ich videli všetci.</item>
+    </plurals>
+    <plurals name="dmm_after_viewed_action_log_turn_on_message_expiration_duration_hours_for_after_send_messages">
+        <item quantity="one">Nové správy zmiznú %1$d hodinu po odoslaní.</item>
+        <item quantity="few">Nové správy zmiznú %1$d hodiny po odoslaní.</item>
+        <item quantity="other">Nové správy zmiznú %1$d hodín po odoslaní.</item>
+    </plurals>
+    <plurals name="dmm_after_viewed_action_log_turn_on_message_expiration_duration_hours_for_after_viewed_messages">
+        <item quantity="one">Nové správy a reakcie zmiznú %1$d hodinu po tom, čo ich videli všetci.</item>
+        <item quantity="other">Nové správy a reakcie zmiznú %1$d hodín po tom, čo ich videli všetci.</item>
+    </plurals>
+    <plurals name="dmm_after_viewed_action_log_turn_on_message_expiration_duration_minutes_for_after_send_messages">
+        <item quantity="one">Nové správy zmiznú %1$d minútu po odoslaní.</item>
+        <item quantity="few">Nové správy zmiznú %1$d minúty po odoslaní.</item>
+        <item quantity="other">Nové správy zmiznú %1$d minút po odoslaní.</item>
+    </plurals>
+    <plurals name="dmm_after_viewed_action_log_turn_on_message_expiration_duration_minutes_for_after_viewed_messages">
+        <item quantity="one">Nové správy a reakcie zmiznú %1$d minútu po tom, ako si ich všetci pozrú.</item>
+        <item quantity="other">Nové správy a reakcie zmiznú %1$d min po tom, čo ich všetci uvidia.</item>
+    </plurals>
+    <plurals name="dmm_after_viewed_action_log_turn_on_message_expiration_duration_seconds_for_after_send_messages">
+        <item quantity="one">Nové správy zmiznú %1$d sekundu po odoslaní.</item>
+        <item quantity="few">Nové správy zmiznú %1$d sekundy po odoslaní.</item>
+        <item quantity="other">Nové správy zmiznú %1$d sekúnd po odoslaní.</item>
+    </plurals>
+    <plurals name="dmm_after_viewed_action_log_turn_on_message_expiration_duration_seconds_for_after_viewed_messages">
+        <item quantity="one">Nové správy a reakcie zmiznú %1$d sekundu po tom, čo ich všetci uvidia.</item>
+        <item quantity="other">Nové správy a reakcie zmiznú %1$d s po tom, čo ich všetci uvidia.</item>
+    </plurals>
+    <plurals name="ends_in">
+        <item quantity="other">Končí sa o %1$s</item>
+    </plurals>
+    <plurals name="ends_on">
+        <item quantity="other">Končí sa %1$s</item>
+    </plurals>
+    <plurals name="event_join_requests_banner_body">
+        <item quantity="one">%1$d žiadosť o pridanie do skupinového četu.</item>
+        <item quantity="other">Žiadosti o pridanie do tohto skupinového četu: %1$d.</item>
+    </plurals>
+    <plurals name="exo_controls_fastforward_by_amount_description">
+        <item quantity="one">Pretočiť dopredu o %d sekundu</item>
+        <item quantity="few">Pretočiť dopredu o %d sekundy</item>
+        <item quantity="many">Pretočiť dopredu o %d sekundy</item>
+        <item quantity="other">Pretočiť dopredu o %d sekúnd</item>
+    </plurals>
+    <plurals name="exo_controls_rewind_by_amount_description">
+        <item quantity="one">Pretočiť späť o %d sekundu</item>
+        <item quantity="few">Pretočiť späť o %d sekundy</item>
+        <item quantity="many">Pretočiť späť o %d sekundy</item>
+        <item quantity="other">Pretočiť späť o %d sekúnd</item>
+    </plurals>
+    <plurals name="feed_products_hidden_row">
+        <item quantity="one">%1$d produkt skrytý z tohto príspevku</item>
+        <item quantity="few">%1$d produkty skryté z tohto príspevku</item>
+        <item quantity="other">%1$d produktov skrytých z tohto príspevku</item>
+    </plurals>
+    <plurals name="feed_shopping_pill_shop_products">
+        <item quantity="one">Kúpiť produkt</item>
+        <item quantity="other">Nakupovať produkty</item>
+    </plurals>
+    <plurals name="find_similar_detected_products">
+        <item quantity="one">Zistil sa %1$d produkt</item>
+        <item quantity="other">Zistilo sa %1$d produktov</item>
+    </plurals>
+    <plurals name="follow_badge">
+        <item quantity="one">1 sledovateľ</item>
+        <item quantity="other">%1$d sledovaní</item>
+    </plurals>
+    <plurals name="follow_count">
+        <item quantity="one">1 sledovateľ</item>
+        <item quantity="other">%1$d sledovaní</item>
+    </plurals>
+    <plurals name="followed_by_x_and_n_others">
+        <item quantity="one">Sledujú to %1$s a &lt;font face=sans-serif-medium>a 1 ďalší používateľ&lt;/font></item>
+        <item quantity="other">Sledujú to %1$s a &lt;font face=sans-serif-medium>ďalší (%2$s)&lt;/font></item>
+    </plurals>
+    <plurals name="followed_by_x_plus_n">
+        <item quantity="one">Sleduje to %1$s +1</item>
+        <item quantity="other">Sleduje to %1$s +%2$s</item>
+    </plurals>
+    <plurals name="followed_by_x_plus_n_others">
+        <item quantity="one">Sleduje to používateľ %1$s&lt;font face=sans-serif-medium> a 1 ďalší &lt;/font></item>
+        <item quantity="other">Sleduje to používateľ %1$s&lt;font face=sans-serif-medium> a ďalší ( +%2$s)&lt;/font></item>
+    </plurals>
+    <plurals name="followed_by_x_y_and_n_others">
+        <item quantity="one">Sledujú to %1$s, %2$s a &lt;font face=sans-serif-medium>a 1 ďalší používateľ&lt;/font></item>
+        <item quantity="other">Sledujú to %1$s, %2$s a &lt;font face=sans-serif-medium>ďalší (%3$s)&lt;/font></item>
+    </plurals>
+    <plurals name="followed_by_x_y_z_and_n_others">
+        <item quantity="one">Sledujú to %1$s, %2$s, %3$s a &lt;font face=sans-serif-medium>1 ďalší používateľ&lt;/font></item>
+        <item quantity="other">Sledujú to %1$s, %2$s, %3$s a &lt;font face=sans-serif-medium>ďalší (%4$s)&lt;/font></item>
+    </plurals>
+    <plurals name="followers_with_count">
+        <item quantity="other">%1$s sledovateľov</item>
+    </plurals>
+    <plurals name="following_tab_limited_list_footer_text">
+        <item quantity="one">A &lt;b>%1$s ďalších&lt;/b></item>
+        <item quantity="other">A &lt;b>ďalší (%1$s)&lt;/b></item>
+    </plurals>
+    <plurals name="friend_apps_instants_new_count">
+        <item quantity="one">%1$d nová</item>
+        <item quantity="few">%1$d nové</item>
+        <item quantity="other">%1$d nových</item>
+    </plurals>
+    <plurals name="friend_apps_notes_new_count">
+        <item quantity="one">%1$d nová</item>
+        <item quantity="few">%1$d nové</item>
+        <item quantity="other">%1$d nových</item>
+    </plurals>
+    <plurals name="friend_map_event_liked_by_formatted_count">
+        <item quantity="other">Označené Páči sa mi to: %1$s</item>
+    </plurals>
+    <plurals name="friend_map_event_liked_by_username_and_others">
+        <item quantity="one">Páči sa to používateľovi %1$s a %2$s ďalšiemu</item>
+        <item quantity="other">Páči sa to používateľovi %1$s a %2$s ďalším</item>
+    </plurals>
+    <plurals name="full_screen_reel_reshare_attribution_others_label">
+        <item quantity="other">%1$s a ďalší (%2$d)</item>
+    </plurals>
+    <plurals name="gallery_formats_picker_edit_selection_n_photos">
+        <item quantity="one">%1$d fotka</item>
+        <item quantity="few">%1$d fotky</item>
+        <item quantity="other">%1$d fotiek</item>
+    </plurals>
+    <plurals name="gallery_formats_picker_edit_selection_n_photos_one_video">
+        <item quantity="one">%1$d fotka a 1 video</item>
+        <item quantity="few">%1$d fotky a 1 video</item>
+        <item quantity="other">%1$d fotiek a 1 video</item>
+    </plurals>
+    <plurals name="gallery_formats_picker_edit_selection_n_videos">
+        <item quantity="one">%1$d video</item>
+        <item quantity="few">%1$d videá</item>
+        <item quantity="other">%1$d videí</item>
+    </plurals>
+    <plurals name="gallery_formats_picker_edit_selection_one_photo_n_videos">
+        <item quantity="one">1 fotka a %1$d video</item>
+        <item quantity="few">1 fotka a %1$d videá</item>
+        <item quantity="other">1 fotka a %1$d videí</item>
+    </plurals>
+    <plurals name="gallery_reframe_replace_x_clips">
+        <item quantity="one">Nahradiť %1$d klip</item>
+        <item quantity="other">Nahradenie %1$d klipov</item>
+    </plurals>
+    <plurals name="gallery_unplayable_media_some_left_message">
+        <item quantity="one">%1$d video sa v tomto zariadení nedá upraviť, a preto sa odstránilo. Vaše ďalšie položky sa aj tak pridajú.</item>
+        <item quantity="few">%1$d videá sa v tomto zariadení nedajú upraviť, a preto sa odstránili. Vaše ďalšie položky sa aj tak pridajú.</item>
+        <item quantity="other">%1$d videí sa v tomto zariadení nedá upraviť, a preto sa odstránilo. Vaše ďalšie položky sa aj tak pridajú.</item>
+    </plurals>
+    <plurals name="game_hub_catalog_play_count">
+        <item quantity="one">%1$s prehranie</item>
+        <item quantity="other">Prehrania: %1$s</item>
+    </plurals>
+    <plurals name="game_hub_high_score">
+        <item quantity="one">Najvyššie skóre: %1$s bod</item>
+        <item quantity="other">Najvyššie skóre: %1$s bodov</item>
+    </plurals>
+    <plurals name="granted_extension_time_hours">
+        <item quantity="one">%1$d ďalšiu hodinu</item>
+        <item quantity="other">%1$d ďalších hodín</item>
+    </plurals>
+    <plurals name="granted_extension_time_minutes">
+        <item quantity="one">Ešte %1$d minúta</item>
+        <item quantity="few">Ešte %1$d minúty</item>
+        <item quantity="other">Ešte %1$d minút</item>
+    </plurals>
+    <plurals name="grid_carousel_n_photos_one_video">
+        <item quantity="one">%1$d fotka a 1 video od používateľa %2$s v riadku %3$d, stĺpci %4$d</item>
+        <item quantity="few">%1$d fotky a 1 video od používateľa %2$s v riadku %3$d, stĺpci %4$d</item>
+        <item quantity="other">%1$d fotiek a 1 video od používateľa %2$s v riadku %3$d, stĺpci %4$d</item>
+    </plurals>
+    <plurals name="grid_carousel_one_photo_n_videos">
+        <item quantity="other">1 fotka a videá (%1$d) od používateľa %2$s v riadku %3$d, stĺpci %4$d</item>
+    </plurals>
+    <plurals name="group_follower_heading">
+        <item quantity="one">%1$s sledovateľ</item>
+        <item quantity="few">%1$s sledovatelia</item>
+        <item quantity="other">%1$s sledovateľov</item>
+    </plurals>
+    <plurals name="group_link_preview_subscribers">
+        <item quantity="one">%1$d odberateľ</item>
+        <item quantity="few">%1$d odberatelia</item>
+        <item quantity="other">%1$d odberateľov</item>
+    </plurals>
+    <plurals name="hall_pass_followers_count">
+        <item quantity="one">1 sledovateľ</item>
+        <item quantity="other">Sledovatelia: %1$d</item>
+    </plurals>
+    <plurals name="hatch_agent_permission_checkout_expires_in_hours">
+        <item quantity="one">Vyprší o %1$d hodinu</item>
+        <item quantity="few">Vyprší o %1$d hodiny</item>
+        <item quantity="other">Vyprší o %1$d hodín</item>
+    </plurals>
+    <plurals name="hatch_agent_permission_checkout_expires_in_minutes">
+        <item quantity="one">Vyprší o %1$d minútu</item>
+        <item quantity="few">Vyprší o %1$d minúty</item>
+        <item quantity="other">Vyprší o %1$d minút</item>
+    </plurals>
+    <plurals name="hatch_agent_permission_composer_review">
+        <item quantity="one">%1$d úloha potrebuje kontrolu</item>
+        <item quantity="few">%1$d úlohy potrebujú kontrolu</item>
+        <item quantity="other">%1$d úloh potrebuje kontrolu</item>
+    </plurals>
+    <plurals name="hatch_agent_permission_flight_passenger_count">
+        <item quantity="one">%1$d cestujúci</item>
+        <item quantity="few">%1$d cestujúci</item>
+        <item quantity="other">%1$d cestujúcich</item>
+    </plurals>
+    <plurals name="hatch_agent_permission_pending_card_text">
+        <item quantity="one">%1$d úloha potrebuje kontrolu</item>
+        <item quantity="few">%1$d úlohy potrebujú kontrolu</item>
+        <item quantity="other">%1$d úloh potrebuje kontrolu</item>
+    </plurals>
+    <plurals name="hatch_agent_permission_shopify_item_count">
+        <item quantity="one">%1$d položka</item>
+        <item quantity="few">%1$d položky</item>
+        <item quantity="other">%1$d položiek</item>
+    </plurals>
+    <plurals name="hatch_chat_inbox_unread">
+        <item quantity="one">%1$d neprečítaná správa</item>
+        <item quantity="other">Neprečítané správy: %1$d</item>
+    </plurals>
+    <plurals name="hatch_connector_catalog_custom_count">
+        <item quantity="one">%1$d konektor</item>
+        <item quantity="other">Konektory: %1$d</item>
+    </plurals>
+    <plurals name="hatch_facepile_one_friend_and_others">
+        <item quantity="one">%1$s a %2$d ďalší sú na Muse.</item>
+        <item quantity="other">%1$s a ďalší (%2$d) sú na Muse.</item>
+    </plurals>
+    <plurals name="hatch_facepile_three_friends_and_others">
+        <item quantity="one">%1$s, %2$s, %3$s a %4$d ďalší sú na Muse.</item>
+        <item quantity="other">%1$s, %2$s, %3$s a ďalší (%4$d) sú na Muse.</item>
+    </plurals>
+    <plurals name="hatch_facepile_two_friends_and_others">
+        <item quantity="one">%1$s, %2$s a %3$d ďalší sú na Muse.</item>
+        <item quantity="other">%1$s, %2$s a ďalší (%3$d) sú na Muse.</item>
+    </plurals>
+    <plurals name="hatch_flight_details_carry_on_bags">
+        <item quantity="one">%1$d príručná batožina</item>
+        <item quantity="few">%1$d príručné batožiny</item>
+        <item quantity="other">%1$d príručných batožín</item>
+    </plurals>
+    <plurals name="hatch_flight_details_checked_bags">
+        <item quantity="one">%1$d odbavená batožina</item>
+        <item quantity="few">%1$d odbavené batožiny</item>
+        <item quantity="other">%1$d odbavených batožín</item>
+    </plurals>
+    <plurals name="hatch_flight_stops">
+        <item quantity="one">%1$d zastavenie</item>
+        <item quantity="other">%1$d zastavení</item>
+    </plurals>
+    <plurals name="hatch_generic_list_flight_stops">
+        <item quantity="one">%1$d zastavenie</item>
+        <item quantity="few">%1$d zastavenia</item>
+        <item quantity="other">%1$d zastavení</item>
+    </plurals>
+    <plurals name="hatch_image_options_multi_selection_message">
+        <item quantity="one">Možnosť %1$s</item>
+        <item quantity="other">Možnosti %1$s</item>
+    </plurals>
+    <plurals name="hatch_image_options_use_images">
+        <item quantity="one">Použiť %1$d obrázok</item>
+        <item quantity="few">Použiť %1$d obrázky</item>
+        <item quantity="other">Použiť %1$d obrázkov</item>
+    </plurals>
+    <plurals name="hatch_pdp_returns_free_for_days">
+        <item quantity="one">Vrátenie tovaru zdarma do %1$d dňa</item>
+        <item quantity="other">Vrátenie zdarma do %1$d dní</item>
+    </plurals>
+    <plurals name="hatch_pdp_returns_window">
+        <item quantity="other">%1$d-dňové vrátenie</item>
+    </plurals>
+    <plurals name="hatch_permission_expiry_hours">
+        <item quantity="one">Platnosť dočasnej karty vyprší o %1$d hodinu</item>
+        <item quantity="other">Platnosť dočasnej karty vyprší o %1$d h</item>
+    </plurals>
+    <plurals name="hatch_product_items_count">
+        <item quantity="one">%1$d položiek</item>
+        <item quantity="other">Položky: %1$d</item>
+    </plurals>
+    <plurals name="hatch_shopping_cart_item_count">
+        <item quantity="other">%1$d položka</item>
+    </plurals>
+    <plurals name="highlight_unseen_count">
+        <item quantity="one">1 nový výber</item>
+        <item quantity="other">Nové výbery: %1$d</item>
+    </plurals>
+    <plurals name="highlight_update_text">
+        <item quantity="one">Pridalo sa do výberu</item>
+        <item quantity="other">Pridané do výberu</item>
+    </plurals>
+    <plurals name="horizontal_notification_text">
+        <item quantity="one">%1$d upozornenie</item>
+        <item quantity="other">Upozornenia: %1$d</item>
+    </plurals>
+    <plurals name="igd_inbox_thread_batch_deletion_snack_bar_message">
+        <item quantity="one">Čet sa odstránil.</item>
+        <item quantity="other">Čety sa odstránili.</item>
+    </plurals>
+    <plurals name="igds_carousel_dot_position">
+        <item quantity="other">Strana %1$d z %2$d</item>
+    </plurals>
+    <plurals name="iglive_audience_mode_close_friends_edit_option_close_friends_added">
+        <item quantity="one">%1$d osoba</item>
+        <item quantity="few">%1$d ľudia</item>
+        <item quantity="other">%1$d ľudí</item>
+    </plurals>
+    <plurals name="iglive_chain_preview_main_text_with_guest">
+        <item quantity="one">%1$s a 1 ďalší vysielajú naživo</item>
+        <item quantity="other">%1$s a ďalší (%2$d) vysielajú naživo</item>
+    </plurals>
+    <plurals name="iglive_chain_preview_whos_watching_text">
+        <item quantity="one">%1$d osoba pozerá</item>
+        <item quantity="other">Ľudia, ktorí to pozerajú: %1$d</item>
+    </plurals>
+    <plurals name="iglive_gift_goal_gift_price">
+        <item quantity="one">%1$d hviezdička</item>
+        <item quantity="few">%1$d hviezdičky</item>
+        <item quantity="other">%1$d hviezdičiek</item>
+    </plurals>
+    <plurals name="iglive_leaderboard_facepile_description">
+        <item quantity="one">%1$s človek to pozerá</item>
+        <item quantity="few">%1$s ľudia to pozerajú</item>
+        <item quantity="other">%1$s ľudí to pozerá</item>
+    </plurals>
+    <plurals name="iglive_presence_text">
+        <item quantity="one">%1$d práve aktívny sledovateľ</item>
+        <item quantity="few">%1$d práve aktívni sledovatelia</item>
+        <item quantity="other">%1$d práve aktívnych sledovateľov</item>
+    </plurals>
+    <plurals name="impression_count">
+        <item quantity="one">1 impresia</item>
+        <item quantity="other">Impresie: %1$d</item>
+    </plurals>
+    <plurals name="inbox_folder_request_thread_move_dialog_title">
+        <item quantity="one">Presunúť správy od používateľa %1$s do priečinka:</item>
+        <item quantity="other">Presunúť správy zo skupiny do:</item>
+    </plurals>
+    <plurals name="insights_hidden_products_body">
+        <item quantity="one">Tento produkt sa skryl, pretože sa vo vašom obsahu nezobrazuje. Nabudúce pridajte iba tie produkty, ktoré vystavujete, aby ľudia mohli ťuknutím nakupovať. %1$s</item>
+        <item quantity="other">Tieto produkty sa skryli, pretože sa vo vašom obsahu nezobrazujú. Nabudúce pridajte iba tie, ktoré vystavujete, aby ľudia mohli ťuknutím nakupovať. %1$s</item>
+    </plurals>
+    <plurals name="insights_hidden_products_title">
+        <item quantity="one">Skontrolujte produkt, ktorý sa skryl</item>
+        <item quantity="other">Skontrolujte produkty, ktoré boli skryté</item>
+    </plurals>
+    <plurals name="lead_ad_otp_screen_code_resend_countdown">
+        <item quantity="one">Je potrebné počkať 1 sekundu, než bude možné poslať nový kód.</item>
+        <item quantity="other">Je potrebné počkať %1$d s, než bude možné poslať nový kód.</item>
+    </plurals>
+    <plurals name="lead_ad_post_submission_otp_screen_code_resend_countdown">
+        <item quantity="one">Nedostali ste kód? Po 1 sekunde si ho môžete nechať poslať znova.</item>
+        <item quantity="other">Nedostali ste kód? Po %1$d sekundách si ho môžete nechať poslať znova.</item>
+    </plurals>
+    <plurals name="lead_ad_whatsapp_otp_screen_code_resend_countdown">
+        <item quantity="one">Nedostali ste kód? Po sekunde si ho môžete nechať poslať znova alebo si môžete vybrať iný spôsob overenia.</item>
+        <item quantity="other">Nedostali ste kód? Po %1$d sekundách si ho môžete nechať poslať znova alebo si môžete vybrať iný spôsob overenia.</item>
+    </plurals>
+    <plurals name="lead_ads_multi_submit_continue_with_businesses_button">
+        <item quantity="one">Pokračovať s %1$d firmou</item>
+        <item quantity="other">Pokračovať s %1$d firmami</item>
+    </plurals>
+    <plurals name="lead_gen_consumer_form_discard_confirmation_steps_left">
+        <item quantity="one">Na dokončenie zostáva ešte %1$d krok</item>
+        <item quantity="other">Ostávajúci krok do konca: %1$d</item>
+    </plurals>
+    <plurals name="like_badge">
+        <item quantity="one">1 Páči sa mi to</item>
+        <item quantity="other">%1$d Páči sa mi to</item>
+    </plurals>
+    <plurals name="like_count">
+        <item quantity="one">1 Páči sa mi to</item>
+        <item quantity="other">%1$d Páči sa mi to</item>
+    </plurals>
+    <plurals name="liked_by_x_and_n_others">
+        <item quantity="one">%1$s a &lt;font face=sans-serif-medium>1 ďalší&lt;/font> to označili Páči sa mi to</item>
+        <item quantity="other">%1$s a &lt;font face=sans-serif-medium>ďalší (%2$s)&lt;/font> to označili Páči sa mi to</item>
+    </plurals>
+    <plurals name="liked_by_x_plus_n">
+        <item quantity="one">Páčilo sa to používateľovi %1$s +1</item>
+        <item quantity="other">Páčilo sa to používateľovi %1$s +%2$s</item>
+    </plurals>
+    <plurals name="liked_by_x_y_and_n_others">
+        <item quantity="one">%1$s, %2$s a &lt;font face=sans-serif-medium>1 ďalší&lt;/font> to označili Páči sa mi to</item>
+        <item quantity="other">%1$s, %2$s a &lt;font face=sans-serif-medium>ďalší (%3$s)&lt;/font> to označili Páči sa mi to</item>
+    </plurals>
+    <plurals name="liked_by_x_y_z_and_n_others">
+        <item quantity="one">%1$s, %2$s, %3$s a &lt;font face=sans-serif-medium>1 ďalší&lt;/font> to označili Páči sa mi to</item>
+        <item quantity="other">%1$s, %2$s, %3$s a &lt;font face=sans-serif-medium>ďalší (%4$s)&lt;/font> to označili Páči sa mi to</item>
+    </plurals>
+    <plurals name="limits_plus_reminder_day_unit">
+        <item quantity="one">deň</item>
+        <item quantity="other">dni</item>
+    </plurals>
+    <plurals name="limits_plus_reminder_week_unit">
+        <item quantity="one">týždeň</item>
+        <item quantity="other">týždne</item>
+    </plurals>
+    <plurals name="limits_plus_when_row_subtext_day">
+        <item quantity="one">O 1 deň</item>
+        <item quantity="other">O %1$d d.</item>
+    </plurals>
+    <plurals name="limits_plus_when_row_subtext_week">
+        <item quantity="one">O 1 týždeň</item>
+        <item quantity="other">O %1$d týžd.</item>
+    </plurals>
+    <plurals name="live_in_reels_watching_now_social_context">
+        <item quantity="few">%1$s teraz pozerajú</item>
+        <item quantity="other">%1$s teraz pozerá</item>
+    </plurals>
+    <plurals name="live_preview_in_reels_viewer_count_social_context">
+        <item quantity="one">Momentálne pozerá %1$s človek</item>
+        <item quantity="few">Momentálne pozerajú %1$s ľudia</item>
+        <item quantity="other">Momentálne pozerá %1$s ľudí</item>
+    </plurals>
+    <plurals name="live_question_like_count">
+        <item quantity="one">1 Páči sa mi to</item>
+        <item quantity="other">%1$d Páči sa mi to</item>
+    </plurals>
+    <plurals name="live_serp_tile_viewer_description">
+        <item quantity="one">%1$s, %2$d divák</item>
+        <item quantity="few">%1$s, %2$d diváci</item>
+        <item quantity="other">%1$s, %2$d divákov</item>
+    </plurals>
+    <plurals name="location_list_title">
+        <item quantity="other">%1$d miest</item>
+    </plurals>
+    <plurals name="longform_upload_failed_reels_unavailable">
+        <item quantity="one">%1$d reel sa nepodarilo pridať.</item>
+        <item quantity="other">%1$d reely sa nepodarilo pridať.</item>
+    </plurals>
+    <plurals name="longform_upload_posted_reels_linked">
+        <item quantity="one">%1$d zdieľaný reel</item>
+        <item quantity="few">%1$d zdieľané reely</item>
+        <item quantity="other">%1$d zdieľaných reelov</item>
+    </plurals>
+    <plurals name="longform_upload_uploading_video_with_reels">
+        <item quantity="one">Nahrávajú sa vaše video a %1$d reel</item>
+        <item quantity="other">Nahrávajú sa vaše video a %1$d reelov</item>
+    </plurals>
+    <plurals name="loot_canvas_item_detail_added_by_friends">
+        <item quantity="one">Pridal %1$d priateľ</item>
+        <item quantity="few">Pridali%1$d priatelia</item>
+        <item quantity="other">Pridalo%1$d priateľov</item>
+    </plurals>
+    <plurals name="loot_inventory_added_by_count">
+        <item quantity="one">Pridal %1$d človek</item>
+        <item quantity="few">Pridali %1$d ľudia</item>
+        <item quantity="other">Pridalo %1$d ľudí</item>
+    </plurals>
+    <plurals name="madrid_connections_follow_all">
+        <item quantity="other">Sledovať všetkých (%1$d)</item>
+    </plurals>
+    <plurals name="madrid_connections_follow_selected">
+        <item quantity="other">Sledovať (%1$d)</item>
+    </plurals>
+    <plurals name="madrid_ig_request_mutual_connections_count">
+        <item quantity="one">%1$d spoločný kontakt</item>
+        <item quantity="few">%1$d spoločné kontakty</item>
+        <item quantity="other">%1$d spoločných kontaktov</item>
+    </plurals>
+    <plurals name="madrid_ig_request_mutual_followers_count">
+        <item quantity="one">%1$d spoločný sledovateľ</item>
+        <item quantity="other">Spoloční sledovatelia: %1$d</item>
+    </plurals>
+    <plurals name="madrid_ig_request_mutual_followers_with_name">
+        <item quantity="one">Používateľ %1$s a %2$d ďalší</item>
+        <item quantity="other">Používateľ %1$s a ďalší (%2$d)</item>
+    </plurals>
+    <plurals name="media_event_sheet_liked_by_count">
+        <item quantity="one">%1$s človek</item>
+        <item quantity="few">%1$s ľudia</item>
+        <item quantity="other">%1$s ľudí</item>
+    </plurals>
+    <plurals name="media_event_sheet_liked_by_username_and_others">
+        <item quantity="one">%1$s a %2$s ďalší</item>
+        <item quantity="few">%1$s a %2$s ďalší</item>
+        <item quantity="other">%1$s a %2$s ďalších</item>
+    </plurals>
+    <plurals name="meta_one_edit_link_time_remaining">
+        <item quantity="one">Meta One · Na úpravu máte ešte %1$d minútu</item>
+        <item quantity="few">Meta One · Na úpravu máte ešte %1$d minúty</item>
+        <item quantity="other">Meta One · Na úpravu máte ešte %1$d minút</item>
+    </plurals>
+    <plurals name="meta_one_upgrade_dialog_current_links">
+        <item quantity="one">%1$d odkaz</item>
+        <item quantity="other">%1$d odkazov</item>
+    </plurals>
+    <plurals name="meta_one_upgrade_dialog_more_links">
+        <item quantity="one">%1$d ďalší odkaz</item>
+        <item quantity="few">%1$d ďalšie odkazy</item>
+        <item quantity="other">%1$d ďalších odkazov</item>
+    </plurals>
+    <plurals name="meta_verified_edit_link_time_remaining">
+        <item quantity="few">Na úpravu zostávajú %1$d min.</item>
+        <item quantity="other">Na úpravu zostáva %1$d min.</item>
+    </plurals>
+    <plurals name="moonshot_camera_new_instants_count">
+        <item quantity="one">%1$d nová</item>
+        <item quantity="few">%1$d nové</item>
+        <item quantity="other">%1$d nových</item>
+    </plurals>
+    <plurals name="msys_add_friend_banner_subtitle">
+        <item quantity="one">%1$d spoločný priateľ</item>
+        <item quantity="other">Spoloční priatelia (%1$d)</item>
+    </plurals>
+    <plurals name="msys_ds_4xu0wn">
+        <item quantity="one">Používateľ poslal %1$d fotku</item>
+        <item quantity="few">Používateľ poslal %1$d fotky</item>
+        <item quantity="other">Používateľ poslal %1$d fotiek</item>
+    </plurals>
+    <plurals name="msys_ds_FqxrU">
+        <item quantity="one">%1$d nový priateľ</item>
+        <item quantity="other">Noví priatelia: %1$d</item>
+    </plurals>
+    <plurals name="msys_ds_Tey2G">
+        <item quantity="one">Používateľ %1$s poslal %2$d fotku</item>
+        <item quantity="few">Používateľ %1$s poslal %2$d fotky</item>
+        <item quantity="other">Používateľ %1$s poslal %2$d fotiek</item>
+    </plurals>
+    <plurals name="msys_ds_l81ip">
+        <item quantity="one">Poslali ste %1$d fotku</item>
+        <item quantity="few">Poslali ste %1$d fotky</item>
+        <item quantity="other">Poslali ste %1$d fotiek</item>
+    </plurals>
+    <plurals name="msys_ds_lceem">
+        <item quantity="one">Používateľ %1$s poslal %2$d fotku.</item>
+        <item quantity="few">Používateľ %1$s poslal %2$d fotky.</item>
+        <item quantity="other">Používateľ %1$s poslal %2$d fotiek.</item>
+    </plurals>
+    <plurals name="msys_frx_report_confirmation_title_multiple_participants">
+        <item quantity="one">Nahlásiť čet s používateľmi %1$s, %2$s a %3$d ďalším?</item>
+        <item quantity="other">Nahlásiť čet s používateľmi %1$s, %2$s a %3$d ďalšími?</item>
+    </plurals>
+    <plurals name="msys_gcu_countdown_banner_duration_in_days">
+        <item quantity="one">o %1$d deň</item>
+        <item quantity="other">o %1$d d.</item>
+    </plurals>
+    <plurals name="msys_gcu_countdown_banner_duration_in_hours">
+        <item quantity="one">o %1$d hodinu</item>
+        <item quantity="other">o %1$d hod.</item>
+    </plurals>
+    <plurals name="msys_group_invite_unconnected_members_context_line">
+        <item quantity="one">Nepripojili ste sa k %1$d členovi</item>
+        <item quantity="other">Nepripojili ste sa k %1$d členom</item>
+    </plurals>
+    <plurals name="msys_homebase_authorize_newly_enabled_admin_message">
+        <item quantity="one">Používateľ %1$s vytvoril pre tento čet domovskú základňu. Nasledujúca %2$d správa sa bude zdieľať s AI na vytváranie podujatí a úloh.</item>
+        <item quantity="other">Používateľ %1$s vytvoril pre tento čet domovskú základňu. Nasledujúce správy (%2$d) sa budú zdieľať s AI na vytváranie podujatí a úloh.</item>
+    </plurals>
+    <plurals name="msys_homebase_authorize_reauthorized_admin_message">
+        <item quantity="one">Používateľ %1$s obnovil zdieľanie správ domovskej AI pre nasledujúcu %2$d správu v tomto čete.</item>
+        <item quantity="other">Používateľ %1$s obnovil zdieľanie správ domovskej AI pre nasledujúce správy (%2$d) v tomto čete.</item>
+    </plurals>
+    <plurals name="msys_homebase_daily_summary_n_months">
+        <item quantity="one">%1$d mesiac</item>
+        <item quantity="few">%1$d mesiace</item>
+        <item quantity="other">%1$d mesiacov</item>
+    </plurals>
+    <plurals name="msys_homebase_daily_summary_n_weeks">
+        <item quantity="one">%1$d týždeň</item>
+        <item quantity="few">%1$d týždne</item>
+        <item quantity="other">%1$d týždňov</item>
+    </plurals>
+    <plurals name="msys_homebase_local_authorize_newly_enabled_admin_message">
+        <item quantity="one">Vytvorili ste domovskú základňu pre tento čet. Nasledujúca %1$d správa sa bude zdieľať s AI na vytváranie podujatí a úloh.</item>
+        <item quantity="other">Vytvorili ste domovskú základňu pre tento čet. Nasledujúce správy (%1$d) sa budú zdieľať s AI na vytváranie podujatí a úloh.</item>
+    </plurals>
+    <plurals name="msys_homebase_local_authorize_reauthorized_admin_message">
+        <item quantity="one">Obnovili ste zdieľanie správ domovskej AI pre nasledujúcu %1$d správu v tomto čete.</item>
+        <item quantity="other">Obnovili ste zdieľanie správ domovskej AI pre nasledujúce správy (%1$d) v tomto čete.</item>
+    </plurals>
+    <plurals name="msys_jewel_aggregate_message_request_body">
+        <item quantity="one">Máte %1$d novú žiadosť o kontakt</item>
+        <item quantity="few">Máte %1$d nové žiadosti o kontakt</item>
+        <item quantity="other">Máte %1$d nových žiadostí o kontakt</item>
+    </plurals>
+    <plurals name="msys_local_user_added_many_participants_to_group">
+        <item quantity="one">Do skupiny ste pridali používateľa %1$s a %2$d ďalšieho.</item>
+        <item quantity="other">Do skupiny ste pridali používateľa %1$s a %2$d ďalších.</item>
+    </plurals>
+    <plurals name="msys_local_user_removed_many_patricipants_from_group">
+        <item quantity="one">Zo skupiny ste odstránili používateľa %1$s a %2$d ďalšieho.</item>
+        <item quantity="few">Zo skupiny ste odstránili používateľa %1$s a %2$d ďalších</item>
+        <item quantity="other">Zo skupiny ste odstránili používateľa %1$s a %2$d ďalších.</item>
+    </plurals>
+    <plurals name="msys_lsrtc__call__unnamed_raised_hands">
+        <item quantity="one">%1$d zodvihol ruku</item>
+        <item quantity="other">%1$d zodvihli ruky</item>
+    </plurals>
+    <plurals name="msys_lsrtc__rooms__pending_join_requests">
+        <item quantity="one">%1$d osoba čaká na pridanie</item>
+        <item quantity="other">%1$d ľudia čakajú na pridanie</item>
+    </plurals>
+    <plurals name="msys_magic_word_changed_by_theme_multiple">
+        <item quantity="one">%1$d slovný efekt z témy %2$s bol pridaný %3$s</item>
+        <item quantity="few">%1$d slovné efekty z témy %2$s boli pridané %3$s</item>
+        <item quantity="other">%1$d slovných efektov z témy %2$s bolo pridaných %3$s</item>
+    </plurals>
+    <plurals name="msys_magic_word_changed_with_adding_and_removing_by_local_user">
+        <item quantity="one">Nastavili ste %1$d slovný efekt.</item>
+        <item quantity="few">Nastavili ste %1$d slovné efekty.</item>
+        <item quantity="other">Nastavili ste %1$d slovných efektov.</item>
+    </plurals>
+    <plurals name="msys_magic_word_changed_with_adding_and_removing_by_other_user">
+        <item quantity="one">Používateľ %1$s zmenil %2$d slovný efekt.</item>
+        <item quantity="few">Používateľ %1$s zmenil %2$d slovné efekty.</item>
+        <item quantity="other">Používateľ %1$s zmenil %2$d slovných efektov.</item>
+    </plurals>
+    <plurals name="msys_magic_word_changed_with_multiple_adding_by_local_user">
+        <item quantity="one">Nastavili ste %1$d slovný efekt %2$s</item>
+        <item quantity="few">Nastavili ste %1$d slovné efekty %2$s</item>
+        <item quantity="other">Nastavili ste %1$d slovných efektov %2$s</item>
+    </plurals>
+    <plurals name="msys_magic_word_changed_with_multiple_adding_by_other_user">
+        <item quantity="one">Používateľ %1$s nastavil %2$d slovný efekt %3$s</item>
+        <item quantity="few">Používateľ %1$s nastavil %2$d slovné efekty %3$s</item>
+        <item quantity="other">Používateľ %1$s nastavil %2$d slovných efektov %3$s</item>
+    </plurals>
+    <plurals name="msys_magic_word_changed_with_multiple_removing_by_local_user">
+        <item quantity="one">Odstránili ste %1$d slovný efekt.</item>
+        <item quantity="few">Odstránili ste %1$d slovné efekty.</item>
+        <item quantity="other">Odstránili ste %1$d slovných efektov.</item>
+    </plurals>
+    <plurals name="msys_magic_word_changed_with_multiple_removing_by_other_user">
+        <item quantity="one">Používateľ %1$s odstránil %2$d slovný efekt.</item>
+        <item quantity="few">Používateľ %1$s odstránil %2$d slovné efekty.</item>
+        <item quantity="other">Používateľ %1$s odstránil %2$d slovných efektov.</item>
+    </plurals>
+    <plurals name="msys_n_days">
+        <item quantity="one">%1$d deň</item>
+        <item quantity="few">%1$d dni</item>
+        <item quantity="other">%1$d dní</item>
+    </plurals>
+    <plurals name="msys_n_hours">
+        <item quantity="other">%1$d h</item>
+    </plurals>
+    <plurals name="msys_n_minutes">
+        <item quantity="one">%1$d minúta</item>
+        <item quantity="few">%1$d minúty</item>
+        <item quantity="other">%1$d minút</item>
+    </plurals>
+    <plurals name="msys_n_seconds">
+        <item quantity="other">%1$d s</item>
+    </plurals>
+    <plurals name="msys_notification_n_days_ago">
+        <item quantity="one">Pred %1$d dňom</item>
+        <item quantity="other">Pred %1$d dňami</item>
+    </plurals>
+    <plurals name="msys_notification_n_hours_ago">
+        <item quantity="one">Pred %1$d hodinou</item>
+        <item quantity="other">Pred %1$d hodinami</item>
+    </plurals>
+    <plurals name="msys_notification_n_minutes_ago">
+        <item quantity="one">Pred %1$d minútou</item>
+        <item quantity="other">Pred %1$d minútami</item>
+    </plurals>
+    <plurals name="msys_notification_n_seconds_ago">
+        <item quantity="one">Pred %1$d sekundou</item>
+        <item quantity="other">Pred %1$d sekundami</item>
+    </plurals>
+    <plurals name="msys_participant_added_local_user_and_many_participants_to_group">
+        <item quantity="one">Používateľ %1$s pridal vás a %2$d ďalšieho používateľa do skupiny.</item>
+        <item quantity="other">Používateľ %1$s pridal vás a %2$d ďalších používateľov do skupiny.</item>
+    </plurals>
+    <plurals name="msys_participant_added_many_other_participants_to_group">
+        <item quantity="one">Používateľ %1$s pridal do skupiny používateľa %2$s a %3$d ďalšieho používateľa.</item>
+        <item quantity="other">Používateľ %1$s pridal do skupiny používateľa %2$s a %3$d ďalších používateľov.</item>
+    </plurals>
+    <plurals name="msys_participant_removed_local_user_and_many_users_from_group">
+        <item quantity="one">Používateľ %1$s odstránil vás a %2$d ďalšieho používateľa zo skupiny.</item>
+        <item quantity="other">Používateľ %1$s odobral vás a %2$d ďalších používateľov zo skupiny.</item>
+    </plurals>
+    <plurals name="msys_participant_removed_many_other_participants_from_group">
+        <item quantity="one">Používateľ %1$s odstránil používateľa %2$s a %3$d ďalšieho zo skupiny.</item>
+        <item quantity="other">Používateľ %1$s odstránil používateľa %2$s a %3$d ďalších zo skupiny.</item>
+    </plurals>
+    <plurals name="msys_people_will_see_chat_history">
+        <item quantity="one">Táto osoba bude môcť vidieť históriu četu</item>
+        <item quantity="other">Títo ľudia budú môcť vidieť históriu četu</item>
+    </plurals>
+    <plurals name="msys_pinned_banner_storytelling_prompt_count">
+        <item quantity="one">%1$d výzva</item>
+        <item quantity="other">Výzvy: %1$d</item>
+    </plurals>
+    <plurals name="msys_pinned_banner_storytelling_response_count">
+        <item quantity="one">%1$d odpoveď</item>
+        <item quantity="other">Odpovede: %1$d</item>
+    </plurals>
+    <plurals name="msys_shared_album_local_user_added_to_album">
+        <item quantity="one">Pridali ste %1$d položku do albumu %2$s.</item>
+        <item quantity="other">Pridali ste položky (%1$d) do albumu %2$s.</item>
+    </plurals>
+    <plurals name="msys_shared_album_local_user_removed_album_content">
+        <item quantity="one">Odstránili ste %1$d položku z albumu %2$s.</item>
+        <item quantity="few">Odstránili ste %1$d položky z albumu %2$s.</item>
+        <item quantity="other">Odstránili ste %1$d položiek z albumu %2$s.</item>
+    </plurals>
+    <plurals name="msys_shared_album_participant_added_to_album">
+        <item quantity="one">Používateľ %1$s pridal %2$d položku do albumu %3$s.</item>
+        <item quantity="other">Používateľ %1$s pridal položky (%2$d) do albumu %3$s.</item>
+    </plurals>
+    <plurals name="msys_shared_album_participant_removed_album_content">
+        <item quantity="one">Používateľ %1$s odstránil z albumu %3$s %2$d položku.</item>
+        <item quantity="other">Používateľ %1$s odstránil z albumu %3$s niekoľko položiek (%2$d).</item>
+    </plurals>
+    <plurals name="msys_unknown_user_add_local_user_and_many_participants_to_group">
+        <item quantity="one">Vy a %1$d ďalší ste boli pridaní do skupiny.</item>
+        <item quantity="few">Vy a %1$d ďalší ste boli pridaní do skupiny.</item>
+        <item quantity="other">Vy a %1$d ďalších ste boli pridaní do skupiny.</item>
+    </plurals>
+    <plurals name="msys_unknown_user_added_many_participants_to_group">
+        <item quantity="one">Používateľ %1$s a %2$d ďalší boli pridaní do skupiny.</item>
+        <item quantity="few">Používateľ %1$s a %2$d ďalší boli pridaní do skupiny.</item>
+        <item quantity="other">Používateľ %1$s a %2$d ďalších bolo pridaných do skupiny.</item>
+    </plurals>
+    <plurals name="msys_unknown_user_removed_local_user_and_many_participants_from_group">
+        <item quantity="one">Vy a %1$d ďalší používateľ ste boli odstránení zo skupiny.</item>
+        <item quantity="few">Vy a %1$d ďalší používatelia ste boli odstránení zo skupiny.</item>
+        <item quantity="other">Vy a %1$d ďalších používateľov bolo odstránených zo skupiny.</item>
+    </plurals>
+    <plurals name="msys_unknown_user_removed_many_participants_from_group">
+        <item quantity="one">Používateľ %1$s a %2$d ďalší používateľ boli odstránení zo skupiny.</item>
+        <item quantity="few">Používateľ %1$s a %2$d ďalší používatelia boli odstránení zo skupiny.</item>
+        <item quantity="other">Používateľ %1$s a %2$d ďalších používateľov bolo odstránených zo skupiny.</item>
+    </plurals>
+    <plurals name="msys_you_added_people">
+        <item quantity="one">Pridali ste %1$d osobu</item>
+        <item quantity="other">Pridali ste %1$d ľudí</item>
+    </plurals>
+    <plurals name="msys_you_added_people_with_names">
+        <item quantity="one">Pridali ste používateľov %1$s, %2$s a ďalšiu osobu</item>
+        <item quantity="other">Pridali ste používateľov %1$s, %2$s a %3$d ďalších ľudí</item>
+    </plurals>
+    <plurals name="msys_you_sent_photos">
+        <item quantity="one">Poslali ste %1$d fotku.</item>
+        <item quantity="few">Poslali ste %1$d fotky.</item>
+        <item quantity="other">Poslali ste %1$d fotiek.</item>
+    </plurals>
+    <plurals name="multi_author_story_view_count_nux_photo_title_plural">
+        <item quantity="one">Vaša fotka je v príbehu používateľa %1$s a jednom ďalšom.</item>
+        <item quantity="other">Vaša fotka je v príbehu používateľa %1$s a %2$s ďalších.</item>
+    </plurals>
+    <plurals name="multi_author_story_view_count_nux_video_title_plural">
+        <item quantity="one">Vaše video je v príbehu používateľa %1$s a jednom ďalšom.</item>
+        <item quantity="other">Vaše video je v príbehu používateľa %1$s a %2$s ďalších.</item>
+    </plurals>
+    <plurals name="multi_effects_with_title_styled">
+        <item quantity="one">&lt;b>%1$s&lt;/b> a %3$s ďalší efekt</item>
+        <item quantity="other">&lt;b>%1$s&lt;/b> a ďalšie efekty (%3$s)</item>
+    </plurals>
+    <plurals name="multi_select_count">
+        <item quantity="other">Vybraté: %1$d</item>
+    </plurals>
+    <plurals name="multi_select_dialog_delete_channel_title">
+        <item quantity="one">Odstrániť %1$d kanál?</item>
+        <item quantity="other">Odstrániť %1$d kanálov?</item>
+    </plurals>
+    <plurals name="multi_select_dialog_delete_chat_title">
+        <item quantity="one">Odstrániť %1$d čet?</item>
+        <item quantity="few">Odstrániť %1$d čety?</item>
+        <item quantity="other">Odstrániť %1$d četov?</item>
+    </plurals>
+    <plurals name="multi_select_footer_button_accept">
+        <item quantity="other">Prijať (%1$d)</item>
+    </plurals>
+    <plurals name="multi_select_footer_button_delete">
+        <item quantity="other">Odstrániť (%1$d)</item>
+    </plurals>
+    <plurals name="multi_select_footer_button_folder_general">
+        <item quantity="other">Všeobecné (%1$d)</item>
+    </plurals>
+    <plurals name="multi_select_footer_button_folder_primary">
+        <item quantity="other">Primárne (%1$d)</item>
+    </plurals>
+    <plurals name="n_people_follow_p_feedback_row">
+        <item quantity="one">&lt;font face=sans-serif-medium>1 osoba &lt;/font> sleduje používateľa %1$s</item>
+        <item quantity="other">&lt;font face=sans-serif-medium>Ľudia (%1$s)&lt;/font> sledujú používateľa %2$s</item>
+    </plurals>
+    <plurals name="new_leads_count">
+        <item quantity="one">Získali ste 1 nového potenciálneho zákazníka.</item>
+        <item quantity="other">Získali ste %1$d nových potenciálnych zákazníkov.</item>
+    </plurals>
+    <plurals name="new_post_badge">
+        <item quantity="one">1 nový príspevok</item>
+        <item quantity="other">Nové príspevky</item>
+    </plurals>
+    <plurals name="note_tray_friend_map_entrypoint_nearby_label">
+        <item quantity="one">%1$s + %2$d v okolí</item>
+        <item quantity="other">%1$s + %2$d v okolí</item>
+    </plurals>
+    <plurals name="note_tray_friend_map_entrypoint_sharing_label">
+        <item quantity="one">%1$s + 1 ďalší</item>
+        <item quantity="other">%1$s + ďalší (%2$d)</item>
+    </plurals>
+    <plurals name="notes_comments_count_label">
+        <item quantity="one">%1$d komentár</item>
+        <item quantity="other">Komentáre: %1$d</item>
+    </plurals>
+    <plurals name="notes_dsp_self_note_save_count_text">
+        <item quantity="one">Pridané do hudobných aplikácií %1$d priateľom</item>
+        <item quantity="other">Pridané do hudobných aplikácií %1$d priateľmi</item>
+    </plurals>
+    <plurals name="notes_poll_response_count_label">
+        <item quantity="one">%1$d odpoveď</item>
+        <item quantity="few">%1$d odpovede</item>
+        <item quantity="other">%1$d odpovedí</item>
+    </plurals>
+    <plurals name="notes_view_comments_count_label">
+        <item quantity="one">Zobraziť %1$d komentár</item>
+        <item quantity="other">Zobraziť komentáre (%1$d)</item>
+    </plurals>
+    <plurals name="notification_badge">
+        <item quantity="one">%1$d upozornenie</item>
+        <item quantity="few">%1$d upozornenia</item>
+        <item quantity="other">%1$d upozornení</item>
+    </plurals>
+    <plurals name="num_collections_formatted">
+        <item quantity="one">%1$d kolekcia produktov</item>
+        <item quantity="few">%1$d kolekcie produktov</item>
+        <item quantity="other">%1$d kolekcií produktov</item>
+    </plurals>
+    <plurals name="num_products_formatted">
+        <item quantity="one">1 produkt</item>
+        <item quantity="other">Produkty: %1$d</item>
+    </plurals>
+    <plurals name="number_of_comments">
+        <item quantity="one">%1$s komentár</item>
+        <item quantity="few">%1$s komentáre</item>
+        <item quantity="other">%1$s komentárov</item>
+    </plurals>
+    <plurals name="number_of_likes">
+        <item quantity="other">%1$s Páči sa mi to</item>
+    </plurals>
+    <plurals name="number_of_plays">
+        <item quantity="one">%1$s prehratie</item>
+        <item quantity="few">%1$s prehratia</item>
+        <item quantity="other">%1$s prehratí</item>
+    </plurals>
+    <plurals name="number_of_posts">
+        <item quantity="one">%1$s príspevok</item>
+        <item quantity="few">%1$s príspevky</item>
+        <item quantity="other">%1$s príspevkov</item>
+    </plurals>
+    <plurals name="number_of_public_posts">
+        <item quantity="one">%1$s verejný príspevok</item>
+        <item quantity="few">%1$s verejné príspevky</item>
+        <item quantity="other">%1$s verejných príspevkov</item>
+    </plurals>
+    <plurals name="number_of_reactions">
+        <item quantity="one">%1$s Páči sa mi to alebo reakcia</item>
+        <item quantity="few">%1$s Páči sa mi to alebo reakcie</item>
+        <item quantity="other">%1$s Páči sa mi to alebo reakcií</item>
+    </plurals>
+    <plurals name="number_of_shares">
+        <item quantity="one">%1$s zdieľanie</item>
+        <item quantity="other">Zdieľania: %1$s</item>
+    </plurals>
+    <plurals name="number_of_views">
+        <item quantity="one">%1$s pozretie</item>
+        <item quantity="few">%1$s pozretia</item>
+        <item quantity="other">%1$s pozretí</item>
+    </plurals>
+    <plurals name="on_this_day_subtitle">
+        <item quantity="one">Dnes pred %1$d rokom.</item>
+        <item quantity="other">Dnes pred %1$d rokmi.</item>
+    </plurals>
+    <plurals name="on_x_countries">
+        <item quantity="one">Zap. (1 krajina)</item>
+        <item quantity="other">Zap. (%1$d krajín)</item>
+    </plurals>
+    <plurals name="our_story_people_count">
+        <item quantity="one">%1$d osoba</item>
+        <item quantity="few">%1$d ľudia</item>
+        <item quantity="other">%1$d ľudí</item>
+    </plurals>
+    <plurals name="partnered_with_x_and_n_others">
+        <item quantity="one">V partnerstve s používateľom %1$s a &lt;font face=sans-serif-medium>1 ďalším&lt;/font></item>
+        <item quantity="other">V partnerstve s používateľom %1$s a &lt;font face=sans-serif-medium>%2$s ďalšími&lt;/font></item>
+    </plurals>
+    <plurals name="pending_group_adds_others_not_added_plurals_toast">
+        <item quantity="other">%1$s a %2$d ďalší neboli pridaní.</item>
+    </plurals>
+    <plurals name="pending_promoted_posts">
+        <item quantity="one">Máte 1 čakajúcu reklamu.</item>
+        <item quantity="other">Máte čakajúce reklamy (%1$d).</item>
+    </plurals>
+    <plurals name="personal_dictionary_description_too_long_error">
+        <item quantity="one">Popisy môžu mať najviac %1$d znak.</item>
+        <item quantity="few">Popisy môžu mať najviac %1$d znaky.</item>
+        <item quantity="other">Popisy môžu mať najviac %1$d znakov.</item>
+    </plurals>
+    <plurals name="personal_dictionary_keyword_limit_error">
+        <item quantity="one">Môžete pridať až %1$d kľúčové slovo.</item>
+        <item quantity="few">Môžete pridať až %1$d kľúčové slová.</item>
+        <item quantity="other">Môžete pridať až %1$d kľúčových slov.</item>
+    </plurals>
+    <plurals name="personal_dictionary_keyword_too_long_error">
+        <item quantity="one">Kľúčové slová môžu mať najviac %1$d znak.</item>
+        <item quantity="other">Kľúčové slová môžu mať najviac %1$d znakov.</item>
+    </plurals>
+    <plurals name="personal_dictionary_keyword_too_short_error">
+        <item quantity="one">Kľúčové slová musia mať aspoň %1$d znak.</item>
+        <item quantity="few">Kľúčové slová musia mať aspoň %1$d znaky.</item>
+        <item quantity="other">Kľúčové slová musia mať aspoň %1$d znakov.</item>
+    </plurals>
+    <plurals name="plus_n_followers">
+        <item quantity="one">+%1$s sledovateľ</item>
+        <item quantity="other">+%1$s sledovateľov</item>
+    </plurals>
+    <plurals name="pocket_install_sheet_social_context_multiple">
+        <item quantity="one">%1$s a %2$d ďalší sú v aplikácii Pocket</item>
+        <item quantity="other">%1$s a ďalší (%2$d) sú v aplikácii Pocket</item>
+    </plurals>
+    <plurals name="post_live_broadcaster_user_pay_summary_info">
+        <item quantity="one">Na 1 odznakou ste zarobili približne %1$s.</item>
+        <item quantity="other">Na %2$s odznakoch ste zarobili približne %1$s.</item>
+    </plurals>
+    <plurals name="post_live_viewer_count">
+        <item quantity="one">Používateľ %1$s si pozrel vaše živé video.</item>
+        <item quantity="other">Používateľ %1$s, %2$s, +%3$d ďalší si pozreli vaše živé video.</item>
+    </plurals>
+    <plurals name="post_live_viewer_user_pay_summary_info">
+        <item quantity="one">Kúpili ste si %2$d odznak. %1$s uvidí zoznam všetkých používateľov, ktorí si kúpili odznaky.</item>
+        <item quantity="few">Kúpili ste si %2$d odznaky. %1$s uvidí zoznam všetkých používateľov, ktorí si kúpili odznaky.</item>
+        <item quantity="other">Kúpili ste si %2$d odznakov. %1$s uvidí zoznam všetkých používateľov, ktorí si kúpili odznaky.</item>
+    </plurals>
+    <plurals name="preferred_languages_add_sheet_add_button">
+        <item quantity="one">Pridať jazyk</item>
+        <item quantity="other">Pridať jazyky</item>
+    </plurals>
+    <plurals name="preloads_montage_threads_badge_headline">
+        <item quantity="one">Máte %1$d neprečítané upozornenie na Threads</item>
+        <item quantity="few">Máte %1$d neprečítané upozornenia na Threads</item>
+        <item quantity="other">Máte %1$d neprečítaných upozornenií na Threads</item>
+    </plurals>
+    <plurals name="premium_reactions_likes_sheet_header">
+        <item quantity="one">Zahŕňa 1 prémiovú reakciu.</item>
+        <item quantity="other">Zahŕňa %1$s prémiových reakcií.</item>
+    </plurals>
+    <plurals name="premium_reactions_likes_sheet_header_crossposted">
+        <item quantity="one">Zahŕňa 1 prémiovú reakciu z Instagramu, %2$s reakcií z Facebooku a %3$s pozretí z oboch aplikácií.</item>
+        <item quantity="other">Zahŕňa prémiové reakcie (%1$s) z Instagramu, %2$s reakcií z Facebooku a %3$s pozretí z oboch aplikácií.</item>
+    </plurals>
+    <plurals name="premium_reactions_likes_sheet_header_crossposted_no_fb_reactions">
+        <item quantity="one">Zahŕňa %1$s prémiovú reakciu a %2$s pozretí z Facebooku.</item>
+        <item quantity="other">Zahŕňa %1$s prémiových reakcií a %2$s pozretí z Facebooku.</item>
+    </plurals>
+    <plurals name="product_tag_relevance_tip_composer_alert">
+        <item quantity="one">Tento produkt sa nemusí zobraziť vo vašom reele. %1$s</item>
+        <item quantity="other">Tieto produkty sa nemusia zobraziť vo vašom reele. %1$s</item>
+    </plurals>
+    <plurals name="product_tag_relevance_tip_composer_alert_enforced">
+        <item quantity="one">Tento produkt sa nezobrazí vo vašom reele. %1$s</item>
+        <item quantity="other">Tieto produkty sa nebude zobrazovať vo vašom reele. %1$s</item>
+    </plurals>
+    <plurals name="product_tag_relevance_tip_composer_upsell">
+        <item quantity="one">Odomknite odkaz na produkt v tomto reele. %1$s</item>
+        <item quantity="other">Odomknite odkazy na produkty v tomto reele. %1$s</item>
+    </plurals>
+    <plurals name="product_tag_relevance_tip_details_footer">
+        <item quantity="one">Stále môžete zdieľať, ale tento produkt sa nemusí zobraziť. Keď vykonáte zmeny, skontrolujeme to znova.</item>
+        <item quantity="other">Stále môžete zdieľať, ale tieto produkty sa nemusia zobraziť. Keď vykonáte zmeny, skontrolujeme to znova.</item>
+    </plurals>
+    <plurals name="product_tag_relevance_tip_details_footer_enforced">
+        <item quantity="one">Stále môžete zdieľať, ale tento produkt sa nezobrazí. Keď vykonáte zmeny, skontrolujeme to znova.</item>
+        <item quantity="other">Stále môžete zdieľať, ale tieto produkty sa nezobrazia. Keď vykonáte zmeny, skontrolujeme to znova.</item>
+    </plurals>
+    <plurals name="product_tag_relevance_tip_details_link_subtitle">
+        <item quantity="one">Odkaz na produkt sa zobrazuje iba vtedy, keď je produkt vo vašom videu jasne viditeľný.</item>
+        <item quantity="other">Odkazy na produkty sa zobrazujú iba vtedy, keď sa produkty jasne objavia vo vašom videu.</item>
+    </plurals>
+    <plurals name="product_tag_relevance_tip_details_link_title">
+        <item quantity="one">Odkaz na produkt sa nemusí zobraziť v tomto reele</item>
+        <item quantity="other">Odkazy na produkty sa nemusia zobrazovať v tomto reele</item>
+    </plurals>
+    <plurals name="product_tag_relevance_tip_details_link_title_enforced">
+        <item quantity="one">Odkaz na produkt sa nezobrazí v tomto reele</item>
+        <item quantity="other">Odkazy na produkty sa nebudú zobrazovať v tomto reele</item>
+    </plurals>
+    <plurals name="product_tagging_post_product_limit_reached">
+        <item quantity="other">Môžete pridať najviac %1$d produktov. Ak chcete pridať nový produkt, musíte najskôr odstrániť existujúci.</item>
+    </plurals>
+    <plurals name="product_tagging_suggested_products">
+        <item quantity="one">Návrh k dispozícii</item>
+        <item quantity="other">Návrhy k dispozícii</item>
+    </plurals>
+    <plurals name="profile_header_followers_lc">
+        <item quantity="one">sledovateľ</item>
+        <item quantity="other">sledovatelia</item>
+    </plurals>
+    <plurals name="profile_picture_update_text">
+        <item quantity="other">Nová profilová fotka</item>
+    </plurals>
+    <plurals name="profile_user_list_follower_with_count">
+        <item quantity="one">%1$s sledovateľ</item>
+        <item quantity="other">%1$s sledovateľov</item>
+    </plurals>
+    <plurals name="profile_user_list_group_profile_admins_with_count">
+        <item quantity="one">%1$s administrátor</item>
+        <item quantity="few">%1$s administrátori</item>
+        <item quantity="other">%1$s administrátorov</item>
+    </plurals>
+    <plurals name="profile_user_list_group_profile_blocked_with_count">
+        <item quantity="one">%1$s zablokovaný používateľ</item>
+        <item quantity="few">%1$s zablokovaní</item>
+        <item quantity="other">%1$s zablokovaných</item>
+    </plurals>
+    <plurals name="profile_user_list_group_profile_members_with_count">
+        <item quantity="one">%1$s člen</item>
+        <item quantity="few">%1$s členovia</item>
+        <item quantity="other">%1$s členov</item>
+    </plurals>
+    <plurals name="promote_ad_tools_n_ads_overlay">
+        <item quantity="one">%1$d reklama</item>
+        <item quantity="other">Reklamy: %1$d</item>
+    </plurals>
+    <plurals name="prompt_used_by_people">
+        <item quantity="one">Obsah pridali &lt;b>%1$s&lt;/b> a &lt;b>1 ďalší&lt;/b></item>
+        <item quantity="other">Obsah pridali &lt;b>%1$s&lt;/b> a &lt;b>ďalší (%2$s)&lt;/b></item>
+    </plurals>
+    <plurals name="quick_snap_archive_delete_confirmation_title">
+        <item quantity="one">Odstrániť %1$d instantku?</item>
+        <item quantity="few">Odstrániť %1$d instantky?</item>
+        <item quantity="other">Odstrániť %1$d instantiek?</item>
+    </plurals>
+    <plurals name="quick_snap_archive_shared_with_people_count">
+        <item quantity="one">%1$d človek</item>
+        <item quantity="other">%1$d ľudí</item>
+    </plurals>
+    <plurals name="quick_snap_archive_video_duration_seconds">
+        <item quantity="other">%1$d s</item>
+    </plurals>
+    <plurals name="quick_snap_camera_mention_chip_count">
+        <item quantity="one">%1$d osoba</item>
+        <item quantity="few">%1$d ľudia</item>
+        <item quantity="other">%1$d ľudí</item>
+    </plurals>
+    <plurals name="quick_snap_camera_mention_limit_toast">
+        <item quantity="one">Zmieniť môžete najviac %1$d osobu</item>
+        <item quantity="other">Môžete zmieniť najviac %1$d ľudí</item>
+    </plurals>
+    <plurals name="quick_snap_corner_stack_arc_text_instants">
+        <item quantity="one">%1$s INSTANTKA</item>
+        <item quantity="few">%1$s INSTANTKY</item>
+        <item quantity="other">%1$s INSTANTIEK</item>
+    </plurals>
+    <plurals name="quick_snap_corner_stack_arc_text_new">
+        <item quantity="one">NOVÉ: %1$s</item>
+        <item quantity="few">%1$s NOVÉ</item>
+        <item quantity="other">%1$s NOVÝCH</item>
+    </plurals>
+    <plurals name="quick_snap_moods_v2_other_participant_content_description">
+        <item quantity="one">Použil %1$d ďalší človek</item>
+        <item quantity="few">Použili %1$d ďalší ľudia</item>
+        <item quantity="other">Použilo %1$d ďalších ľudí</item>
+    </plurals>
+    <plurals name="quick_snap_viewer_mention_chip_count">
+        <item quantity="one">%1$d osoba</item>
+        <item quantity="few">%1$d ľudia</item>
+        <item quantity="other">%1$d ľudí</item>
+    </plurals>
+    <plurals name="quiz_voter_count_on_surfaces">
+        <item quantity="one">%1$s odpoveď · Odpovedať</item>
+        <item quantity="other">Odpovede: %1$s · Odpovedať</item>
+    </plurals>
+    <plurals name="quiz_voter_count_on_surfaces_voted_viewer">
+        <item quantity="one">%1$s odpoveď · Zobraziť</item>
+        <item quantity="other">%1$s odpovedí · Zobraziť</item>
+    </plurals>
+    <plurals name="recipient_picker_close_friends_count">
+        <item quantity="one">%1$s človek</item>
+        <item quantity="few">%1$s ľudia</item>
+        <item quantity="other">%1$s ľudí</item>
+    </plurals>
+    <plurals name="reel_dashboard_poll_result_option_tally_label">
+        <item quantity="one">hlas za možnosť %1$s</item>
+        <item quantity="other">hlasy za možnosť %1$s</item>
+    </plurals>
+    <plurals name="reel_dashboard_slider_results_summary">
+        <item quantity="one">%1$d osoba odpovedala. Toto je obvyklá odpoveď.</item>
+        <item quantity="few">%1$d ľudia odpovedali. Toto je obvyklá odpoveď.</item>
+        <item quantity="other">%1$d ľudí odpovedalo. Toto je obvyklá odpoveď.</item>
+    </plurals>
+    <plurals name="reel_netego_threads_in_stories_likes">
+        <item quantity="other">%1$s Páči sa mi to</item>
+    </plurals>
+    <plurals name="reel_netego_threads_in_stories_replies">
+        <item quantity="one">%1$s odpoveď</item>
+        <item quantity="few">%1$s odpovede</item>
+        <item quantity="other">%1$s odpovedí</item>
+    </plurals>
+    <plurals name="reel_products_hidden_snackbar_message">
+        <item quantity="one">%1$d produkt je skrytý, pretože sa nezobrazuje vo vašom reele.</item>
+        <item quantity="few">%1$d produkty sú skryté, pretože sa nezobrazujú vo vašom reele.</item>
+        <item quantity="other">%1$d produktov je skrytých, pretože sa nezobrazujú vo vašom reele.</item>
+    </plurals>
+    <plurals name="reel_story_digest_header_button_accessibility_label">
+        <item quantity="one">Ešte %1$d príbeh</item>
+        <item quantity="few">Ešte %1$d príbehy</item>
+        <item quantity="other">Ešte %1$d príbehov</item>
+    </plurals>
+    <plurals name="reel_story_digest_header_button_label">
+        <item quantity="one">%1$d ďalší</item>
+        <item quantity="few">%1$d ďalšie</item>
+        <item quantity="other">%1$d ďalších</item>
+    </plurals>
+    <plurals name="reel_story_friend_digest_attribution_label_with_count">
+        <item quantity="one">1 ďalší príbeh</item>
+        <item quantity="other">Ešte %1$d príbehov</item>
+    </plurals>
+    <plurals name="remove_spam_followers_title_plu">
+        <item quantity="one">Odstrániť 1 sledovateľa?</item>
+        <item quantity="other">Odstrániť %1$s sledovateľov?</item>
+    </plurals>
+    <plurals name="remove_x_non_recip_followers_confirmation">
+        <item quantity="one">Odstrániť 1 sledovateľa?</item>
+        <item quantity="other">Odstrániť %1$s sledovateľov?</item>
+    </plurals>
+    <plurals name="removed_spam_followers_async_title">
+        <item quantity="one">%1$s sledovateľ sa odstraňuje</item>
+        <item quantity="other">Sledovatelia (%1$s) sa odstraňujú</item>
+    </plurals>
+    <plurals name="removed_spam_followers_sync_title">
+        <item quantity="one">Odstránil sa %1$s sledovateľ.</item>
+        <item quantity="other">Odstránili sa sledovatelia (%1$s).</item>
+    </plurals>
+    <plurals name="reposted_by_x_and_n_others">
+        <item quantity="one">Uverejnené znova používateľom %1$s a &lt;font face=sans-serif-medium>1 ďalším&lt;/font></item>
+        <item quantity="other">Uverejnené znova používateľom %1$s a &lt;font face=sans-serif-medium>%2$s ďalšími&lt;/font></item>
+    </plurals>
+    <plurals name="reshare_metadata_text">
+        <item quantity="one">%1$s zdieľanie ďalej</item>
+        <item quantity="other">Zdieľania ďalej: %1$s</item>
+    </plurals>
+    <plurals name="restrict_group_chat_warning_message_user_overflow">
+        <item quantity="one">%1$s, %2$s a %3$d ďalší účet, ktorý ste obmedzili</item>
+        <item quantity="few">%1$s, %2$s a %3$d ďalšie účty, ktoré ste obmedzili</item>
+        <item quantity="other">%1$s, %2$s a %3$d ďalších účtov, ktoré ste obmedzili</item>
+    </plurals>
+    <plurals name="rff_message_sender_footer_text">
+        <item quantity="one">Poslali ste %1$d odporúčanie.</item>
+        <item quantity="few">Poslali ste %1$d odporúčania.</item>
+        <item quantity="other">Poslali ste %1$d odporúčaní.</item>
+    </plurals>
+    <plurals name="rff_message_sent_confirmation">
+        <item quantity="one">%1$d odporúčanie bolo poslané.</item>
+        <item quantity="few">%1$d odporúčania boli poslané.</item>
+        <item quantity="other">%1$d odporúčaní bolo poslaných.</item>
+    </plurals>
+    <plurals name="riff_error_not_saved_due_to_max_saved_limit_description">
+        <item quantity="one">Maximálny počet vlastných nálepiek, ktoré môžete uložiť, je %1$s</item>
+        <item quantity="other">Maximálny počet vlastných nálepiek, ktoré môžete uložiť, je %1$s.</item>
+    </plurals>
+    <plurals name="row_comment_combined_crosspost_threads_only">
+        <item quantity="one">Zobraziť %1$s odpoveď na Threads</item>
+        <item quantity="other">Pozrite si %1$s odpoveď na Threads</item>
+    </plurals>
+    <plurals name="saved_collection_add_collaborator_dialog_title_more_than_two_users_username_text">
+        <item quantity="one">%1$s, %2$s a %3$d ďalší</item>
+        <item quantity="other">%1$s, %2$s a ďalší (%3$d)</item>
+    </plurals>
+    <plurals name="search_social_context_new_post">
+        <item quantity="one">Nový príspevok</item>
+        <item quantity="other">Nové príspevky</item>
+    </plurals>
+    <plurals name="search_social_context_x_new_post">
+        <item quantity="one">1 nový príspevok</item>
+        <item quantity="other">Nové príspevky: %1$s</item>
+    </plurals>
+    <plurals name="segmented_video_block_blacklist_subtitle">
+        <item quantity="one">%1$d video bolo v niektorých krajinách zablokované.</item>
+        <item quantity="few">%1$d videá boli v niektorých krajinách zablokované.</item>
+        <item quantity="other">%1$d videí bolo v niektorých krajinách zablokovaných.</item>
+    </plurals>
+    <plurals name="segmented_video_block_global_subtitle">
+        <item quantity="one">%1$d video bolo zablokované</item>
+        <item quantity="few">%1$d videá boli zablokované</item>
+        <item quantity="other">%1$d videí bolo zablokovaných</item>
+    </plurals>
+    <plurals name="segmented_video_block_whitelist_subtitle">
+        <item quantity="one">%1$d video je dostupné iba v niektorých krajinách.</item>
+        <item quantity="few">%1$d videá sú dostupné iba v niektorých krajinách.</item>
+        <item quantity="other">%1$d videí je dostupných iba v niektorých krajinách.</item>
+    </plurals>
+    <plurals name="selection_max_reached">
+        <item quantity="one">Naraz môžete vybrať iba 1 komentár.</item>
+        <item quantity="other">Naraz môžete vybrať najviac %1$d komentárov.</item>
+    </plurals>
+    <plurals name="series_insights_episode_likes_content_description">
+        <item quantity="other">%1$d. epizóda, %2$s Páči sa mi to</item>
+    </plurals>
+    <plurals name="series_insights_episode_views_content_description">
+        <item quantity="one">%1$d. epizóda, %2$s pozretie</item>
+        <item quantity="few">%1$d. epizóda, %2$s pozretia</item>
+        <item quantity="other">%1$d. epizóda, %2$s pozretí</item>
+    </plurals>
+    <plurals name="settings_panavision_public_bottom_sheet_follow_request_label">
+        <item quantity="one">Všetky čakajúce žiadosti o sledovanie sa automaticky schvália, pokiaľ ich teraz neodstránite. Skontrolujte %1$s čakajúcu žiadosť o sledovanie.</item>
+        <item quantity="other">Všetky čakajúce žiadosti o sledovanie sa automaticky schvália, pokiaľ ich teraz neodstránite. Skontrolujte čakajúce žiadosti o sledovanie (%1$s).</item>
+    </plurals>
+    <plurals name="sfd_comment_sheet_more_comments">
+        <item quantity="one">%1$s ďalší komentár</item>
+        <item quantity="few">%1$s ďalšie komentáre</item>
+        <item quantity="other">%1$s ďalších komentárov</item>
+    </plurals>
+    <plurals name="share_count_text">
+        <item quantity="one">%1$s zdieľanie</item>
+        <item quantity="other">Zdieľania: %1$s</item>
+    </plurals>
+    <plurals name="sharesheet_creator_guidance_bottomsheet_subtitle">
+        <item quantity="one">Našli sme možnosť, ako vylepšiť váš reel pred zdieľaním na Instagrame.</item>
+        <item quantity="other">Našli sme možnosti (%1$d), ako vylepšiť váš reel pred zdieľaním na Instagrame.</item>
+    </plurals>
+    <plurals name="sharesheet_creator_guidance_bottomsheet_title">
+        <item quantity="one">Navrhovaná oprava</item>
+        <item quantity="other">Navrhované opravy</item>
+    </plurals>
+    <plurals name="shop_selector_product_count_label">
+        <item quantity="one">%1$s produkt</item>
+        <item quantity="other">Produkty: %1$s</item>
+    </plurals>
+    <plurals name="shopping_cart_count_content_description">
+        <item quantity="one">%1$d položka vo vašom košíku</item>
+        <item quantity="few">%1$d položky vo vašom košíku</item>
+        <item quantity="other">%1$d položiek vo vašom košíku</item>
+    </plurals>
+    <plurals name="short_drama_episode_count">
+        <item quantity="one">%1$d epizóda</item>
+        <item quantity="few">%1$d epizódy</item>
+        <item quantity="other">%1$d epizód</item>
+    </plurals>
+    <plurals name="short_drama_feed_series_attribution_from_others">
+        <item quantity="one">Od používateľa %1$s a %2$d ďalšieho</item>
+        <item quantity="other">Od používateľa %1$s a %2$d ďalších</item>
+    </plurals>
+    <plurals name="short_drama_select_reels_added_episodes">
+        <item quantity="one">Do série sa pridala %1$d epizóda.</item>
+        <item quantity="other">Do série sa pridali epizódy (%1$d).</item>
+    </plurals>
+    <plurals name="short_drama_select_reels_remaining_capacity_reached">
+        <item quantity="one">Do tohto seriálu môžete pridať už len %1$d ďalšiu epizódu.</item>
+        <item quantity="other">Do tohto seriálu môžete pridať už iba %1$d ďalšiu epizódu.</item>
+    </plurals>
+    <plurals name="sidechat_summarize_message">
+        <item quantity="one">Zhrň moju %1$d neprečítanú správu</item>
+        <item quantity="other">Zhrň mojich %1$d neprečítaných správ</item>
+    </plurals>
+    <plurals name="spam_follow_requests_subtitle">
+        <item quantity="one">%1$s žiadosť o sledovanie</item>
+        <item quantity="other">Žiadosti o sledovanie: %1$s</item>
+    </plurals>
+    <plurals name="standalone_fundraiser_sticker_social_context">
+        <item quantity="other">Darcovia: %1$s · Vyzbierané: %2$s</item>
+    </plurals>
+    <plurals name="standalone_fundraiser_with_cohost_label">
+        <item quantity="one">&lt;b>%1$s&lt;/b> a &lt;b>1 other&lt;/b></item>
+        <item quantity="other">&lt;b>%1$s&lt;/b> a &lt;b>%2$s others&lt;/b></item>
+    </plurals>
+    <plurals name="starts">
+        <item quantity="other">Začína sa %1$s</item>
+    </plurals>
+    <plurals name="starts_in">
+        <item quantity="other">Začína sa o %1$s</item>
+    </plurals>
+    <plurals name="starts_on">
+        <item quantity="other">Začína sa %1$s</item>
+    </plurals>
+    <plurals name="status_task_schedule_interval_hours">
+        <item quantity="one">Každú %1$d hodinu</item>
+        <item quantity="few">Každé %1$d hodiny</item>
+        <item quantity="other">Každých %1$d hodín</item>
+    </plurals>
+    <plurals name="status_task_schedule_interval_minutes">
+        <item quantity="one">Každú %1$d minútu</item>
+        <item quantity="few">Každé %1$d minúty</item>
+        <item quantity="other">Každých %1$d minút</item>
+    </plurals>
+    <plurals name="status_task_schedule_interval_seconds">
+        <item quantity="one">Každú %1$d sekundu</item>
+        <item quantity="other">Každých %1$d sekúnd</item>
+    </plurals>
+    <plurals name="sticker_category_card_previews_description">
+        <item quantity="one">%1$s, zobrazuje sa %2$d náhľad</item>
+        <item quantity="other">%1$s, zobrazujú sa ukážky (%2$d)</item>
+    </plurals>
+    <plurals name="sticker_count_limit">
+        <item quantity="one">Túto nálepku môžete do každého príbehu vložiť iba raz</item>
+        <item quantity="other">Túto nálepku môžete do každého príbehu vložiť iba %1$d-krát.</item>
+    </plurals>
+    <plurals name="stories_inapp_notification_title_and_others">
+        <item quantity="one">%1$s a %2$d ďalší</item>
+        <item quantity="other">%1$s a ďalší (%2$d)</item>
+    </plurals>
+    <plurals name="story_chaining_midcard_more_authors">
+        <item quantity="one">%1$d ďalší</item>
+        <item quantity="other">%1$d ďalších</item>
+    </plurals>
+    <plurals name="story_count_label">
+        <item quantity="one">%1$d príbeh</item>
+        <item quantity="few">%1$d príbehy</item>
+        <item quantity="other">%1$d príbehov</item>
+    </plurals>
+    <plurals name="story_drafts_confirmation_title">
+        <item quantity="one">Odstrániť koncept?</item>
+        <item quantity="other">Odstrániť koncepty?</item>
+    </plurals>
+    <plurals name="story_superlike_viewer_text_for_heart_count">
+        <item quantity="one">%1$d super srdiečko</item>
+        <item quantity="few">%1$d super srdiečka</item>
+        <item quantity="other">%1$d super srdiečok</item>
+    </plurals>
+    <plurals name="suggested_product_pill_subtitle_suggestions">
+        <item quantity="one">%1$d návrh</item>
+        <item quantity="few">%1$d návrhy</item>
+        <item quantity="other">%1$d návrhov</item>
+    </plurals>
+    <plurals name="support_unread_messages_count">
+        <item quantity="one">1 neprečítaná správa</item>
+        <item quantity="other">Neprečítané: %1$d</item>
+    </plurals>
+    <plurals name="switcher_unpacked_notifs_birthday_reminder_string">
+        <item quantity="one">%1$d pripomenutie narodenín</item>
+        <item quantity="few">%1$d pripomenutia narodenín</item>
+        <item quantity="other">%1$d pripomenutí narodenín</item>
+    </plurals>
+    <plurals name="switcher_unpacked_notifs_birthday_reminder_string_with_extras">
+        <item quantity="one">%1$d a %2$d ďalšie pripomenutie narodenín</item>
+        <item quantity="few">%1$d a %2$d ďalšie pripomenutia narodenín</item>
+        <item quantity="other">%1$d a %2$d ďalších pripomenutí narodenín</item>
+    </plurals>
+    <plurals name="switcher_unpacked_notifs_chat_string">
+        <item quantity="one">%1$d čet</item>
+        <item quantity="other">Čety (%1$d)</item>
+    </plurals>
+    <plurals name="switcher_unpacked_notifs_chat_string_with_extras">
+        <item quantity="one">%1$d čet a ďalšie (%2$d)</item>
+        <item quantity="other">Čety (%1$d) a ďalšie (%2$d)</item>
+    </plurals>
+    <plurals name="switcher_unpacked_notifs_comment_string">
+        <item quantity="one">%1$d komentár</item>
+        <item quantity="other">Komentáre: %1$d</item>
+    </plurals>
+    <plurals name="switcher_unpacked_notifs_comment_string_with_extras">
+        <item quantity="one">%1$d komentár a ďalšie (%2$d)</item>
+        <item quantity="other">%1$d komentáre a ďalšie (%2$d)</item>
+    </plurals>
+    <plurals name="switcher_unpacked_notifs_follow_string">
+        <item quantity="one">%1$d sledovanie</item>
+        <item quantity="other">Sledovania: %1$d</item>
+    </plurals>
+    <plurals name="switcher_unpacked_notifs_follow_string_with_extras">
+        <item quantity="one">%1$d sledovanie a ďalšie (%2$d)</item>
+        <item quantity="other">Sledovania (%1$d) a ďalšie (%2$d)</item>
+    </plurals>
+    <plurals name="switcher_unpacked_notifs_friend_request_string">
+        <item quantity="one">%1$d žiadosť o priateľstvo</item>
+        <item quantity="other">Žiadosti o priateľstvo: %1$d</item>
+    </plurals>
+    <plurals name="switcher_unpacked_notifs_friend_request_string_with_extras">
+        <item quantity="one">%1$d žiadosť o priateľstvo a ďalšie (%2$d)</item>
+        <item quantity="other">Žiadosti o priateľstvo (%1$d) a ďalšie (%2$d)</item>
+    </plurals>
+    <plurals name="switcher_unpacked_notifs_friend_update_string">
+        <item quantity="one">%1$d aktualita od priateľov</item>
+        <item quantity="other">Aktuality od priateľov (%1$d)</item>
+    </plurals>
+    <plurals name="switcher_unpacked_notifs_friend_update_string_with_extras">
+        <item quantity="one">%1$d aktualita od priateľov a ďalšie (%2$d)</item>
+        <item quantity="other">Aktuality od priateľov (%1$d) a ďalšie (%2$d)</item>
+    </plurals>
+    <plurals name="switcher_unpacked_notifs_group_update_string">
+        <item quantity="one">%1$d aktualita zo skupiny</item>
+        <item quantity="other">Aktuality zo skupín (%1$d)</item>
+    </plurals>
+    <plurals name="switcher_unpacked_notifs_group_update_string_with_extras">
+        <item quantity="one">%1$d aktualita zo skupiny a ďalšie (%2$d)</item>
+        <item quantity="other">Aktuality zo skupín (%1$d) a ďalšie (%2$d)</item>
+    </plurals>
+    <plurals name="switcher_unpacked_notifs_like_string">
+        <item quantity="other">%1$d Páči sa mi to</item>
+    </plurals>
+    <plurals name="switcher_unpacked_notifs_like_string_with_extras">
+        <item quantity="other">%1$d Páči sa mi to a ďalšie (%2$d)</item>
+    </plurals>
+    <plurals name="switcher_unpacked_notifs_reaction_string">
+        <item quantity="one">%1$d reakcia</item>
+        <item quantity="other">Reakcie (%1$d)</item>
+    </plurals>
+    <plurals name="switcher_unpacked_notifs_reaction_string_with_extras">
+        <item quantity="one">%1$d reakcia a ďalšie (%2$d)</item>
+        <item quantity="other">Reakcie (%1$d) a ďalšie (%2$d)</item>
+    </plurals>
+    <plurals name="tagged_accounts_plural">
+        <item quantity="one">označený účet:</item>
+        <item quantity="other">označené účty:</item>
+    </plurals>
+    <plurals name="template_eligibility_blocked_many">
+        <item quantity="other">Niektoré nástroje v tomto reele šablóny nepodporujú: %1$s, %2$s a ďalšie (%3$d). Odstráňte ich a skúste to znova.</item>
+    </plurals>
+    <plurals name="template_eligibility_unsupported_many">
+        <item quantity="other">Niektoré nástroje v tomto reele šablóny nepodporujú: %1$s, %2$s a ďalšie (%3$d).</item>
+    </plurals>
+    <plurals name="text_format_language_filter_number_of_fonts">
+        <item quantity="one">%1$d písmo</item>
+        <item quantity="other">Písma: %1$d</item>
+    </plurals>
+    <plurals name="thread_title_suffix_n_others">
+        <item quantity="one">… a 1 ďalší</item>
+        <item quantity="other">… a %1$d ďalší</item>
+    </plurals>
+    <plurals name="thread_title_x_and_n_others">
+        <item quantity="one">%1$s a 1 ďalší</item>
+        <item quantity="other">%1$s a %2$d ďalší</item>
+    </plurals>
+    <plurals name="thread_title_x_y_and_n_others">
+        <item quantity="one">%1$s, %2$s a %3$s ďalší</item>
+        <item quantity="few">%1$s, %2$s a %3$s ďalší</item>
+        <item quantity="other">%1$s, %2$s a %3$s ďalších</item>
+    </plurals>
+    <plurals name="thread_title_x_y_z_and_n_others">
+        <item quantity="one">%1$s, %2$s, %3$s a %4$s ďalší</item>
+        <item quantity="few">%1$s, %2$s, %3$s a %4$s ďalší</item>
+        <item quantity="other">%1$s, %2$s, %3$s a %4$s ďalších</item>
+    </plurals>
+    <plurals name="timestamp_date_at_time">
+        <item quantity="other">%1$s o %2$s</item>
+    </plurals>
+    <plurals name="timestamp_today_at">
+        <item quantity="other">dnes o %1$s</item>
+    </plurals>
+    <plurals name="timestamp_tomorrow_at">
+        <item quantity="other">zajtra o %1$s</item>
+    </plurals>
+    <plurals name="trending_midcard_participant_count">
+        <item quantity="one">+%1$s príbeh</item>
+        <item quantity="few">+%1$s príbehy</item>
+        <item quantity="other">+%1$s príbehov</item>
+    </plurals>
+    <plurals name="trending_sheet_story_count">
+        <item quantity="one">%1$s príbeh</item>
+        <item quantity="few">%1$s príbehy</item>
+        <item quantity="other">%1$s príbehov</item>
+    </plurals>
+    <plurals name="tt_daily_limit_near_body_blocking">
+        <item quantity="one">Dnes môžete aplikáciu %2$s používať ešte %1$d minútu.</item>
+        <item quantity="few">Dnes môžete aplikáciu %2$s používať ešte %1$d minúty.</item>
+        <item quantity="other">Dnes môžete aplikáciu %2$s používať ešte %1$d minút.</item>
+    </plurals>
+    <plurals name="tt_daily_limit_request_more_time_minutes">
+        <item quantity="other">Požiadaj používateľa %1$d o viac minút</item>
+    </plurals>
+    <plurals name="tt_duration_hours">
+        <item quantity="other">%1$d h</item>
+    </plurals>
+    <plurals name="tt_duration_minutes">
+        <item quantity="other">%1$d min</item>
+    </plurals>
+    <plurals name="tt_night_mode_near_body">
+        <item quantity="one">Ďalšie nočné obmedzenia sa začnú o %1$d minútu.</item>
+        <item quantity="few">Ďalšie nočné obmedzenia sa začnú o %1$d minúty.</item>
+        <item quantity="other">Ďalšie nočné obmedzenia sa začnú o %1$d minút.</item>
+    </plurals>
+    <plurals name="twinbox_accept_request_dialog_title">
+        <item quantity="one">Povoliť správu?</item>
+        <item quantity="other">Povoliť správy?</item>
+    </plurals>
+    <plurals name="unfollow_flagged_accounts_async_title">
+        <item quantity="one">Ruší sa sledovanie %1$s účtu</item>
+        <item quantity="other">Ruší sa sledovanie účtov (%1$s)</item>
+    </plurals>
+    <plurals name="unfollow_flagged_accounts_sync_title">
+        <item quantity="other">Prestali ste sledovať účty (%1$s).</item>
+    </plurals>
+    <plurals name="unfollow_flagged_accounts_title_plu">
+        <item quantity="one">Prestať sledovať %1$s označený účet?</item>
+        <item quantity="other">Prestať sledovať označené účty (%1$s)?</item>
+    </plurals>
+    <plurals name="unfollow_x_following_failed">
+        <item quantity="one">Vaša žiadosť prestať sledovať tohto používateľa nebola úspešná. Skúste znova.</item>
+        <item quantity="other">Vaša žiadosť prestať sledovať týchto používateľov nebola úspešná. Skúste znova.</item>
+    </plurals>
+    <plurals name="unfollow_x_following_success">
+        <item quantity="one">Prestali ste sledovať 1 účet</item>
+        <item quantity="other">Prestali ste sledovať účty (%1$s)</item>
+    </plurals>
+    <plurals name="unified_feedback_comments_from_fb">
+        <item quantity="one">%1$s komentár</item>
+        <item quantity="few">%1$s komentáre</item>
+        <item quantity="other">%1$s komentárov</item>
+    </plurals>
+    <plurals name="unified_feedback_plays_from_fb">
+        <item quantity="one">%1$s prehranie</item>
+        <item quantity="other">Prehrania: %1$s</item>
+    </plurals>
+    <plurals name="unified_feedback_reactions_from_fb">
+        <item quantity="one">%1$s reakcia</item>
+        <item quantity="other">Reakcie: %1$s</item>
+    </plurals>
+    <plurals name="unified_feedback_views_from_fb">
+        <item quantity="one">%1$s pozretie</item>
+        <item quantity="other">Pozretia: %1$s</item>
+    </plurals>
+    <plurals name="unseen_like_notification">
+        <item quantity="one">Máte 1 novú reakciu Páči sa mi to</item>
+        <item quantity="other">Máte nové reakcie Páči sa mi to: %1$d</item>
+    </plurals>
+    <plurals name="updated_days_ago_label">
+        <item quantity="one">Aktualizované pred %1$d dňom</item>
+        <item quantity="other">Aktualizované pred %1$d dňami</item>
+    </plurals>
+    <plurals name="updated_hours_ago_label">
+        <item quantity="one">Aktualizované pred %1$d hodinou</item>
+        <item quantity="other">Aktualizované pred %1$d hodinami</item>
+    </plurals>
+    <plurals name="updated_mins_ago_label">
+        <item quantity="one">Aktualizované pred %1$d minútou</item>
+        <item quantity="other">Aktualizované pred %1$d minútami</item>
+    </plurals>
+    <plurals name="user_pay_badges_thanks_sticker_list_supporters_title">
+        <item quantity="one">1 podporovateľ</item>
+        <item quantity="other">Podporovatelia: %1$d</item>
+    </plurals>
+    <plurals name="user_pay_badges_thanks_sticker_notified_supporters_number">
+        <item quantity="one">%1$d podporovateľ s odznakmi z vášho najnovšieho živého videa dostane upozornenie, keď budete zdieľať tento príbeh. Zobraziť</item>
+        <item quantity="few">%1$d podporovatelia s odznakmi z vášho najnovšieho živého videa dostanú upozornenie, keď budete zdieľať tento príbeh. Zobraziť</item>
+        <item quantity="other">%1$d podporovateľov s odznakmi z vášho najnovšieho živého videa dostane upozornenie, keď budete zdieľať tento príbeh. Zobraziť</item>
+    </plurals>
+    <plurals name="videocall_join_multiple_blocked_user_message">
+        <item quantity="one">Súčasťou tohto hovoru sú %1$s, %2$s a 1 ďalší používateľ, ktorých ste zablokovali.</item>
+        <item quantity="other">Súčasťou tohto hovoru sú %1$s, %2$s a ďalší (%3$d), ktorých ste zablokovali.</item>
+    </plurals>
+    <plurals name="view_count">
+        <item quantity="one">1 zobrazenie</item>
+        <item quantity="other">Pozretia (%1$d)</item>
+    </plurals>
+    <plurals name="view_x_more_replies">
+        <item quantity="one">Zobraziť %1$d ďalšiu odpoveď</item>
+        <item quantity="other">Zobraziť ďalšie odpovede (%1$d)</item>
+    </plurals>
+    <plurals name="view_x_previous_replies">
+        <item quantity="one">Zobraziť %1$d predchádzajúcu odpoveď</item>
+        <item quantity="other">Zobraziť predchádzajúce odpovede (%1$d)</item>
+    </plurals>
+    <plurals name="voter_count_on_surfaces">
+        <item quantity="one">%1$s odpoveď · Hlasovať</item>
+        <item quantity="few">%1$s odpovede · Hlasovať</item>
+        <item quantity="other">%1$s odpovedí · Hlasovať</item>
+    </plurals>
+    <plurals name="voter_count_on_surfaces_voted_viewer">
+        <item quantity="one">%1$s odpoveď · Zobraziť</item>
+        <item quantity="few">%1$s odpovede · Zobraziť</item>
+        <item quantity="other">%1$s odpovedí · Zobraziť</item>
+    </plurals>
+    <plurals name="voters_count">
+        <item quantity="one">%1$s odpovede</item>
+        <item quantity="other">Odpovede: %1$s</item>
+    </plurals>
+    <plurals name="x_and_n_others_follow_p">
+        <item quantity="one">%1$sa &lt;font face=sans-serif-medium>1 ďalší&lt;/font> sledujú používateľa %2$s</item>
+        <item quantity="other">%1$s a &lt;font face=sans-serif-medium>ďalší (%2$s)&lt;/font> sledujú používateľa %3$s</item>
+    </plurals>
+    <plurals name="x_and_n_others_replied">
+        <item quantity="one">%1$s a &lt;b>1 ďalší&lt;/b> odpovedali</item>
+        <item quantity="other">%1$s a &lt;b>ďalší (%2$s)&lt;/b> odpovedali</item>
+    </plurals>
+    <plurals name="x_and_n_others_replied_with_action">
+        <item quantity="one">%1$s a &lt;b>1 ďalší&lt;/b> odpovedali · &lt;b>Odpovedať&lt;/b></item>
+        <item quantity="other">%1$s a &lt;b>ďalší (%2$s)&lt;/b> odpovedali · &lt;b>Odpovedali&lt;/b></item>
+    </plurals>
+    <plurals name="x_and_n_others_voted">
+        <item quantity="one">%1$s a &lt;b>1 ďalší používateľ&lt;/b> hlasovali</item>
+        <item quantity="other">%1$s a &lt;b> ďalší (%2$s) &lt;/b> hlasovali</item>
+    </plurals>
+    <plurals name="x_and_n_others_voted_on_surfaces">
+        <item quantity="one">%1$s a &lt;b>1 ďalší&lt;/b> hlasovali · &lt;b>Hlasovať&lt;/b></item>
+        <item quantity="other">%1$s a &lt;b>%2$s ďalší&lt;/b> hlasovali · &lt;b>Hlasovať&lt;/b></item>
+    </plurals>
+    <plurals name="x_and_n_others_voted_on_surfaces_voted_viewer">
+        <item quantity="one">%1$s a &lt;b>1 ďalší&lt;/b> hlasovali · &lt;b>Zobraziť&lt;/b></item>
+        <item quantity="other">%1$s a &lt;b>%2$s ďalší&lt;/b> hlasovali · &lt;b>Zobraziť&lt;/b></item>
+    </plurals>
+    <plurals name="x_brand_partners">
+        <item quantity="one">%1$d značkový partner</item>
+        <item quantity="other">Značkoví partneri: %1$d</item>
+    </plurals>
+    <plurals name="x_chats_started">
+        <item quantity="one">%1$s začatý čet</item>
+        <item quantity="few">%1$s začaté čety</item>
+        <item quantity="other">%1$s začatých četov</item>
+    </plurals>
+    <plurals name="x_comments_deleted">
+        <item quantity="one">Komentár bol odstránený.</item>
+        <item quantity="other">Komentáre (%1$d) boli odstránené.</item>
+    </plurals>
+    <plurals name="x_days">
+        <item quantity="one">%1$s deň</item>
+        <item quantity="few">%1$s dni</item>
+        <item quantity="other">%1$s dní</item>
+    </plurals>
+    <plurals name="x_days_ago">
+        <item quantity="one">pred %1$s dňom</item>
+        <item quantity="other">pred %1$s dňami</item>
+    </plurals>
+    <plurals name="x_days_left">
+        <item quantity="one">Zostáva %1$s deň</item>
+        <item quantity="few">Zostávajú %1$s dni</item>
+        <item quantity="other">Zostáva %1$s dní</item>
+    </plurals>
+    <plurals name="x_hours">
+        <item quantity="other">%1$s h</item>
+    </plurals>
+    <plurals name="x_hours_ago">
+        <item quantity="one">pred %1$s hodinou</item>
+        <item quantity="other">pred %1$s hodinami</item>
+    </plurals>
+    <plurals name="x_hours_left">
+        <item quantity="one">Zostáva %1$s hodina</item>
+        <item quantity="few">Zostávajú %1$s hodiny</item>
+        <item quantity="other">Zostáva %1$s hodín</item>
+    </plurals>
+    <plurals name="x_locations">
+        <item quantity="one">%1$d lokalita</item>
+        <item quantity="other">Lokality: %1$d</item>
+    </plurals>
+    <plurals name="x_minutes">
+        <item quantity="other">%1$s min</item>
+    </plurals>
+    <plurals name="x_minutes_ago">
+        <item quantity="one">pred %1$s minútou</item>
+        <item quantity="other">pred %1$s minútami</item>
+    </plurals>
+    <plurals name="x_minutes_left">
+        <item quantity="one">Zostáva %1$s minúta</item>
+        <item quantity="few">Zostávajú %1$s minúty</item>
+        <item quantity="other">Zostáva %1$s minút</item>
+    </plurals>
+    <plurals name="x_new_post">
+        <item quantity="one">1 nový príspevok</item>
+        <item quantity="other">Nové príspevky: %1$d</item>
+    </plurals>
+    <plurals name="x_people">
+        <item quantity="one">%1$d osoba</item>
+        <item quantity="few">%1$d ľudia</item>
+        <item quantity="other">%1$d ľudí</item>
+    </plurals>
+    <plurals name="x_replies_deleted">
+        <item quantity="one">Odpoveď odstránená.</item>
+        <item quantity="other">Odstránené odpovede: %1$d.</item>
+    </plurals>
+    <plurals name="x_seconds">
+        <item quantity="other">%1$s s</item>
+    </plurals>
+    <plurals name="x_seconds_ago">
+        <item quantity="one">pred %1$s sekundou</item>
+        <item quantity="other">pred %1$s sekundami</item>
+    </plurals>
+    <plurals name="x_seconds_left">
+        <item quantity="one">Zostáva %1$s sekunda</item>
+        <item quantity="few">Zostávajú %1$s sekundy</item>
+        <item quantity="other">Zostáva %1$s sekúnd</item>
+    </plurals>
+    <plurals name="x_selected">
+        <item quantity="one">Vybraté: 1</item>
+        <item quantity="other">Vybraté: %1$d</item>
+    </plurals>
+    <plurals name="x_weeks">
+        <item quantity="one">%1$s týždeň</item>
+        <item quantity="other">%1$s týž.</item>
+    </plurals>
+    <plurals name="x_weeks_ago">
+        <item quantity="one">pred %1$s týždňom</item>
+        <item quantity="other">pred %1$s týždňami</item>
+    </plurals>
+    <plurals name="x_weeks_left">
+        <item quantity="one">Zostáva %1$s týždeň</item>
+        <item quantity="few">Zostávajú %1$s týždne</item>
+        <item quantity="other">Zostáva %1$s týždňov</item>
+    </plurals>
+    <plurals name="x_y_and_n_others_replied">
+        <item quantity="one">%1$s, %2$s a &lt;b>1 ďalší&lt;/b> odpovedali</item>
+        <item quantity="other">%1$s, %2$s a &lt;b>ďalší (%3$s)&lt;/b> odpovedali</item>
+    </plurals>
+    <plurals name="x_y_and_n_others_replied_with_action">
+        <item quantity="one">%1$s, %2$s and &lt;b>1 ďalší&lt;/b> odpovedali · &lt;b>Odpovedať&lt;/b></item>
+        <item quantity="other">%1$s, %2$s a &lt;b>ďalší (%3$s)&lt;/b> odpovedali · &lt;b>Odpovedať&lt;/b></item>
+    </plurals>
+    <plurals name="x_y_and_n_others_voted">
+        <item quantity="one">%1$s, %2$s a &lt;b>1 ďalší používateľ&lt;/b> hlasovali</item>
+        <item quantity="other">%1$s, %2$s a &lt;b> ďalší (%3$s) &lt;/b> hlasovali</item>
+    </plurals>
+    <plurals name="x_y_and_n_others_voted_on_surfaces">
+        <item quantity="one">%1$s, %2$s a &lt;b>1 ďalší&lt;/b> hlasovali · &lt;b>Hlasovať&lt;/b></item>
+        <item quantity="other">%1$s, %2$s a &lt;b>%3$s ďalší&lt;/b> hlasovali · &lt;b>Hlasovať&lt;/b></item>
+    </plurals>
+    <plurals name="x_y_and_n_others_voted_on_surfaces_voted_viewer">
+        <item quantity="one">%1$s, %2$s a &lt;b>1 ďalší&lt;/b> hlasovali · &lt;b>Zobraziť&lt;/b></item>
+        <item quantity="other">%1$s, %2$s a &lt;b>%3$s ďalší&lt;/b> hlasovali · &lt;b>Zobraziť&lt;/b></item>
+    </plurals>
+    <plurals name="x_y_z_and_n_others_follow_p">
+        <item quantity="one">%1$s, %2$s, %3$s a &lt;font face=sans-serif-medium>1 ďalší&lt;/font> sledujú používateľa %4$s</item>
+        <item quantity="other">%1$s, %2$s, %3$s a &lt;font face=sans-serif-medium>ďalší (%4$s)&lt;/font> sledujú používateľa %5$s</item>
+    </plurals>
+    <plurals name="xmds_bottom_section_f3_header_text">
+        <item quantity="one">Iný profil</item>
+        <item quantity="other">Iné profily</item>
+    </plurals>
+    <plurals name="xpost_continuity_post_reply_count_subtitle">
+        <item quantity="other">Tento príspevok má na Threads %1$s odpoveď</item>
+    </plurals>
+    <plurals name="xpost_continuity_reel_reply_count_subtitle">
+        <item quantity="other">Tento reel má na Threads %1$s odpoveď</item>
+    </plurals>
+    <plurals name="xpost_continuity_reply_count_title">
+        <item quantity="one">Pozrite si %1$s odpoveď na Threads</item>
+        <item quantity="few">Pozrite si %1$s odpovede na Threads</item>
+        <item quantity="other">Pozrite si %1$s odpovedí na Threads</item>
+    </plurals>
+    <plurals name="xpost_continuity_social_proof_others">
+        <item quantity="one">%1$s a 1 ďalší odpovedali na Threads</item>
+        <item quantity="other">%1$s a ďalší (%2$d) odpovedali na Threads</item>
+    </plurals>
+    <plurals name="zar_confirm_birthday_label_with_age">
+        <item quantity="one">Dátum narodenia (%1$d rok)</item>
+        <item quantity="few">Dátum narodenia (%1$d roky)</item>
+        <item quantity="other">Dátum narodenia (%1$d rokov)</item>
+    </plurals>
+    <plurals name="zar_facepile_count_only">
+        <item quantity="one">%1$d osoba, ktorú sledujete, už je na Facebooku.</item>
+        <item quantity="other">Ľudia (%1$d), ktorých sledujete, už sú na Facebooku.</item>
+    </plurals>
+    <plurals name="zar_facepile_names_and_others">
+        <item quantity="one">%1$s a %2$d ďalší, ktorých sledujete, už sú na Facebooku.</item>
+        <item quantity="other">%1$s and %2$d ďalší, ktorých sledujete, už sú na Facebooku.</item>
+    </plurals>
+    <plurals name="zari_a11y_post_preview">
+        <item quantity="one">Príspevok od používateľa %1$s, %2$s, %3$d reakcia</item>
+        <item quantity="other">Príspevok od používateľa %1$s, %2$s, reakcie: %3$d</item>
+    </plurals>
+</resources>

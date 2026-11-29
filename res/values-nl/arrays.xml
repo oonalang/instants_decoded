@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="add_comment_for_non_self_hint_variants">
+        <item>Voeg een opmerking toe voor %1$s</item>
+        <item>Begin het gesprek…</item>
+        <item>Wat vind je hiervan?</item>
+    </string-array>
+    <string-array name="add_comment_for_non_self_hint_variants_with_comments">
+        <item>Voeg een opmerking toe voor %1$s</item>
+        <item>Doe mee aan het gesprek...</item>
+        <item>Wat vind je hiervan?</item>
+    </string-array>
+    <string-array name="comments_sorting_options">
+        <item>Populairste opmerkingen</item>
+        <item>Nieuwste eerst</item>
+    </string-array>
+    <string-array name="exo_controls_playback_speeds">
+        <item>0,25x</item>
+        <item>0,5x</item>
+        <item>0,75x</item>
+        <item>Normaal</item>
+        <item>1,25x</item>
+        <item>1,5x</item>
+        <item>2x</item>
+    </string-array>
+    <string-array name="notes_birthday_blocked_words">
+        <item>rust in vrede</item>
+        <item>rip</item>
+        <item>rust zacht</item>
+        <item>overleden</item>
+        <item>in liefdevolle herinnering</item>
+        <item>veel te jong overleden</item>
+        <item>rust zacht</item>
+        <item>haat</item>
+        <item>waardeloos</item>
+        <item>waardeloos</item>
+        <item>😭</item>
+        <item>🥺</item>
+        <item>😢</item>
+        <item>😥</item>
+        <item>😪</item>
+        <item>😓</item>
+        <item>😔</item>
+        <item>☹️</item>
+        <item>😕</item>
+        <item>🙁</item>
+        <item>😟</item>
+        <item>😞</item>
+        <item>🪦</item>
+        <item>💔</item>
+        <item>🕊</item>
+        <item>🤬</item>
+        <item>😡</item>
+        <item>⚰️</item>
+        <item>⚱</item>
+        <item>❤️‍🩹</item>
+    </string-array>
+    <string-array name="notes_birthday_trigger_words">
+        <item>fijne verjaardag</item>
+        <item>fijne verjaardag</item>
+        <item>gefeliciteerd</item>
+        <item>verjaardagsvibes</item>
+        <item>doe een wens</item>
+        <item>gefeliciteerd</item>
+        <item>gefeliciteerd</item>
+        <item>mijn verjaardag</item>
+        <item>🎂</item>
+        <item>🎁</item>
+        <item>🎈</item>
+        <item>🥳</item>
+        <item>🎉</item>
+    </string-array>
+    <string-array name="quiz_sticker_answer_row_hint_text">
+        <item>Optie 1</item>
+        <item>Optie 2</item>
+        <item>Optie 3</item>
+        <item>Optie 4</item>
+    </string-array>
+</resources>

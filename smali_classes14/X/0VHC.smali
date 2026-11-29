@@ -1,0 +1,31 @@
+.class public abstract LX/0VHC;
+.super Ljava/lang/Object;
+.source ""
+
+
+# direct methods
+.method public static A00(Ljava/lang/Integer;)I
+    .locals 1
+
+    invoke-virtual {p0}, Ljava/lang/Number;->intValue()I
+
+    move-result p0
+
+    const/4 v0, 0x1
+
+    if-eq p0, v0, :cond_0
+
+    const-string v0, "INITIAL"
+
+    :goto_0
+    invoke-static {v0, p0}, LX/010p;->A04(Ljava/lang/String;I)I
+
+    move-result v0
+
+    return v0
+
+    :cond_0
+    const-string v0, "PAGINATION"
+
+    goto :goto_0
+.end method

@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="add_comment_for_non_self_hint_variants">
+        <item>Adicionar comentário para %1$s</item>
+        <item>Iniciar a conversa…</item>
+        <item>O que pensas disto?</item>
+    </string-array>
+    <string-array name="add_comment_for_non_self_hint_variants_with_comments">
+        <item>Adicionar comentário para %1$s</item>
+        <item>Adere à conversa...</item>
+        <item>O que pensas disto?</item>
+    </string-array>
+    <string-array name="comments_sorting_options">
+        <item>Comentários principais</item>
+        <item>Primeiro os mais recentes</item>
+    </string-array>
+    <string-array name="exo_controls_playback_speeds">
+        <item>0,25x</item>
+        <item>0,5x</item>
+        <item>0,75x</item>
+        <item>Normal</item>
+        <item>1,25x</item>
+        <item>1,5x</item>
+        <item>2x</item>
+    </string-array>
+    <string-array name="notes_birthday_blocked_words">
+        <item>descanse em paz</item>
+        <item>DEP</item>
+        <item>descansa em paz</item>
+        <item>faleceu</item>
+        <item>em memória</item>
+        <item>partiu cedo demais</item>
+        <item>descanse no paraíso</item>
+        <item>ódio</item>
+        <item>chatice</item>
+        <item>chatice</item>
+        <item>😭</item>
+        <item>🥺</item>
+        <item>😢</item>
+        <item>😥</item>
+        <item>😪</item>
+        <item>😓</item>
+        <item>😔</item>
+        <item>☹️</item>
+        <item>😕</item>
+        <item>🙁</item>
+        <item>😟</item>
+        <item>😞</item>
+        <item>🪦</item>
+        <item>💔</item>
+        <item>🕊</item>
+        <item>🤬</item>
+        <item>😡</item>
+        <item>⚰️</item>
+        <item>⚱</item>
+        <item>❤️‍🩹</item>
+    </string-array>
+    <string-array name="notes_birthday_trigger_words">
+        <item>feliz aniversário</item>
+        <item>feliz aniversário</item>
+        <item>parabéns</item>
+        <item>vibes de aniversário</item>
+        <item>pede um desejo</item>
+        <item>super aniversariante</item>
+        <item>super aniversariante</item>
+        <item>o meu aniversário</item>
+        <item>🎂</item>
+        <item>🎁</item>
+        <item>🎈</item>
+        <item>🥳</item>
+        <item>🎉</item>
+    </string-array>
+    <string-array name="quiz_sticker_answer_row_hint_text">
+        <item>Opção 1</item>
+        <item>Opção 2</item>
+        <item>Opção 3</item>
+        <item>Opção 4</item>
+    </string-array>
+</resources>

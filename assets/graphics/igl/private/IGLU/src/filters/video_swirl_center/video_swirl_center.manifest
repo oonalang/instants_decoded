@@ -1,0 +1,8 @@
+{
+  "schemaVersion": 1,
+  "sdkVersion": 1,
+  "identifier": "video_swirl_center",
+  "displayName": "Center Swirl",
+  "description": "Video effect name. With \"Center Swirl\", the center of the video is twisted into a spiral.",
+  "iglu": {}
+}

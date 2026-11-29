@@ -1,0 +1,2810 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="add_mentioned_users_success_message">
+        <item quantity="one">تمت إضافة ذِكر.</item>
+        <item quantity="other">تمت إضافة عمليات ذِكر باستخدام @.</item>
+    </plurals>
+    <plurals name="agent_permission_requested_time_days">
+        <item quantity="other">منذ %1$d ي</item>
+    </plurals>
+    <plurals name="agent_permission_requested_time_hours">
+        <item quantity="other">منذ %1$d س</item>
+    </plurals>
+    <plurals name="agent_permission_requested_time_minutes">
+        <item quantity="other">منذ %1$d د</item>
+    </plurals>
+    <plurals name="ai_character_memory_settings_delete_confirmation_body">
+        <item quantity="other">ستظل رسالتك الأصلية في الدردشة، وقد تستمر أداة الذكاء الاصطناعي في الإشارة إليها.</item>
+    </plurals>
+    <plurals name="ai_chat_messages_count_text">
+        <item quantity="one">رسالة واحدة</item>
+        <item quantity="two">رسالتان</item>
+        <item quantity="few">%1$s رسائل</item>
+        <item quantity="other">%1$s رسالة</item>
+    </plurals>
+    <plurals name="ai_home_chats_count">
+        <item quantity="one">رسالة واحدة (%1$s)</item>
+        <item quantity="two">رسالتان (%1$s)</item>
+        <item quantity="few">%1$s رسائل</item>
+        <item quantity="other">%1$s رسالة</item>
+    </plurals>
+    <plurals name="ai_memory_settings_delete_confirmation_body">
+        <item quantity="one">ستظل رسالتك الأصلية في الدردشة، وقد تستمر Meta AI في الإشارة إليها.</item>
+        <item quantity="other">ستظل رسالتك الأصلية في الدردشة، وقد تستمر أداة الذكاء الاصطناعي في الإشارة إليها.</item>
+    </plurals>
+    <plurals name="ai_restyle_preset_usage_count_with_effect_label">
+        <item quantity="one">التأثير • تم استخدامه في قصة واحدة (%1$s)</item>
+        <item quantity="other">التأثير • تم استخدامه في %1$s من القصص</item>
+    </plurals>
+    <plurals name="ai_restyle_preset_usage_count_without_effect_label">
+        <item quantity="one">تم استخدامه في قصة واحدة (%1$s)</item>
+        <item quantity="other">تم استخدامه في %1$s من القصص</item>
+    </plurals>
+    <plurals name="ai_subscription_multiple_delete_popup_title">
+        <item quantity="one">هل تريد حذف تحديث واحد؟</item>
+        <item quantity="other">هل تريد حذف %1$d من التحديثات؟</item>
+    </plurals>
+    <plurals name="alt_text_popup_description">
+        <item quantity="one">صف صورتك للأشخاص ذوي الإعاقات البصرية.</item>
+        <item quantity="other">صف صورك للأشخاص ذوي الإعاقات البصرية.</item>
+    </plurals>
+    <plurals name="anonymous_comments_message">
+        <item quantity="one">يمكنك رؤية تعليق واحد على {original_post}.</item>
+        <item quantity="other">يمكنك رؤية %1$d من التعليقات على {original_post}.</item>
+    </plurals>
+    <plurals name="anonymous_likers_message">
+        <item quantity="one">يمكنك رؤية تسجيل إعجاب واحد على {original_post}.</item>
+        <item quantity="other">يمكنك رؤية %1$d من تسجيلات الإعجاب على {original_post}.</item>
+    </plurals>
+    <plurals name="approve_x_comments_dialog_body">
+        <item quantity="one">لقد قمت بتحديد تعليق واحد. وفي حالة الموافقة على أحد الردود، ستتم أيضًا الموافقة على التعليق الأصلي.</item>
+        <item quantity="other">لقد قمت بتحديد %1$d من التعليقات. وفي حالة الموافقة على أحد الردود، ستتم أيضًا الموافقة على التعليق الأصلي.</item>
+    </plurals>
+    <plurals name="approve_x_comments_dialog_primary_button">
+        <item quantity="one">الموافقة على التعليق</item>
+        <item quantity="other">الموافقة على التعليقات</item>
+    </plurals>
+    <plurals name="approve_x_comments_dialog_title">
+        <item quantity="one">هل تريد الموافقة على تعليق واحد؟</item>
+        <item quantity="other">هل تريد الموافقة على %1$d من التعليقات؟</item>
+    </plurals>
+    <plurals name="approve_x_replies_dialog_title">
+        <item quantity="one">هل توافق على هذا الرد؟</item>
+        <item quantity="other">هل توافق على هذه الردود؟</item>
+    </plurals>
+    <plurals name="attachment_card_hosted_by">
+        <item quantity="other">الاستضافة بواسطة %1$s</item>
+    </plurals>
+    <plurals name="attachment_card_hosted_by_x_y_and_n_others">
+        <item quantity="one">استضافة بواسطة %1$s و%2$s وشخص آخر</item>
+        <item quantity="other">استضافة بواسطة %1$s و%2$s و%3$d من الأشخاص الآخرين</item>
+    </plurals>
+    <plurals name="attribution_story_template_plural_label">
+        <item quantity="one">%1$s قصة</item>
+        <item quantity="other">%1$s من القصص</item>
+    </plurals>
+    <plurals name="audience_picker_members_section_title">
+        <item quantity="one">شخص واحد</item>
+        <item quantity="two">شخصان</item>
+        <item quantity="few">%1$d أشخاص</item>
+        <item quantity="many">%1$d شخصًا</item>
+        <item quantity="other">%1$d شخص</item>
+    </plurals>
+    <plurals name="audio_mix_attribution_abbreviated">
+        <item quantity="one">%1$s و%2$d آخر</item>
+        <item quantity="other">%1$s و%2$d آخرين</item>
+    </plurals>
+    <plurals name="audio_replace_sheet_headline">
+        <item quantity="one">لم يعد أحد المسارات الصوتية في مقطع ريلز الخاص بك متاحًا.</item>
+        <item quantity="other">لم تعد المسارات الصوتية في مقطع ريلز الخاص بك متوفرة.</item>
+    </plurals>
+    <plurals name="average_time_spent_hours">
+        <item quantity="one">ساعة واحدة</item>
+        <item quantity="two">ساعتان</item>
+        <item quantity="few">%1$d ساعات</item>
+        <item quantity="other">%1$d ساعة</item>
+    </plurals>
+    <plurals name="average_time_spent_minutes">
+        <item quantity="one">دقيقة واحدة (%1$d)</item>
+        <item quantity="two">دقيقتان (%1$d)</item>
+        <item quantity="few">%1$d دقائق</item>
+        <item quantity="other">%1$d دقيقة</item>
+    </plurals>
+    <plurals name="ayt_clips_gallery_max_selection_header">
+        <item quantity="one">حدد صورة أو فيديو واحدًا</item>
+        <item quantity="other">تحديد %1$d من الصور أو مقاطع الفيديو</item>
+    </plurals>
+    <plurals name="barcelona_community_cards_answers_this_week">
+        <item quantity="one">بطاقة واحدة جديدة ·</item>
+        <item quantity="two">بطاقتان جديدتان ·</item>
+        <item quantity="few">%1$s بطاقات جديدة ·</item>
+        <item quantity="other">%1$s بطاقة جديدة ·</item>
+    </plurals>
+    <plurals name="barcelona_community_cards_member_count_footer">
+        <item quantity="one">%1$s · عضو واحد (%2$s)</item>
+        <item quantity="other">%1$s · %2$s من الأعضاء</item>
+    </plurals>
+    <plurals name="barcelona_expand_replies">
+        <item quantity="one">رد واحد</item>
+        <item quantity="two">ردان</item>
+        <item quantity="few">%1$s ردود</item>
+        <item quantity="many">%1$s ردًا</item>
+        <item quantity="other">%1$s رد</item>
+    </plurals>
+    <plurals name="barcelona_live_chat_card_joined_count">
+        <item quantity="one">انضم عضو واحد %1$d</item>
+        <item quantity="other">انضم %1$d من الأعضاء</item>
+    </plurals>
+    <plurals name="barcelona_magic_word_recs_reply_label">
+        <item quantity="one">تمت إضافة توصية</item>
+        <item quantity="other">تمت إضافة توصيات</item>
+    </plurals>
+    <plurals name="barcelona_magic_word_recs_summary">
+        <item quantity="one">توصية واحدة (%1$d) في الردود:</item>
+        <item quantity="other">%1$d من التوصيات في الردود:</item>
+    </plurals>
+    <plurals name="barcelona_poll_vote_row_text">
+        <item quantity="one">صوت واحد</item>
+        <item quantity="two">صوتان</item>
+        <item quantity="few">%1$d أصوات</item>
+        <item quantity="many">%1$d صوتًا</item>
+        <item quantity="other">%1$d صوت</item>
+    </plurals>
+    <plurals name="barcelona_post_like_count">
+        <item quantity="one">تسجيل إعجاب واحد</item>
+        <item quantity="two">تسجيلا إعجاب</item>
+        <item quantity="few">%1$s تسجيلات إعجاب</item>
+        <item quantity="other">%1$s تسجيل إعجاب</item>
+    </plurals>
+    <plurals name="barcelona_search_topic_recent_post_count_label">
+        <item quantity="one">منشور واحد حديث</item>
+        <item quantity="two">منشوران حديثان</item>
+        <item quantity="few">%1$s منشورات حديثة</item>
+        <item quantity="many">%1$s منشورًا حديثًا</item>
+        <item quantity="other">%1$s منشور حديث</item>
+    </plurals>
+    <plurals name="barcelona_serp_topic_members_label">
+        <item quantity="one">عضو واحد</item>
+        <item quantity="two">عضوان</item>
+        <item quantity="few">%1$s أعضاء</item>
+        <item quantity="many">%1$s عضوًا</item>
+        <item quantity="other">%1$s عضو</item>
+    </plurals>
+    <plurals name="basel_bottom_sheet_social_context_text_multiple_users">
+        <item quantity="one">&lt;b>%1$s&lt;/b> وشخص آخر يستخدمان Edits</item>
+        <item quantity="two">&lt;b>%1$s&lt;/b> وشخصان آخران يستخدمون Edits</item>
+        <item quantity="few">&lt;b>%1$s&lt;/b> و%2$s أشخاص آخرين يستخدمون Edits</item>
+        <item quantity="many">&lt;b>%1$s&lt;/b> و%2$s شخصًا آخر يستخدمون Edits</item>
+        <item quantity="other">&lt;b>%1$s&lt;/b> و%2$s شخص آخر يستخدمون Edits</item>
+    </plurals>
+    <plurals name="basel_trimming_screen_time_ruler_second_label">
+        <item quantity="other">%1$d ث</item>
+    </plurals>
+    <plurals name="basketball_score_card_points">
+        <item quantity="one">النقطة</item>
+        <item quantity="other">النقاط</item>
+    </plurals>
+    <plurals name="batch_follow_request_confirmation">
+        <item quantity="other">تم تأكيد %1$s من طلبات المتابعة.</item>
+    </plurals>
+    <plurals name="batch_follow_request_deleted_confirmation">
+        <item quantity="other">تم حذف %1$s من طلبات المتابعة.</item>
+    </plurals>
+    <plurals name="batch_fr_confirmation_failed">
+        <item quantity="one">تعذر تأكيد طلب المتابعة الخاص بك في الوقت الحالي. يرجى إعادة المحاولة لاحقًا.</item>
+        <item quantity="other">تعذر تأكيد طلبات المتابعة الخاصة بك في الوقت الحالي. يرجى إعادة المحاولة لاحقًا.</item>
+    </plurals>
+    <plurals name="batch_fr_deletion_completed">
+        <item quantity="one">تم حذف طلب متابعة واحد.</item>
+        <item quantity="other">تم حذف %1$s من طلبات المتابعة.</item>
+    </plurals>
+    <plurals name="batch_fr_deletion_failed">
+        <item quantity="one">تعذر حذف طلب المتابعة الخاص بك في الوقت الحالي. يرجى إعادة المحاولة لاحقًا.</item>
+        <item quantity="other">تعذر حذف طلبات المتابعة الخاصة بك في الوقت الحالي. يرجى إعادة المحاولة لاحقًا.</item>
+    </plurals>
+    <plurals name="batch_fr_deletion_in_progress">
+        <item quantity="one">يتم الآن حذف طلب متابعة واحد. قد يستغرق هذا الأمر بعض الوقت.</item>
+        <item quantity="two">يتم الآن حذف طلبَي متابعة. قد يستغرق هذا الأمر بعض الوقت.</item>
+        <item quantity="few">يتم الآن حذف %1$s طلبات متابعة. قد يستغرق هذا الأمر بعض الوقت.</item>
+        <item quantity="other">يتم الآن حذف %1$s طلب متابعة. قد يستغرق هذا الأمر بعض الوقت.</item>
+    </plurals>
+    <plurals name="batch_non_recip_follow_failed">
+        <item quantity="one">فشل طلبك لمتابعة هذا المستخدم. يرجى إعادة المحاولة لاحقًا.</item>
+        <item quantity="other">فشل طلبك لمتابعة هؤلاء المستخدمين. يرجى إعادة المحاولة لاحقًا.</item>
+    </plurals>
+    <plurals name="batch_non_recip_remove_failed">
+        <item quantity="one">فشل طلبك لإزالة هذا المتابع. يرجى إعادة المحاولة لاحقًا.</item>
+        <item quantity="other">فشل طلبك لإزالة هؤلاء المتابعين. يرجى إعادة المحاولة لاحقًا.</item>
+    </plurals>
+    <plurals name="batch_non_recip_remove_success">
+        <item quantity="one">تمت إزالة متابع واحد</item>
+        <item quantity="other">تمت إزالة %1$s من المتابعين</item>
+    </plurals>
+    <plurals name="blend_midcard_recommended_for_x_and_n_others">
+        <item quantity="one">من أجل %1$s و&lt;font face=sans-serif-medium>شخص واحد آخر&lt;/font></item>
+        <item quantity="other">من أجل %1$s و&lt;font face=sans-serif-medium>%2$s من الأشخاص الآخرين&lt;/font></item>
+    </plurals>
+    <plurals name="blend_participants_x_y_z_and_n_others">
+        <item quantity="one">لقد انضممت &lt;b>%1$s و%2$s و%3$s&lt;/b> و&lt;b>شخص واحد آخر&lt;/b> إلى هذا المزيج.</item>
+        <item quantity="other">تم انضمامك &lt;b>%1$s و%2$s و%3$s&lt;/b> و&lt;b>%4$s من الأشخاص الآخرين&lt;/b> إلى هذا المزيج.</item>
+    </plurals>
+    <plurals name="blend_recommended_for_x_and_n_others">
+        <item quantity="one">مقترح من أجل %1$s و&lt;font face=sans-serif-medium>شخص آخر&lt;/font></item>
+        <item quantity="other">مقترح من أجل %1$s و&lt;font face=sans-serif-medium>%2$s من الأشخاص الآخرين&lt;/font></item>
+    </plurals>
+    <plurals name="blend_recommended_for_x_y_and_n_others">
+        <item quantity="one">مقترح من أجل %1$s و%2$s و&lt;font face=sans-serif-medium>شخص آخر&lt;/font></item>
+        <item quantity="other">مقترح من أجل %1$s و%2$s و&lt;font face=sans-serif-medium>%3$s من الأشخاص الآخرين&lt;/font></item>
+    </plurals>
+    <plurals name="blend_recommended_for_x_y_z_and_n_others">
+        <item quantity="one">مقترح من أجل %1$s و%2$s و%3$s و&lt;font face=sans-serif-medium>شخص آخر&lt;/font></item>
+        <item quantity="other">مقترح من أجل %1$s و%2$s و%3$s و&lt;font face=sans-serif-medium>%4$s من الأشخاص الآخرين&lt;/font></item>
+    </plurals>
+    <plurals name="block_x_accounts_dialog_body">
+        <item quantity="one">لقد قمت بتحديد حساب واحد. لن يتمكن من العثور على ملفك الشخصي أو منشوراتك أو قصتك على Instagram.</item>
+        <item quantity="other">لقد قمت بتحديد %1$d من الحسابات. لن يتمكنوا من العثور على ملفك الشخصي أو منشوراتك أو قصتك على Instagram.</item>
+    </plurals>
+    <plurals name="block_x_accounts_dialog_primary_button">
+        <item quantity="one">حظر الحساب</item>
+        <item quantity="other">حظر الحسابات</item>
+    </plurals>
+    <plurals name="block_x_accounts_dialog_title">
+        <item quantity="one">هل تريد حظر حساب واحد؟</item>
+        <item quantity="other">هل تريد حظر %1$d من الحسابات؟</item>
+    </plurals>
+    <plurals name="bloom_saved_reels_count">
+        <item quantity="one">مقطع ريلز واحد (%1$d)</item>
+        <item quantity="other">%1$d من مقاطع ريلز</item>
+    </plurals>
+    <plurals name="bottom_sheet_music_note_save_count">
+        <item quantity="one">أضاف شخص واحد (%1$d) هذه الأغنية إلى Spotify</item>
+        <item quantity="other">أضاف %1$d من الأشخاص هذه الأغنية إلى Spotify</item>
+    </plurals>
+    <plurals name="bottom_sheet_spotify_note_save_count">
+        <item quantity="one">أضاف شخص واحد (%1$d) أغاني إلى Spotify</item>
+        <item quantity="other">أضاف %1$d من الأشخاص أغانٍ إلى Spotify</item>
+    </plurals>
+    <plurals name="bugreporter_error_not_enough_characters">
+        <item quantity="one">أدخل وصفًا يحتوي على %1$d من الأحرف على الأقل</item>
+        <item quantity="other">أدخل وصفًا لا يقل طوله عن %1$d من الأحرف</item>
+    </plurals>
+    <plurals name="bugreporter_error_not_enough_words">
+        <item quantity="other">يرجى إدخال وصف يحتوي على %1$d من الكلمات على الأقل</item>
+    </plurals>
+    <plurals name="bulk_block_confirmation_toast">
+        <item quantity="one">تم حظر الحساب</item>
+        <item quantity="other">تم حظر الحسابات</item>
+    </plurals>
+    <plurals name="carrera_review_interests_add_topics_button">
+        <item quantity="one">إضافة موضوع واحد</item>
+        <item quantity="two">إضافة موضوعين</item>
+        <item quantity="few">إضافة %1$d موضوعات</item>
+        <item quantity="many">إضافة %1$d موضوعًا</item>
+        <item quantity="other">إضافة %1$d موضوع</item>
+    </plurals>
+    <plurals name="ccp_feed_comments_feedback_for_consumers">
+        <item quantity="one">تعليق واحد من فيسبوك</item>
+        <item quantity="two">تعليقان من فيسبوك</item>
+        <item quantity="few">%1$s تعليقات من فيسبوك</item>
+        <item quantity="many">%1$s تعليقًا من فيسبوك</item>
+        <item quantity="other">%1$s تعليق من فيسبوك</item>
+    </plurals>
+    <plurals name="ccp_feed_comments_feedback_for_producers">
+        <item quantity="one">عرض تعليق واحد من فيسبوك</item>
+        <item quantity="two">عرض تعليقين من فيسبوك</item>
+        <item quantity="few">عرض %1$s تعليقات من فيسبوك</item>
+        <item quantity="many">عرض %1$s تعليقًا من فيسبوك</item>
+        <item quantity="other">عرض %1$s تعليق من فيسبوك</item>
+    </plurals>
+    <plurals name="ccp_feed_likes_and_reaction_feedback_for_consumers">
+        <item quantity="one">تفاعل واحد من فيسبوك</item>
+        <item quantity="two">تفاعلان من فيسبوك</item>
+        <item quantity="few">%1$s تفاعلات من فيسبوك</item>
+        <item quantity="many">%1$s تفاعلاً من فيسبوك</item>
+        <item quantity="other">%1$s تفاعل من فيسبوك</item>
+    </plurals>
+    <plurals name="ccp_feed_likes_and_reaction_feedback_for_producers">
+        <item quantity="one">عرض تفاعل واحد من فيسبوك</item>
+        <item quantity="two">عرض تفاعلَين من فيسبوك</item>
+        <item quantity="few">عرض %1$s تفاعلات من فيسبوك</item>
+        <item quantity="many">عرض %1$s تفاعلاً من فيسبوك</item>
+        <item quantity="other">عرض %1$s تفاعل من فيسبوك</item>
+    </plurals>
+    <plurals name="channel_label">
+        <item quantity="one">القناة</item>
+        <item quantity="other">القنوات</item>
+    </plurals>
+    <plurals name="channel_performance_recommended_actions_weekly_goal_completed_subtitle">
+        <item quantity="other">لقد أكملت كل شيء هذا الأسبوع. يرجى العودة في غضون %1$s من الأيام للاطلاع على الإجراءات الجديدة الموصى بها.</item>
+    </plurals>
+    <plurals name="channels_context_line">
+        <item quantity="one">%1$s • عضو واحد</item>
+        <item quantity="two">%1$s • عضوان</item>
+        <item quantity="few">%1$s • %2$s أعضاء</item>
+        <item quantity="many">%1$s • %2$s عضوًا</item>
+        <item quantity="other">%1$s • %2$s عضو</item>
+    </plurals>
+    <plurals name="channels_context_line_without_type">
+        <item quantity="one">عضو واحد</item>
+        <item quantity="two">عضوان</item>
+        <item quantity="few">%1$s أعضاء</item>
+        <item quantity="many">%1$s عضوًا</item>
+        <item quantity="other">%1$s عضو</item>
+    </plurals>
+    <plurals name="chat_badge">
+        <item quantity="one">دردشة واحدة</item>
+        <item quantity="two">دردشتان</item>
+        <item quantity="few">%1$d دردشات</item>
+        <item quantity="other">%1$d دردشة</item>
+    </plurals>
+    <plurals name="clips_follow_prompt_followed_by_others_you_know">
+        <item quantity="one">يتابعه &lt;font face=sans-serif-medium>%1$s شخص آخر&lt;/font> تعرفه</item>
+        <item quantity="other">يتابعه &lt;font face=sans-serif-medium>%1$s من الأشخاص الآخرين&lt;/font> تعرفهم</item>
+    </plurals>
+    <plurals name="clips_follow_prompt_mutuals">
+        <item quantity="one">متابع واحد مشترَك</item>
+        <item quantity="two">متابعان مشترَكان</item>
+        <item quantity="few">%1$s متابعين مشترَكين</item>
+        <item quantity="many">%1$s متابعًا مشترَكًا</item>
+        <item quantity="other">%1$s متابع مشترَك</item>
+    </plurals>
+    <plurals name="clips_hidden_products_attribution_text">
+        <item quantity="one">تم إخفاء منتج واحد</item>
+        <item quantity="two">تم إخفاء منتجين</item>
+        <item quantity="few">تم إخفاء %1$d منتجات</item>
+        <item quantity="many">تم إخفاء %1$d منتجًا</item>
+        <item quantity="other">تم إخفاء %1$d منتج</item>
+    </plurals>
+    <plurals name="clips_only_preloading_suggested_fix">
+        <item quantity="one">حل واحد مقترح</item>
+        <item quantity="two">حلان مقترحان</item>
+        <item quantity="few">%1$d حلول مقترحة</item>
+        <item quantity="many">%1$d حلاً مقترحًا</item>
+        <item quantity="other">%1$d حل مقترح</item>
+    </plurals>
+    <plurals name="clips_question_sticker_response_count_text">
+        <item quantity="one">رد واحد</item>
+        <item quantity="two">ردان</item>
+        <item quantity="few">%1$d ردود</item>
+        <item quantity="many">%1$d ردًا</item>
+        <item quantity="other">%1$d رد</item>
+    </plurals>
+    <plurals name="clips_reshare_series_episode_count">
+        <item quantity="one">حلقة واحدة</item>
+        <item quantity="two">حلقتان</item>
+        <item quantity="few">%1$d حلقات</item>
+        <item quantity="other">%1$d حلقة</item>
+    </plurals>
+    <plurals name="clips_snippets_attribution_label">
+        <item quantity="one">عناصر من {username1} وشخص آخر</item>
+        <item quantity="two">عناصر من {username1} وشخصين آخرين</item>
+        <item quantity="few">عناصر من {username1} و{count} أشخاص آخرين</item>
+        <item quantity="many">عناصر من {username1} و{count} شخصًا آخر</item>
+        <item quantity="other">عناصر من {username1} و{count} شخص آخر</item>
+    </plurals>
+    <plurals name="clips_timeline_auto_mix_clips_remaining">
+        <item quantity="one">تبقى مقطع واحد</item>
+        <item quantity="two">تبقى مقطعان</item>
+        <item quantity="few">تبقى %1$s مقاطع</item>
+        <item quantity="many">تبقى %1$s مقطعًا</item>
+        <item quantity="other">تبقى %1$s مقطع</item>
+    </plurals>
+    <plurals name="clips_timeline_auto_mix_completed_toast">
+        <item quantity="zero">تم تحديث المقطع الصوتي في %1$d من المقاطع</item>
+        <item quantity="one">تم تحديث المقطع الصوتي في مقطع واحد</item>
+        <item quantity="two">تم تحديث المقطع الصوتي في مقطعين</item>
+        <item quantity="few">تم تحديث المقطع الصوتي في %1$d مقاطع</item>
+        <item quantity="many">تم تحديث المقطع الصوتي في %1$d مقطعًا</item>
+        <item quantity="other">تم تحديث المقطع الصوتي في %1$d مقطع</item>
+    </plurals>
+    <plurals name="clips_timeline_auto_mix_sheet_adjust_volume">
+        <item quantity="one">ضبط مستوى الصوت في مقطع واحد</item>
+        <item quantity="two">ضبط مستوى الصوت في مقطعين</item>
+        <item quantity="few">ضبط مستوى الصوت في %1$d مقاطع</item>
+        <item quantity="many">ضبط مستوى الصوت في %1$d مقطعًا</item>
+        <item quantity="other">ضبط مستوى الصوت في %1$d مقطع</item>
+    </plurals>
+    <plurals name="clips_timeline_auto_mix_sheet_remove_noise">
+        <item quantity="one">إزالة الضوضاء من مقطع واحد</item>
+        <item quantity="two">إزالة الضوضاء من مقطعين</item>
+        <item quantity="few">إزالة الضوضاء من %1$d مقاطع</item>
+        <item quantity="many">إزالة الضوضاء من %1$d مقطعًا</item>
+        <item quantity="other">إزالة الضوضاء من %1$d مقطع</item>
+    </plurals>
+    <plurals name="clips_timeline_block_pick_count_msg">
+        <item quantity="one">اختر عنصرًا واحدًا لاستخدام هذه التركيبة</item>
+        <item quantity="two">اختر عنصرين لاستخدام هذه التركيبة</item>
+        <item quantity="few">اختر %1$d عناصر لاستخدام هذه التركيبة</item>
+        <item quantity="many">اختر %1$d عنصرًا لاستخدام هذه التركيبة</item>
+        <item quantity="other">اختر %1$d عنصر لاستخدام هذه التركيبة</item>
+    </plurals>
+    <plurals name="clips_timeline_bottomsheet_suggested_fix">
+        <item quantity="one">حل واحد مقترح</item>
+        <item quantity="two">حلان مقترحان</item>
+        <item quantity="few">%1$s حلول مقترحة</item>
+        <item quantity="many">%1$s حلاً مقترحًا</item>
+        <item quantity="other">%1$s حل مقترح</item>
+    </plurals>
+    <plurals name="clips_watch_full_video_view_count">
+        <item quantity="one">مشاهدة واحدة</item>
+        <item quantity="two">مشاهدتان</item>
+        <item quantity="few">%1$s مشاهدات</item>
+        <item quantity="other">%1$s مشاهدة</item>
+    </plurals>
+    <plurals name="collaborators_and_n_others">
+        <item quantity="one">و&lt;b>%1$s %2$sشخص آخر&lt;/b></item>
+        <item quantity="other">و&lt;b>%1$s %2$sمن الأشخاص الآخرين&lt;/b></item>
+    </plurals>
+    <plurals name="collaborators_w_and_n_others">
+        <item quantity="one">%1$s و&lt;b>%2$s %3$sشخص آخر&lt;/b></item>
+        <item quantity="other">%1$s و&lt;b>%2$s %3$sمن الأشخاص الآخرين&lt;/b></item>
+    </plurals>
+    <plurals name="collection_post_count">
+        <item quantity="one">منشور واحد</item>
+        <item quantity="two">منشوران</item>
+        <item quantity="few">%1$d منشورات</item>
+        <item quantity="many">%1$d منشورًا</item>
+        <item quantity="other">%1$d منشور</item>
+    </plurals>
+    <plurals name="comment_badge">
+        <item quantity="one">تعليق واحد</item>
+        <item quantity="two">تعليقان</item>
+        <item quantity="few">%1$d تعليقات</item>
+        <item quantity="many">%1$d تعليقًا</item>
+        <item quantity="other">%1$d تعليق</item>
+    </plurals>
+    <plurals name="comment_prompt_interactive_cta_reply_count">
+        <item quantity="one">%1$s رد</item>
+        <item quantity="other">%1$s من الردود</item>
+    </plurals>
+    <plurals name="comment_prompt_reply_count">
+        <item quantity="one">رد · %1$s رد</item>
+        <item quantity="other">رد · %1$s من الردود</item>
+    </plurals>
+    <plurals name="commented_by_x_and_n_others">
+        <item quantity="one">تم التعليق بواسطة %1$s و&lt;b>شخص واحد آخر&lt;/b></item>
+        <item quantity="other">تم التعليق بواسطة %1$s و&lt;b>%2$s من الأشخاص الآخرين&lt;/b></item>
+    </plurals>
+    <plurals name="commented_by_x_y_z_and_n_others">
+        <item quantity="one">تم التعليق بواسطة %1$s و%2$s و%3$s و&lt;b>شخص واحد آخر&lt;/b></item>
+        <item quantity="other">تم التعليق بواسطة %1$s و%2$s و%3$s و&lt;b>%4$s من الأشخاص الآخرين&lt;/b></item>
+    </plurals>
+    <plurals name="commerce_page_free_returns_within_days">
+        <item quantity="one">&lt;b>عمليات إرجاع مجانية&lt;/b> خلال %1$d يوم</item>
+        <item quantity="other">&lt;b>عمليات إرجاع مجانية&lt;/b> خلال %1$d من الأيام</item>
+    </plurals>
+    <plurals name="commerce_page_grid_tile_color_count">
+        <item quantity="zero">لا يوجد لون</item>
+        <item quantity="one">لون واحد</item>
+        <item quantity="two">لونان</item>
+        <item quantity="few">%1$d ألوان</item>
+        <item quantity="many">%1$d لونًا</item>
+        <item quantity="other">%1$d لون</item>
+    </plurals>
+    <plurals name="commerce_page_merchant_follower_count">
+        <item quantity="one">· متابع واحد</item>
+        <item quantity="two">· متابعان</item>
+        <item quantity="few">· %1$s متابعين</item>
+        <item quantity="many">· %1$s متابعًا</item>
+        <item quantity="other">· %1$s متابع</item>
+    </plurals>
+    <plurals name="commerce_page_promo_ends_in_days">
+        <item quantity="one">ينتهي خلال يوم واحد</item>
+        <item quantity="two">ينتهي خلال يومين</item>
+        <item quantity="few">ينتهي خلال %1$d أيام</item>
+        <item quantity="many">ينتهي خلال %1$d يومًا</item>
+        <item quantity="other">ينتهي خلال %1$d يوم</item>
+    </plurals>
+    <plurals name="commerce_page_reviews_count">
+        <item quantity="one">تقييم واحد</item>
+        <item quantity="two">تقييمان</item>
+        <item quantity="few">%1$d تقييمات</item>
+        <item quantity="many">%1$d تقييمًا</item>
+        <item quantity="other">%1$d تقييم</item>
+    </plurals>
+    <plurals name="commerce_page_reviews_star_count">
+        <item quantity="one">نجمة واحدة</item>
+        <item quantity="two">نجمتان</item>
+        <item quantity="few">%1$d نجمات</item>
+        <item quantity="other">%1$d نجمة</item>
+    </plurals>
+    <plurals name="commerce_page_seller_follower_count">
+        <item quantity="one">متابع واحد</item>
+        <item quantity="two">متابعان</item>
+        <item quantity="few">%1$s متابعين</item>
+        <item quantity="many">%1$s متابعًا</item>
+        <item quantity="other">%1$s متابع</item>
+    </plurals>
+    <plurals name="countdown_sticker_day">
+        <item quantity="one">يوم</item>
+        <item quantity="other">أيام</item>
+    </plurals>
+    <plurals name="countdown_sticker_hour">
+        <item quantity="one">ساعة</item>
+        <item quantity="other">ساعات</item>
+    </plurals>
+    <plurals name="countdown_sticker_minute">
+        <item quantity="one">دقيقة</item>
+        <item quantity="other">دقائق</item>
+    </plurals>
+    <plurals name="countdown_sticker_month">
+        <item quantity="one">شهر</item>
+        <item quantity="other">شهور</item>
+    </plurals>
+    <plurals name="countdown_sticker_second">
+        <item quantity="one">ثانية</item>
+        <item quantity="other">ثوانٍ</item>
+    </plurals>
+    <plurals name="countdown_timer_days_remaining">
+        <item quantity="one">ينتهي خلال %1$d يوم</item>
+        <item quantity="other">ينتهي خلال %1$d من الأيام</item>
+    </plurals>
+    <plurals name="cutout_anything_sticker_not_saved_due_to_max_saved_limit_description">
+        <item quantity="one">يمكنك حفظ %1$s ملصق مخصص فقط</item>
+        <item quantity="other">يمكنك حفظ %1$s من الملصقات المخصصة فقط</item>
+    </plurals>
+    <plurals name="cutouts_multi_attribution_sheet_option">
+        <item quantity="one">عرض ملصق الاقتطاع</item>
+        <item quantity="other">عرض ملصقات الاقتطاع</item>
+    </plurals>
+    <plurals name="desktop_browser_tasks_count">
+        <item quantity="one">%1$d مهمة المتصفح</item>
+        <item quantity="other">%1$d من مهام المتصفح</item>
+    </plurals>
+    <plurals name="dialog_user_bulk_unblocked_title">
+        <item quantity="one">أُلغي حظر حساب واحد (%1$d)</item>
+        <item quantity="other">أُلغي حظر %1$d من الحسابات</item>
+    </plurals>
+    <plurals name="direct_activity_indicator_seen_by_count">
+        <item quantity="other">تمت المشاهدة بواسطة %1$s</item>
+    </plurals>
+    <plurals name="direct_add_member_dialog_message_without_all">
+        <item quantity="one">بإمكان %1$s رؤية الرسائل السابقة من هذه المحادثة.</item>
+        <item quantity="other">يمكنهم رؤية الرسائل السابقة من هذه المحادثة.</item>
+    </plurals>
+    <plurals name="direct_blocked_users_in_channel_title">
+        <item quantity="one">شخص ما قمت بحظره موجود في هذه القناة</item>
+        <item quantity="other">%1$d من الحسابات التي قمت بحظرها موجودة في هذه القناة</item>
+    </plurals>
+    <plurals name="direct_blocked_users_in_community_chat_title">
+        <item quantity="one">شخص ما قمت بحظره موجود في هذه الدردشة</item>
+        <item quantity="other">%1$d من الحسابات التي قمت بحظرها موجودة في هذه الدردشة</item>
+    </plurals>
+    <plurals name="direct_blocked_users_in_group_title">
+        <item quantity="one">شخص ما قمت بحظره موجود في هذه الدردشة</item>
+        <item quantity="other">%1$d من الحسابات التي قمت بحظرها موجودة في هذه الدردشة</item>
+    </plurals>
+    <plurals name="direct_broadcast_chats_max_collaborators_message">
+        <item quantity="one">لا يمكنك دعوة سوى %1$d مساهم فقط إلى القناة في المرة الواحدة.</item>
+        <item quantity="other">لا يمكنك دعوة سوى %1$d من المساهمين فقط إلى القناة في المرة الواحدة.</item>
+    </plurals>
+    <plurals name="direct_community_chat_join_requests">
+        <item quantity="one">طلب الانضمام إلى الدردشة (%1$s)</item>
+        <item quantity="other">طلبات الانضمام إلى الدردشة (%1$s)</item>
+    </plurals>
+    <plurals name="direct_community_chat_sticker_subtitle">
+        <item quantity="one">دردشة المجتمع • %1$s عضو</item>
+        <item quantity="other">دردشة المجتمع • %1$s من الأعضاء</item>
+    </plurals>
+    <plurals name="direct_community_chat_waitlist">
+        <item quantity="other">قائمة الانتظار (%1$s)</item>
+    </plurals>
+    <plurals name="direct_cutout_stickers_deletion_dialog_message">
+        <item quantity="one">سيتم حذف أي مقاطع ريلز أو قصص أنشأها الآخرون باستخدام هذا الملصق. ولن يتم حذف مقاطع ريلز والقصص التي أنشأتها لكنك لن تتمكن من الوصول إلى هذا الملصق أو استخدامه مرة أخرى.</item>
+        <item quantity="other">سيتم حذف أي مقاطع ريلز أو قصص أنشأها الآخرون باستخدام هذه الملصقات. ولن يتم حذف مقاطع ريلز والقصص التي أنشأتها لكنك لن تتمكن من الوصول إلى هذه الملصقات أو استخدامها مرة أخرى.</item>
+    </plurals>
+    <plurals name="direct_cutout_stickers_deletion_dialog_title">
+        <item quantity="zero">هل تريد حذف %1$d من الملصقات؟</item>
+        <item quantity="one">هل تريد حذف ملصق واحد؟</item>
+        <item quantity="two">هل تريد حذف ملصقين؟</item>
+        <item quantity="few">هل تريد حذف %1$d ملصقات؟</item>
+        <item quantity="many">هل تريد حذف %1$d ملصقًا؟</item>
+        <item quantity="other">هل تريد حذف %1$d ملصق؟</item>
+    </plurals>
+    <plurals name="direct_cutout_stickers_deletion_failed">
+        <item quantity="zero">تعذّر حذف %1$d من الملصقات. أعِد المحاولة.</item>
+        <item quantity="one">تعذّر حذف ملصق واحد. أعِد المحاولة.</item>
+        <item quantity="two">تعذّر حذف ملصقين. أعِد المحاولة.</item>
+        <item quantity="few">تعذّر حذف %1$d ملصقات. أعِد المحاولة.</item>
+        <item quantity="many">تعذّر حذف %1$d ملصقًا. أعِد المحاولة.</item>
+        <item quantity="other">تعذّر حذف %1$d ملصق. أعِد المحاولة.</item>
+    </plurals>
+    <plurals name="direct_delete_message_toast">
+        <item quantity="one">تم حذف %1$d رسالة لديك.</item>
+        <item quantity="other">تم حذف %1$d من الرسائل لديك.</item>
+    </plurals>
+    <plurals name="direct_digest_is_active_x_hours_ago">
+        <item quantity="one">كان نشطًا منذ ساعة</item>
+        <item quantity="other">نشط منذ %1$d س</item>
+    </plurals>
+    <plurals name="direct_digest_is_active_x_mins_ago">
+        <item quantity="one">كان نشطًا منذ دقيقة</item>
+        <item quantity="other">نشط منذ %1$d د</item>
+    </plurals>
+    <plurals name="direct_faq_import_bottom_button_footer">
+        <item quantity="one">تحديد سؤال واحد كحد أقصى</item>
+        <item quantity="other">تحديد %1$d من الأسئلة كحد أقصى</item>
+    </plurals>
+    <plurals name="direct_faq_import_max_limit_reached_message">
+        <item quantity="one">لا يمكن استيراد أكثر من سؤال واحد</item>
+        <item quantity="other">لا يمكن استيراد أكثر من %1$d من الأسئلة</item>
+    </plurals>
+    <plurals name="direct_feature_limits_blocked_composer_title_days">
+        <item quantity="one">لا يمكنك إرسال رسائل لمدة %1$s يوم</item>
+        <item quantity="other">لا يمكنك إرسال رسائل لمدة %1$s من الأيام</item>
+    </plurals>
+    <plurals name="direct_feature_limits_blocked_composer_title_hours">
+        <item quantity="one">لا يمكنك إرسال رسائل لمدة %1$s ساعة</item>
+        <item quantity="other">لا يمكنك إرسال رسائل لمدة %1$s من الساعات</item>
+    </plurals>
+    <plurals name="direct_fragment_broadcast_chats_members_subtitle">
+        <item quantity="one">عضو واحد</item>
+        <item quantity="two">عضوان</item>
+        <item quantity="few">%1$s أعضاء</item>
+        <item quantity="many">%1$s عضوًا</item>
+        <item quantity="other">%1$s عضو</item>
+    </plurals>
+    <plurals name="direct_frequently_asked_questions_headline_in_feed">
+        <item quantity="one">السؤال المتكرر</item>
+        <item quantity="other">الأسئلة المتكررة</item>
+    </plurals>
+    <plurals name="direct_inbox_discovery_channels_custom_snippet_social_context">
+        <item quantity="one">تم الانضمام بواسطة %1$s + عضو واحد</item>
+        <item quantity="other">تم الانضمام بواسطة %1$s + %2$s من الأعضاء</item>
+    </plurals>
+    <plurals name="direct_max_recipients_reached_body">
+        <item quantity="other">إجمالي عدد الأشخاص الذين يمكن أن يكونوا ضمن مجموعة هو %1$s. يرجى تعيين حد لعدد الأشخاص إلى %1$s، بما في ذلك أنت، لإكمال إنشاء هذه المجموعة.</item>
+    </plurals>
+    <plurals name="direct_media_composer_send_button_description">
+        <item quantity="one">إرسال</item>
+        <item quantity="other">إرسال %1$s</item>
+    </plurals>
+    <plurals name="direct_message_pending_secondary_title">
+        <item quantity="one">تنتهي الصلاحية خلال يوم واحد (%1$s)</item>
+        <item quantity="other">تنتهي الصلاحية خلال %1$s من الأيام</item>
+    </plurals>
+    <plurals name="direct_messages">
+        <item quantity="one">رسالة واحدة</item>
+        <item quantity="other">%1$d من الرسائل</item>
+    </plurals>
+    <plurals name="direct_notification_summary_more_messages">
+        <item quantity="two">%1$d رسالتان إضافيتان</item>
+        <item quantity="few">%1$d رسائل إضافية</item>
+        <item quantity="other">%1$d رسالة إضافية</item>
+    </plurals>
+    <plurals name="direct_pending_group_messages_banner_expired">
+        <item quantity="one">تمت إزالة %1$s لأنه لم يتابعك خلال 7 أيام من تاريخ إضافته.</item>
+        <item quantity="other">تمت إزالة %1$s لعدم متابعتهم لك خلال 7 أيام من تاريخ إضافتهم.</item>
+    </plurals>
+    <plurals name="direct_pending_group_messages_banner_pending">
+        <item quantity="one">%1$s معلق. وستتم إزالته خلال 7 أيام إذا لم يتابعك. قد يكون من المفيد متابعته.</item>
+        <item quantity="other">%1$s قيد التعليق. وستتم إزالتهم خلال 7 أيام إذا لم يتابعوك. قد يكون من المفيد متابعتهم.</item>
+    </plurals>
+    <plurals name="direct_pending_requests_action_bar">
+        <item quantity="one">طلب واحد</item>
+        <item quantity="two">طلبان</item>
+        <item quantity="few">%1$d طلبات</item>
+        <item quantity="many">%1$d طلبًا</item>
+        <item quantity="other">%1$d طلب</item>
+    </plurals>
+    <plurals name="direct_permissions_choice_delete_revamp_bottom_sheet_body">
+        <item quantity="one">يمكنك أيضًا إخفاء الرسائل الجديدة في هذه الدردشة عن طريق إرسالها تلقائيًا إلى مجلد الطلبات المخفية.</item>
+        <item quantity="other">يمكنك أيضًا إخفاء الرسائل الجديدة في هذه الدردشات عن طريق إرسالها تلقائيًا إلى مجلد الطلبات المخفية.</item>
+    </plurals>
+    <plurals name="direct_permissions_choice_delete_revamp_bottom_sheet_body_spam">
+        <item quantity="one">يمكنك أيضًا إخفاء الرسائل الجديدة في هذه الدردشة عن طريق إرسالها تلقائيًا إلى مجلد المحتوى غير المهم أو الاحتيالي.</item>
+        <item quantity="other">يمكنك أيضًا إخفاء الرسائل الجديدة في هذه الدردشات عن طريق إرسالها تلقائيًا إلى مجلد المحتوى غير المهم أو الاحتيالي.</item>
+    </plurals>
+    <plurals name="direct_permissions_choice_delete_revamp_bottom_sheet_title">
+        <item quantity="one">هل تريد حذف طلب المراسلة؟</item>
+        <item quantity="other">هل تريد حذف طلبات المراسلة؟</item>
+    </plurals>
+    <plurals name="direct_permissions_choice_delete_x_chats">
+        <item quantity="one">هل تريد حذف الدردشة نهائيًا؟</item>
+        <item quantity="other">هل تريد حذف %1$d من الدردشات نهائيًا؟</item>
+    </plurals>
+    <plurals name="direct_permissions_inviter_follower_count_with_string_parameter">
+        <item quantity="one">متابع واحد</item>
+        <item quantity="two">متابعان</item>
+        <item quantity="few">%1$s متابعين</item>
+        <item quantity="many">%1$s متابعًا</item>
+        <item quantity="other">%1$s متابع</item>
+    </plurals>
+    <plurals name="direct_poll_message_total_votes_text">
+        <item quantity="one">صوت واحد</item>
+        <item quantity="two">صوتان</item>
+        <item quantity="few">%1$s أصوات</item>
+        <item quantity="many">%1$s صوتًا</item>
+        <item quantity="other">%1$s صوت</item>
+    </plurals>
+    <plurals name="direct_scheduled_message_bar_header">
+        <item quantity="one">رسالة واحدة مجدولة (%1$d)</item>
+        <item quantity="two">رسالتان مجدولتان (%1$d)</item>
+        <item quantity="few">%1$d رسائل مجدولة</item>
+        <item quantity="other">%1$d رسالة مجدولة</item>
+    </plurals>
+    <plurals name="direct_search_see_all_threads">
+        <item quantity="other">عرض الكل %1$d</item>
+    </plurals>
+    <plurals name="direct_thread_agents_requests_title">
+        <item quantity="other">طلبات انضمام وكلاء Muse (%1$d)</item>
+    </plurals>
+    <plurals name="direct_thread_agents_section_title">
+        <item quantity="other">وكلاء Muse (%1$d)</item>
+    </plurals>
+    <plurals name="direct_thread_n_new_messages">
+        <item quantity="one">رسالة جديدة واحدة</item>
+        <item quantity="two">رسالتان جديدتان</item>
+        <item quantity="few">%1$d رسائل جديدة</item>
+        <item quantity="other">%1$d رسالة جديدة</item>
+    </plurals>
+    <plurals name="direct_thread_n_unwatched_reels">
+        <item quantity="one">مقطع ريلز واحد لم تتم مشاهدته</item>
+        <item quantity="other">%1$d من مقاطع ريلز التي لم تتم مشاهدتها</item>
+    </plurals>
+    <plurals name="direct_threads">
+        <item quantity="one">دردشة واحدة</item>
+        <item quantity="other">%1$d من الدردشات</item>
+    </plurals>
+    <plurals name="direct_welcome_message_edit_character_limit_reached_error">
+        <item quantity="one">لا يمكن أن تحتوي الرسالة الترحيبية على أكثر من حرف واحد.</item>
+        <item quantity="other">لا يمكن أن تحتوي الرسالة الترحيبية على أكثر من %1$d من الأحرف.</item>
+    </plurals>
+    <plurals name="distribution_chart_views_text">
+        <item quantity="one">مشاهدة واحدة (%1$s)</item>
+        <item quantity="two">مشاهدتان (%1$s)</item>
+        <item quantity="few">%1$s مشاهدات</item>
+        <item quantity="other">%1$s مشاهدة</item>
+    </plurals>
+    <plurals name="dmm_after_viewed_action_log_turn_on_message_expiration_duration_days_for_after_send_messages">
+        <item quantity="one">ستختفي الرسائل الجديدة بعد %1$d يوم من إرسالها.</item>
+        <item quantity="other">ستختفي الرسائل الجديدة بعد %1$d من الأيام من إرسالها.</item>
+    </plurals>
+    <plurals name="dmm_after_viewed_action_log_turn_on_message_expiration_duration_days_for_after_viewed_messages">
+        <item quantity="one">ستختفي الرسائل والتفاعلات الجديدة بعد %1$d يوم من رؤية الجميع لها.</item>
+        <item quantity="other">ستختفي الرسائل والتفاعلات الجديدة بعد %1$d من الأيام من رؤية الجميع لها.</item>
+    </plurals>
+    <plurals name="dmm_after_viewed_action_log_turn_on_message_expiration_duration_hours_for_after_send_messages">
+        <item quantity="one">ستختفي الرسائل الجديدة بعد %1$d ساعة من إرسالها.</item>
+        <item quantity="other">ستختفي الرسائل الجديدة بعد %1$d من الساعات من إرسالها.</item>
+    </plurals>
+    <plurals name="dmm_after_viewed_action_log_turn_on_message_expiration_duration_hours_for_after_viewed_messages">
+        <item quantity="one">ستختفي الرسائل والتفاعلات الجديدة بعد %1$d ساعة من رؤية الجميع لها.</item>
+        <item quantity="other">ستختفي الرسائل والتفاعلات الجديدة بعد %1$d من الساعات من رؤية الجميع لها.</item>
+    </plurals>
+    <plurals name="dmm_after_viewed_action_log_turn_on_message_expiration_duration_minutes_for_after_send_messages">
+        <item quantity="one">ستختفي الرسائل الجديدة بعد %1$d دقيقة من إرسالها.</item>
+        <item quantity="other">ستختفي الرسائل الجديدة بعد %1$d من الدقائق من إرسالها.</item>
+    </plurals>
+    <plurals name="dmm_after_viewed_action_log_turn_on_message_expiration_duration_minutes_for_after_viewed_messages">
+        <item quantity="one">ستختفي الرسائل والتفاعلات الجديدة بعد %1$d دقيقة من رؤية الجميع لها.</item>
+        <item quantity="other">ستختفي الرسائل والتفاعلات الجديدة بعد %1$d من الدقائق من رؤية الجميع لها.</item>
+    </plurals>
+    <plurals name="dmm_after_viewed_action_log_turn_on_message_expiration_duration_seconds_for_after_send_messages">
+        <item quantity="one">ستختفي الرسائل الجديدة بعد %1$d ثانية من إرسالها.</item>
+        <item quantity="other">ستختفي الرسائل الجديدة بعد %1$d من الثواني من إرسالها.</item>
+    </plurals>
+    <plurals name="dmm_after_viewed_action_log_turn_on_message_expiration_duration_seconds_for_after_viewed_messages">
+        <item quantity="one">ستختفي الرسائل والتفاعلات الجديدة بعد %1$d ثانية من رؤية الجميع لها.</item>
+        <item quantity="other">ستختفي الرسائل والتفاعلات الجديدة بعد %1$d من الثواني من رؤية الجميع لها.</item>
+    </plurals>
+    <plurals name="ends_in">
+        <item quantity="other">تنتهي خلال %1$s</item>
+    </plurals>
+    <plurals name="ends_on">
+        <item quantity="other">تنتهي في %1$s</item>
+    </plurals>
+    <plurals name="event_join_requests_banner_body">
+        <item quantity="zero">لا توجد طلبات للانضمام إلى هذه الدردشة الجماعية.</item>
+        <item quantity="one">طلب واحد للانضمام إلى هذه الدردشة الجماعية.</item>
+        <item quantity="two">طلبان للانضمام إلى هذه الدردشة الجماعية.</item>
+        <item quantity="few">%1$d طلبات للانضمام إلى هذه الدردشة الجماعية.</item>
+        <item quantity="many">%1$d طلبًا للانضمام إلى هذه الدردشة الجماعية.</item>
+        <item quantity="other">%1$d طلب للانضمام إلى هذه الدردشة الجماعية.</item>
+    </plurals>
+    <plurals name="exo_controls_fastforward_by_amount_description">
+        <item quantity="zero">تقديم سريع للفيديو بمقدار %d ثانية</item>
+        <item quantity="one">تقديم سريع للفيديو بمقدار ثانية واحدة (%d)</item>
+        <item quantity="two">تقديم سريع للفيديو بمقدار ثانيتَين (%d)</item>
+        <item quantity="few">تقديم سريع للفيديو بمقدار %d ثوانٍ</item>
+        <item quantity="many">تقديم سريع للفيديو بمقدار %d ثانية</item>
+        <item quantity="other">تقديم سريع للفيديو بمقدار %d ثانية</item>
+    </plurals>
+    <plurals name="exo_controls_rewind_by_amount_description">
+        <item quantity="zero">ترجيع الفيديو بمقدار %d ثانية</item>
+        <item quantity="one">ترجيع الفيديو بمقدار ثانية واحدة (%d)</item>
+        <item quantity="two">ترجيع الفيديو بمقدار ثانيتَين (%d)</item>
+        <item quantity="few">ترجيع الفيديو بمقدار %d ثوانٍ</item>
+        <item quantity="many">ترجيع الفيديو بمقدار %d ثانية</item>
+        <item quantity="other">ترجيع الفيديو بمقدار %d ثانية</item>
+    </plurals>
+    <plurals name="feed_products_hidden_row">
+        <item quantity="one">تم إخفاء منتج %1$d من هذا المنشور</item>
+        <item quantity="other">تم إخفاء %1$d من المنتجات من هذا المنشور</item>
+    </plurals>
+    <plurals name="feed_shopping_pill_shop_products">
+        <item quantity="one">تسوق لشراء منتج</item>
+        <item quantity="other">تسوق لشراء منتجات</item>
+    </plurals>
+    <plurals name="find_similar_detected_products">
+        <item quantity="one">تم اكتشاف منتج واحد (%1$d)</item>
+        <item quantity="other">تم اكتشاف %1$d من المنتجات</item>
+    </plurals>
+    <plurals name="follow_badge">
+        <item quantity="one">متابعة واحدة</item>
+        <item quantity="two">متابعتان</item>
+        <item quantity="few">%1$d متابعات</item>
+        <item quantity="other">%1$d متابعة</item>
+    </plurals>
+    <plurals name="follow_count">
+        <item quantity="one">متابعة واحدة</item>
+        <item quantity="two">متابعتان</item>
+        <item quantity="few">%1$d متابعات</item>
+        <item quantity="other">%1$d متابعة</item>
+    </plurals>
+    <plurals name="followed_by_x_and_n_others">
+        <item quantity="one">يتابعه %1$s و&lt;font face=sans-serif-medium>شخص واحد آخر&lt;/font></item>
+        <item quantity="other">يتابعه %1$s و&lt;font face=sans-serif-medium>%2$s آخرين&lt;/font></item>
+    </plurals>
+    <plurals name="followed_by_x_plus_n">
+        <item quantity="one">يتابعه %1$s وشخص آخر</item>
+        <item quantity="other">يتابعه %1$s + %2$s</item>
+    </plurals>
+    <plurals name="followed_by_x_plus_n_others">
+        <item quantity="one">يتابعه %1$s و&lt;font face=sans-serif-medium>شخص آخر&lt;/font></item>
+        <item quantity="other">يتابعه %1$s و&lt;font face=sans-serif-medium> +%2$s من الأشخاص الآخرين&lt;/font></item>
+    </plurals>
+    <plurals name="followed_by_x_y_and_n_others">
+        <item quantity="one">يتابعه %1$s و%2$s و&lt;font face=sans-serif-medium>شخص واحد آخر&lt;/font></item>
+        <item quantity="other">يتابعه %1$s و%2$s و&lt;font face=sans-serif-medium>%3$s من الأشخاص الآخرين&lt;/font></item>
+    </plurals>
+    <plurals name="followed_by_x_y_z_and_n_others">
+        <item quantity="one">يتابعه %1$s و%2$s و%3$s و&lt;font face=sans-serif-medium>شخص واحد آخر&lt;/font></item>
+        <item quantity="other">يتابعه %1$s و%2$s و%3$s و&lt;font face=sans-serif-medium>%4$s آخرين&lt;/font></item>
+    </plurals>
+    <plurals name="followers_with_count">
+        <item quantity="one">متابع واحد</item>
+        <item quantity="two">متابعان</item>
+        <item quantity="few">%1$s متابعين</item>
+        <item quantity="many">%1$s متابعًا</item>
+        <item quantity="other">%1$s متابع</item>
+    </plurals>
+    <plurals name="following_tab_limited_list_footer_text">
+        <item quantity="other">و&lt;b>%1$s من الحسابات الأخرى&lt;/b></item>
+    </plurals>
+    <plurals name="friend_apps_instants_new_count">
+        <item quantity="one">%1$d صورة فورية جديدة</item>
+        <item quantity="other">%1$d من الصور الفورية</item>
+    </plurals>
+    <plurals name="friend_apps_notes_new_count">
+        <item quantity="one">ملاحظة جديدة واحدة</item>
+        <item quantity="two">ملاحظتان جديدتان</item>
+        <item quantity="few">%1$d ملاحظات جديدة</item>
+        <item quantity="other">%1$d ملاحظة جديدة</item>
+    </plurals>
+    <plurals name="friend_map_event_liked_by_formatted_count">
+        <item quantity="other">حاز على إعجاب %1$s</item>
+    </plurals>
+    <plurals name="friend_map_event_liked_by_username_and_others">
+        <item quantity="one">حاز على إعجاب %1$s + شخص آخر (%2$s)</item>
+        <item quantity="other">حاز على إعجاب %1$s + %2$s من الأشخاص الآخرين</item>
+    </plurals>
+    <plurals name="full_screen_reel_reshare_attribution_others_label">
+        <item quantity="one">%1$s وشخص واحد آخر (%2$d)</item>
+        <item quantity="other">%1$s و%2$d من الأشخاص الآخرين</item>
+    </plurals>
+    <plurals name="gallery_formats_picker_edit_selection_n_photos">
+        <item quantity="one">صورة واحدة</item>
+        <item quantity="two">صورتان</item>
+        <item quantity="few">%1$d صور</item>
+        <item quantity="other">%1$d صورة</item>
+    </plurals>
+    <plurals name="gallery_formats_picker_edit_selection_n_photos_one_video">
+        <item quantity="one">%1$d صورة ومقطع فيديو واحد</item>
+        <item quantity="other">%1$d من الصور وفيديو واحد</item>
+    </plurals>
+    <plurals name="gallery_formats_picker_edit_selection_n_videos">
+        <item quantity="one">مقطع فيديو واحد</item>
+        <item quantity="two">مقطعا فيديو</item>
+        <item quantity="few">%1$d مقاطع فيديو</item>
+        <item quantity="other">%1$d مقطع فيديو</item>
+    </plurals>
+    <plurals name="gallery_formats_picker_edit_selection_one_photo_n_videos">
+        <item quantity="one">صورة واحدة و%1$d مقطع فيديو</item>
+        <item quantity="other">صورة واحدة و%1$d من مقاطع الفيديو</item>
+    </plurals>
+    <plurals name="gallery_reframe_replace_x_clips">
+        <item quantity="one">استبدال مقطع واحد (%1$d)</item>
+        <item quantity="other">استبدال %1$d من مقاطع ريلز</item>
+    </plurals>
+    <plurals name="gallery_unplayable_media_some_left_message">
+        <item quantity="one">لا يمكن تعديل مقطع فيديو واحد (%1$d) على هذا الجهاز وتمت إزالته. وستتم إضافة العناصر الأخرى.</item>
+        <item quantity="other">تعذّر تعديل %1$d من مقاطع الفيديو على هذا الجهاز وتمت إزالتها. وستتم إضافة العناصر الأخرى.</item>
+    </plurals>
+    <plurals name="game_hub_catalog_play_count">
+        <item quantity="one">مرة لعب واحدة</item>
+        <item quantity="two">مرتا لعب</item>
+        <item quantity="few">%1$s مرات لعب</item>
+        <item quantity="other">%1$s مرة لعب</item>
+    </plurals>
+    <plurals name="game_hub_high_score">
+        <item quantity="one">أعلى نتيجة: نقطة واحدة</item>
+        <item quantity="two">أعلى نتيجة: نقطتان</item>
+        <item quantity="few">أعلى نتيجة: %1$s نقاط</item>
+        <item quantity="other">أعلى نتيجة: %1$s نقطة</item>
+    </plurals>
+    <plurals name="granted_extension_time_hours">
+        <item quantity="one">%1$d ساعات إضافية</item>
+        <item quantity="other">%1$d من الساعات الإضافية</item>
+    </plurals>
+    <plurals name="granted_extension_time_minutes">
+        <item quantity="one">دقيقة إضافية واحدة</item>
+        <item quantity="two">دقيقتان إضافيتان</item>
+        <item quantity="few">%1$d دقائق إضافية</item>
+        <item quantity="other">%1$d دقيقة إضافية</item>
+    </plurals>
+    <plurals name="grid_carousel_n_photos_one_video">
+        <item quantity="one">%1$d صورة وفيديو واحد من %2$s في الصف %3$d، العمود %4$d</item>
+        <item quantity="other">%1$d من الصور وفيديو واحد من %2$s في الصف %3$d، العمود %4$d</item>
+    </plurals>
+    <plurals name="grid_carousel_one_photo_n_videos">
+        <item quantity="one">صورة واحدة و%1$d فيديو من %2$s في الصف %3$d، العمود %4$d</item>
+        <item quantity="other">صورة واحدة و%1$d من مقاطع الفيديو من %2$s في الصف %3$d، العمود %4$d</item>
+    </plurals>
+    <plurals name="group_follower_heading">
+        <item quantity="one">متابع واحد</item>
+        <item quantity="other">%1$s من المتابعين</item>
+    </plurals>
+    <plurals name="group_link_preview_subscribers">
+        <item quantity="one">مشترك واحد</item>
+        <item quantity="two">مشتركان</item>
+        <item quantity="few">%1$d مشتركين</item>
+        <item quantity="many">%1$d مشتركًا</item>
+        <item quantity="other">%1$d مشترك</item>
+    </plurals>
+    <plurals name="hall_pass_followers_count">
+        <item quantity="one">متابع واحد</item>
+        <item quantity="other">%1$d من المتابعين</item>
+    </plurals>
+    <plurals name="hatch_agent_permission_checkout_expires_in_hours">
+        <item quantity="one">تنتهي الصلاحية خلال ساعة واحدة</item>
+        <item quantity="two">تنتهي الصلاحية خلال ساعتين</item>
+        <item quantity="few">تنتهي الصلاحية خلال %1$d ساعات</item>
+        <item quantity="other">تنتهي الصلاحية خلال %1$d ساعة</item>
+    </plurals>
+    <plurals name="hatch_agent_permission_checkout_expires_in_minutes">
+        <item quantity="one">تنتهي الصلاحية خلال %1$d دقيقة</item>
+        <item quantity="other">تنتهي الصلاحية خلال %1$d من الدقائق</item>
+    </plurals>
+    <plurals name="hatch_agent_permission_composer_review">
+        <item quantity="one">إحدى المهام بحاجة إلى مراجعة</item>
+        <item quantity="other">%1$d من المهام بحاجة إلى مراجعة</item>
+    </plurals>
+    <plurals name="hatch_agent_permission_flight_passenger_count">
+        <item quantity="one">مسافر واحد</item>
+        <item quantity="two">مسافران</item>
+        <item quantity="few">%1$d مسافرين</item>
+        <item quantity="many">%1$d مسافرًا</item>
+        <item quantity="other">%1$d مسافر</item>
+    </plurals>
+    <plurals name="hatch_agent_permission_pending_card_text">
+        <item quantity="one">%1$d من المهام تتطلب المراجعة</item>
+        <item quantity="other">%1$d من المهام بحاجة إلى مراجعة</item>
+    </plurals>
+    <plurals name="hatch_agent_permission_shopify_item_count">
+        <item quantity="zero">%1$d منتج</item>
+        <item quantity="one">منتج واحد</item>
+        <item quantity="two">منتجان</item>
+        <item quantity="few">%1$d منتجات</item>
+        <item quantity="many">%1$d منتجًا</item>
+        <item quantity="other">%1$d عنصر</item>
+    </plurals>
+    <plurals name="hatch_chat_inbox_unread">
+        <item quantity="one">رسالة واحدة غير مقروءة</item>
+        <item quantity="two">رسالتان غير مقروئتين</item>
+        <item quantity="few">%1$d رسائل غير مقروءة</item>
+        <item quantity="other">%1$d رسالة غير مقروءة</item>
+    </plurals>
+    <plurals name="hatch_connector_catalog_custom_count">
+        <item quantity="one">موصّل واحد</item>
+        <item quantity="two">موصّلان</item>
+        <item quantity="few">%1$d موصّلات</item>
+        <item quantity="many">%1$d موصّلاً</item>
+        <item quantity="other">%1$d موصّل</item>
+    </plurals>
+    <plurals name="hatch_facepile_one_friend_and_others">
+        <item quantity="one">%1$s و%2$d شخص آخر يستخدمان Muse.</item>
+        <item quantity="other">%1$s و%2$d من الأشخاص الآخرين يستخدمون Muse.</item>
+    </plurals>
+    <plurals name="hatch_facepile_three_friends_and_others">
+        <item quantity="one">%1$s و%2$s و%3$s وشخص آخر (%4$d) يستخدمون Muse.</item>
+        <item quantity="other">%1$s و%2$s و%3$s و%4$d من الأشخاص الآخرين يستخدمون Muse.</item>
+    </plurals>
+    <plurals name="hatch_facepile_two_friends_and_others">
+        <item quantity="one">%1$s و%2$s وشخص آخر (%3$d) يستخدمون Muse.</item>
+        <item quantity="other">%1$s و%2$s و%3$d من الأشخاص الآخرين يستخدمون Muse.</item>
+    </plurals>
+    <plurals name="hatch_flight_details_carry_on_bags">
+        <item quantity="other">%1$d من حقائب اليد المحمولة</item>
+    </plurals>
+    <plurals name="hatch_flight_details_checked_bags">
+        <item quantity="one">حقيبة واحدة مشحونة</item>
+        <item quantity="two">حقيبتان مشحونتان</item>
+        <item quantity="few">%1$d حقائب مشحونة</item>
+        <item quantity="other">%1$d حقيبة مشحونة</item>
+    </plurals>
+    <plurals name="hatch_flight_stops">
+        <item quantity="one">محطة توقف واحدة</item>
+        <item quantity="two">محطتا توقف</item>
+        <item quantity="few">%1$d محطات توقف</item>
+        <item quantity="other">%1$d محطة توقف</item>
+    </plurals>
+    <plurals name="hatch_generic_list_flight_stops">
+        <item quantity="one">محطة واحدة</item>
+        <item quantity="two">محطتان</item>
+        <item quantity="few">%1$d محطات</item>
+        <item quantity="other">%1$d محطة</item>
+    </plurals>
+    <plurals name="hatch_image_options_multi_selection_message">
+        <item quantity="one">الخيار %1$s</item>
+        <item quantity="other">الخيارات %1$s</item>
+    </plurals>
+    <plurals name="hatch_image_options_use_images">
+        <item quantity="one">استخدام صورة واحدة</item>
+        <item quantity="two">استخدام صورتين</item>
+        <item quantity="few">استخدام %1$d صور</item>
+        <item quantity="other">استخدام %1$d صورة</item>
+    </plurals>
+    <plurals name="hatch_pdp_returns_free_for_days">
+        <item quantity="one">عمليات إرجاع مجانية لمدة يوم %1$d</item>
+        <item quantity="other">عمليات إرجاع مجانية لمدة %1$d من الأيام</item>
+    </plurals>
+    <plurals name="hatch_pdp_returns_window">
+        <item quantity="other">عمليات إرجاع لمدة %1$d من الأيام</item>
+    </plurals>
+    <plurals name="hatch_permission_expiry_hours">
+        <item quantity="one">تنتهي صلاحية البطاقة المؤقتة خلال ساعة واحدة</item>
+        <item quantity="two">تنتهي صلاحية البطاقة المؤقتة خلال ساعتين</item>
+        <item quantity="few">تنتهي صلاحية البطاقة المؤقتة خلال %1$d ساعات</item>
+        <item quantity="other">تنتهي صلاحية البطاقة المؤقتة خلال %1$d ساعة</item>
+    </plurals>
+    <plurals name="hatch_product_items_count">
+        <item quantity="one">%1$d منتج</item>
+        <item quantity="other">%1$d من العناصر</item>
+    </plurals>
+    <plurals name="hatch_shopping_cart_item_count">
+        <item quantity="one">%1$d منتج</item>
+        <item quantity="other">%1$d من العناصر</item>
+    </plurals>
+    <plurals name="highlight_unseen_count">
+        <item quantity="one">قصة بارزة واحدة جديدة</item>
+        <item quantity="other">%1$d من القصص البارزة الجديدة</item>
+    </plurals>
+    <plurals name="highlight_update_text">
+        <item quantity="other">تمت الإضافة إلى أبرز القصص</item>
+    </plurals>
+    <plurals name="horizontal_notification_text">
+        <item quantity="one">إشعار واحد</item>
+        <item quantity="two">إشعاران</item>
+        <item quantity="few">%1$d إشعارات</item>
+        <item quantity="many">%1$d إشعارًا</item>
+        <item quantity="other">%1$d إشعار</item>
+    </plurals>
+    <plurals name="igd_inbox_thread_batch_deletion_snack_bar_message">
+        <item quantity="one">تم حذف الدردشة.</item>
+        <item quantity="other">تم حذف الدردشات.</item>
+    </plurals>
+    <plurals name="igds_carousel_dot_position">
+        <item quantity="other">الصفحة %1$d من %2$d</item>
+    </plurals>
+    <plurals name="iglive_audience_mode_close_friends_edit_option_close_friends_added">
+        <item quantity="one">شخص واحد</item>
+        <item quantity="two">شخصان</item>
+        <item quantity="few">%1$d أشخاص</item>
+        <item quantity="many">%1$d شخصًا</item>
+        <item quantity="other">%1$d شخص</item>
+    </plurals>
+    <plurals name="iglive_chain_preview_main_text_with_guest">
+        <item quantity="one">يتم عرض بث مباشر بواسطة %1$s وشخص آخر</item>
+        <item quantity="other">يتم عرض بث مباشر بواسطة %1$s و%2$d من الأشخاص الآخرين</item>
+    </plurals>
+    <plurals name="iglive_chain_preview_whos_watching_text">
+        <item quantity="one">%1$d شخص يشاهد</item>
+        <item quantity="other">%1$d من الأشخاص يشاهدون</item>
+    </plurals>
+    <plurals name="iglive_gift_goal_gift_price">
+        <item quantity="one">نجمة واحدة</item>
+        <item quantity="two">نجمتان</item>
+        <item quantity="few">%1$d نجوم</item>
+        <item quantity="other">%1$d نجمة</item>
+    </plurals>
+    <plurals name="iglive_leaderboard_facepile_description">
+        <item quantity="zero">%1$s من الأشخاص يشاهدون</item>
+        <item quantity="one">شخص واحد يشاهد</item>
+        <item quantity="two">شخصان يشاهدان</item>
+        <item quantity="few">%1$s أشخاص يشاهدون</item>
+        <item quantity="many">%1$s شخصًا يشاهدون</item>
+        <item quantity="other">%1$s شخص يشاهدون</item>
+    </plurals>
+    <plurals name="iglive_presence_text">
+        <item quantity="one">متابع واحد نشط الآن</item>
+        <item quantity="two">متابعان نشطان الآن</item>
+        <item quantity="few">%1$d متابعين نشطين الآن</item>
+        <item quantity="many">%1$d متابعًا نشطًا الآن</item>
+        <item quantity="other">%1$d متابع نشط الآن</item>
+    </plurals>
+    <plurals name="impression_count">
+        <item quantity="one">مرة ظهور واحدة (%1$d)</item>
+        <item quantity="two">مرتا ظهور (%1$d)</item>
+        <item quantity="few">%1$d مرات ظهور</item>
+        <item quantity="other">%1$d مرة ظهور</item>
+    </plurals>
+    <plurals name="inbox_folder_request_thread_move_dialog_title">
+        <item quantity="one">نقل الرسائل من %1$s إلى:</item>
+        <item quantity="other">نقل الرسائل من المجموعة إلى:</item>
+    </plurals>
+    <plurals name="insights_hidden_products_body">
+        <item quantity="one">أُخفيَ هذا المنتج لأنه لا يظهر في محتواك. في المرة القادمة، أضف المنتجات المعروضة فقط حتى يتمكن الأشخاص من الضغط للتسوق منها. %1$s</item>
+        <item quantity="other">أُخفيت هذه المنتجات لأنها لا تظهر في محتواك. في المرة القادمة، أضف المنتجات المعروضة فقط حتى يتمكن الأشخاص من الضغط للتسوق منها. %1$s</item>
+    </plurals>
+    <plurals name="insights_hidden_products_title">
+        <item quantity="one">مراجعة المنتج المخفي</item>
+        <item quantity="other">مراجعة المنتجات المخفية</item>
+    </plurals>
+    <plurals name="lead_ad_otp_screen_code_resend_countdown">
+        <item quantity="one">ثانية واحدة حتى يمكن إرسال رمز جديد.</item>
+        <item quantity="other">%1$d من الثواني حتى يمكن إرسال رمز جديد.</item>
+    </plurals>
+    <plurals name="lead_ad_post_submission_otp_screen_code_resend_countdown">
+        <item quantity="one">لم تتلقَّ الرمز؟ يمكنك إعادة إرساله بعد ثانية واحدة.</item>
+        <item quantity="other">لم تتلقَّ الرمز؟ يمكنك إعادة إرساله بعد %1$d من الثواني.</item>
+    </plurals>
+    <plurals name="lead_ad_whatsapp_otp_screen_code_resend_countdown">
+        <item quantity="one">لم تتلقَّ الرمز؟ يمكنك إعادة إرساله بعد ثانية واحدة أو اختيار طريقة تحقق أخرى.</item>
+        <item quantity="two">لم تتلقَّ الرمز؟ يمكنك إعادة إرساله بعد ثانيتين أو اختيار طريقة تحقق أخرى.</item>
+        <item quantity="few">لم تتلقَّ الرمز؟ يمكنك إعادة إرساله بعد %1$d ثوانٍ أو اختيار طريقة تحقق أخرى.</item>
+        <item quantity="other">لم تتلقَّ الرمز؟ يمكنك إعادة إرساله بعد %1$d ثانية أو اختيار طريقة تحقق أخرى.</item>
+    </plurals>
+    <plurals name="lead_ads_multi_submit_continue_with_businesses_button">
+        <item quantity="other">متابعة مع %1$d من الأنشطة التجارية</item>
+    </plurals>
+    <plurals name="lead_gen_consumer_form_discard_confirmation_steps_left">
+        <item quantity="one">%1$d خطوة أخرى متبقية للإكمال</item>
+        <item quantity="other">%1$d من الخطوات الإضافية المتبقية للإكمال</item>
+    </plurals>
+    <plurals name="like_badge">
+        <item quantity="one">تسجيل إعجاب واحد</item>
+        <item quantity="two">تسجيلا إعجاب</item>
+        <item quantity="few">%1$d تسجيلات إعجاب</item>
+        <item quantity="other">%1$d تسجيل إعجاب</item>
+    </plurals>
+    <plurals name="like_count">
+        <item quantity="one">تسجيل إعجاب واحد</item>
+        <item quantity="two">تسجيلا إعجاب</item>
+        <item quantity="few">%1$d تسجيلات إعجاب</item>
+        <item quantity="other">%1$d تسجيل إعجاب</item>
+    </plurals>
+    <plurals name="liked_by_x_and_n_others">
+        <item quantity="one">حاز على إعجاب %1$s و&lt;font face=sans-serif-medium>شخص واحد آخر&lt;/font></item>
+        <item quantity="other">حاز على إعجاب %1$s و&lt;font face=sans-serif-medium>%2$s آخرين&lt;/font></item>
+    </plurals>
+    <plurals name="liked_by_x_plus_n">
+        <item quantity="one">تم تسجيل الإعجاب بواسطة %1$s وشخص واحد</item>
+        <item quantity="other">تم تسجيل الإعجاب بواسطة %1$s و%2$s من الأشخاص</item>
+    </plurals>
+    <plurals name="liked_by_x_y_and_n_others">
+        <item quantity="one">حاز على إعجاب %1$s و%2$s و&lt;font face=sans-serif-medium>شخص واحد آخر&lt;/font></item>
+        <item quantity="other">حاز على إعجاب %1$s و%2$s و&lt;font face=sans-serif-medium>%3$s آخرين&lt;/font></item>
+    </plurals>
+    <plurals name="liked_by_x_y_z_and_n_others">
+        <item quantity="one">حاز على إعجاب %1$s و%2$s و%3$s و&lt;font face=sans-serif-medium>شخص واحد آخر&lt;/font></item>
+        <item quantity="other">حاز على إعجاب %1$s و%2$s و%3$s و&lt;font face=sans-serif-medium>%4$s آخرين&lt;/font></item>
+    </plurals>
+    <plurals name="limits_plus_reminder_day_unit">
+        <item quantity="one">يوم</item>
+        <item quantity="other">أيام</item>
+    </plurals>
+    <plurals name="limits_plus_reminder_week_unit">
+        <item quantity="one">أسبوع</item>
+        <item quantity="other">أسابيع</item>
+    </plurals>
+    <plurals name="limits_plus_when_row_subtext_day">
+        <item quantity="one">خلال يوم واحد (%1$d)</item>
+        <item quantity="two">خلال يومين (%1$d)</item>
+        <item quantity="few">خلال %1$d أيام</item>
+        <item quantity="many">خلال %1$d يومًا</item>
+        <item quantity="other">خلال %1$d يوم</item>
+    </plurals>
+    <plurals name="limits_plus_when_row_subtext_week">
+        <item quantity="one">خلال أسبوع واحد (%1$d)</item>
+        <item quantity="two">خلال أسبوعين (%1$d)</item>
+        <item quantity="few">خلال %1$d أسابيع</item>
+        <item quantity="many">خلال %1$d أسبوعًا</item>
+        <item quantity="other">خلال %1$d أسبوع</item>
+    </plurals>
+    <plurals name="live_in_reels_watching_now_social_context">
+        <item quantity="other">المشاهدون الآن: %1$s</item>
+    </plurals>
+    <plurals name="live_preview_in_reels_viewer_count_social_context">
+        <item quantity="zero">%1$s شخص يشاهد الآن</item>
+        <item quantity="one">شخص واحد يشاهد الآن</item>
+        <item quantity="two">شخصان يشاهدان الآن</item>
+        <item quantity="few">%1$s أشخاص يشاهدون الآن</item>
+        <item quantity="many">%1$s شخصًا يشاهدون الآن</item>
+        <item quantity="other">%1$s شخص يشاهدون الآن</item>
+    </plurals>
+    <plurals name="live_question_like_count">
+        <item quantity="one">تسجيل إعجاب واحد</item>
+        <item quantity="two">تسجيلا إعجاب</item>
+        <item quantity="few">%1$d تسجيلات إعجاب</item>
+        <item quantity="other">%1$d تسجيل إعجاب</item>
+    </plurals>
+    <plurals name="live_serp_tile_viewer_description">
+        <item quantity="one">%1$s، مُشاهد واحد</item>
+        <item quantity="two">%1$s، مُشاهدان</item>
+        <item quantity="few">%1$s، %2$d مُشاهدين</item>
+        <item quantity="many">%1$s، %2$d مُشاهدًا</item>
+        <item quantity="other">%1$s، %2$d مُشاهد</item>
+    </plurals>
+    <plurals name="location_list_title">
+        <item quantity="one">مكان واحد</item>
+        <item quantity="two">%1$d مكانان</item>
+        <item quantity="few">%1$d أماكن</item>
+        <item quantity="many">%1$d مكانًا</item>
+        <item quantity="other">%1$d مكان</item>
+    </plurals>
+    <plurals name="longform_upload_failed_reels_unavailable">
+        <item quantity="one">تعذّرت إضافة مقطع ريلز واحد (%1$d)</item>
+        <item quantity="other">تعذرت إضافة %1$d من مقاطع ريلز</item>
+    </plurals>
+    <plurals name="longform_upload_posted_reels_linked">
+        <item quantity="one">تمت مشاركة مقطع ريلز واحد (%1$d)</item>
+        <item quantity="other">تمت مشاركة %1$d من مقاطع ريلز</item>
+    </plurals>
+    <plurals name="longform_upload_uploading_video_with_reels">
+        <item quantity="one">جارٍ تحميل الفيديو ومقطع ريلز واحد (%1$d) الخاصين بك</item>
+        <item quantity="other">جارٍ تحميل الفيديو و%1$d من مقاطع ريلز الخاصة بك</item>
+    </plurals>
+    <plurals name="loot_canvas_item_detail_added_by_friends">
+        <item quantity="one">تمت الإضافة بواسطة صديق واحد (%1$d)</item>
+        <item quantity="other">تمت الإضافة بواسطة %1$d من الأصدقاء</item>
+    </plurals>
+    <plurals name="loot_inventory_added_by_count">
+        <item quantity="one">أضافه شخص واحد (%1$d)</item>
+        <item quantity="other">أضافه %1$d من الأشخاص</item>
+    </plurals>
+    <plurals name="madrid_connections_follow_all">
+        <item quantity="other">متابعة الكل (%1$d)</item>
+    </plurals>
+    <plurals name="madrid_connections_follow_selected">
+        <item quantity="other">متابعة (%1$d)</item>
+    </plurals>
+    <plurals name="madrid_ig_request_mutual_connections_count">
+        <item quantity="one">جهة تواصل مشترَكة (%1$d)</item>
+        <item quantity="other">%1$d من جهات التواصل المشترَكة</item>
+    </plurals>
+    <plurals name="madrid_ig_request_mutual_followers_count">
+        <item quantity="one">متابع مشترَك واحد</item>
+        <item quantity="two">متابعان مشترَكان</item>
+        <item quantity="few">%1$d متابعين مشترَكين</item>
+        <item quantity="many">%1$d متابعًا مشترَكًا</item>
+        <item quantity="other">%1$d متابع مشترَك</item>
+    </plurals>
+    <plurals name="madrid_ig_request_mutual_followers_with_name">
+        <item quantity="one">%1$s و%2$d من الأشخاص الآخرين</item>
+        <item quantity="other">%1$s و%2$d من الحسابات الأخرى</item>
+    </plurals>
+    <plurals name="media_event_sheet_liked_by_count">
+        <item quantity="one">شخص واحد</item>
+        <item quantity="two">شخصان</item>
+        <item quantity="few">%1$s أشخاص</item>
+        <item quantity="many">%1$s شخصًا</item>
+        <item quantity="other">%1$s شخص</item>
+    </plurals>
+    <plurals name="media_event_sheet_liked_by_username_and_others">
+        <item quantity="zero">%1$s و%2$s من الأشخاص الآخرين</item>
+        <item quantity="one">%1$s وشخص آخر</item>
+        <item quantity="two">%1$s وشخصان آخران</item>
+        <item quantity="few">%1$s و%2$s أشخاص آخرين</item>
+        <item quantity="many">%1$s و%2$s شخصًا آخر</item>
+        <item quantity="other">%1$s و%2$s شخص آخر</item>
+    </plurals>
+    <plurals name="meta_one_edit_link_time_remaining">
+        <item quantity="one">Meta One · تبقى دقيقة واحدة للتعديل</item>
+        <item quantity="two">Meta One · تبقى دقيقتان للتعديل</item>
+        <item quantity="few">Meta One · تبقى %1$d دقائق للتعديل</item>
+        <item quantity="other">Meta One · تبقى %1$d دقيقة للتعديل</item>
+    </plurals>
+    <plurals name="meta_one_upgrade_dialog_current_links">
+        <item quantity="one">رابط واحد</item>
+        <item quantity="two">رابطان</item>
+        <item quantity="few">%1$d روابط</item>
+        <item quantity="many">%1$d رابطًا</item>
+        <item quantity="other">%1$d رابط</item>
+    </plurals>
+    <plurals name="meta_one_upgrade_dialog_more_links">
+        <item quantity="one">رابط إضافي واحد</item>
+        <item quantity="two">رابطان إضافيان</item>
+        <item quantity="few">%1$d روابط إضافية</item>
+        <item quantity="many">%1$d رابطًا إضافيًا</item>
+        <item quantity="other">%1$d رابط إضافي</item>
+    </plurals>
+    <plurals name="meta_verified_edit_link_time_remaining">
+        <item quantity="other">%1$d د متبقية للتعديل</item>
+    </plurals>
+    <plurals name="moonshot_camera_new_instants_count">
+        <item quantity="one">صورة فورية جديدة %1$d</item>
+        <item quantity="other">%1$d من الصور الفورية الجديدة</item>
+    </plurals>
+    <plurals name="msys_add_friend_banner_subtitle">
+        <item quantity="one">صديق مشترَك واحد (%1$d)</item>
+        <item quantity="two">صديقان مشترَكان (%1$d)</item>
+        <item quantity="few">%1$d أصدقاء مشترَكين</item>
+        <item quantity="many">%1$d صديقًا مشترَكًا</item>
+        <item quantity="other">%1$d صديق مشترَك</item>
+    </plurals>
+    <plurals name="msys_ds_4xu0wn">
+        <item quantity="one">تم إرسال صورة</item>
+        <item quantity="other">تم إرسال %1$d من الصور</item>
+    </plurals>
+    <plurals name="msys_ds_FqxrU">
+        <item quantity="one">صديق واحد جديد</item>
+        <item quantity="two">صديقان جديدان</item>
+        <item quantity="few">%1$d أصدقاء جدد</item>
+        <item quantity="many">%1$d صديقًا جديدًا</item>
+        <item quantity="other">%1$d صديق جديد</item>
+    </plurals>
+    <plurals name="msys_ds_Tey2G">
+        <item quantity="one">تم إرسال صورة بواسطة %1$s</item>
+        <item quantity="other">تم إرسال %2$d من الصور بواسطة %1$s</item>
+    </plurals>
+    <plurals name="msys_ds_l81ip">
+        <item quantity="one">لقد أرسلت صورة واحدة</item>
+        <item quantity="two">لقد أرسلت صورتين</item>
+        <item quantity="few">لقد أرسلت %1$d صور</item>
+        <item quantity="other">لقد أرسلت %1$d صورة</item>
+    </plurals>
+    <plurals name="msys_ds_lceem">
+        <item quantity="one">قام %1$s بإرسال صورة.</item>
+        <item quantity="other">تم إرسال %2$d من الصور بواسطة %1$s.</item>
+    </plurals>
+    <plurals name="msys_frx_report_confirmation_title_multiple_participants">
+        <item quantity="one">هل تريد الإبلاغ عن دردشة مع %1$s و%2$s و%3$d شخص آخر؟</item>
+        <item quantity="other">هل تريد الإبلاغ عن دردشة مع %1$s و%2$s و%3$d من الأشخاص الآخرين؟</item>
+    </plurals>
+    <plurals name="msys_gcu_countdown_banner_duration_in_days">
+        <item quantity="one">خلال %1$d يوم</item>
+        <item quantity="other">خلال %1$d من الأيام</item>
+    </plurals>
+    <plurals name="msys_gcu_countdown_banner_duration_in_hours">
+        <item quantity="one">خلال %1$d ساعة</item>
+        <item quantity="other">خلال %1$d من الساعات</item>
+    </plurals>
+    <plurals name="msys_group_invite_unconnected_members_context_line">
+        <item quantity="one">%1$d عضو ليس ضمن جهات اتصالك</item>
+        <item quantity="other">%1$d من الأعضاء ليسوا ضمن جهات اتصالك</item>
+    </plurals>
+    <plurals name="msys_homebase_authorize_newly_enabled_admin_message">
+        <item quantity="one">أنشأ %1$s مساحة Homebase لهذه الدردشة. ستتم مشاركة الرسائل التالية (%2$d) مع أداة الذكاء الاصطناعي لإنشاء مناسبات ومهام.</item>
+        <item quantity="other">أنشأ %1$s مساحة Homebase لهذه الدردشة. ستتم مشاركة %2$d من الرسائل التالية مع أداة الذكاء الاصطناعي لإنشاء مناسبات ومهام.</item>
+    </plurals>
+    <plurals name="msys_homebase_authorize_reauthorized_admin_message">
+        <item quantity="other">استأنف %1$s مشاركة رسائل Homebase AI لـ %2$d من الرسائل التالية في هذه الدردشة.</item>
+    </plurals>
+    <plurals name="msys_homebase_daily_summary_n_months">
+        <item quantity="one">شهر واحد</item>
+        <item quantity="two">شهران</item>
+        <item quantity="few">%1$d أشهر</item>
+        <item quantity="many">%1$d شهرًا</item>
+        <item quantity="other">%1$d شهر</item>
+    </plurals>
+    <plurals name="msys_homebase_daily_summary_n_weeks">
+        <item quantity="one">أسبوع واحد</item>
+        <item quantity="two">أسبوعان</item>
+        <item quantity="few">%1$d أسابيع</item>
+        <item quantity="many">%1$d أسبوعًا</item>
+        <item quantity="other">%1$d أسبوع</item>
+    </plurals>
+    <plurals name="msys_homebase_local_authorize_newly_enabled_admin_message">
+        <item quantity="one">لقد أنشأتَ مساحة Homebase لهذه الدردشة. ستتم مشاركة %1$d من الرسائل التالية مع الذكاء الاصطناعي لإنشاء مناسبات ومهام.</item>
+        <item quantity="other">لقد أنشأتَ مساحة Homebase لهذه الدردشة. ستتم مشاركة %1$d من الرسائل التالية مع أداة الذكاء الاصطناعي لإنشاء مناسبات ومهام.</item>
+    </plurals>
+    <plurals name="msys_homebase_local_authorize_reauthorized_admin_message">
+        <item quantity="other">لقد استأنفتَ مشاركة رسائل Homebase AI لـ %1$d من الرسائل التالية في هذه الدردشة.</item>
+    </plurals>
+    <plurals name="msys_jewel_aggregate_message_request_body">
+        <item quantity="one">لديك طلب مراسلة جديد</item>
+        <item quantity="other">لديك %1$d من طلبات المراسلة الجديدة</item>
+    </plurals>
+    <plurals name="msys_local_user_added_many_participants_to_group">
+        <item quantity="one">لقد أضفت %1$s و%2$d شخص آخر إلى المجموعة.</item>
+        <item quantity="other">لقد أضفت %1$s و%2$d من الأشخاص الآخرين إلى المجموعة.</item>
+    </plurals>
+    <plurals name="msys_local_user_removed_many_patricipants_from_group">
+        <item quantity="other">لقد قمت بإزالة %1$s و%2$d من المشاركين الآخرين من المجموعة.</item>
+    </plurals>
+    <plurals name="msys_lsrtc__call__unnamed_raised_hands">
+        <item quantity="one">رفع %1$d اليد</item>
+        <item quantity="other">رفع %1$d الأيدي</item>
+    </plurals>
+    <plurals name="msys_lsrtc__rooms__pending_join_requests">
+        <item quantity="one">%1$d شخص في انتظار الانضمام</item>
+        <item quantity="other">%1$d من الأشخاص في انتظار الانضمام</item>
+    </plurals>
+    <plurals name="msys_magic_word_changed_by_theme_multiple">
+        <item quantity="one">تمت إضافة %1$d تأثير %2$s نصي %3$s</item>
+        <item quantity="other">تمت إضافة %1$d من تأثيرات %2$s النصية %3$s</item>
+    </plurals>
+    <plurals name="msys_magic_word_changed_with_adding_and_removing_by_local_user">
+        <item quantity="one">لقد قمت بتغيير %1$d تأثير نصي.</item>
+        <item quantity="other">لقد قمت بتغيير %1$d من التأثيرات النصية.</item>
+    </plurals>
+    <plurals name="msys_magic_word_changed_with_adding_and_removing_by_other_user">
+        <item quantity="one">تم تغيير %2$d تأثير نصي بواسطة %1$s.</item>
+        <item quantity="other">تم تغيير %2$d من التأثيرات النصية بواسطة %1$s.</item>
+    </plurals>
+    <plurals name="msys_magic_word_changed_with_multiple_adding_by_local_user">
+        <item quantity="one">لقد قمت بتعيين %1$d تأثير نصي \"%2$s\"</item>
+        <item quantity="other">لقد قمت بتعيين %1$d من التأثيرات النصية \"%2$s\"</item>
+    </plurals>
+    <plurals name="msys_magic_word_changed_with_multiple_adding_by_other_user">
+        <item quantity="one">تم تعيين %2$d تأثير نصي \"%3$s\" بواسطة %1$s</item>
+        <item quantity="other">تم تعيين %2$d من التأثيرات النصية \"%3$s\" بواسطة %1$s</item>
+    </plurals>
+    <plurals name="msys_magic_word_changed_with_multiple_removing_by_local_user">
+        <item quantity="one">لقد قمت بإزالة %1$d تأثير نصي.</item>
+        <item quantity="other">لقد قمت بإزالة %1$d من التأثيرات النصية.</item>
+    </plurals>
+    <plurals name="msys_magic_word_changed_with_multiple_removing_by_other_user">
+        <item quantity="one">تمت إزالة %2$d تأثير نصي بواسطة %1$s.</item>
+        <item quantity="other">تمت إزالة %2$d من التأثيرات النصية بواسطة %1$s.</item>
+    </plurals>
+    <plurals name="msys_n_days">
+        <item quantity="one">يوم واحد</item>
+        <item quantity="two">يومان</item>
+        <item quantity="few">%1$d أيام</item>
+        <item quantity="many">%1$d يومًا</item>
+        <item quantity="other">%1$d يوم</item>
+    </plurals>
+    <plurals name="msys_n_hours">
+        <item quantity="one">ساعة واحدة</item>
+        <item quantity="two">ساعتان</item>
+        <item quantity="few">%1$d ساعات</item>
+        <item quantity="other">%1$d ساعة</item>
+    </plurals>
+    <plurals name="msys_n_minutes">
+        <item quantity="one">دقيقة واحدة</item>
+        <item quantity="two">دقيقتان</item>
+        <item quantity="few">%1$d دقائق</item>
+        <item quantity="other">%1$d دقيقة</item>
+    </plurals>
+    <plurals name="msys_n_seconds">
+        <item quantity="one">ثانية واحدة</item>
+        <item quantity="two">ثانيتان</item>
+        <item quantity="few">%1$d ثوانٍ</item>
+        <item quantity="other">%1$d ثانية</item>
+    </plurals>
+    <plurals name="msys_notification_n_days_ago">
+        <item quantity="one">منذ يوم واحد (%1$d)</item>
+        <item quantity="two">منذ يومين (%1$d)</item>
+        <item quantity="few">منذ %1$d أيام</item>
+        <item quantity="many">منذ %1$d يومًا</item>
+        <item quantity="other">منذ %1$d يوم</item>
+    </plurals>
+    <plurals name="msys_notification_n_hours_ago">
+        <item quantity="one">منذ ساعة واحدة (%1$d)</item>
+        <item quantity="two">منذ ساعتين (%1$d)</item>
+        <item quantity="few">منذ %1$d ساعات</item>
+        <item quantity="other">منذ %1$d ساعة</item>
+    </plurals>
+    <plurals name="msys_notification_n_minutes_ago">
+        <item quantity="one">منذ دقيقة واحدة (%1$d)</item>
+        <item quantity="two">منذ دقيقتين (%1$d)</item>
+        <item quantity="few">منذ %1$d دقائق</item>
+        <item quantity="other">منذ %1$d دقيقة</item>
+    </plurals>
+    <plurals name="msys_notification_n_seconds_ago">
+        <item quantity="one">منذ ثانية واحدة (%1$d)</item>
+        <item quantity="two">منذ ثانيتين (%1$d)</item>
+        <item quantity="few">منذ %1$d ثوانٍ</item>
+        <item quantity="other">منذ %1$d ثانية</item>
+    </plurals>
+    <plurals name="msys_participant_added_local_user_and_many_participants_to_group">
+        <item quantity="other">تمت إضافتك و%2$d من الأشخاص الآخرين إلى المجموعة بواسطة %1$s.</item>
+    </plurals>
+    <plurals name="msys_participant_added_many_other_participants_to_group">
+        <item quantity="other">تمت إضافة %2$s و%3$d من الأشخاص الآخرين إلى المجموعة بواسطة %1$s.</item>
+    </plurals>
+    <plurals name="msys_participant_removed_local_user_and_many_users_from_group">
+        <item quantity="one">%1$s أزالك و%2$d من المشاركين الآخرين من المجموعة.</item>
+        <item quantity="other">تمت إزالتك و%2$d من الأشخاص الآخرين من المجموعة بواسطة %1$s.</item>
+    </plurals>
+    <plurals name="msys_participant_removed_many_other_participants_from_group">
+        <item quantity="one">تمت إزالة %2$s وشخص آخر من المجموعة بواسطة %1$s.</item>
+        <item quantity="two">تمت إزالة %2$s وشخصين آخرين من المجموعة بواسطة %1$s.</item>
+        <item quantity="few">تمت إزالة %2$s و%3$d أشخاص آخرين من المجموعة بواسطة %1$s.</item>
+        <item quantity="many">تمت إزالة %2$s و%3$d شخصًا آخر من المجموعة بواسطة %1$s.</item>
+        <item quantity="other">تمت إزالة %2$s و%3$d شخص آخر من المجموعة بواسطة %1$s.</item>
+    </plurals>
+    <plurals name="msys_people_will_see_chat_history">
+        <item quantity="one">سيتمكن هذا الشخص من رؤية سجل الدردشات</item>
+        <item quantity="other">سيتمكن هؤلاء الأشخاص من رؤية سجل الدردشات</item>
+    </plurals>
+    <plurals name="msys_pinned_banner_storytelling_prompt_count">
+        <item quantity="zero">لا توجد موضوعات للنقاش</item>
+        <item quantity="one">موضوع واحد للنقاش</item>
+        <item quantity="two">موضوعان للنقاش</item>
+        <item quantity="few">%1$d موضوعات للنقاش</item>
+        <item quantity="many">%1$d موضوعًا للنقاش</item>
+        <item quantity="other">%1$d موضوع للنقاش</item>
+    </plurals>
+    <plurals name="msys_pinned_banner_storytelling_response_count">
+        <item quantity="zero">لا توجد ردود</item>
+        <item quantity="one">رد واحد</item>
+        <item quantity="two">ردان</item>
+        <item quantity="few">%1$d ردود</item>
+        <item quantity="many">%1$d ردًا</item>
+        <item quantity="other">%1$d رد</item>
+    </plurals>
+    <plurals name="msys_shared_album_local_user_added_to_album">
+        <item quantity="one">لقد قمت بإضافة %1$d عنصر إلى %2$s.</item>
+        <item quantity="other">لقد قمت بإضافة %1$d من العناصر إلى %2$s.</item>
+    </plurals>
+    <plurals name="msys_shared_album_local_user_removed_album_content">
+        <item quantity="one">لقد أزلت %1$d عنصر من %2$s.</item>
+        <item quantity="other">لقد أزلت %1$d من العناصر من %2$s.</item>
+    </plurals>
+    <plurals name="msys_shared_album_participant_added_to_album">
+        <item quantity="one">تمت إضافة %2$d عنصر إلى %3$s بواسطة %1$s.</item>
+        <item quantity="other">تمت إضافة %2$d من العناصر إلى %3$s بواسطة %1$s.</item>
+    </plurals>
+    <plurals name="msys_shared_album_participant_removed_album_content">
+        <item quantity="one">تمت إزالة %2$d عنصر من %3$s بواسطة %1$s.</item>
+        <item quantity="other">تمت إزالة %2$d من العناصر من %3$s بواسطة %1$s.</item>
+    </plurals>
+    <plurals name="msys_unknown_user_add_local_user_and_many_participants_to_group">
+        <item quantity="one">تمت إضافتك و%1$d شخص آخر إلى المجموعة.</item>
+        <item quantity="other">تمت إضافتك و%1$d من الأشخاص الآخرين إلى المجموعة.</item>
+    </plurals>
+    <plurals name="msys_unknown_user_added_many_participants_to_group">
+        <item quantity="other">تمت إضافة %1$s و%2$d من المشاركين الآخرين إلى المجموعة.</item>
+    </plurals>
+    <plurals name="msys_unknown_user_removed_local_user_and_many_participants_from_group">
+        <item quantity="one">تمت إزالتك و%1$d شخص آخر من المجموعة.</item>
+        <item quantity="other">تمت إزالتك و%1$d من الأشخاص الآخرين من المجموعة.</item>
+    </plurals>
+    <plurals name="msys_unknown_user_removed_many_participants_from_group">
+        <item quantity="other">تمت إزالة %1$s و%2$d من الأشخاص الآخرين من المجموعة.</item>
+    </plurals>
+    <plurals name="msys_you_added_people">
+        <item quantity="other">لقد أضفت %1$d من الأشخاص</item>
+    </plurals>
+    <plurals name="msys_you_added_people_with_names">
+        <item quantity="one">لقد أرسلت دعوة إلى %1$s و%2$s وشخص آخر</item>
+        <item quantity="other">لقد أضفت %1$s و%2$s و%3$d من الأشخاص الآخرين</item>
+    </plurals>
+    <plurals name="msys_you_sent_photos">
+        <item quantity="one">لقد أرسلت صورة.</item>
+        <item quantity="other">أرسلت %1$d من الصور.</item>
+    </plurals>
+    <plurals name="multi_author_story_view_count_nux_photo_title_plural">
+        <item quantity="one">توجد صورتك في قصة %1$s وقصة أخرى.</item>
+        <item quantity="other">توجد صورتك في قصة %1$s و%2$s من القصص الأخرى.</item>
+    </plurals>
+    <plurals name="multi_author_story_view_count_nux_video_title_plural">
+        <item quantity="one">يوجد الفيديو الخاص بك في قصة %1$s وقصة أخرى.</item>
+        <item quantity="other">يوجد الفيديو الخاص بك في قصة %1$s و%2$s من القصص الأخرى.</item>
+    </plurals>
+    <plurals name="multi_effects_with_title_styled">
+        <item quantity="one">&lt;b>%1$s&lt;/b> و%3$s تأثير آخر</item>
+        <item quantity="other">&lt;b>%1$s&lt;/b> و%3$s من التأثيرات الأخرى</item>
+    </plurals>
+    <plurals name="multi_select_count">
+        <item quantity="other">تم تحديد %1$d</item>
+    </plurals>
+    <plurals name="multi_select_dialog_delete_channel_title">
+        <item quantity="one">هل تريد حذف %1$d قناة؟</item>
+        <item quantity="other">هل تريد حذف %1$d من القنوات؟</item>
+    </plurals>
+    <plurals name="multi_select_dialog_delete_chat_title">
+        <item quantity="one">هل تريد حذف دردشة واحدة؟</item>
+        <item quantity="two">هل تريد حذف دردشتين؟</item>
+        <item quantity="few">هل تريد حذف %1$d دردشات؟</item>
+        <item quantity="other">هل تريد حذف %1$d دردشة؟</item>
+    </plurals>
+    <plurals name="multi_select_footer_button_accept">
+        <item quantity="other">قبول (%1$d)</item>
+    </plurals>
+    <plurals name="multi_select_footer_button_delete">
+        <item quantity="other">حذف (%1$d)</item>
+    </plurals>
+    <plurals name="multi_select_footer_button_folder_general">
+        <item quantity="other">عام (%1$d)</item>
+    </plurals>
+    <plurals name="multi_select_footer_button_folder_primary">
+        <item quantity="other">أساسي (%1$d)</item>
+    </plurals>
+    <plurals name="n_people_follow_p_feedback_row">
+        <item quantity="one">تتم متابعة %1$s بواسطة &lt;font face=sans-serif-medium>شخص واحد&lt;/font></item>
+        <item quantity="other">تتم متابعة %2$s بواسطة &lt;font face=sans-serif-medium>%1$s من الأشخاص&lt;/font></item>
+    </plurals>
+    <plurals name="new_leads_count">
+        <item quantity="one">لديك عميل محتمل واحد جديد.</item>
+        <item quantity="other">لديك %1$d من العملاء المحتملين الجدد.</item>
+    </plurals>
+    <plurals name="new_post_badge">
+        <item quantity="one">منشور واحد جديد</item>
+        <item quantity="other">منشورات جديدة</item>
+    </plurals>
+    <plurals name="note_tray_friend_map_entrypoint_nearby_label">
+        <item quantity="one">%1$s و%2$d بالجوار</item>
+        <item quantity="other">%1$s + %2$d بالجوار</item>
+    </plurals>
+    <plurals name="note_tray_friend_map_entrypoint_sharing_label">
+        <item quantity="one">%1$s وشخص آخر</item>
+        <item quantity="other">%1$s + %2$d من الأشخاص الآخرين</item>
+    </plurals>
+    <plurals name="notes_comments_count_label">
+        <item quantity="one">تعليق واحد</item>
+        <item quantity="two">تعليقان</item>
+        <item quantity="few">%1$d تعليقات</item>
+        <item quantity="many">%1$d تعليقًا</item>
+        <item quantity="other">%1$d تعليق</item>
+    </plurals>
+    <plurals name="notes_dsp_self_note_save_count_text">
+        <item quantity="one">تمت الإضافة إلى تطبيقات الموسيقى بواسطة أحد الأصدقاء %1$d</item>
+        <item quantity="other">تمت الإضافة إلى تطبيقات الموسيقى بواسطة %1$d من الأصدقاء</item>
+    </plurals>
+    <plurals name="notes_poll_response_count_label">
+        <item quantity="one">رد واحد (%1$d)</item>
+        <item quantity="other">%1$d من الردود</item>
+    </plurals>
+    <plurals name="notes_view_comments_count_label">
+        <item quantity="one">عرض تعليق واحد (%1$d)</item>
+        <item quantity="other">عرض %1$d من التعليقات</item>
+    </plurals>
+    <plurals name="notification_badge">
+        <item quantity="one">إشعار واحد</item>
+        <item quantity="two">إشعاران</item>
+        <item quantity="few">%1$d إشعارات</item>
+        <item quantity="many">%1$d إشعارًا</item>
+        <item quantity="other">%1$d إشعار</item>
+    </plurals>
+    <plurals name="num_collections_formatted">
+        <item quantity="one">تشكيلة منتجات واحدة</item>
+        <item quantity="two">تشكيلتا منتجات</item>
+        <item quantity="few">%1$d تشكيلات منتجات</item>
+        <item quantity="other">%1$d تشكيلة منتجات</item>
+    </plurals>
+    <plurals name="num_products_formatted">
+        <item quantity="one">منتج واحد</item>
+        <item quantity="two">منتجان</item>
+        <item quantity="few">%1$d منتجات</item>
+        <item quantity="many">%1$d منتجًا</item>
+        <item quantity="other">%1$d منتج</item>
+    </plurals>
+    <plurals name="number_of_comments">
+        <item quantity="one">تعليق واحد</item>
+        <item quantity="two">تعليقان</item>
+        <item quantity="few">%1$s تعليقات</item>
+        <item quantity="many">%1$s تعليقًا</item>
+        <item quantity="other">%1$s تعليق</item>
+    </plurals>
+    <plurals name="number_of_likes">
+        <item quantity="one">تسجيل إعجاب واحد</item>
+        <item quantity="two">تسجيلا إعجاب</item>
+        <item quantity="few">%1$s تسجيلات إعجاب</item>
+        <item quantity="other">%1$s تسجيل إعجاب</item>
+    </plurals>
+    <plurals name="number_of_plays">
+        <item quantity="one">مرة تشغيل واحدة</item>
+        <item quantity="two">مرتا تشغيل</item>
+        <item quantity="few">%1$s مرات تشغيل</item>
+        <item quantity="other">%1$s مرة تشغيل</item>
+    </plurals>
+    <plurals name="number_of_posts">
+        <item quantity="one">منشور واحد</item>
+        <item quantity="two">منشوران</item>
+        <item quantity="few">%1$s منشورات</item>
+        <item quantity="many">%1$s منشورًا</item>
+        <item quantity="other">%1$s منشور</item>
+    </plurals>
+    <plurals name="number_of_public_posts">
+        <item quantity="one">منشور عام واحد</item>
+        <item quantity="two">منشوران عامان</item>
+        <item quantity="few">%1$s منشورات عامة</item>
+        <item quantity="many">%1$s منشورًا عامًا</item>
+        <item quantity="other">%1$s منشور عام</item>
+    </plurals>
+    <plurals name="number_of_reactions">
+        <item quantity="one">%1$s تسجيل إعجاب أو تفاعل</item>
+        <item quantity="other">%1$s من تسجيلات الإعجاب والتفاعلات</item>
+    </plurals>
+    <plurals name="number_of_shares">
+        <item quantity="one">مشاركة واحدة</item>
+        <item quantity="two">مشاركتان</item>
+        <item quantity="few">%1$s مشاركات</item>
+        <item quantity="other">%1$s مشاركة</item>
+    </plurals>
+    <plurals name="number_of_views">
+        <item quantity="one">مشاهدة واحدة</item>
+        <item quantity="two">مشاهدتان</item>
+        <item quantity="few">%1$s مشاهدات</item>
+        <item quantity="other">%1$s مشاهدة</item>
+    </plurals>
+    <plurals name="on_this_day_subtitle">
+        <item quantity="one">منذ سنة واحدة من اليوم.</item>
+        <item quantity="two">منذ سنتين من اليوم.</item>
+        <item quantity="few">منذ %1$d سنوات من اليوم.</item>
+        <item quantity="other">منذ %1$d سنة من اليوم.</item>
+    </plurals>
+    <plurals name="on_x_countries">
+        <item quantity="one">في (بلد واحد)</item>
+        <item quantity="other">في (%1$d من البلدان)</item>
+    </plurals>
+    <plurals name="our_story_people_count">
+        <item quantity="one">شخص واحد</item>
+        <item quantity="two">شخصان</item>
+        <item quantity="few">%1$d أشخاص</item>
+        <item quantity="many">%1$d شخصًا</item>
+        <item quantity="other">%1$d شخص</item>
+    </plurals>
+    <plurals name="partnered_with_x_and_n_others">
+        <item quantity="one">تم الدخول في شراكة مع %1$s و&lt;font face=sans-serif-medium>شخص آخر&lt;/font></item>
+        <item quantity="other">تم الدخول في شراكة مع %1$s و&lt;font face=sans-serif-medium>%2$s من الأشخاص الآخرين&lt;/font></item>
+    </plurals>
+    <plurals name="pending_group_adds_others_not_added_plurals_toast">
+        <item quantity="one">لم تتم إضافة %1$s وشخص آخر.</item>
+        <item quantity="two">لم تتم إضافة %1$s وشخصَين آخرَين.</item>
+        <item quantity="few">لم تتم إضافة %1$s و%2$d أشخاص آخرين.</item>
+        <item quantity="many">لم تتم إضافة %1$s و%2$d شخصًا آخر.</item>
+        <item quantity="other">لم تتم إضافة %1$s و%2$d شخص آخر.</item>
+    </plurals>
+    <plurals name="pending_promoted_posts">
+        <item quantity="one">لديك إعلان معلّق واحد.</item>
+        <item quantity="other">لديك %1$d من الإعلانات المعلقة.</item>
+    </plurals>
+    <plurals name="personal_dictionary_description_too_long_error">
+        <item quantity="one">يمكن أن تتضمن الأوصاف حرفًا واحدًا (%1$d) بحد أقصى.</item>
+        <item quantity="two">يمكن أن تتضمن الأوصاف حرفين (%1$d) بحد أقصى.</item>
+        <item quantity="few">يمكن أن تتضمن الأوصاف %1$d أحرف بحد أقصى.</item>
+        <item quantity="many">يمكن أن تتضمن الأوصاف %1$d حرفًا بحد أقصى.</item>
+        <item quantity="other">يمكن أن تتضمن الأوصاف %1$d حرف بحد أقصى.</item>
+    </plurals>
+    <plurals name="personal_dictionary_keyword_limit_error">
+        <item quantity="one">يمكنك إضافة كلمة أساسية واحدة بحد أقصى.</item>
+        <item quantity="two">يمكنك إضافة كلمتين أساسيتين بحد أقصى.</item>
+        <item quantity="few">يمكنك إضافة %1$d كلمات أساسية بحد أقصى.</item>
+        <item quantity="other">يمكنك إضافة %1$d كلمة أساسية بحد أقصى.</item>
+    </plurals>
+    <plurals name="personal_dictionary_keyword_too_long_error">
+        <item quantity="one">يمكن أن تتضمن الكلمات الأساسية حرفًا واحدًا (%1$d) بحد أقصى.</item>
+        <item quantity="other">يمكن أن تتضمن الكلمات الأساسية %1$d من الأحرف بحد أقصى.</item>
+    </plurals>
+    <plurals name="personal_dictionary_keyword_too_short_error">
+        <item quantity="one">يجب ألا تقل الكلمات الأساسية عن حرف واحد.</item>
+        <item quantity="two">يجب ألا تقل الكلمات الأساسية عن حرفين.</item>
+        <item quantity="few">يجب ألا تقل الكلمات الأساسية عن %1$d أحرف.</item>
+        <item quantity="many">يجب ألا تقل الكلمات الأساسية عن %1$d حرفًا.</item>
+        <item quantity="other">يجب ألا تقل الكلمات الأساسية عن %1$d حرف.</item>
+    </plurals>
+    <plurals name="plus_n_followers">
+        <item quantity="other">+%1$s من المتابعين</item>
+    </plurals>
+    <plurals name="pocket_install_sheet_social_context_multiple">
+        <item quantity="one">%1$s وصديق واحد آخر (%2$d) يستخدمان Pocket</item>
+        <item quantity="other">%1$s و%2$d من الأصدقاء الآخرين يستخدمون Pocket</item>
+    </plurals>
+    <plurals name="post_live_broadcaster_user_pay_summary_info">
+        <item quantity="one">لقد ربحت مبلغ %1$s تقديريًا من شراء شارة واحدة.</item>
+        <item quantity="other">لقد ربحت مبلغ %1$s تقديريًا من %2$s من الشارات.</item>
+    </plurals>
+    <plurals name="post_live_viewer_count">
+        <item quantity="one">تمت مشاهدة فيديو البث المباشر الخاص بك بواسطة %1$s.</item>
+        <item quantity="other">تمت مشاهدة فيديو البث المباشر الخاص بك بواسطة %1$s و%2$s و%3$d من الأشخاص الآخرين.</item>
+    </plurals>
+    <plurals name="post_live_viewer_user_pay_summary_info">
+        <item quantity="one">لقد اشتريت شارة. سيرى %1$s قائمة بجميع الأشخاص الذين اشتروا شارات.</item>
+        <item quantity="other">لقد اشتريت %2$d من الشارات. سيرى %1$s قائمة بكل الأشخاص الذين اشتروا شارات.</item>
+    </plurals>
+    <plurals name="preferred_languages_add_sheet_add_button">
+        <item quantity="one">إضافة لغة</item>
+        <item quantity="other">إضافة لغات</item>
+    </plurals>
+    <plurals name="preloads_montage_threads_badge_headline">
+        <item quantity="one">لديك إشعار غير مقروء %1$d على Threads</item>
+        <item quantity="other">لديك %1$d من الإشعارات غير المقروءة على Threads</item>
+    </plurals>
+    <plurals name="premium_reactions_likes_sheet_header">
+        <item quantity="zero">لا يتضمن تفاعلات مميزة.</item>
+        <item quantity="one">يتضمن تفاعلاً مميزًا واحدًا.</item>
+        <item quantity="two">يتضمن تفاعلين مميزين.</item>
+        <item quantity="few">يتضمن %1$s تفاعلات مميزة.</item>
+        <item quantity="many">يتضمن %1$s تفاعلاً مميزًا.</item>
+        <item quantity="other">يتضمن %1$s تفاعل مميز.</item>
+    </plurals>
+    <plurals name="premium_reactions_likes_sheet_header_crossposted">
+        <item quantity="one">يتضمن تفاعلاً واحدًا مميزًا من Instagram و%2$s من التفاعلات من فيسبوك و%3$s من المشاهدات من كلا التطبيقين.</item>
+        <item quantity="other">يتضمن %1$s من التفاعلات المميزة من Instagram و%2$s من التفاعلات من فيسبوك و%3$s من المشاهدات من كلا التطبيقين.</item>
+    </plurals>
+    <plurals name="premium_reactions_likes_sheet_header_crossposted_no_fb_reactions">
+        <item quantity="one">يتضمن تفاعلًا مميزًا %1$s و%2$s من المشاهدات من فيسبوك.</item>
+        <item quantity="other">يتضمن %1$s من التفاعلات المميزة و%2$s من المشاهدات من فيسبوك.</item>
+    </plurals>
+    <plurals name="product_tag_relevance_tip_composer_alert">
+        <item quantity="one">قد لا يظهر هذا المنتج في مقطع ريلز الخاص بك. %1$s</item>
+        <item quantity="other">قد لا تظهر هذه المنتجات في مقطع ريلز الخاص بك. %1$s</item>
+    </plurals>
+    <plurals name="product_tag_relevance_tip_composer_alert_enforced">
+        <item quantity="one">لن يظهر هذا المنتج في مقطع ريلز الخاص بك. %1$s</item>
+        <item quantity="other">لن تظهر هذه المنتجات في مقطع ريلز الخاص بك. %1$s</item>
+    </plurals>
+    <plurals name="product_tag_relevance_tip_composer_upsell">
+        <item quantity="one">احصل على رابط منتج في مقطع ريلز هذا. %1$s</item>
+        <item quantity="other">احصل على روابط المنتجات في مقطع ريلز هذا. %1$s</item>
+    </plurals>
+    <plurals name="product_tag_relevance_tip_details_footer">
+        <item quantity="one">لا يزال بإمكانك المشاركة، لكن هذا المنتج قد لا يُعرض. سنتحقق مرة أخرى عندما تجري تغييرات.</item>
+        <item quantity="other">لا يزال بإمكانك المشاركة، ولكن قد لا تُعرض هذه المنتجات. سنتحقق مرة أخرى عندما تجري تغييرات.</item>
+    </plurals>
+    <plurals name="product_tag_relevance_tip_details_footer_enforced">
+        <item quantity="one">لا يزال بإمكانك المشاركة، لكن هذا المنتج لن يُعرض. سنتحقق مرة أخرى عندما تُجري تغييرات.</item>
+        <item quantity="other">لا يزال بإمكانك المشاركة، لكن هذه المنتجات لن تُعرض. سنتحقق مرة أخرى عندما تُجري تغييرات.</item>
+    </plurals>
+    <plurals name="product_tag_relevance_tip_details_link_subtitle">
+        <item quantity="one">لا يظهر رابط المنتج إلا عندما يظهر المنتج بوضوح في الفيديو الخاص بك.</item>
+        <item quantity="other">لا تظهر روابط المنتجات إلا عندما تظهر المنتجات بوضوح في الفيديو الخاص بك.</item>
+    </plurals>
+    <plurals name="product_tag_relevance_tip_details_link_title">
+        <item quantity="one">قد لا يظهر رابط المنتج في مقطع ريلز هذا</item>
+        <item quantity="other">قد لا تظهر روابط المنتجات في مقطع ريلز هذا</item>
+    </plurals>
+    <plurals name="product_tag_relevance_tip_details_link_title_enforced">
+        <item quantity="one">لن يظهر رابط المنتج في مقطع ريلز هذا</item>
+        <item quantity="other">لن تظهر روابط المنتجات في مقطع ريلز هذا</item>
+    </plurals>
+    <plurals name="product_tagging_post_product_limit_reached">
+        <item quantity="one">يمكنك إضافة منتج واحد فقط (%1$d) بحد أقصى. أزِل منتجًا لإضافة منتج جديد.</item>
+        <item quantity="other">يمكنك إضافة %1$d من المنتجات بحد أقصى. أزِل منتجًا لإضافة منتج جديد.</item>
+    </plurals>
+    <plurals name="product_tagging_suggested_products">
+        <item quantity="one">يتوفر اقتراح</item>
+        <item quantity="other">تتوفر اقتراحات</item>
+    </plurals>
+    <plurals name="profile_header_followers_lc">
+        <item quantity="one">متابع واحد</item>
+        <item quantity="other">المتابعون</item>
+    </plurals>
+    <plurals name="profile_picture_update_text">
+        <item quantity="other">صورة ملف شخصي جديدة</item>
+    </plurals>
+    <plurals name="profile_user_list_follower_with_count">
+        <item quantity="one">متابع واحد</item>
+        <item quantity="two">متابعان</item>
+        <item quantity="few">%1$s متابعين</item>
+        <item quantity="many">%1$s متابعًا</item>
+        <item quantity="other">%1$s متابع</item>
+    </plurals>
+    <plurals name="profile_user_list_group_profile_admins_with_count">
+        <item quantity="one">مسؤول واحد</item>
+        <item quantity="two">مسؤولان</item>
+        <item quantity="few">%1$s مسؤولون</item>
+        <item quantity="many">%1$s مسؤولاً</item>
+        <item quantity="other">%1$s مسؤول</item>
+    </plurals>
+    <plurals name="profile_user_list_group_profile_blocked_with_count">
+        <item quantity="other">تم حظر %1$s</item>
+    </plurals>
+    <plurals name="profile_user_list_group_profile_members_with_count">
+        <item quantity="zero">لا توجد أعضاء</item>
+        <item quantity="one">عضو واحد</item>
+        <item quantity="two">عضوان</item>
+        <item quantity="few">%1$s أعضاء</item>
+        <item quantity="many">%1$s عضوًا</item>
+        <item quantity="other">%1$s عضو</item>
+    </plurals>
+    <plurals name="promote_ad_tools_n_ads_overlay">
+        <item quantity="one">إعلان واحد</item>
+        <item quantity="two">إعلانان</item>
+        <item quantity="few">%1$d إعلانات</item>
+        <item quantity="many">%1$d إعلانًا</item>
+        <item quantity="other">%1$d إعلان</item>
+    </plurals>
+    <plurals name="prompt_used_by_people">
+        <item quantity="one">تمت إضافة عناصر إلى هذا المحتوى بواسطة &lt;b>%1$s&lt;/b> و&lt;b>شخص آخر&lt;/b></item>
+        <item quantity="two">تمت إضافة عناصر إلى هذا المحتوى بواسطة &lt;b>%1$s&lt;/b> و&lt;b>شخصين آخرين&lt;/b></item>
+        <item quantity="few">تمت إضافة عناصر إلى هذا المحتوى بواسطة &lt;b>%1$s&lt;/b> و&lt;b>%2$s أشخاص آخرين&lt;/b></item>
+        <item quantity="many">تمت إضافة عناصر إلى هذا المحتوى بواسطة &lt;b>%1$s&lt;/b> و&lt;b>%2$s شخصًا آخر&lt;/b></item>
+        <item quantity="other">تمت إضافة عناصر إلى هذا المحتوى بواسطة &lt;b>%1$s&lt;/b> و&lt;b>%2$s شخص آخر&lt;/b></item>
+    </plurals>
+    <plurals name="quick_snap_archive_delete_confirmation_title">
+        <item quantity="one">هل تريد حذف صورة فورية واحدة؟</item>
+        <item quantity="two">هل تريد حذف صورتين فوريتين؟</item>
+        <item quantity="few">هل تريد حذف %1$d صور فورية؟</item>
+        <item quantity="other">هل تريد حذف %1$d صورة فورية؟</item>
+    </plurals>
+    <plurals name="quick_snap_archive_shared_with_people_count">
+        <item quantity="other">%1$d من الأشخاص</item>
+    </plurals>
+    <plurals name="quick_snap_archive_video_duration_seconds">
+        <item quantity="other">%1$d ث</item>
+    </plurals>
+    <plurals name="quick_snap_camera_mention_chip_count">
+        <item quantity="zero">%1$d من الأشخاص</item>
+        <item quantity="one">شخص واحد</item>
+        <item quantity="two">شخصان</item>
+        <item quantity="few">%1$d أشخاص</item>
+        <item quantity="many">%1$d شخصًا</item>
+        <item quantity="other">%1$d شخص</item>
+    </plurals>
+    <plurals name="quick_snap_camera_mention_limit_toast">
+        <item quantity="zero">يمكنك ذكر %1$d من الأشخاص بحد أقصى</item>
+        <item quantity="one">يمكنك ذكر شخص واحد بحد أقصى</item>
+        <item quantity="two">يمكنك ذكر شخصين بحد أقصى</item>
+        <item quantity="few">يمكنك ذكر %1$d أشخاص بحد أقصى</item>
+        <item quantity="many">يمكنك ذكر %1$d شخصًا بحد أقصى</item>
+        <item quantity="other">يمكنك ذكر %1$d شخص بحد أقصى</item>
+    </plurals>
+    <plurals name="quick_snap_corner_stack_arc_text_instants">
+        <item quantity="one">صورة فورية واحدة</item>
+        <item quantity="two">صورتان فوريتان</item>
+        <item quantity="few">%1$s صور فورية</item>
+        <item quantity="other">%1$s صورة فورية</item>
+    </plurals>
+    <plurals name="quick_snap_corner_stack_arc_text_new">
+        <item quantity="one">%1$s من الصور الفورية الجديدة</item>
+        <item quantity="other">%1$s جديدة</item>
+    </plurals>
+    <plurals name="quick_snap_moods_v2_other_participant_content_description">
+        <item quantity="one">تم الاستخدام بواسطة شخص واحد آخر</item>
+        <item quantity="two">تم الاستخدام بواسطة شخصين آخرين</item>
+        <item quantity="few">تم الاستخدام بواسطة %1$d أشخاص آخرين</item>
+        <item quantity="many">تم الاستخدام بواسطة %1$d شخصًا آخر</item>
+        <item quantity="other">تم الاستخدام بواسطة %1$d شخص آخر</item>
+    </plurals>
+    <plurals name="quick_snap_viewer_mention_chip_count">
+        <item quantity="zero">%1$d من الأشخاص</item>
+        <item quantity="one">شخص واحد</item>
+        <item quantity="two">شخصان</item>
+        <item quantity="few">%1$d أشخاص</item>
+        <item quantity="many">%1$d شخصًا</item>
+        <item quantity="other">%1$d شخص</item>
+    </plurals>
+    <plurals name="quiz_voter_count_on_surfaces">
+        <item quantity="one">رد واحد · الإجابة</item>
+        <item quantity="two">ردان · الإجابة</item>
+        <item quantity="few">%1$s ردود · الإجابة</item>
+        <item quantity="many">%1$s ردًا · الإجابة</item>
+        <item quantity="other">%1$s رد · الإجابة</item>
+    </plurals>
+    <plurals name="quiz_voter_count_on_surfaces_voted_viewer">
+        <item quantity="one">رد واحد · عرض</item>
+        <item quantity="two">ردان · عرض</item>
+        <item quantity="few">%1$s ردود · عرض</item>
+        <item quantity="many">%1$s ردًا · عرض</item>
+        <item quantity="other">%1$s رد · عرض</item>
+    </plurals>
+    <plurals name="recipient_picker_close_friends_count">
+        <item quantity="one">شخص واحد</item>
+        <item quantity="two">شخصان</item>
+        <item quantity="few">%1$s أشخاص</item>
+        <item quantity="many">%1$s شخصًا</item>
+        <item quantity="other">%1$s شخص</item>
+    </plurals>
+    <plurals name="reel_dashboard_poll_result_option_tally_label">
+        <item quantity="one">صوت لصالح %1$s</item>
+        <item quantity="other">الأصوات لصالح %1$s</item>
+    </plurals>
+    <plurals name="reel_dashboard_slider_results_summary">
+        <item quantity="one">تمت الإجابة بواسطة شخص واحد. هذا هو متوسط الإجابات.</item>
+        <item quantity="other">تمت الإجابة بواسطة %1$d من الأشخاص. هذا هو متوسط الإجابات.</item>
+    </plurals>
+    <plurals name="reel_netego_threads_in_stories_likes">
+        <item quantity="one">تسجيل إعجاب واحد (%1$s)</item>
+        <item quantity="two">تسجيلا إعجاب (%1$s)</item>
+        <item quantity="few">%1$s تسجيلات إعجاب</item>
+        <item quantity="other">%1$s تسجيل إعجاب</item>
+    </plurals>
+    <plurals name="reel_netego_threads_in_stories_replies">
+        <item quantity="one">رد واحد (%1$s)</item>
+        <item quantity="two">ردان (%1$s)</item>
+        <item quantity="few">%1$s ردود</item>
+        <item quantity="many">%1$s ردًا</item>
+        <item quantity="other">%1$s رد</item>
+    </plurals>
+    <plurals name="reel_products_hidden_snackbar_message">
+        <item quantity="one">تم إخفاء منتج واحد (%1$d) لأنه لا يظهر في مقطع ريلز الخاص بك.</item>
+        <item quantity="other">تم إخفاء %1$d من المنتجات لأنها لا تظهر في مقطع ريلز الخاص بك.</item>
+    </plurals>
+    <plurals name="reel_story_digest_header_button_accessibility_label">
+        <item quantity="one">قصة واحدة إضافية</item>
+        <item quantity="two">قصتان إضافيتان</item>
+        <item quantity="few">%1$d قصص إضافية</item>
+        <item quantity="other">%1$d قصة إضافية</item>
+    </plurals>
+    <plurals name="reel_story_digest_header_button_label">
+        <item quantity="one">قصة واحدة إضافية</item>
+        <item quantity="two">قصتان إضافيتان</item>
+        <item quantity="few">%1$d قصص إضافية</item>
+        <item quantity="other">%1$d قصة إضافية</item>
+    </plurals>
+    <plurals name="reel_story_friend_digest_attribution_label_with_count">
+        <item quantity="one">قصة واحدة إضافية</item>
+        <item quantity="other">%1$d من القصص الإضافية</item>
+    </plurals>
+    <plurals name="remove_spam_followers_title_plu">
+        <item quantity="one">هل تريد إزالة متابع واحد؟</item>
+        <item quantity="other">هل تريد إزالة %1$s من المتابعين؟</item>
+    </plurals>
+    <plurals name="remove_x_non_recip_followers_confirmation">
+        <item quantity="one">هل تريد إزالة متابع واحد؟</item>
+        <item quantity="two">هل تريد إزالة متابعين؟</item>
+        <item quantity="few">هل تريد إزالة %1$s متابعين؟</item>
+        <item quantity="many">هل تريد إزالة %1$s متابعًا؟</item>
+        <item quantity="other">هل تريد إزالة %1$s متابع؟</item>
+    </plurals>
+    <plurals name="removed_spam_followers_async_title">
+        <item quantity="one">جارٍ إزالة %1$s متابع</item>
+        <item quantity="other">يتم الآن إزالة %1$s من المتابعين</item>
+    </plurals>
+    <plurals name="removed_spam_followers_sync_title">
+        <item quantity="one">تمت إزالة %1$s متابع.</item>
+        <item quantity="other">تمت إزالة %1$s من المتابعين.</item>
+    </plurals>
+    <plurals name="reposted_by_x_and_n_others">
+        <item quantity="one">تمت إعادة النشر بواسطة %1$s و&lt;font face=sans-serif-medium>شخص واحد آخر&lt;/font></item>
+        <item quantity="other">تمت إعادة النشر بواسطة %1$s و&lt;font face=sans-serif-medium>%2$s من الأشخاص الآخرين&lt;/font></item>
+    </plurals>
+    <plurals name="reshare_metadata_text">
+        <item quantity="one">عملية إعادة مشاركة واحدة</item>
+        <item quantity="two">عمليتا إعادة مشاركة</item>
+        <item quantity="few">%1$s عمليات إعادة مشاركة</item>
+        <item quantity="other">%1$s عملية إعادة مشاركة</item>
+    </plurals>
+    <plurals name="restrict_group_chat_warning_message_user_overflow">
+        <item quantity="other">%1$s و%2$s و%3$d من الحسابات الأخرى قمت بتقييدها</item>
+    </plurals>
+    <plurals name="rff_message_sender_footer_text">
+        <item quantity="one">لقد أرسلت توصية واحدة.</item>
+        <item quantity="other">لقد أرسلت %1$d من التوصيات.</item>
+    </plurals>
+    <plurals name="rff_message_sent_confirmation">
+        <item quantity="one">تم إرسال %1$d توصية.</item>
+        <item quantity="other">تم إرسال %1$d من التوصيات.</item>
+    </plurals>
+    <plurals name="riff_error_not_saved_due_to_max_saved_limit_description">
+        <item quantity="other">يمكنك حفظ %1$s من الملصقات المخصصة فقط</item>
+    </plurals>
+    <plurals name="row_comment_combined_crosspost_threads_only">
+        <item quantity="one">عرض رد واحد (%1$s) على Threads</item>
+        <item quantity="other">عرض %1$s من الردود على Threads</item>
+    </plurals>
+    <plurals name="saved_collection_add_collaborator_dialog_title_more_than_two_users_username_text">
+        <item quantity="other">%1$s و%2$s و%3$d من الأشخاص الآخرين</item>
+    </plurals>
+    <plurals name="search_social_context_new_post">
+        <item quantity="one">منشور جديد</item>
+        <item quantity="other">منشورات جديدة</item>
+    </plurals>
+    <plurals name="search_social_context_x_new_post">
+        <item quantity="one">منشور جديد واحد</item>
+        <item quantity="two">منشوران جديدان</item>
+        <item quantity="few">%1$s منشورات جديدة</item>
+        <item quantity="many">%1$s منشورًا جديدًا</item>
+        <item quantity="other">%1$s منشور جديد</item>
+    </plurals>
+    <plurals name="segmented_video_block_blacklist_subtitle">
+        <item quantity="one">تم حظر فيديو واحد في بعض البلدان.</item>
+        <item quantity="other">تم حظر %1$d من مقاطع الفيديو في بعض البلدان.</item>
+    </plurals>
+    <plurals name="segmented_video_block_global_subtitle">
+        <item quantity="one">تم حظر فيديو واحد.</item>
+        <item quantity="other">تم حظر %1$d من مقاطع الفيديو</item>
+    </plurals>
+    <plurals name="segmented_video_block_whitelist_subtitle">
+        <item quantity="one">يتوفر فيديو واحد فقط في بعض البلدان.</item>
+        <item quantity="other">يتوفر %1$d من مقاطع الفيديو فقط في بعض البلدان.</item>
+    </plurals>
+    <plurals name="selection_max_reached">
+        <item quantity="one">يمكنك اختيار تعليق واحد فقط في المرة.</item>
+        <item quantity="other">يمكنك اختيار %1$d من التعليقات كل مرة.</item>
+    </plurals>
+    <plurals name="series_insights_episode_likes_content_description">
+        <item quantity="one">الحلقة %1$d، تسجيل إعجاب واحد (%2$s)</item>
+        <item quantity="other">الحلقة %1$d، %2$s من تسجيلات الإعجاب</item>
+    </plurals>
+    <plurals name="series_insights_episode_views_content_description">
+        <item quantity="one">الحلقة %1$d، مشاهدة واحدة</item>
+        <item quantity="two">الحلقة %1$d، مشاهدتان</item>
+        <item quantity="few">الحلقة %1$d، %2$s مشاهدات</item>
+        <item quantity="other">الحلقة %1$d، %2$s مشاهدة</item>
+    </plurals>
+    <plurals name="settings_panavision_public_bottom_sheet_follow_request_label">
+        <item quantity="one">ستتم الموافقة على كل طلبات المتابعة المعلقة تلقائيًا ما لم تقم بحذفها الآن. راجع %1$s طلب متابعة معلق.</item>
+        <item quantity="other">ستتم الموافقة على كل طلبات المتابعة المعلقة تلقائيًا ما لم تقم بحذفها الآن. راجع %1$s من طلبات المتابعة المعلقة.</item>
+    </plurals>
+    <plurals name="sfd_comment_sheet_more_comments">
+        <item quantity="one">تعليق واحد آخر</item>
+        <item quantity="two">تعليقان آخران</item>
+        <item quantity="few">%1$s تعليقات أخرى</item>
+        <item quantity="many">%1$s تعليقًا آخر</item>
+        <item quantity="other">%1$s تعليق آخر</item>
+    </plurals>
+    <plurals name="share_count_text">
+        <item quantity="zero">لا توجد مشاركات</item>
+        <item quantity="one">مشاركة واحدة</item>
+        <item quantity="two">مشاركتان</item>
+        <item quantity="few">%1$s مشاركات</item>
+        <item quantity="other">%1$s مشاركة</item>
+    </plurals>
+    <plurals name="sharesheet_creator_guidance_bottomsheet_subtitle">
+        <item quantity="one">وجدنا فرصة واحدة لتحسين مقطع ريلز قبل مشاركته على Instagram.</item>
+        <item quantity="two">وجدنا فرصتَين لتحسين مقطع ريلز قبل مشاركته على Instagram.</item>
+        <item quantity="few">وجدنا %1$d فرص لتحسين مقطع ريلز قبل مشاركته على Instagram.</item>
+        <item quantity="other">وجدنا %1$d فرصة لتحسين مقطع ريلز قبل مشاركته على Instagram.</item>
+    </plurals>
+    <plurals name="sharesheet_creator_guidance_bottomsheet_title">
+        <item quantity="one">الحل المقترح</item>
+        <item quantity="other">الحلول المقترحة</item>
+    </plurals>
+    <plurals name="shop_selector_product_count_label">
+        <item quantity="one">منتج واحد</item>
+        <item quantity="two">منتجان</item>
+        <item quantity="few">%1$s منتجات</item>
+        <item quantity="many">%1$s منتجًا</item>
+        <item quantity="other">%1$s منتج</item>
+    </plurals>
+    <plurals name="shopping_cart_count_content_description">
+        <item quantity="one">عنصر واحد في عربة التسوق</item>
+        <item quantity="other">%1$d من العناصر في عربة التسوق</item>
+    </plurals>
+    <plurals name="short_drama_episode_count">
+        <item quantity="one">حلقة واحدة</item>
+        <item quantity="two">حلقتان</item>
+        <item quantity="few">%1$d حلقات</item>
+        <item quantity="other">%1$d حلقة</item>
+    </plurals>
+    <plurals name="short_drama_feed_series_attribution_from_others">
+        <item quantity="one">من %1$s و%2$d شخص آخر</item>
+        <item quantity="other">من %1$s و%2$d من المساهمين الآخرين</item>
+    </plurals>
+    <plurals name="short_drama_select_reels_added_episodes">
+        <item quantity="one">تمت إضافة حلقة واحدة إلى المسلسل.</item>
+        <item quantity="two">تمت إضافة حلقتين إلى المسلسل.</item>
+        <item quantity="few">تمت إضافة %1$d حلقات إلى المسلسل.</item>
+        <item quantity="other">تمت إضافة %1$d حلقة إلى المسلسل.</item>
+    </plurals>
+    <plurals name="short_drama_select_reels_remaining_capacity_reached">
+        <item quantity="one">يمكنك فقط إضافة حلقة واحدة أخرى (%1$d) بحد أقصى إلى هذا المسلسل.</item>
+        <item quantity="other">يمكنك فقط إضافة %1$d من الحلقات الأخرى بحد أقصى إلى هذا المسلسل.</item>
+    </plurals>
+    <plurals name="sidechat_summarize_message">
+        <item quantity="one">لخّص رسالة واحدة (%1$d) غير مقروءة لديّ</item>
+        <item quantity="other">لخّص %1$d من الرسائل غير المقروءة لديّ</item>
+    </plurals>
+    <plurals name="spam_follow_requests_subtitle">
+        <item quantity="one">%1$s طلب متابعة</item>
+        <item quantity="other">%1$s من طلبات المتابعة</item>
+    </plurals>
+    <plurals name="standalone_fundraiser_sticker_social_context">
+        <item quantity="one">تبرع %1$s من الآشخاص · تم جمع %2$s</item>
+        <item quantity="other">تبرع %1$s من الأشخاص · تم جمع %2$s</item>
+    </plurals>
+    <plurals name="standalone_fundraiser_with_cohost_label">
+        <item quantity="one">&lt;b>%1$s&lt;/b> و&lt;b>1 other&lt;/b></item>
+        <item quantity="other">&lt;b>%1$s&lt;/b> و&lt;b>%2$s others&lt;/b></item>
+    </plurals>
+    <plurals name="starts">
+        <item quantity="other">تبدأ %1$s</item>
+    </plurals>
+    <plurals name="starts_in">
+        <item quantity="other">تبدأ خلال %1$s</item>
+    </plurals>
+    <plurals name="starts_on">
+        <item quantity="other">تبدأ في %1$s</item>
+    </plurals>
+    <plurals name="status_task_schedule_interval_hours">
+        <item quantity="one">كل ساعة</item>
+        <item quantity="two">كل ساعتين</item>
+        <item quantity="few">كل %1$d ساعات</item>
+        <item quantity="other">كل %1$d ساعة</item>
+    </plurals>
+    <plurals name="status_task_schedule_interval_minutes">
+        <item quantity="one">كل دقيقة</item>
+        <item quantity="two">كل دقيقتين</item>
+        <item quantity="few">كل %1$d دقائق</item>
+        <item quantity="other">كل %1$d دقيقة</item>
+    </plurals>
+    <plurals name="status_task_schedule_interval_seconds">
+        <item quantity="one">كل ثانية واحدة</item>
+        <item quantity="two">كل ثانيتين</item>
+        <item quantity="few">كل %1$d ثوانٍ</item>
+        <item quantity="other">كل %1$d ثانية</item>
+    </plurals>
+    <plurals name="sticker_category_card_previews_description">
+        <item quantity="zero">%1$s، لا يتم عرض معاينات</item>
+        <item quantity="one">%1$s، يتم عرض معاينة واحدة</item>
+        <item quantity="two">%1$s، يتم عرض معاينتين</item>
+        <item quantity="few">%1$s، يتم عرض %2$d معاينات</item>
+        <item quantity="other">%1$s، يتم عرض %2$d معاينة</item>
+    </plurals>
+    <plurals name="sticker_count_limit">
+        <item quantity="one">لا يمكنك إضافة هذا الملصق أكثر من مرة واحدة لكل قصة.</item>
+        <item quantity="two">لا يمكنك إضافة هذا الملصق أكثر من مرتين لكل قصة.</item>
+        <item quantity="few">لا يمكنك إضافة هذا الملصق أكثر من %1$d مرات لكل قصة.</item>
+        <item quantity="other">لا يمكنك إضافة هذا الملصق أكثر من %1$d مرة لكل قصة.</item>
+    </plurals>
+    <plurals name="stories_inapp_notification_title_and_others">
+        <item quantity="one">%1$s و%2$d مستخدم آخر</item>
+        <item quantity="other">%1$s و%2$d من المستخدمين الآخرين</item>
+    </plurals>
+    <plurals name="story_chaining_midcard_more_authors">
+        <item quantity="one">%1$d آخر</item>
+        <item quantity="other">%1$d من الأشخاص الآخرين</item>
+    </plurals>
+    <plurals name="story_count_label">
+        <item quantity="one">قصة واحدة (%1$d)</item>
+        <item quantity="two">قصتان (%1$d)</item>
+        <item quantity="few">%1$d قصص</item>
+        <item quantity="other">%1$d قصة</item>
+    </plurals>
+    <plurals name="story_drafts_confirmation_title">
+        <item quantity="one">هل تريد حذف المسودة؟</item>
+        <item quantity="other">هل تريد حذف المسودات؟</item>
+    </plurals>
+    <plurals name="story_superlike_viewer_text_for_heart_count">
+        <item quantity="one">تسجيل إعجاب واحد مميز (%1$d)</item>
+        <item quantity="other">%1$d من تسجيلات الإعجاب المميزة</item>
+    </plurals>
+    <plurals name="suggested_product_pill_subtitle_suggestions">
+        <item quantity="one">اقتراح واحد</item>
+        <item quantity="two">اقتراحان</item>
+        <item quantity="few">%1$d اقتراحات</item>
+        <item quantity="many">%1$d اقتراحًا</item>
+        <item quantity="other">%1$d اقتراح</item>
+    </plurals>
+    <plurals name="support_unread_messages_count">
+        <item quantity="one">رسالة واحدة غير مقروءة</item>
+        <item quantity="two">رسالتان غير مقروءتين</item>
+        <item quantity="few">%1$d رسائل غير مقروءة</item>
+        <item quantity="other">%1$d رسالة غير مقروءة</item>
+    </plurals>
+    <plurals name="switcher_unpacked_notifs_birthday_reminder_string">
+        <item quantity="one">%1$d تذكير عيد ميلاد</item>
+        <item quantity="other">%1$d من تذكيرات أعياد الميلاد</item>
+    </plurals>
+    <plurals name="switcher_unpacked_notifs_birthday_reminder_string_with_extras">
+        <item quantity="one">%1$d تذكير عيد ميلاد و%2$d من التذكيرات الإضافية</item>
+        <item quantity="other">%1$d من تذكيرات أعياد الميلاد و%2$d من التذكيرات الإضافية</item>
+    </plurals>
+    <plurals name="switcher_unpacked_notifs_chat_string">
+        <item quantity="one">دردشة واحدة</item>
+        <item quantity="two">دردشتان</item>
+        <item quantity="few">%1$d دردشات</item>
+        <item quantity="other">%1$d دردشة</item>
+    </plurals>
+    <plurals name="switcher_unpacked_notifs_chat_string_with_extras">
+        <item quantity="one">%1$d دردشة و%2$d من الإشعارات الإضافية</item>
+        <item quantity="other">%1$d من الدردشات و%2$d من الإشعارات الإضافية</item>
+    </plurals>
+    <plurals name="switcher_unpacked_notifs_comment_string">
+        <item quantity="one">تعليق واحد (%1$d)</item>
+        <item quantity="two">تعليقان (%1$d)</item>
+        <item quantity="few">%1$d تعليقات</item>
+        <item quantity="many">%1$d تعليقًا</item>
+        <item quantity="other">%1$d تعليق</item>
+    </plurals>
+    <plurals name="switcher_unpacked_notifs_comment_string_with_extras">
+        <item quantity="one">تعليق واحد (%1$d) و%2$d من التعليقات الإضافية</item>
+        <item quantity="two">تعليقان (%1$d) و%2$d من التعليقات الإضافية</item>
+        <item quantity="few">%1$d تعليقات و%2$d من التعليقات الإضافية</item>
+        <item quantity="many">%1$d تعليقًا و%2$d من التعليقات الإضافية</item>
+        <item quantity="other">%1$d تعليق و%2$d من التعليقات الإضافية</item>
+    </plurals>
+    <plurals name="switcher_unpacked_notifs_follow_string">
+        <item quantity="one">متابعة واحدة (%1$d)</item>
+        <item quantity="two">متابعتان (%1$d)</item>
+        <item quantity="few">%1$d متابعات</item>
+        <item quantity="other">%1$d متابعة</item>
+    </plurals>
+    <plurals name="switcher_unpacked_notifs_follow_string_with_extras">
+        <item quantity="one">متابعة واحدة (%1$d) و%2$d من المتابعات الإضافية</item>
+        <item quantity="two">متابعتان (%1$d) و%2$d من المتابعات الإضافية</item>
+        <item quantity="few">%1$d متابعات و%2$d من المتابعات الإضافية</item>
+        <item quantity="other">%1$d متابعة و%2$d من المتابعات الإضافية</item>
+    </plurals>
+    <plurals name="switcher_unpacked_notifs_friend_request_string">
+        <item quantity="one">طلب صداقة واحد (%1$d)</item>
+        <item quantity="two">طلبا صداقة (%1$d)</item>
+        <item quantity="few">%1$d طلبات صداقة</item>
+        <item quantity="other">%1$d طلب صداقة</item>
+    </plurals>
+    <plurals name="switcher_unpacked_notifs_friend_request_string_with_extras">
+        <item quantity="one">طلب صداقة واحد (%1$d) و%2$d طلبات أخرى</item>
+        <item quantity="two">طلبا صداقة (%1$d) و%2$d طلبات أخرى</item>
+        <item quantity="few">%1$d طلبات صداقة و%2$d طلبات أخرى</item>
+        <item quantity="other">%1$d طلب صداقة و%2$d طلبات أخرى</item>
+    </plurals>
+    <plurals name="switcher_unpacked_notifs_friend_update_string">
+        <item quantity="one">%1$d تحديث للأصدقاء</item>
+        <item quantity="other">%1$d من تحديثات الأصدقاء</item>
+    </plurals>
+    <plurals name="switcher_unpacked_notifs_friend_update_string_with_extras">
+        <item quantity="one">%1$d تحديث للأصدقاء و%2$d من الإشعارات الإضافية</item>
+        <item quantity="other">%1$d من تحديثات الأصدقاء و%2$d أخرى</item>
+    </plurals>
+    <plurals name="switcher_unpacked_notifs_group_update_string">
+        <item quantity="one">%1$d تحديث مجموعة</item>
+        <item quantity="other">%1$d من تحديثات المجموعة</item>
+    </plurals>
+    <plurals name="switcher_unpacked_notifs_group_update_string_with_extras">
+        <item quantity="one">%1$d تحديث مجموعة و%2$d من الإشعارات الإضافية</item>
+        <item quantity="other">%1$d من تحديثات المجموعة و%2$d أخرى</item>
+    </plurals>
+    <plurals name="switcher_unpacked_notifs_like_string">
+        <item quantity="one">تسجيل إعجاب واحد (%1$d)</item>
+        <item quantity="two">تسجيلا إعجاب (%1$d)</item>
+        <item quantity="few">%1$d تسجيلات إعجاب</item>
+        <item quantity="other">%1$d تسجيل إعجاب</item>
+    </plurals>
+    <plurals name="switcher_unpacked_notifs_like_string_with_extras">
+        <item quantity="one">تسجيل إعجاب واحد (%1$d) و%2$d من تسجيلات الإعجاب الإضافية</item>
+        <item quantity="two">تسجيلا إعجاب (%1$d) و%2$d من تسجيلات الإعجاب الإضافية</item>
+        <item quantity="few">%1$d تسجيلات إعجاب و%2$d من تسجيلات الإعجاب الإضافية</item>
+        <item quantity="other">%1$d تسجيل إعجاب و%2$d من تسجيلات الإعجاب الإضافية</item>
+    </plurals>
+    <plurals name="switcher_unpacked_notifs_reaction_string">
+        <item quantity="one">%1$d تفاعل</item>
+        <item quantity="other">%1$d من التفاعلات</item>
+    </plurals>
+    <plurals name="switcher_unpacked_notifs_reaction_string_with_extras">
+        <item quantity="one">%1$d تفاعل و%2$d من الإشعارات الإضافية</item>
+        <item quantity="other">%1$d من التفاعلات و%2$d من الإشعارات الإضافية</item>
+    </plurals>
+    <plurals name="tagged_accounts_plural">
+        <item quantity="one">حساب تمت الإشارة إليه:</item>
+        <item quantity="other">حسابات تمت الإشارة إليها:</item>
+    </plurals>
+    <plurals name="template_eligibility_blocked_many">
+        <item quantity="one">بعض الأدوات في مقطع ريلز هذا غير مدعومة في القوالب: %1$s و%2$s وأداة واحدة أخرى. أزِلها وأعِد المحاولة.</item>
+        <item quantity="two">بعض الأدوات في مقطع ريلز هذا غير مدعومة في القوالب: %1$s و%2$s وأداتان أخريان. أزِلها وأعِد المحاولة.</item>
+        <item quantity="few">بعض الأدوات في مقطع ريلز هذا غير مدعومة في القوالب: %1$s و%2$s و%3$d أدوات أخرى. أزِلها وأعِد المحاولة.</item>
+        <item quantity="other">بعض الأدوات في مقطع ريلز هذا غير مدعومة في القوالب: %1$s و%2$s و%3$d أداة أخرى. أزِلها وأعِد المحاولة.</item>
+    </plurals>
+    <plurals name="template_eligibility_unsupported_many">
+        <item quantity="one">بعض الأدوات في مقطع ريلز هذا غير مدعومة في القوالب: %1$s و%2$s وأداة واحدة أخرى.</item>
+        <item quantity="two">بعض الأدوات في مقطع ريلز هذا غير مدعومة في القوالب: %1$s و%2$s وأداتان أخريان.</item>
+        <item quantity="few">بعض الأدوات في مقطع ريلز هذا غير مدعومة في القوالب: %1$s و%2$s و%3$d أدوات أخرى.</item>
+        <item quantity="other">بعض الأدوات في مقطع ريلز هذا غير مدعومة في القوالب: %1$s و%2$s و%3$d أداة أخرى.</item>
+    </plurals>
+    <plurals name="text_format_language_filter_number_of_fonts">
+        <item quantity="one">خط واحد</item>
+        <item quantity="two">خطّان</item>
+        <item quantity="few">%1$d خطوط</item>
+        <item quantity="many">%1$d خطًا</item>
+        <item quantity="other">%1$d خط</item>
+    </plurals>
+    <plurals name="thread_title_suffix_n_others">
+        <item quantity="one">… وشخص آخر</item>
+        <item quantity="other">… و%1$d من الأشخاص الآخرين</item>
+    </plurals>
+    <plurals name="thread_title_x_and_n_others">
+        <item quantity="one">%1$s وشخص آخر</item>
+        <item quantity="other">%1$s و%2$d من الأشخاص الآخرين</item>
+    </plurals>
+    <plurals name="thread_title_x_y_and_n_others">
+        <item quantity="one">%1$s و%2$s وشخص آخر</item>
+        <item quantity="other">%1$s و%2$s و%3$s من الأشخاص الآخرين</item>
+    </plurals>
+    <plurals name="thread_title_x_y_z_and_n_others">
+        <item quantity="one">%1$s و%2$s و%3$s وشخص واحد آخر</item>
+        <item quantity="two">%1$s و%2$s و%3$s وشخصان آخران</item>
+        <item quantity="few">%1$s و%2$s و%3$s و%4$s أشخاص آخرين</item>
+        <item quantity="many">%1$s و%2$s و%3$s و%4$s شخصًا آخر</item>
+        <item quantity="other">%1$s و%2$s و%3$s و%4$s شخص آخر</item>
+    </plurals>
+    <plurals name="timestamp_date_at_time">
+        <item quantity="other">%1$s الساعة %2$s</item>
+    </plurals>
+    <plurals name="timestamp_today_at">
+        <item quantity="other">اليوم الساعة %1$s</item>
+    </plurals>
+    <plurals name="timestamp_tomorrow_at">
+        <item quantity="other">غدًا الساعة %1$s</item>
+    </plurals>
+    <plurals name="trending_midcard_participant_count">
+        <item quantity="other">+%1$s من القصص</item>
+    </plurals>
+    <plurals name="trending_sheet_story_count">
+        <item quantity="one">قصة واحدة</item>
+        <item quantity="two">قصتان</item>
+        <item quantity="few">%1$s قصص</item>
+        <item quantity="other">%1$s قصة</item>
+    </plurals>
+    <plurals name="tt_daily_limit_near_body_blocking">
+        <item quantity="one">أمامك دقيقة واحدة أخرى لاستخدام %2$s اليوم.</item>
+        <item quantity="two">أمامك دقيقتان أخريان لاستخدام %2$s اليوم.</item>
+        <item quantity="few">أمامك %1$d دقائق أخرى لاستخدام %2$s اليوم.</item>
+        <item quantity="other">أمامك %1$d دقيقة أخرى لاستخدام %2$s اليوم.</item>
+    </plurals>
+    <plurals name="tt_daily_limit_request_more_time_minutes">
+        <item quantity="one">اطلب دقيقة إضافية من %1$d</item>
+        <item quantity="other">طلب %1$d من الدقائق الإضافية</item>
+    </plurals>
+    <plurals name="tt_duration_hours">
+        <item quantity="one">ساعة واحدة</item>
+        <item quantity="two">ساعتان</item>
+        <item quantity="few">%1$d ساعات</item>
+        <item quantity="other">%1$d ساعة</item>
+    </plurals>
+    <plurals name="tt_duration_minutes">
+        <item quantity="one">دقيقة واحدة</item>
+        <item quantity="two">دقيقتان</item>
+        <item quantity="few">%1$d دقائق</item>
+        <item quantity="other">%1$d دقيقة</item>
+    </plurals>
+    <plurals name="tt_night_mode_near_body">
+        <item quantity="one">ستبدأ القيود الإضافية في وقت متأخر من الليل خلال دقيقة واحدة.</item>
+        <item quantity="two">ستبدأ القيود الإضافية في وقت متأخر من الليل خلال دقيقتين.</item>
+        <item quantity="few">ستبدأ القيود الإضافية في وقت متأخر من الليل خلال %1$d دقائق.</item>
+        <item quantity="other">ستبدأ القيود الإضافية في وقت متأخر من الليل خلال %1$d دقيقة.</item>
+    </plurals>
+    <plurals name="twinbox_accept_request_dialog_title">
+        <item quantity="one">هل تريد السماح بالرسالة؟</item>
+        <item quantity="other">هل تريد السماح بالرسائل؟</item>
+    </plurals>
+    <plurals name="unfollow_flagged_accounts_async_title">
+        <item quantity="one">جارٍ إلغاء متابعة %1$s حساب</item>
+        <item quantity="other">جارٍ إلغاء متابعة %1$s من الحسابات</item>
+    </plurals>
+    <plurals name="unfollow_flagged_accounts_sync_title">
+        <item quantity="other">تم إلغاء متابعة %1$s من الحسابات.</item>
+    </plurals>
+    <plurals name="unfollow_flagged_accounts_title_plu">
+        <item quantity="one">هل تريد إلغاء متابعة %1$s حساب تم تمييزه على أنه مخالف؟</item>
+        <item quantity="other">هل تريد إلغاء متابعة %1$s من الحسابات التي تم تمييزها على أنها مخالفة؟</item>
+    </plurals>
+    <plurals name="unfollow_x_following_failed">
+        <item quantity="one">فشل طلبك لإلغاء متابعة هذا المستخدم. يرجى إعادة المحاولة لاحقًا.</item>
+        <item quantity="other">فشل طلبك لإلغاء متابعة هؤلاء المستخدمين. يرجى إعادة المحاولة لاحقًا.</item>
+    </plurals>
+    <plurals name="unfollow_x_following_success">
+        <item quantity="one">تم إلغاء متابعة حساب واحد (%1$s)</item>
+        <item quantity="two">تم إلغاء متابعة حسابين (%1$s)</item>
+        <item quantity="few">تم إلغاء متابعة %1$s حسابات</item>
+        <item quantity="many">تم إلغاء متابعة %1$s حسابًا</item>
+        <item quantity="other">تم إلغاء متابعة %1$s حساب</item>
+    </plurals>
+    <plurals name="unified_feedback_comments_from_fb">
+        <item quantity="one">تعليق واحد</item>
+        <item quantity="two">تعليقان</item>
+        <item quantity="few">%1$s تعليقات</item>
+        <item quantity="many">%1$s تعليقًا</item>
+        <item quantity="other">%1$s تعليق</item>
+    </plurals>
+    <plurals name="unified_feedback_plays_from_fb">
+        <item quantity="one">مرة تشغيل واحدة</item>
+        <item quantity="two">مرتا تشغيل</item>
+        <item quantity="few">%1$s مرات تشغيل</item>
+        <item quantity="other">%1$s مرة تشغيل</item>
+    </plurals>
+    <plurals name="unified_feedback_reactions_from_fb">
+        <item quantity="one">تفاعل واحد</item>
+        <item quantity="two">تفاعلان</item>
+        <item quantity="few">%1$s تفاعلات</item>
+        <item quantity="many">%1$s تفاعلاً</item>
+        <item quantity="other">%1$s تفاعل</item>
+    </plurals>
+    <plurals name="unified_feedback_views_from_fb">
+        <item quantity="one">%1$s مشاهدة</item>
+        <item quantity="other">%1$s من المشاهدات</item>
+    </plurals>
+    <plurals name="unseen_like_notification">
+        <item quantity="one">لديك إعجاب واحد جديد</item>
+        <item quantity="other">لديك %1$d من تسجيلات الإعجاب الجديدة</item>
+    </plurals>
+    <plurals name="updated_days_ago_label">
+        <item quantity="one">تم التحديث منذ يوم واحد (%1$d)</item>
+        <item quantity="two">تم التحديث منذ يومين (%1$d)</item>
+        <item quantity="few">تم التحديث منذ %1$d أيام</item>
+        <item quantity="many">تم التحديث منذ %1$d يومًا</item>
+        <item quantity="other">تم التحديث منذ %1$d يوم</item>
+    </plurals>
+    <plurals name="updated_hours_ago_label">
+        <item quantity="one">تم التحديث منذ ساعة واحدة (%1$d)</item>
+        <item quantity="two">تم التحديث منذ ساعتين (%1$d)</item>
+        <item quantity="few">تم التحديث منذ %1$d ساعات</item>
+        <item quantity="other">تم التحديث منذ %1$d ساعة</item>
+    </plurals>
+    <plurals name="updated_mins_ago_label">
+        <item quantity="one">تم التحديث منذ دقيقة واحدة (%1$d)</item>
+        <item quantity="two">تم التحديث منذ دقيقتين (%1$d)</item>
+        <item quantity="few">تم التحديث منذ %1$d دقائق</item>
+        <item quantity="other">تم التحديث منذ %1$d دقيقة</item>
+    </plurals>
+    <plurals name="user_pay_badges_thanks_sticker_list_supporters_title">
+        <item quantity="one">مقدم دعم واحد</item>
+        <item quantity="two">مقدما دعم</item>
+        <item quantity="few">%1$d مقدمي دعم</item>
+        <item quantity="other">%1$d مقدم دعم</item>
+    </plurals>
+    <plurals name="user_pay_badges_thanks_sticker_notified_supporters_number">
+        <item quantity="one">سيتم إرسال إشعار إلى مقدم دعم بالشارات واحد من آخر فيديو بث مباشر لك عندما تقوم بمشاركة هذه القصة. عرض</item>
+        <item quantity="other">سيتم إرسال إشعار إلى %1$d من مقدمي الدعم بالشارات من آخر فيديو بث مباشر لك عندما تقوم بمشاركة هذه القصة. عرض</item>
+    </plurals>
+    <plurals name="videocall_join_multiple_blocked_user_message">
+        <item quantity="one">تتضمن هذه المكالمة %1$s و%2$s وشخص آخر قمت بحظرهم.</item>
+        <item quantity="other">تتضمن هذه المكالمة %1$s و%2$s و%3$d من الأشخاص الآخرين قمت بحظرهم.</item>
+    </plurals>
+    <plurals name="view_count">
+        <item quantity="one">مشاهدة واحدة</item>
+        <item quantity="two">مشاهدتان</item>
+        <item quantity="few">%1$d مشاهدات</item>
+        <item quantity="other">%1$d مشاهدة</item>
+    </plurals>
+    <plurals name="view_x_more_replies">
+        <item quantity="one">عرض %1$d رد إضافي</item>
+        <item quantity="other">عرض %1$d من الردود الإضافية</item>
+    </plurals>
+    <plurals name="view_x_previous_replies">
+        <item quantity="one">عرض الرد السابق (%1$d)</item>
+        <item quantity="other">عرض %1$d من الردود السابقة</item>
+    </plurals>
+    <plurals name="voter_count_on_surfaces">
+        <item quantity="one">رد واحد · تصويت</item>
+        <item quantity="two">ردان · تصويت</item>
+        <item quantity="few">%1$s ردود · تصويت</item>
+        <item quantity="many">%1$s ردًا · تصويت</item>
+        <item quantity="other">%1$s رد · تصويت</item>
+    </plurals>
+    <plurals name="voter_count_on_surfaces_voted_viewer">
+        <item quantity="one">رد واحد · عرض</item>
+        <item quantity="two">ردان · عرض</item>
+        <item quantity="few">%1$s ردود · عرض</item>
+        <item quantity="many">%1$s ردًا · عرض</item>
+        <item quantity="other">%1$s رد · عرض</item>
+    </plurals>
+    <plurals name="voters_count">
+        <item quantity="one">رد واحد</item>
+        <item quantity="two">ردان</item>
+        <item quantity="few">%1$s ردود</item>
+        <item quantity="many">%1$s ردًا</item>
+        <item quantity="other">%1$s رد</item>
+    </plurals>
+    <plurals name="x_and_n_others_follow_p">
+        <item quantity="one">تتم متابعة %2$s بواسطة %1$s و&lt;font face=sans-serif-medium>شخص آخر&lt;/font></item>
+        <item quantity="other">تتم متابعة %3$s بواسطة %1$s و&lt;font face=sans-serif-medium>%2$s من الأشخاص الآخرين&lt;/font></item>
+    </plurals>
+    <plurals name="x_and_n_others_replied">
+        <item quantity="one">تم الرد بواسطة %1$s و&lt;b>شخص آخر&lt;/b></item>
+        <item quantity="other">تم الرد بواسطة %1$s و&lt;b>%2$s من الأشخاص الآخرين&lt;/b></item>
+    </plurals>
+    <plurals name="x_and_n_others_replied_with_action">
+        <item quantity="one">تم الرد بواسطة %1$s و&lt;b>شخص آخر&lt;/b> · &lt;b>الرد&lt;/b></item>
+        <item quantity="other">تم الرد بواسطة %1$s و&lt;b>%2$s من الأشخاص الآخرين&lt;/b> · &lt;b>الرد&lt;/b></item>
+    </plurals>
+    <plurals name="x_and_n_others_voted">
+        <item quantity="one">تم التصويت بواسطة %1$s و&lt;b>شخص واحد آخر (%2$s)&lt;/b></item>
+        <item quantity="two">تم التصويت بواسطة %1$s و&lt;b>شخصين آخرين (%2$s)&lt;/b></item>
+        <item quantity="few">تم التصويت بواسطة %1$s و&lt;b>%2$s أشخاص آخرين&lt;/b></item>
+        <item quantity="many">تم التصويت بواسطة %1$s و&lt;b>%2$s شخصًا آخر&lt;/b></item>
+        <item quantity="other">تم التصويت بواسطة %1$s و&lt;b>%2$s شخص آخر&lt;/b></item>
+    </plurals>
+    <plurals name="x_and_n_others_voted_on_surfaces">
+        <item quantity="one">تم التصويت بواسطة %1$s و&lt;b>شخص واحد آخر&lt;/b> · &lt;b>تصويت&lt;/b></item>
+        <item quantity="other">تم التصويت بواسطة %1$s و&lt;b>%2$s آخرين&lt;/b> · تصويت&lt;/b></item>
+    </plurals>
+    <plurals name="x_and_n_others_voted_on_surfaces_voted_viewer">
+        <item quantity="one">تم التصويت بواسطة %1$s و&lt;b>شخص آخر واحد&lt;/b> · &lt;b>عرض&lt;/b></item>
+        <item quantity="other">تم التصويت بواسطة %1$s و&lt;b>%2$s من الأشخاص الآخرين&lt;/b> · &lt;b>عرض&lt;/b></item>
+    </plurals>
+    <plurals name="x_brand_partners">
+        <item quantity="one">شريك علامة تجارية واحد</item>
+        <item quantity="two">شريكا علامة تجارية</item>
+        <item quantity="few">%1$d شركاء علامة تجارية</item>
+        <item quantity="other">%1$d شريك علامة تجارية</item>
+    </plurals>
+    <plurals name="x_chats_started">
+        <item quantity="one">تم بدء دردشة واحدة</item>
+        <item quantity="other">تم بدء %1$s من الدردشات</item>
+    </plurals>
+    <plurals name="x_comments_deleted">
+        <item quantity="one">تم حذف التعليق.</item>
+        <item quantity="other">تم حذف %1$d من التعليقات.</item>
+    </plurals>
+    <plurals name="x_days">
+        <item quantity="one">يوم واحد</item>
+        <item quantity="two">يومان</item>
+        <item quantity="few">%1$s أيام</item>
+        <item quantity="many">%1$s يومًا</item>
+        <item quantity="other">%1$s يوم</item>
+    </plurals>
+    <plurals name="x_days_ago">
+        <item quantity="one">منذ يوم واحد</item>
+        <item quantity="two">منذ يومين</item>
+        <item quantity="few">منذ %1$s أيام</item>
+        <item quantity="many">منذ %1$s يومًا</item>
+        <item quantity="other">منذ %1$s يوم</item>
+    </plurals>
+    <plurals name="x_days_left">
+        <item quantity="one">تبقى يوم واحد</item>
+        <item quantity="two">تبقى يومان</item>
+        <item quantity="few">تبقى %1$s أيام</item>
+        <item quantity="many">تبقى %1$s يومًا</item>
+        <item quantity="other">تبقى %1$s يوم</item>
+    </plurals>
+    <plurals name="x_hours">
+        <item quantity="one">ساعة واحدة</item>
+        <item quantity="two">ساعتان</item>
+        <item quantity="few">%1$s ساعات</item>
+        <item quantity="other">%1$s ساعة</item>
+    </plurals>
+    <plurals name="x_hours_ago">
+        <item quantity="one">منذ ساعة واحدة</item>
+        <item quantity="two">منذ ساعتين</item>
+        <item quantity="few">منذ %1$s ساعات</item>
+        <item quantity="other">منذ %1$s ساعة</item>
+    </plurals>
+    <plurals name="x_hours_left">
+        <item quantity="one">تبقى ساعة واحدة</item>
+        <item quantity="two">تبقى ساعتان</item>
+        <item quantity="few">تبقى %1$s ساعات</item>
+        <item quantity="other">تبقى %1$s ساعة</item>
+    </plurals>
+    <plurals name="x_locations">
+        <item quantity="zero">لم يتم تحديد موقع</item>
+        <item quantity="one">موقع واحد</item>
+        <item quantity="two">موقعان</item>
+        <item quantity="few">%1$d مواقع</item>
+        <item quantity="many">%1$d موقعًا</item>
+        <item quantity="other">%1$d موقع</item>
+    </plurals>
+    <plurals name="x_minutes">
+        <item quantity="one">دقيقة واحدة</item>
+        <item quantity="two">دقيقتان</item>
+        <item quantity="few">%1$s دقائق</item>
+        <item quantity="other">%1$s دقيقة</item>
+    </plurals>
+    <plurals name="x_minutes_ago">
+        <item quantity="one">منذ دقيقة واحدة</item>
+        <item quantity="two">منذ دقيقتين</item>
+        <item quantity="few">منذ %1$s دقائق</item>
+        <item quantity="other">منذ %1$s دقيقة</item>
+    </plurals>
+    <plurals name="x_minutes_left">
+        <item quantity="zero">تبقى %1$s دقيقة</item>
+        <item quantity="one">تبقى دقيقة واحدة</item>
+        <item quantity="two">تبقى دقيقتان</item>
+        <item quantity="few">تبقى %1$s دقائق</item>
+        <item quantity="many">تبقى %1$s دقيقة</item>
+        <item quantity="other">تبقى %1$sدقيقة</item>
+    </plurals>
+    <plurals name="x_new_post">
+        <item quantity="one">منشور جديد واحد (%1$d)</item>
+        <item quantity="two">منشوران جديدان (%1$d)</item>
+        <item quantity="few">%1$d منشورات جديدة</item>
+        <item quantity="many">%1$d منشورًا جديدًا</item>
+        <item quantity="other">%1$d منشور جديد</item>
+    </plurals>
+    <plurals name="x_people">
+        <item quantity="one">شخص واحد</item>
+        <item quantity="two">شخصان</item>
+        <item quantity="few">%1$d أشخاص</item>
+        <item quantity="many">%1$d شخصًا</item>
+        <item quantity="other">%1$d شخص</item>
+    </plurals>
+    <plurals name="x_replies_deleted">
+        <item quantity="one">تم حذف الرد.</item>
+        <item quantity="other">تم حذف %1$d من الردود.</item>
+    </plurals>
+    <plurals name="x_seconds">
+        <item quantity="one">ثانية واحدة</item>
+        <item quantity="two">ثانيتان</item>
+        <item quantity="few">%1$s ثوانٍ</item>
+        <item quantity="other">%1$s ثانية</item>
+    </plurals>
+    <plurals name="x_seconds_ago">
+        <item quantity="one">منذ %1$s ثانية</item>
+        <item quantity="other">منذ %1$s من الثواني</item>
+    </plurals>
+    <plurals name="x_seconds_left">
+        <item quantity="one">تبقى ثانية واحدة</item>
+        <item quantity="two">تبقى ثانيتان</item>
+        <item quantity="few">تبقى %1$s ثوان</item>
+        <item quantity="other">تبقى %1$s ثانية</item>
+    </plurals>
+    <plurals name="x_selected">
+        <item quantity="one">تم تحديد عنصر واحد</item>
+        <item quantity="other">تم تحديد %1$d</item>
+    </plurals>
+    <plurals name="x_weeks">
+        <item quantity="one">أسبوع واحد</item>
+        <item quantity="two">أسبوعان</item>
+        <item quantity="few">%1$s أسابيع</item>
+        <item quantity="many">%1$s أسبوعًا</item>
+        <item quantity="other">%1$s أسبوع</item>
+    </plurals>
+    <plurals name="x_weeks_ago">
+        <item quantity="one">منذ أسبوع واحد</item>
+        <item quantity="two">منذ أسبوعين</item>
+        <item quantity="few">منذ %1$s أسابيع</item>
+        <item quantity="many">منذ %1$s أسبوعًا</item>
+        <item quantity="other">منذ %1$s أسبوع</item>
+    </plurals>
+    <plurals name="x_weeks_left">
+        <item quantity="one">تبقى أسبوع واحد</item>
+        <item quantity="two">تبقى أسبوعان</item>
+        <item quantity="few">تبقى %1$s أسابيع</item>
+        <item quantity="many">تبقى %1$s أسبوعًا</item>
+        <item quantity="other">تبقى %1$s أسبوع</item>
+    </plurals>
+    <plurals name="x_y_and_n_others_replied">
+        <item quantity="one">تم الرد بواسطة %1$s و%2$s و&lt;b>شخص آخر&lt;/b></item>
+        <item quantity="other">تم الرد بواسطة %1$s و%2$s و&lt;b>%3$s من الأشخاص الآخرين&lt;/b></item>
+    </plurals>
+    <plurals name="x_y_and_n_others_replied_with_action">
+        <item quantity="one">تم الرد بواسطة %1$s و%2$s و&lt;b>شخص آخر&lt;/b> · &lt;b>رد&lt;/b></item>
+        <item quantity="other">تم الرد بواسطة %1$s و%2$s و&lt;b>%3$s من الأشخاص الآخرين&lt;/b> · &lt;b>الرد&lt;/b></item>
+    </plurals>
+    <plurals name="x_y_and_n_others_voted">
+        <item quantity="one">تم التصويت بواسطة %1$s و%2$s و&lt;b>شخص آخر&lt;/b></item>
+        <item quantity="other">تم التصويت بواسطة %1$s و%2$s و&lt;b>%3$s من الأشخاص الآخرين&lt;/b></item>
+    </plurals>
+    <plurals name="x_y_and_n_others_voted_on_surfaces">
+        <item quantity="one">تم التصويت بواسطة %1$s و%2$s و&lt;b>شخص آخر واحد (%3$s)&lt;/b> · &lt;b>تصويت&lt;/b></item>
+        <item quantity="two">تم التصويت بواسطة %1$s و%2$s و&lt;b>شخصين آخرين (%3$s)&lt;/b> · &lt;b>تصويت&lt;/b></item>
+        <item quantity="few">تم التصويت بواسطة %1$s و%2$s و&lt;b>%3$s أشخاص آخرين&lt;/b> · &lt;b>تصويت&lt;/b></item>
+        <item quantity="many">تم التصويت بواسطة %1$s و%2$s و&lt;b>%3$s شخصًا آخر&lt;/b> · &lt;b>تصويت&lt;/b></item>
+        <item quantity="other">تم التصويت بواسطة %1$s و%2$s و&lt;b>%3$s شخص آخر&lt;/b> · &lt;b>تصويت&lt;/b></item>
+    </plurals>
+    <plurals name="x_y_and_n_others_voted_on_surfaces_voted_viewer">
+        <item quantity="one">تم التصويت بواسطة %1$s و%2$s و&lt;b>شخص آخر واحد (%3$s)&lt;/b> · &lt;b>عرض&lt;/b></item>
+        <item quantity="two">تم التصويت بواسطة %1$s و%2$s و&lt;b>شخصين آخرين (%3$s)&lt;/b> · &lt;b>عرض&lt;/b></item>
+        <item quantity="few">تم التصويت بواسطة %1$s و%2$s و&lt;b>%3$s أشخاص آخرين&lt;/b> · &lt;b>عرض&lt;/b></item>
+        <item quantity="many">تم التصويت بواسطة %1$s و%2$s و&lt;b>%3$s شخصًا آخر&lt;/b> · &lt;b>عرض&lt;/b></item>
+        <item quantity="other">تم التصويت بواسطة %1$s و%2$s و&lt;b>%3$s شخص آخر&lt;/b> · &lt;b>عرض&lt;/b></item>
+    </plurals>
+    <plurals name="x_y_z_and_n_others_follow_p">
+        <item quantity="one">تتم متابعة %4$s بواسطة %1$s و%2$s و%3$s و&lt;font face=sans-serif-medium>شخص واحد آخر&lt;/font></item>
+        <item quantity="other">تتم متابعة %5$s بواسطة %1$s و%2$s و%3$s و&lt;font face=sans-serif-medium>%4$s&lt;/font> من الأشخاص الآخرين</item>
+    </plurals>
+    <plurals name="xmds_bottom_section_f3_header_text">
+        <item quantity="one">ملف شخصي آخر</item>
+        <item quantity="other">ملفات شخصية أخرى</item>
+    </plurals>
+    <plurals name="xpost_continuity_post_reply_count_subtitle">
+        <item quantity="one">لدى هذا المنشور رد واحد (%1$s) على Threads</item>
+        <item quantity="other">لدى هذا المنشور %1$s من الردود على Threads</item>
+    </plurals>
+    <plurals name="xpost_continuity_reel_reply_count_subtitle">
+        <item quantity="one">لدى مقطع ريلز هذا رد واحد (%1$s) على Threads</item>
+        <item quantity="other">لدى مقطع ريلز هذا %1$s من الردود على Threads</item>
+    </plurals>
+    <plurals name="xpost_continuity_reply_count_title">
+        <item quantity="one">عرض رد واحد على Threads</item>
+        <item quantity="two">عرض ردين على Threads</item>
+        <item quantity="few">عرض %1$s ردود على Threads</item>
+        <item quantity="many">عرض %1$s ردًا على Threads</item>
+        <item quantity="other">عرض %1$s رد على Threads</item>
+    </plurals>
+    <plurals name="xpost_continuity_social_proof_others">
+        <item quantity="one">رد %1$s وشخص آخر على Threads</item>
+        <item quantity="other">رد %1$s و%2$d من الأشخاص الآخرين على Threads</item>
+    </plurals>
+    <plurals name="zar_confirm_birthday_label_with_age">
+        <item quantity="one">تاريخ الميلاد (عام واحد)</item>
+        <item quantity="two">تاريخ الميلاد (عامان)</item>
+        <item quantity="few">تاريخ الميلاد (%1$d أعوام)</item>
+        <item quantity="many">تاريخ الميلاد (%1$d عامًا)</item>
+        <item quantity="other">تاريخ الميلاد (%1$d عام)</item>
+    </plurals>
+    <plurals name="zar_facepile_count_only">
+        <item quantity="other">%1$d من الأشخاص الذين تتابعهم يستخدمون فيسبوك بالفعل.</item>
+    </plurals>
+    <plurals name="zar_facepile_names_and_others">
+        <item quantity="other">%1$s و%2$d من الأشخاص الآخرين الذين تتابعهم يستخدمون فيسبوك بالفعل.</item>
+    </plurals>
+    <plurals name="zari_a11y_post_preview">
+        <item quantity="other">منشور من %1$s، %2$s، %3$d من التفاعلات</item>
+    </plurals>
+</resources>

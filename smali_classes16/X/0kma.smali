@@ -1,0 +1,113 @@
+.class public abstract LX/0kma;
+.super Ljava/lang/Object;
+.source ""
+
+
+# static fields
+.field public static final A00:Lcom/google/android/gms/common/Feature;
+
+.field public static final A01:Lcom/google/android/gms/common/Feature;
+
+.field public static final A02:Lcom/google/android/gms/common/Feature;
+
+.field public static final A03:Lcom/google/android/gms/common/Feature;
+
+.field public static final A04:Lcom/google/android/gms/common/Feature;
+
+.field public static final A05:Lcom/google/android/gms/common/Feature;
+
+.field public static final A06:Lcom/google/android/gms/common/Feature;
+
+.field public static final A07:Lcom/google/android/gms/common/Feature;
+
+.field public static final A08:[Lcom/google/android/gms/common/Feature;
+
+
+# direct methods
+.method public static constructor <clinit>()V
+    .locals 11
+
+    const-string v2, "auth_api_credentials_begin_sign_in"
+
+    const-wide/16 v0, 0x8
+
+    invoke-static {v2, v0, v1}, Lcom/google/android/gms/common/internal/safeparcel/AbstractSafeParcelable;->A07(Ljava/lang/String;J)Lcom/google/android/gms/common/Feature;
+
+    move-result-object v3
+
+    sput-object v3, LX/0kma;->A00:Lcom/google/android/gms/common/Feature;
+
+    const-string v2, "auth_api_credentials_sign_out"
+
+    const-wide/16 v0, 0x2
+
+    invoke-static {v2, v0, v1}, Lcom/google/android/gms/common/internal/safeparcel/AbstractSafeParcelable;->A07(Ljava/lang/String;J)Lcom/google/android/gms/common/Feature;
+
+    move-result-object v4
+
+    sput-object v4, LX/0kma;->A01:Lcom/google/android/gms/common/Feature;
+
+    const-string v0, "auth_api_credentials_authorize"
+
+    const-wide/16 v1, 0x1
+
+    invoke-static {v0, v1, v2}, Lcom/google/android/gms/common/internal/safeparcel/AbstractSafeParcelable;->A07(Ljava/lang/String;J)Lcom/google/android/gms/common/Feature;
+
+    move-result-object v5
+
+    sput-object v5, LX/0kma;->A02:Lcom/google/android/gms/common/Feature;
+
+    const-string v0, "auth_api_credentials_revoke_access"
+
+    invoke-static {v0, v1, v2}, Lcom/google/android/gms/common/internal/safeparcel/AbstractSafeParcelable;->A07(Ljava/lang/String;J)Lcom/google/android/gms/common/Feature;
+
+    move-result-object v6
+
+    sput-object v6, LX/0kma;->A03:Lcom/google/android/gms/common/Feature;
+
+    const-string v2, "auth_api_credentials_save_password"
+
+    const-wide/16 v0, 0x4
+
+    invoke-static {v2, v0, v1}, Lcom/google/android/gms/common/internal/safeparcel/AbstractSafeParcelable;->A07(Ljava/lang/String;J)Lcom/google/android/gms/common/Feature;
+
+    move-result-object v7
+
+    sput-object v7, LX/0kma;->A04:Lcom/google/android/gms/common/Feature;
+
+    const-string v2, "auth_api_credentials_get_sign_in_intent"
+
+    const-wide/16 v0, 0x6
+
+    invoke-static {v2, v0, v1}, Lcom/google/android/gms/common/internal/safeparcel/AbstractSafeParcelable;->A07(Ljava/lang/String;J)Lcom/google/android/gms/common/Feature;
+
+    move-result-object v8
+
+    sput-object v8, LX/0kma;->A05:Lcom/google/android/gms/common/Feature;
+
+    const-string v2, "auth_api_credentials_save_account_linking_token"
+
+    const-wide/16 v0, 0x3
+
+    invoke-static {v2, v0, v1}, Lcom/google/android/gms/common/internal/safeparcel/AbstractSafeParcelable;->A07(Ljava/lang/String;J)Lcom/google/android/gms/common/Feature;
+
+    move-result-object v9
+
+    sput-object v9, LX/0kma;->A06:Lcom/google/android/gms/common/Feature;
+
+    const-string v2, "auth_api_credentials_get_phone_number_hint_intent"
+
+    invoke-static {v2, v0, v1}, Lcom/google/android/gms/common/internal/safeparcel/AbstractSafeParcelable;->A07(Ljava/lang/String;J)Lcom/google/android/gms/common/Feature;
+
+    move-result-object v10
+
+    sput-object v10, LX/0kma;->A07:Lcom/google/android/gms/common/Feature;
+
+    filled-new-array/range {v3 .. v10}, [Lcom/google/android/gms/common/Feature;
+
+    move-result-object v0
+
+    sput-object v0, LX/0kma;->A08:[Lcom/google/android/gms/common/Feature;
+
+    return-void
+.end method

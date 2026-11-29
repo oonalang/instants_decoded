@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "sdkVersion": 1,
+  "identifier": "1364937536959262",
+  "displayName": "Sunglasses (test)",
+  "description": "[IG Edits] Internal test effect name. With \"Sunglasses (test)\", the creator sees 3D aviator sunglasses tracked to the face with a light gold tint.",
+  "iglu": {
+    "legacyId": 3361
+  },
+  "assets": [
+    {
+      "name": "sunglasses_test_atlas.png",
+      "assetHash": "3dd22a3ad2e18642b0104169bdcfae2bc9f2013784d48ab06b5246cb0abf2508",
+      "hubAssetId": "1092879096883662"
+    },
+    {
+      "name": "sunglasses_test_mesh.png",
+      "assetHash": "e419dfa389d3cd7ef7a67823060f69209de703362deda3f6f4d9e23e45385246",
+      "hubAssetId": "1793984538523862"
+    }
+  ]
+}

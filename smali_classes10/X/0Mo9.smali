@@ -1,0 +1,80 @@
+.class public final LX/0Mo9;
+.super Ljava/lang/Object;
+.source ""
+
+
+# instance fields
+.field public A00:Ljava/lang/Integer;
+
+
+# direct methods
+.method public constructor <init>()V
+    .locals 1
+
+    sget-object v0, LX/0009;->A00:Ljava/lang/Integer;
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    iput-object v0, p0, LX/0Mo9;->A00:Ljava/lang/Integer;
+
+    const/4 v0, 0x0
+
+    sput v0, Lredex/$StoreFenceHelper;->DUMMY_VOLATILE:I
+
+    return-void
+.end method
+
+.method public static final A00(Landroid/content/Context;Lcom/instagram/common/session/UserSession;)I
+    .locals 5
+
+    invoke-static {p1}, LX/0423;->A11(Ljava/lang/Object;)V
+
+    invoke-static {p1}, LX/06dy;->A01(LX/0NuT;)LX/0Zfn;
+
+    move-result-object v2
+
+    const-wide v0, 0x8214e5000c227eL
+
+    invoke-static {v2, v0, v1}, LX/0017;->A09(Ljava/lang/Object;J)J
+
+    move-result-wide v3
+
+    const-wide/16 v1, 0x0
+
+    cmp-long v0, v3, v1
+
+    if-lez v0, :cond_0
+
+    const-wide/16 v1, 0xf0
+
+    cmp-long v0, v3, v1
+
+    if-gtz v0, :cond_0
+
+    long-to-int v0, v3
+
+    if-lez v0, :cond_0
+
+    int-to-float v0, v0
+
+    invoke-static {p0, v0}, LX/021R;->A00(Landroid/content/Context;F)F
+
+    move-result v0
+
+    float-to-int v0, v0
+
+    return v0
+
+    :cond_0
+    invoke-virtual {p0}, Landroid/content/Context;->getResources()Landroid/content/res/Resources;
+
+    move-result-object v1
+
+    const v0, 0x7f070041
+
+    invoke-virtual {v1, v0}, Landroid/content/res/Resources;->getDimensionPixelSize(I)I
+
+    move-result v0
+
+    return v0
+.end method

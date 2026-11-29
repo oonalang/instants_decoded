@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="add_comment_for_non_self_hint_variants">
+        <item>%1$sக்கான கருத்தைச் சேர்த்திடுக</item>
+        <item>உரையாடலைத் தொடங்குகிறது...</item>
+        <item>இதைப் பற்றி என்ன நினைக்கிறீர்கள்?</item>
+    </string-array>
+    <string-array name="add_comment_for_non_self_hint_variants_with_comments">
+        <item>%1$sக்கான கருத்தைச் சேர்த்திடுக</item>
+        <item>உரையாடலில் சேர்க…</item>
+        <item>இதைப் பற்றி என்ன நினைக்கிறீர்கள்?</item>
+    </string-array>
+    <string-array name="comments_sorting_options">
+        <item>முதன்மை கருத்துகள்</item>
+        <item>புத்தம் புதியது முதலில்</item>
+    </string-array>
+    <string-array name="exo_controls_playback_speeds">
+        <item>0.25x</item>
+        <item>0.5x</item>
+        <item>0.75x</item>
+        <item>இயல்பு</item>
+        <item>1.25x</item>
+        <item>1.5x</item>
+        <item>2x</item>
+    </string-array>
+    <string-array name="notes_birthday_blocked_words">
+        <item>ஆன்மா சாந்தியடையட்டும்</item>
+        <item>rip</item>
+        <item>நிம்மதியாய் ஓய்வெடுங்கள்</item>
+        <item>இறந்துவிட்டார்</item>
+        <item>அன்புடன் நினைவுகூர்கிறோம்</item>
+        <item>இன்னும் சிறிது காலம் வாழ்ந்திருக்கலாம்</item>
+        <item>ஆன்மா சாந்தி அடையட்டும்</item>
+        <item>வெறுப்பு</item>
+        <item>கண்றாவியாக உள்ளது</item>
+        <item>சந்தோஷமற்ற நிலை</item>
+        <item>😭</item>
+        <item>🥺</item>
+        <item>😢</item>
+        <item>😥</item>
+        <item>😪</item>
+        <item>😓</item>
+        <item>😔</item>
+        <item>☹️</item>
+        <item>😕</item>
+        <item>🙁</item>
+        <item>😟</item>
+        <item>😞</item>
+        <item>🪦</item>
+        <item>💔</item>
+        <item>🕊</item>
+        <item>🤬</item>
+        <item>😡</item>
+        <item>⚰️</item>
+        <item>⚱</item>
+        <item>❤️‍🩹</item>
+    </string-array>
+    <string-array name="notes_birthday_trigger_words">
+        <item>இனிய பிறந்தநாள் வாழ்த்துகள்</item>
+        <item>இனிய பிறந்தநாள் வாழ்த்துகள்</item>
+        <item>பிறந்தநாள் வாழ்த்துகள்</item>
+        <item>பிறந்தநாள் கொண்டாட்டங்கள்</item>
+        <item>நிறைவேற வேண்டிய ஆசையை நினைத்துக்கொள்ளுங்கள்</item>
+        <item>பிறந்தநாள் அரசி</item>
+        <item>பிறந்தநாள் அரசன்</item>
+        <item>என் பிறந்தநாள்</item>
+        <item>🎂</item>
+        <item>🎁</item>
+        <item>🎈</item>
+        <item>🥳</item>
+        <item>🎉</item>
+    </string-array>
+    <string-array name="quiz_sticker_answer_row_hint_text">
+        <item>விருப்பம் 1</item>
+        <item>விருப்பம் 2</item>
+        <item>விருப்பம் 3</item>
+        <item>விருப்பம் 4</item>
+    </string-array>
+</resources>

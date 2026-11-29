@@ -1,0 +1,36 @@
+{
+  "schemaVersion": 1,
+  "sdkVersion": 1,
+  "identifier": "5295b324-a7be-45af-9a11-5e8510fe6d79",
+  "displayName": "Fireflies",
+  "description": "Video transition selection. Chooses to apply fireflies transition.",
+  "iglu": {
+    "behavior": {
+      "type": "transition",
+      "durationMs": 2000,
+      "curve": "linear"
+    },
+    "customization": [
+      {
+        "name": "duration",
+        "default": 2,
+        "min": 0.5,
+        "max": 10,
+        "displayName": "Duration",
+        "displayMethod": "time"
+      }
+    ]
+  },
+  "ios": {
+    "previewAsset": {
+      "handle": "AQAD7QsykjtS"
+    }
+  },
+  "android": {
+    "previewAsset": {
+      "key": "f76bafc0",
+      "handle": "AQBoQ2AX51Hi",
+      "md5": "bdff9507e55b2f8a8b0f3e2c738b551b"
+    }
+  }
+}

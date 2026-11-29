@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 1,
+  "sdkVersion": 1,
+  "identifier": "bd950e4b-12d5-4a38-8b0c-fb6817cb416b",
+  "displayName": "Stretch blur V",
+  "description": "[IG Edits] Transition name. The outgoing and incoming clips stretch and blur vertically before blending together.",
+  "iglu": {
+    "behavior": {
+      "type": "transition",
+      "durationMs": 1267,
+      "curve": "linear"
+    },
+    "customization": [
+      {
+        "name": "duration",
+        "default": 1.2666666666666666,
+        "min": 0.1,
+        "max": 5.0,
+        "displayName": "Duration",
+        "displayMethod": "time"
+      },
+      {
+        "name": "blurAmount",
+        "default": 1,
+        "min": 0,
+        "max": 1,
+        "displayName": "Blur Amount"
+      },
+      {
+        "name": "stretchAmount",
+        "default": 1,
+        "min": 0,
+        "max": 1,
+        "displayName": "Stretch Amount"
+      }
+    ]
+  },
+  "ios": {
+    "previewAsset": {
+      "handle": "AQAFHELgKvHi"
+    }
+  },
+  "android": {
+    "previewAsset": {
+      "key": "b9a6d15b",
+      "handle": "AQAGB9q2PdFt",
+      "md5": "d6b2e8b0f302c014c2e8eaab6f70e086"
+    }
+  }
+}

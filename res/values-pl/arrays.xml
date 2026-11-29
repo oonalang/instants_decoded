@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="add_comment_for_non_self_hint_variants">
+        <item>Dodaj komentarz dla %1$s</item>
+        <item>Zacznij konwersację…</item>
+        <item>Co o tym sądzisz?</item>
+    </string-array>
+    <string-array name="add_comment_for_non_self_hint_variants_with_comments">
+        <item>Dodaj komentarz dla %1$s</item>
+        <item>Dołącz do konwersacji...</item>
+        <item>Co o tym sądzisz?</item>
+    </string-array>
+    <string-array name="comments_sorting_options">
+        <item>Najpopularniejsze komentarze</item>
+        <item>Najpierw najnowsze</item>
+    </string-array>
+    <string-array name="exo_controls_playback_speeds">
+        <item>0,25x</item>
+        <item>0,5x</item>
+        <item>0,75x</item>
+        <item>Normalna</item>
+        <item>1,25x</item>
+        <item>1,5x</item>
+        <item>2x</item>
+    </string-array>
+    <string-array name="notes_birthday_blocked_words">
+        <item>spoczywaj w pokoju</item>
+        <item>spoczywaj w spokoju</item>
+        <item>spoczywaj w pokoju</item>
+        <item>nie żyje</item>
+        <item>zawsze w naszej pamięci</item>
+        <item>ogromna strata</item>
+        <item>spoczywaj w pokoju</item>
+        <item>nienawiść</item>
+        <item>do kitu</item>
+        <item>do kitu</item>
+        <item>😭</item>
+        <item>🥺</item>
+        <item>😢</item>
+        <item>😥</item>
+        <item>😪</item>
+        <item>😓</item>
+        <item>😔</item>
+        <item>☹️</item>
+        <item>😕</item>
+        <item>🙁</item>
+        <item>😟</item>
+        <item>😞</item>
+        <item>🪦</item>
+        <item>💔</item>
+        <item>🕊</item>
+        <item>🤬</item>
+        <item>😡</item>
+        <item>⚰️</item>
+        <item>⚱</item>
+        <item>❤️‍🩹</item>
+    </string-array>
+    <string-array name="notes_birthday_trigger_words">
+        <item>wszystkiego najlepszego z okazji urodzin</item>
+        <item>wszystkiego naj z okazji urodzin</item>
+        <item>najlepszego</item>
+        <item>urodzinowy nastrój</item>
+        <item>pomyśl życzenie</item>
+        <item>sto lat dla solenizantki</item>
+        <item>solenizant rządzi</item>
+        <item>moje urodziny</item>
+        <item>🎂</item>
+        <item>🎁</item>
+        <item>🎈</item>
+        <item>🥳</item>
+        <item>🎉</item>
+    </string-array>
+    <string-array name="quiz_sticker_answer_row_hint_text">
+        <item>Opcja 1</item>
+        <item>Opcja 2</item>
+        <item>Opcja 3</item>
+        <item>Opcja 4</item>
+    </string-array>
+</resources>

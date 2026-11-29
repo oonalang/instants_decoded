@@ -1,0 +1,7 @@
+{
+  "assets/igwbselfiecaptchachallenge/arm64-v8a/libfb_amlfacetracker_jni.so": "c571d3c2c730fd64fb6e91f7fea91f28469b5ac2d3f8d683b0842feac07b5a32",
+  "assets/igwbselfiecaptchachallenge/arm64-v8a/libxplat_third-party_opencv_opencv-photo.so": "0d7bd5ad871a3ccedae2bf093f54e6613cdd13577218cc761619008394a1d684",
+  "assets/igwbselfiecaptchachallenge/classes.dex": "2324226a8c80c8acc57f3bccfc0304a6cda32e09381f5ce53f99ba787087e5d9",
+  "assets/igwbselfiecaptchachallenge/libs.txt": "9a619e8775fcc300c414ff358e0e4b5afcd015d1cf1dac4c25dea23d7b2ad569",
+  "assets/igwbselfiecaptchachallenge/metadata.txt": "76bc05a302c8c2420669f9168604c156650b44bc4b5562cbe69a5bb247a2fdfe"
+}

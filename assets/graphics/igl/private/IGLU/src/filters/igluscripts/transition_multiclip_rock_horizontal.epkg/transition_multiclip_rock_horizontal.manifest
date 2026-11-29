@@ -1,0 +1,36 @@
+{
+  "schemaVersion": 1,
+  "sdkVersion": 1,
+  "identifier": "b7778c81-3dd3-498b-bfc8-5bd0f69964d0",
+  "displayName": "Rock horizontal",
+  "description": "[IG Edits] Transition name. With \"Rock horizontal\", the next clip rocks in from side to side over the current one.",
+  "iglu": {
+    "behavior": {
+      "type": "transition",
+      "durationMs": 700,
+      "curve": "linear"
+    },
+    "customization": [
+      {
+        "name": "duration",
+        "default": 0.7,
+        "min": 0.1,
+        "max": 5.0,
+        "displayName": "Duration",
+        "displayMethod": "time"
+      }
+    ]
+  },
+  "ios": {
+    "previewAsset": {
+      "handle": "AQAFOFZn6uAM"
+    }
+  },
+  "android": {
+    "previewAsset": {
+      "key": "10000b75",
+      "handle": "AQAD8OpKoWLa",
+      "md5": "f287341ed5526993976c4eeffa3318bb"
+    }
+  }
+}

@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="add_comment_for_non_self_hint_variants">
+        <item>%1$s-এর জন্য কমেন্ট যোগ করুন</item>
+        <item>কথোপকথন শুরু করুন…</item>
+        <item>এটি সম্পর্কে আপনি কী মনে করেন?</item>
+    </string-array>
+    <string-array name="add_comment_for_non_self_hint_variants_with_comments">
+        <item>%1$s-এর জন্য কমেন্ট যোগ করুন</item>
+        <item>কথোপকথনটিতে যোগ দিন...</item>
+        <item>এটি সম্পর্কে আপনি কী মনে করেন?</item>
+    </string-array>
+    <string-array name="comments_sorting_options">
+        <item>সেরা মন্তব্যগুলি</item>
+        <item>সবথেকে নতুন প্রথমে</item>
+    </string-array>
+    <string-array name="exo_controls_playback_speeds">
+        <item>০.২৫x</item>
+        <item>০.৫x</item>
+        <item>০.৭৫x</item>
+        <item>স্বাভাবিক</item>
+        <item>১.২৫x</item>
+        <item>১.৫x</item>
+        <item>২x</item>
+    </string-array>
+    <string-array name="notes_birthday_blocked_words">
+        <item>আত্মার শান্তি হোক</item>
+        <item>আত্মার শান্তি হোক</item>
+        <item>শান্তিতে থাকুন</item>
+        <item>মারা গেছেন</item>
+        <item>স্মৃতিতে ভালোবাসা</item>
+        <item>খুব তাড়াতাড়ি চলে গেছেন</item>
+        <item>স্বর্গে বিশ্রাম করুন</item>
+        <item>ঘৃণা</item>
+        <item>বিরক্তিকর</item>
+        <item>শুষে নেওয়া</item>
+        <item>😭</item>
+        <item>🥺</item>
+        <item>😢</item>
+        <item>😥</item>
+        <item>😪</item>
+        <item>😓</item>
+        <item>😔</item>
+        <item>☹️</item>
+        <item>😕</item>
+        <item>🙁</item>
+        <item>😟</item>
+        <item>😞</item>
+        <item>🪦</item>
+        <item>💔</item>
+        <item>🕊</item>
+        <item>🤬</item>
+        <item>😡</item>
+        <item>⚰️</item>
+        <item>⚱</item>
+        <item>❤️‍🩹</item>
+    </string-array>
+    <string-array name="notes_birthday_trigger_words">
+        <item>শুভ জন্মদিন</item>
+        <item>শুভ জন্মদিন</item>
+        <item>শুভ জন্মদিন</item>
+        <item>শুভেচ্ছা রইল</item>
+        <item>জন্মদিনের শুভেচ্ছা</item>
+        <item>বার্থডে কুইন</item>
+        <item>বার্থডে কিং</item>
+        <item>আমার জন্মদিন</item>
+        <item>🎂</item>
+        <item>🎁</item>
+        <item>🎈</item>
+        <item>🥳</item>
+        <item>🎉</item>
+    </string-array>
+    <string-array name="quiz_sticker_answer_row_hint_text">
+        <item>বিকল্প 1</item>
+        <item>বিকল্প 2</item>
+        <item>বিকল্প 3</item>
+        <item>বিকল্প 4</item>
+    </string-array>
+</resources>

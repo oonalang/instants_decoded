@@ -1,0 +1,161 @@
+.class public final LX/0PDa;
+.super Ljava/lang/Object;
+.source ""
+
+# interfaces
+.implements LX/0zOl;
+
+
+# instance fields
+.field public A00:LX/06fb;
+
+.field public A01:Lcom/instagram/common/session/UserSession;
+
+.field public A02:LX/0pEl;
+
+.field public A03:Lkotlin/jvm/functions/Function0;
+
+
+# virtual methods
+.method public final bridge synthetic FIb(Ljava/lang/Object;)V
+    .locals 7
+
+    check-cast p1, LX/0Ep3;
+
+    invoke-static {p1}, LX/0423;->A10(Ljava/lang/Object;)V
+
+    iget-object v0, p1, LX/0Ep3;->A05:Ljava/util/List;
+
+    invoke-static {v0}, LX/0274;->A0k(Ljava/util/List;)Ljava/lang/Object;
+
+    move-result-object v0
+
+    check-cast v0, LX/08Qi;
+
+    if-eqz v0, :cond_3
+
+    iget-object v0, v0, LX/08Qi;->A01:LX/0BIK;
+
+    if-eqz v0, :cond_3
+
+    invoke-virtual {v0}, LX/0pBb;->CI5()Z
+
+    move-result v2
+
+    iget-object v1, v0, LX/0BIK;->A0Q:Lcom/instagram/model/direct/messageid/DirectMessageIdentifier;
+
+    iget-object v0, p0, LX/0PDa;->A02:LX/0pEl;
+
+    invoke-static {v0, v1, v2}, LX/0ed8;->A00(LX/0zjP;Lcom/instagram/model/direct/messageid/MessageIdentifier;Z)Z
+
+    move-result v0
+
+    if-nez v0, :cond_3
+
+    iget-object v0, p0, LX/0PDa;->A03:Lkotlin/jvm/functions/Function0;
+
+    invoke-interface {v0}, Lkotlin/jvm/functions/Function0;->invoke()Ljava/lang/Object;
+
+    move-result-object v5
+
+    check-cast v5, Landroid/app/Activity;
+
+    if-eqz v5, :cond_3
+
+    iget-object v3, p1, LX/0Ep3;->A04:Ljava/lang/String;
+
+    const-string v2, ""
+
+    if-eqz v3, :cond_0
+
+    invoke-virtual {v3}, Ljava/lang/String;->length()I
+
+    move-result v0
+
+    if-eqz v0, :cond_0
+
+    const/4 v1, 0x0
+
+    :try_start_0
+    invoke-static {v3}, LX/0NbO;->A03(Ljava/lang/String;)Landroid/net/Uri;
+
+    move-result-object v1
+    :try_end_0
+    .catch Ljava/lang/SecurityException; {:try_start_0 .. :try_end_0} :catch_0
+    .catch Ljava/lang/UnsupportedOperationException; {:try_start_0 .. :try_end_0} :catch_0
+
+    :catch_0
+    if-eqz v1, :cond_0
+
+    const-string v0, "user_ids"
+
+    invoke-virtual {v1, v0}, Landroid/net/Uri;->getQueryParameter(Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object v6
+
+    if-nez v6, :cond_1
+
+    :cond_0
+    move-object v6, v2
+
+    :cond_1
+    invoke-virtual {v6}, Ljava/lang/String;->length()I
+
+    move-result v0
+
+    if-eqz v0, :cond_3
+
+    const/16 v0, 0x2c
+
+    invoke-static {v6, v0}, LX/0EL9;->A0v(Ljava/lang/CharSequence;C)Z
+
+    move-result v0
+
+    xor-int/lit8 v0, v0, 0x1
+
+    iget-object v4, p1, LX/0Ep3;->A02:Ljava/lang/String;
+
+    iget-object v2, p1, LX/0Ep3;->A01:Ljava/lang/String;
+
+    iget-object v1, p1, LX/0Ep3;->A03:Ljava/lang/String;
+
+    if-eqz v0, :cond_2
+
+    const v0, 0x2c008
+
+    invoke-static {v0}, LX/02po;->A01(I)Ljava/lang/Object;
+
+    return-void
+
+    :cond_2
+    invoke-static {}, LX/0017;->A0D()Landroid/os/Bundle;
+
+    move-result-object v3
+
+    const-string v0, "recs_from_friends_user_ids"
+
+    invoke-virtual {v3, v0, v6}, Landroid/os/BaseBundle;->putString(Ljava/lang/String;Ljava/lang/String;)V
+
+    const-string v0, "thread_name"
+
+    invoke-virtual {v3, v0, v4}, Landroid/os/BaseBundle;->putString(Ljava/lang/String;Ljava/lang/String;)V
+
+    const-string v0, "thread_user_id"
+
+    invoke-virtual {v3, v0, v1}, Landroid/os/BaseBundle;->putString(Ljava/lang/String;Ljava/lang/String;)V
+
+    const-string v0, "sender_id"
+
+    invoke-virtual {v3, v0, v2}, Landroid/os/BaseBundle;->putString(Ljava/lang/String;Ljava/lang/String;)V
+
+    iget-object v2, p0, LX/0PDa;->A01:Lcom/instagram/common/session/UserSession;
+
+    const-class v1, Lcom/instagram/modal/ModalActivity;
+
+    const-string v0, "recs_from_friends_receiver"
+
+    invoke-static {v5, v3, v2, v1, v0}, LX/0161;->A0s(Landroid/app/Activity;Landroid/os/Bundle;LX/06cA;Ljava/lang/Class;Ljava/lang/String;)V
+
+    :cond_3
+    return-void
+.end method

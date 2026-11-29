@@ -1,0 +1,36 @@
+{
+  "schemaVersion": 1,
+  "sdkVersion": 1,
+  "identifier": "a298eb8f-56a5-493c-832a-e0dbc96fb638",
+  "displayName": "Slow zoom fade",
+  "description": "[IG Edits] Transition name. With \"Slow zoom fade\", the current clip slowly zooms in while the next clip fades in and settles from a tiled, zoomed-out view.",
+  "iglu": {
+    "behavior": {
+      "type": "transition",
+      "durationMs": 1600,
+      "curve": "linear"
+    },
+    "customization": [
+      {
+        "name": "duration",
+        "default": 1.6,
+        "min": 0.1,
+        "max": 5.0,
+        "displayName": "Duration",
+        "displayMethod": "time"
+      }
+    ]
+  },
+  "ios": {
+    "previewAsset": {
+      "handle": "AQAPO7n839_S"
+    }
+  },
+  "android": {
+    "previewAsset": {
+      "key": "a113c909",
+      "handle": "AQAQi8ntktrc",
+      "md5": "52579ccc23c2de4e76f3eaa26032161c"
+    }
+  }
+}

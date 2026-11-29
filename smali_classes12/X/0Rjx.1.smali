@@ -1,0 +1,364 @@
+.class public final LX/0Rjx;
+.super Ljava/lang/Object;
+.source ""
+
+
+# instance fields
+.field public A00:LX/0SDO;
+
+.field public A01:LX/0eok;
+
+.field public A02:Lkotlin/jvm/functions/Function0;
+
+
+# direct methods
+.method public static final A00(LX/0REG;LX/0Rjx;)LX/0OC8;
+    .locals 13
+
+    iget-object v12, p0, LX/0REG;->A08:Ljava/lang/String;
+
+    iget v0, p0, LX/0REG;->A00:I
+
+    int-to-long v4, v0
+
+    iget-object v11, p0, LX/0REG;->A09:Ljava/lang/String;
+
+    iget-wide v2, p0, LX/0REG;->A01:J
+
+    iget-object v10, p0, LX/0REG;->A05:Ljava/lang/String;
+
+    iget-object v0, p0, LX/0REG;->A02:LX/0jcC;
+
+    invoke-virtual {v0}, LX/0jcC;->A03()Ljava/lang/String;
+
+    move-result-object v9
+
+    iget-object v8, p0, LX/0REG;->A07:Ljava/lang/String;
+
+    iget-object v7, p0, LX/0REG;->A04:Ljava/lang/Long;
+
+    iget-object v6, p0, LX/0REG;->A06:Ljava/lang/String;
+
+    iget-object v0, p0, LX/0REG;->A03:LX/0REG;
+
+    if-eqz v0, :cond_0
+
+    invoke-static {v0, p1}, LX/0Rjx;->A00(LX/0REG;LX/0Rjx;)LX/0OC8;
+
+    move-result-object v0
+
+    :goto_0
+    new-instance v1, LX/0OC8;
+
+    invoke-direct {v1}, Ljava/lang/Object;-><init>()V
+
+    iput-object v12, v1, LX/0OC8;->A08:Ljava/lang/String;
+
+    iput-wide v4, v1, LX/0OC8;->A01:J
+
+    iput-object v11, v1, LX/0OC8;->A09:Ljava/lang/String;
+
+    iput-wide v2, v1, LX/0OC8;->A00:J
+
+    iput-object v10, v1, LX/0OC8;->A04:Ljava/lang/String;
+
+    iput-object v9, v1, LX/0OC8;->A06:Ljava/lang/String;
+
+    iput-object v8, v1, LX/0OC8;->A07:Ljava/lang/String;
+
+    iput-object v7, v1, LX/0OC8;->A03:Ljava/lang/Long;
+
+    iput-object v6, v1, LX/0OC8;->A05:Ljava/lang/String;
+
+    iput-object v0, v1, LX/0OC8;->A02:LX/0OC8;
+
+    const/4 v0, 0x0
+
+    sput v0, Lredex/$StoreFenceHelper;->DUMMY_VOLATILE:I
+
+    return-object v1
+
+    :cond_0
+    const/4 v0, 0x0
+
+    goto :goto_0
+.end method
+
+.method public static final A01(LX/0OC8;LX/0N5p;LX/0Rjx;Ljava/lang/Integer;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)V
+    .locals 17
+
+    move-object/from16 v5, p1
+
+    move-object/from16 v15, p4
+
+    iget-object v1, v5, LX/0N5p;->A02:LX/0dno;
+
+    move-object/from16 v4, p2
+
+    iget-object v8, v4, LX/0Rjx;->A00:LX/0SDO;
+
+    iget-object v0, v5, LX/0N5p;->A00:LX/0L7f;
+
+    invoke-static {v0}, LX/0423;->A10(Ljava/lang/Object;)V
+
+    invoke-virtual {v0}, Ljava/lang/Object;->toString()Ljava/lang/String;
+
+    move-result-object v11
+
+    instance-of v0, v1, LX/0YuO;
+
+    if-eqz v0, :cond_4
+
+    const-string v12, "absolute"
+
+    check-cast v1, LX/0YuO;
+
+    iget v0, v1, LX/0YuO;->A00:I
+
+    :goto_0
+    int-to-long v0, v0
+
+    :goto_1
+    invoke-static {v0, v1}, Ljava/lang/Long;->valueOf(J)Ljava/lang/Long;
+
+    move-result-object v0
+
+    invoke-static {v0}, Ljava/util/Collections;->singletonList(Ljava/lang/Object;)Ljava/util/List;
+
+    move-result-object v3
+
+    :cond_0
+    iget-object v1, v5, LX/0N5p;->A01:LX/0dnm;
+
+    sget-object v0, LX/0YsM;->A00:LX/0YsM;
+
+    invoke-static {v1, v0}, LX/0423;->areEqual(Ljava/lang/Object;Ljava/lang/Object;)Z
+
+    move-result v0
+
+    if-eqz v0, :cond_2
+
+    const-string v13, "until_cancelled"
+
+    :goto_2
+    iget-object v14, v5, LX/0N5p;->A03:Ljava/lang/String;
+
+    if-nez p4, :cond_1
+
+    iget-object v0, v4, LX/0Rjx;->A02:Lkotlin/jvm/functions/Function0;
+
+    invoke-interface {v0}, Lkotlin/jvm/functions/Function0;->invoke()Ljava/lang/Object;
+
+    move-result-object v0
+
+    check-cast v0, LX/0O2i;
+
+    iget-object v15, v0, LX/0O2i;->A01:Ljava/lang/String;
+
+    :cond_1
+    const/16 p2, 0x0
+
+    move-object/from16 v9, p0
+
+    move-object/from16 v10, p3
+
+    move-object/from16 v16, p5
+
+    move-object/from16 p0, p6
+
+    move-object/from16 p1, p7
+
+    move-object/from16 p3, v3
+
+    invoke-virtual/range {v8 .. v20}, LX/0SDO;->A01(LX/0OC8;Ljava/lang/Integer;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/util/List;)V
+
+    return-void
+
+    :cond_2
+    sget-object v0, LX/0YsN;->A00:LX/0YsN;
+
+    invoke-static {v1, v0}, LX/0423;->areEqual(Ljava/lang/Object;Ljava/lang/Object;)Z
+
+    move-result v0
+
+    if-eqz v0, :cond_3
+
+    const-string v13, "until_reached"
+
+    goto :goto_2
+
+    :cond_3
+    instance-of v0, v1, LX/0Yrn;
+
+    if-eqz v0, :cond_b
+
+    const-string v13, "day_bound"
+
+    goto :goto_2
+
+    :cond_4
+    instance-of v2, v1, LX/0YwO;
+
+    const-string v12, "relative"
+
+    if-nez v2, :cond_5
+
+    instance-of v0, v1, LX/0YxM;
+
+    if-nez v0, :cond_5
+
+    instance-of v0, v1, LX/0YvO;
+
+    const-string v12, "recurring"
+
+    if-nez v0, :cond_5
+
+    instance-of v0, v1, LX/0YwM;
+
+    if-nez v0, :cond_5
+
+    instance-of v0, v1, LX/0Yul;
+
+    const-string v12, "absolute_any"
+
+    if-nez v0, :cond_5
+
+    instance-of v0, v1, LX/0YvN;
+
+    if-nez v0, :cond_5
+
+    invoke-static {}, LX/1A6n;->A00()LX/1A6n;
+
+    move-result-object v0
+
+    throw v0
+
+    :cond_5
+    if-eqz v2, :cond_6
+
+    check-cast v1, LX/0YwO;
+
+    iget v0, v1, LX/0YwO;->A00:I
+
+    goto :goto_0
+
+    :cond_6
+    instance-of v0, v1, LX/0YxM;
+
+    const-wide/32 v6, 0xea60
+
+    if-eqz v0, :cond_7
+
+    check-cast v1, LX/0YxM;
+
+    iget-wide v0, v1, LX/0YxM;->A00:J
+
+    :goto_3
+    div-long/2addr v0, v6
+
+    goto :goto_1
+
+    :cond_7
+    instance-of v0, v1, LX/0YvO;
+
+    if-eqz v0, :cond_8
+
+    check-cast v1, LX/0YvO;
+
+    iget v0, v1, LX/0YvO;->A00:I
+
+    goto/16 :goto_0
+
+    :cond_8
+    instance-of v0, v1, LX/0YwM;
+
+    if-eqz v0, :cond_9
+
+    check-cast v1, LX/0YwM;
+
+    iget-wide v0, v1, LX/0YwM;->A00:J
+
+    goto :goto_3
+
+    :cond_9
+    instance-of v0, v1, LX/0Yul;
+
+    if-eqz v0, :cond_a
+
+    check-cast v1, LX/0Yul;
+
+    iget-object v0, v1, LX/0Yul;->A00:Ljava/util/List;
+
+    invoke-static {v0}, LX/0005;->A0q(Ljava/lang/Iterable;)Ljava/util/ArrayList;
+
+    move-result-object v3
+
+    invoke-interface {v0}, Ljava/util/List;->iterator()Ljava/util/Iterator;
+
+    move-result-object v2
+
+    :goto_4
+    invoke-interface {v2}, Ljava/util/Iterator;->hasNext()Z
+
+    move-result v0
+
+    if-eqz v0, :cond_0
+
+    invoke-static {v2}, LX/001K;->A09(Ljava/util/Iterator;)I
+
+    move-result v0
+
+    int-to-long v0, v0
+
+    invoke-static {v3, v0, v1}, LX/012U;->A1Y(Ljava/util/AbstractCollection;J)V
+
+    goto :goto_4
+
+    :cond_a
+    instance-of v0, v1, LX/0YvN;
+
+    if-eqz v0, :cond_c
+
+    check-cast v1, LX/0YvN;
+
+    iget-object v0, v1, LX/0YvN;->A00:Ljava/util/List;
+
+    invoke-static {v0}, LX/0005;->A0q(Ljava/lang/Iterable;)Ljava/util/ArrayList;
+
+    move-result-object v3
+
+    invoke-interface {v0}, Ljava/util/List;->iterator()Ljava/util/Iterator;
+
+    move-result-object v2
+
+    :goto_5
+    invoke-interface {v2}, Ljava/util/Iterator;->hasNext()Z
+
+    move-result v0
+
+    if-eqz v0, :cond_0
+
+    invoke-static {v2}, LX/00M0;->A05(Ljava/util/Iterator;)J
+
+    move-result-wide v0
+
+    div-long/2addr v0, v6
+
+    invoke-static {v3, v0, v1}, LX/012U;->A1Y(Ljava/util/AbstractCollection;J)V
+
+    goto :goto_5
+
+    :cond_b
+    invoke-static {}, LX/1A6n;->A00()LX/1A6n;
+
+    move-result-object v0
+
+    throw v0
+
+    :cond_c
+    invoke-static {}, LX/1A6n;->A00()LX/1A6n;
+
+    move-result-object v0
+
+    throw v0
+.end method

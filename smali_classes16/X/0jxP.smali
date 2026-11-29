@@ -1,0 +1,66 @@
+.class public abstract LX/0jxP;
+.super Ljava/lang/Object;
+.source ""
+
+
+# static fields
+.field public static final A00:LX/1Mfz;
+
+
+# direct methods
+.method public static constructor <clinit>()V
+    .locals 3
+
+    const-string v0, "SHA-256"
+
+    new-instance v2, LX/0pyL;
+
+    invoke-direct {v2}, Ljava/lang/Object;-><init>()V
+
+    :try_start_0
+    invoke-static {v0}, Ljava/security/MessageDigest;->getInstance(Ljava/lang/String;)Ljava/security/MessageDigest;
+
+    move-result-object v1
+    :try_end_0
+    .catch Ljava/security/NoSuchAlgorithmException; {:try_start_0 .. :try_end_0} :catch_1
+
+    iput-object v1, v2, LX/0pyL;->A01:Ljava/security/MessageDigest;
+
+    invoke-virtual {v1}, Ljava/security/MessageDigest;->getDigestLength()I
+
+    move-result v0
+
+    iput v0, v2, LX/0pyL;->A00:I
+
+    :try_start_1
+    invoke-virtual {v1}, Ljava/security/MessageDigestSpi;->clone()Ljava/lang/Object;
+
+    const/4 v0, 0x1
+
+    goto :goto_0
+    :try_end_1
+    .catch Ljava/lang/CloneNotSupportedException; {:try_start_1 .. :try_end_1} :catch_0
+
+    :catch_0
+    const/4 v0, 0x0
+
+    :goto_0
+    iput-boolean v0, v2, LX/0pyL;->A02:Z
+
+    const/4 v0, 0x0
+
+    sput v0, Lredex/$StoreFenceHelper;->DUMMY_VOLATILE:I
+
+    sput-object v2, LX/0jxP;->A00:LX/1Mfz;
+
+    return-void
+
+    :catch_1
+    move-exception v0
+
+    invoke-static {v0}, LX/0BVC;->A0Y(Ljava/lang/Object;)Ljava/lang/AssertionError;
+
+    move-result-object v0
+
+    throw v0
+.end method

@@ -1,0 +1,4311 @@
+.class public final LX/0pyc;
+.super Ljava/lang/Object;
+.source ""
+
+# interfaces
+.implements LX/18yp;
+
+
+# instance fields
+.field public final A00:Landroid/content/Context;
+
+.field public final A01:Lcom/instagram/common/session/UserSession;
+
+.field public final A02:LX/0XPp;
+
+.field public final A03:LX/15zg;
+
+.field public final A04:LX/0gAc;
+
+.field public final A05:LX/0leN;
+
+.field public final A06:LX/0jbX;
+
+.field public final A07:LX/18yp;
+
+.field public final A08:LX/0lAQ;
+
+.field public final A09:Ljava/lang/String;
+
+.field public final A0A:LX/14ze;
+
+.field public final A0B:LX/14ze;
+
+.field public final A0C:LX/07xo;
+
+.field public final A0D:Ljava/lang/String;
+
+
+# direct methods
+.method public constructor <init>(LX/0XPp;LX/0gAc;LX/0leN;LX/0jbX;LX/18yp;LX/0lAQ;Ljava/lang/String;Ljava/lang/String;LX/14ze;LX/07xo;)V
+    .locals 2
+
+    invoke-static {p1, p4, p3}, LX/00M0;->A1L(Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;)V
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    iput-object p7, p0, LX/0pyc;->A0D:Ljava/lang/String;
+
+    iput-object p1, p0, LX/0pyc;->A02:LX/0XPp;
+
+    iput-object p4, p0, LX/0pyc;->A06:LX/0jbX;
+
+    iput-object p3, p0, LX/0pyc;->A05:LX/0leN;
+
+    iput-object p6, p0, LX/0pyc;->A08:LX/0lAQ;
+
+    iput-object p10, p0, LX/0pyc;->A0C:LX/07xo;
+
+    iput-object p9, p0, LX/0pyc;->A0A:LX/14ze;
+
+    iput-object p8, p0, LX/0pyc;->A09:Ljava/lang/String;
+
+    iput-object p2, p0, LX/0pyc;->A04:LX/0gAc;
+
+    iput-object p5, p0, LX/0pyc;->A07:LX/18yp;
+
+    iget-object v0, p1, LX/0XPp;->A00:Landroid/content/Context;
+
+    iput-object v0, p0, LX/0pyc;->A00:Landroid/content/Context;
+
+    iget-object v0, p1, LX/0XPp;->A03:Lcom/instagram/common/session/UserSession;
+
+    iput-object v0, p0, LX/0pyc;->A01:Lcom/instagram/common/session/UserSession;
+
+    iget-object v0, p1, LX/0XPp;->A04:LX/15zg;
+
+    iput-object v0, p0, LX/0pyc;->A03:LX/15zg;
+
+    const/16 v1, 0x11
+
+    new-instance v0, LX/0tcn;
+
+    invoke-direct {v0, p0, v1}, LX/0tcn;-><init>(Ljava/lang/Object;I)V
+
+    invoke-static {v0}, LX/001B;->A13(Lkotlin/jvm/functions/Function0;)LX/03ZA;
+
+    move-result-object v0
+
+    iput-object v0, p0, LX/0pyc;->A0B:LX/14ze;
+
+    return-void
+.end method
+
+.method public static final A00(Lcom/instagram/feed/media/Media;LX/0mln;LX/0pyc;)LX/0hfp;
+    .locals 10
+
+    iget-object v4, p2, LX/0pyc;->A05:LX/0leN;
+
+    iget-object v0, p2, LX/0pyc;->A06:LX/0jbX;
+
+    iget-object v0, v0, LX/0jbX;->A0Q:LX/14ze;
+
+    invoke-interface {v0}, LX/14ze;->getValue()Ljava/lang/Object;
+
+    move-result-object v5
+
+    check-cast v5, LX/0VMb;
+
+    iget-object v0, p2, LX/0pyc;->A02:LX/0XPp;
+
+    iget-object v6, v0, LX/0XPp;->A02:Landroidx/fragment/app/FragmentActivity;
+
+    iget-object v7, p2, LX/0pyc;->A01:Lcom/instagram/common/session/UserSession;
+
+    iget-object v9, p2, LX/0pyc;->A03:LX/15zg;
+
+    move-object v8, p0
+
+    move-object p0, p1
+
+    invoke-virtual/range {v5 .. v10}, LX/0VMb;->A00(Landroidx/fragment/app/FragmentActivity;Lcom/instagram/common/session/UserSession;Lcom/instagram/feed/media/Media;LX/15zg;LX/0mln;)LX/0VkB;
+
+    move-result-object v5
+
+    invoke-virtual {v8}, Lcom/instagram/feed/media/Media;->A0Q()Lcom/instagram/api/schemas/AdPreviewConfig;
+
+    move-result-object v0
+
+    invoke-static {v0}, LX/001B;->A1V(Ljava/lang/Object;)Z
+
+    move-result v3
+
+    const/16 v0, 0xc
+
+    new-instance v2, LX/0uaI;
+
+    invoke-direct {v2, v0, v8, p2}, LX/0uaI;-><init>(ILjava/lang/Object;Ljava/lang/Object;)V
+
+    iget-object v1, v4, LX/0leN;->A00:LX/0jbX;
+
+    iget-object v0, v1, LX/0jbX;->A0J:LX/14ze;
+
+    invoke-interface {v0}, LX/14ze;->getValue()Ljava/lang/Object;
+
+    move-result-object v0
+
+    check-cast v0, LX/0VkK;
+
+    invoke-virtual {v0, v5, v2, v3}, LX/0VkK;->A01(LX/0VkB;Lkotlin/jvm/functions/Function0;Z)LX/0hfp;
+
+    move-result-object v3
+
+    iget-object v2, v1, LX/0jbX;->A04:LX/0XPp;
+
+    invoke-static {v2, v3}, LX/0ffZ;->A00(LX/0XPp;LX/0gCA;)V
+
+    invoke-static {v4, v3}, LX/0leN;->A00(LX/0leN;LX/0fzO;)V
+
+    const/4 v0, 0x7
+
+    new-instance v1, LX/0tln;
+
+    invoke-direct {v1, v2, v0}, LX/0tln;-><init>(Ljava/lang/Object;I)V
+
+    const-class v0, LX/0cLt;
+
+    invoke-static {v1}, LX/0423;->A11(Ljava/lang/Object;)V
+
+    invoke-static {v2, v0, v1}, LX/001B;->A0g(LX/0NuT;Ljava/lang/Class;Lkotlin/jvm/functions/Function0;)Ljava/lang/Object;
+
+    move-result-object v2
+
+    const/16 v1, 0x10
+
+    new-instance v0, LX/0kAL;
+
+    invoke-direct {v0, v2, v1}, LX/0kAL;-><init>(Ljava/lang/Object;I)V
+
+    invoke-interface {v3, v0}, LX/0hgk;->GTG(Lkotlin/jvm/functions/Function1;)V
+
+    const/16 v1, 0x11
+
+    new-instance v0, LX/0kAL;
+
+    invoke-direct {v0, v2, v1}, LX/0kAL;-><init>(Ljava/lang/Object;I)V
+
+    invoke-interface {v3, v0}, LX/0hgk;->GTN(Lkotlin/jvm/functions/Function1;)V
+
+    return-object v3
+.end method
+
+.method private final A01(LX/0Zry;)LX/0lnj;
+    .locals 2
+
+    invoke-virtual {p1}, Ljava/lang/Enum;->ordinal()I
+
+    move-result v0
+
+    packed-switch v0, :pswitch_data_0
+
+    const-string v0, "No organic CTA provider for itemType "
+
+    invoke-static {p1, v0}, LX/021U;->A0Z(Ljava/lang/Object;Ljava/lang/String;)Ljava/lang/IllegalArgumentException;
+
+    move-result-object v0
+
+    throw v0
+
+    :pswitch_0
+    new-instance v1, LX/0pxa;
+
+    invoke-direct {v1}, Ljava/lang/Object;-><init>()V
+
+    goto :goto_0
+
+    :pswitch_1
+    new-instance v1, LX/0pxl;
+
+    invoke-direct {v1}, Ljava/lang/Object;-><init>()V
+
+    goto :goto_0
+
+    :pswitch_2
+    new-instance v1, LX/0pwl;
+
+    invoke-direct {v1}, Ljava/lang/Object;-><init>()V
+
+    goto :goto_0
+
+    :pswitch_3
+    iget-object v0, p0, LX/0pyc;->A01:Lcom/instagram/common/session/UserSession;
+
+    new-instance v1, LX/0pwn;
+
+    invoke-direct {v1}, Ljava/lang/Object;-><init>()V
+
+    invoke-static {v0}, LX/06dy;->A01(LX/0NuT;)LX/0Zfn;
+
+    move-result-object v0
+
+    iput-object v0, v1, LX/0pwn;->A00:LX/0Zfn;
+
+    const/4 v0, 0x0
+
+    sput v0, Lredex/$StoreFenceHelper;->DUMMY_VOLATILE:I
+
+    goto :goto_0
+
+    :pswitch_4
+    iget-object v0, p0, LX/0pyc;->A08:LX/0lAQ;
+
+    iget-object v0, v0, LX/0lAQ;->A0g:LX/14ze;
+
+    invoke-interface {v0}, LX/14ze;->getValue()Ljava/lang/Object;
+
+    move-result-object v1
+
+    check-cast v1, LX/0dfP;
+
+    goto :goto_0
+
+    :pswitch_5
+    iget-object v0, p0, LX/0pyc;->A08:LX/0lAQ;
+
+    iget-object v0, v0, LX/0lAQ;->A0e:LX/14ze;
+
+    invoke-interface {v0}, LX/14ze;->getValue()Ljava/lang/Object;
+
+    move-result-object v1
+
+    check-cast v1, LX/0dfO;
+
+    :goto_0
+    check-cast v1, LX/0lnj;
+
+    return-object v1
+
+    nop
+
+    :pswitch_data_0
+    .packed-switch 0x47
+        :pswitch_2
+        :pswitch_5
+        :pswitch_4
+        :pswitch_3
+        :pswitch_0
+        :pswitch_1
+    .end packed-switch
+.end method
+
+.method private final A02(LX/0Zry;)LX/0QR6;
+    .locals 1
+
+    invoke-virtual {p1}, Ljava/lang/Enum;->ordinal()I
+
+    move-result v0
+
+    packed-switch v0, :pswitch_data_0
+
+    invoke-static {}, LX/1A6n;->A00()LX/1A6n;
+
+    move-result-object v0
+
+    throw v0
+
+    :pswitch_0
+    iget-object v0, p0, LX/0pyc;->A08:LX/0lAQ;
+
+    iget-object v0, v0, LX/0lAQ;->A0Q:LX/14ze;
+
+    goto :goto_0
+
+    :pswitch_1
+    iget-object v0, p0, LX/0pyc;->A08:LX/0lAQ;
+
+    iget-object v0, v0, LX/0lAQ;->A0D:LX/14ze;
+
+    goto :goto_0
+
+    :pswitch_2
+    iget-object v0, p0, LX/0pyc;->A08:LX/0lAQ;
+
+    iget-object v0, v0, LX/0lAQ;->A0J:LX/14ze;
+
+    goto :goto_0
+
+    :pswitch_3
+    iget-object v0, p0, LX/0pyc;->A08:LX/0lAQ;
+
+    iget-object v0, v0, LX/0lAQ;->A0R:LX/14ze;
+
+    goto :goto_0
+
+    :pswitch_4
+    iget-object v0, p0, LX/0pyc;->A08:LX/0lAQ;
+
+    iget-object v0, v0, LX/0lAQ;->A0V:LX/14ze;
+
+    goto :goto_0
+
+    :pswitch_5
+    iget-object v0, p0, LX/0pyc;->A08:LX/0lAQ;
+
+    iget-object v0, v0, LX/0lAQ;->A0M:LX/14ze;
+
+    goto :goto_0
+
+    :pswitch_6
+    iget-object v0, p0, LX/0pyc;->A08:LX/0lAQ;
+
+    iget-object v0, v0, LX/0lAQ;->A0B:LX/14ze;
+
+    goto :goto_0
+
+    :pswitch_7
+    iget-object v0, p0, LX/0pyc;->A08:LX/0lAQ;
+
+    iget-object v0, v0, LX/0lAQ;->A0F:LX/14ze;
+
+    goto :goto_0
+
+    :pswitch_8
+    iget-object v0, p0, LX/0pyc;->A08:LX/0lAQ;
+
+    iget-object v0, v0, LX/0lAQ;->A0E:LX/14ze;
+
+    goto :goto_0
+
+    :pswitch_9
+    iget-object v0, p0, LX/0pyc;->A08:LX/0lAQ;
+
+    iget-object v0, v0, LX/0lAQ;->A06:LX/14ze;
+
+    goto :goto_0
+
+    :pswitch_a
+    iget-object v0, p0, LX/0pyc;->A08:LX/0lAQ;
+
+    iget-object v0, v0, LX/0lAQ;->A0Z:LX/14ze;
+
+    goto :goto_0
+
+    :pswitch_b
+    iget-object v0, p0, LX/0pyc;->A08:LX/0lAQ;
+
+    iget-object v0, v0, LX/0lAQ;->A0d:LX/14ze;
+
+    goto :goto_0
+
+    :pswitch_c
+    iget-object v0, p0, LX/0pyc;->A08:LX/0lAQ;
+
+    iget-object v0, v0, LX/0lAQ;->A0f:LX/14ze;
+
+    goto :goto_0
+
+    :pswitch_d
+    iget-object v0, p0, LX/0pyc;->A08:LX/0lAQ;
+
+    iget-object v0, v0, LX/0lAQ;->A0N:LX/14ze;
+
+    goto :goto_0
+
+    :pswitch_e
+    iget-object v0, p0, LX/0pyc;->A08:LX/0lAQ;
+
+    iget-object v0, v0, LX/0lAQ;->A08:LX/14ze;
+
+    goto :goto_0
+
+    :pswitch_f
+    iget-object v0, p0, LX/0pyc;->A08:LX/0lAQ;
+
+    iget-object v0, v0, LX/0lAQ;->A0L:LX/14ze;
+
+    goto :goto_0
+
+    :pswitch_10
+    iget-object v0, p0, LX/0pyc;->A08:LX/0lAQ;
+
+    iget-object v0, v0, LX/0lAQ;->A07:LX/14ze;
+
+    goto :goto_0
+
+    :pswitch_11
+    iget-object v0, p0, LX/0pyc;->A08:LX/0lAQ;
+
+    iget-object v0, v0, LX/0lAQ;->A09:LX/14ze;
+
+    goto :goto_0
+
+    :pswitch_12
+    iget-object v0, p0, LX/0pyc;->A08:LX/0lAQ;
+
+    iget-object v0, v0, LX/0lAQ;->A0O:LX/14ze;
+
+    goto :goto_0
+
+    :pswitch_13
+    iget-object v0, p0, LX/0pyc;->A08:LX/0lAQ;
+
+    iget-object v0, v0, LX/0lAQ;->A0H:LX/14ze;
+
+    :goto_0
+    invoke-interface {v0}, LX/14ze;->getValue()Ljava/lang/Object;
+
+    move-result-object v0
+
+    check-cast v0, LX/0QR6;
+
+    return-object v0
+
+    :pswitch_14
+    const/4 v0, 0x0
+
+    return-object v0
+
+    :pswitch_data_0
+    .packed-switch 0x0
+        :pswitch_14
+        :pswitch_12
+        :pswitch_14
+        :pswitch_14
+        :pswitch_14
+        :pswitch_14
+        :pswitch_14
+        :pswitch_14
+        :pswitch_14
+        :pswitch_14
+        :pswitch_14
+        :pswitch_14
+        :pswitch_14
+        :pswitch_14
+        :pswitch_14
+        :pswitch_14
+        :pswitch_14
+        :pswitch_14
+        :pswitch_14
+        :pswitch_14
+        :pswitch_14
+        :pswitch_14
+        :pswitch_14
+        :pswitch_14
+        :pswitch_14
+        :pswitch_14
+        :pswitch_14
+        :pswitch_14
+        :pswitch_14
+        :pswitch_14
+        :pswitch_14
+        :pswitch_14
+        :pswitch_14
+        :pswitch_14
+        :pswitch_14
+        :pswitch_14
+        :pswitch_14
+        :pswitch_14
+        :pswitch_14
+        :pswitch_14
+        :pswitch_14
+        :pswitch_14
+        :pswitch_14
+        :pswitch_14
+        :pswitch_14
+        :pswitch_14
+        :pswitch_14
+        :pswitch_14
+        :pswitch_14
+        :pswitch_14
+        :pswitch_14
+        :pswitch_14
+        :pswitch_11
+        :pswitch_14
+        :pswitch_4
+        :pswitch_0
+        :pswitch_9
+        :pswitch_7
+        :pswitch_1
+        :pswitch_5
+        :pswitch_3
+        :pswitch_2
+        :pswitch_10
+        :pswitch_14
+        :pswitch_6
+        :pswitch_14
+        :pswitch_14
+        :pswitch_10
+        :pswitch_14
+        :pswitch_8
+        :pswitch_13
+        :pswitch_a
+        :pswitch_b
+        :pswitch_c
+        :pswitch_d
+        :pswitch_f
+        :pswitch_e
+        :pswitch_14
+    .end packed-switch
+.end method
+
+.method public static A03(Lcom/instagram/feed/media/Media;LX/0mln;LX/0pyc;I)LX/0vap;
+    .locals 1
+
+    new-instance v0, LX/0vap;
+
+    invoke-direct {v0, p0, p1, p2, p3}, LX/0vap;-><init>(Lcom/instagram/feed/media/Media;LX/0mln;LX/0pyc;I)V
+
+    return-object v0
+.end method
+
+.method private final A04(Lcom/facebook/litho/LithoView;LX/0Zry;Lcom/instagram/feed/media/Media;LX/0mln;)V
+    .locals 12
+
+    move-object v6, p0
+
+    invoke-direct {p0, p2}, LX/0pyc;->A01(LX/0Zry;)LX/0lnj;
+
+    move-result-object v4
+
+    invoke-direct {p0, p2}, LX/0pyc;->A02(LX/0Zry;)LX/0QR6;
+
+    move-result-object v7
+
+    const-string v0, "null cannot be cast to non-null type instagram.features.feed.adapter.row.mediacta.MediaCTABarLithoBinder"
+
+    invoke-static {v7, v0}, LX/0423;->A15(Ljava/lang/Object;Ljava/lang/String;)V
+
+    move-object v5, p3
+
+    invoke-static {p3}, LX/0fei;->A00(Lcom/instagram/feed/media/Media;)LX/0IVb;
+
+    move-result-object v1
+
+    iget-object v0, p0, LX/0pyc;->A06:LX/0jbX;
+
+    iget-object v0, v0, LX/0jbX;->A0V:LX/14ze;
+
+    invoke-interface {v0}, LX/14ze;->getValue()Ljava/lang/Object;
+
+    invoke-static {v1}, LX/001B;->A0i(LX/0bMz;)Ljava/lang/String;
+
+    move-result-object v1
+
+    invoke-virtual {p2}, Ljava/lang/Enum;->name()Ljava/lang/String;
+
+    move-result-object v0
+
+    invoke-static {v1, v0}, LX/00Y8;->A0M(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object v8
+
+    const/16 v0, 0x234
+
+    invoke-static {v0}, LX/0136;->A0s(I)LX/0vfk;
+
+    move-result-object v9
+
+    const/16 v2, 0x23
+
+    new-instance v1, LX/0vbA;
+
+    move-object/from16 v3, p4
+
+    invoke-direct/range {v1 .. v6}, LX/0vbA;-><init>(ILjava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;)V
+
+    const/16 v0, 0x3ea
+
+    invoke-static {v0}, LX/0017;->A1A(I)LX/0vbo;
+
+    move-result-object v11
+
+    move-object v6, p1
+
+    move-object v10, v1
+
+    invoke-static/range {v6 .. v11}, LX/0TCJ;->A01(Lcom/facebook/litho/LithoView;LX/0TCJ;Ljava/lang/String;Lkotlin/jvm/functions/Function0;Lkotlin/jvm/functions/Function0;Lkotlin/jvm/functions/Function0;)V
+
+    return-void
+.end method
+
+.method private final A05(LX/0Zry;Lcom/instagram/feed/media/Media;LX/0mln;Ljava/lang/Integer;Ljava/lang/String;)V
+    .locals 12
+
+    invoke-direct {p0, p1}, LX/0pyc;->A01(LX/0Zry;)LX/0lnj;
+
+    move-result-object v10
+
+    invoke-direct {p0, p1}, LX/0pyc;->A02(LX/0Zry;)LX/0QR6;
+
+    move-result-object v2
+
+    const-string v0, "null cannot be cast to non-null type instagram.features.feed.adapter.row.mediacta.MediaCTABarLithoBinder"
+
+    invoke-static {v2, v0}, LX/0423;->A15(Ljava/lang/Object;Ljava/lang/String;)V
+
+    move-object v11, p2
+
+    invoke-static {p2}, LX/0fei;->A00(Lcom/instagram/feed/media/Media;)LX/0IVb;
+
+    move-result-object v1
+
+    iget-object v0, p0, LX/0pyc;->A06:LX/0jbX;
+
+    iget-object v0, v0, LX/0jbX;->A0V:LX/14ze;
+
+    invoke-interface {v0}, LX/14ze;->getValue()Ljava/lang/Object;
+
+    invoke-static {v1}, LX/001B;->A0i(LX/0bMz;)Ljava/lang/String;
+
+    move-result-object v1
+
+    invoke-virtual {p1}, Ljava/lang/Enum;->name()Ljava/lang/String;
+
+    move-result-object v0
+
+    invoke-static {v1, v0}, LX/00Y8;->A0M(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object v4
+
+    const/16 v0, 0x235
+
+    invoke-static {v0}, LX/0136;->A0s(I)LX/0vfk;
+
+    move-result-object v6
+
+    const/16 v8, 0x28
+
+    new-instance v7, LX/0vbA;
+
+    move-object v9, p3
+
+    invoke-direct/range {v7 .. v12}, LX/0vbA;-><init>(ILjava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;)V
+
+    const/16 v0, 0x3eb
+
+    invoke-static {v0}, LX/0017;->A1A(I)LX/0vbo;
+
+    move-result-object v8
+
+    invoke-static {v2}, LX/0vfn;->A01(Ljava/lang/Object;)LX/0vfn;
+
+    move-result-object v9
+
+    invoke-static {v2}, LX/0vfn;->A02(Ljava/lang/Object;)LX/0vfn;
+
+    move-result-object v10
+
+    const/4 v11, 0x1
+
+    move-object/from16 v3, p4
+
+    move-object/from16 v5, p5
+
+    invoke-virtual/range {v2 .. v11}, LX/0TCJ;->A08(Ljava/lang/Integer;Ljava/lang/String;Ljava/lang/String;Lkotlin/jvm/functions/Function0;Lkotlin/jvm/functions/Function0;Lkotlin/jvm/functions/Function0;Lkotlin/jvm/functions/Function0;Lkotlin/jvm/functions/Function0;Z)V
+
+    return-void
+.end method
+
+.method public static A06(Lcom/instagram/feed/media/Media;LX/0TCJ;Ljava/lang/String;I)V
+    .locals 1
+
+    invoke-virtual {p0, p2, p3}, Lcom/instagram/feed/media/Media;->ASe(Ljava/lang/String;I)LX/06cp;
+
+    move-result-object p0
+
+    invoke-static {p0}, LX/0423;->A10(Ljava/lang/Object;)V
+
+    const/16 v0, 0xd1b
+
+    invoke-interface {p0, v0}, LX/06cp;->DBW(I)Ljava/lang/String;
+
+    move-result-object v0
+
+    invoke-virtual {p1, v0}, LX/0TCJ;->A09(Ljava/lang/String;)V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final A07(Landroid/view/View;LX/0Zry;Lcom/instagram/feed/media/Media;LX/0mln;)Z
+    .locals 24
+
+    move-object/from16 v10, p1
+
+    const/4 v2, 0x0
+
+    move-object/from16 v6, p2
+
+    move-object/from16 v1, p3
+
+    invoke-static {v6, v1}, LX/00M0;->A1b(Ljava/lang/Object;Ljava/lang/Object;)Z
+
+    move-result v17
+
+    move-object/from16 v3, p4
+
+    invoke-static {v3}, LX/0423;->A0t(Ljava/lang/Object;)V
+
+    move-object/from16 v0, p0
+
+    iget-object v4, v0, LX/0pyc;->A07:LX/18yp;
+
+    invoke-interface {v4}, LX/18yp;->DE3()LX/0aJd;
+
+    move-result-object v4
+
+    if-eqz v4, :cond_0
+
+    const-string v0, "itemFactoryFor"
+
+    invoke-static {v0}, LX/0061;->A0r(Ljava/lang/String;)Ljava/lang/NullPointerException;
+
+    move-result-object v0
+
+    throw v0
+
+    :cond_0
+    const/4 v9, 0x1
+
+    invoke-direct {v0, v6}, LX/0pyc;->A02(LX/0Zry;)LX/0QR6;
+
+    move-result-object v4
+
+    if-nez v4, :cond_3
+
+    invoke-virtual {v6}, Ljava/lang/Enum;->ordinal()I
+
+    move-result v5
+
+    packed-switch v5, :pswitch_data_0
+
+    :pswitch_0
+    if-eq v5, v9, :cond_1
+
+    return v2
+
+    :cond_1
+    iget-object v4, v0, LX/0pyc;->A08:LX/0lAQ;
+
+    iget-object v4, v4, LX/0lAQ;->A0O:LX/14ze;
+
+    invoke-static {v4}, LX/14ze;->A03(LX/14ze;)LX/0TCJ;
+
+    move-result-object v19
+
+    move-object/from16 v18, v10
+
+    check-cast v18, Lcom/facebook/litho/LithoView;
+
+    iget-object v4, v0, LX/0pyc;->A06:LX/0jbX;
+
+    iget-object v4, v4, LX/0jbX;->A0C:LX/14ze;
+
+    invoke-interface {v4}, LX/14ze;->getValue()Ljava/lang/Object;
+
+    const v5, -0x27ac1ae5
+
+    const-string v4, "ig4a-instagram-schema"
+
+    invoke-static {v1, v4, v5, v2}, LX/0BRI;->A0k(Lcom/instagram/feed/media/Media;Ljava/lang/String;II)Ljava/lang/String;
+
+    move-result-object v5
+
+    const/16 v2, 0x14
+
+    new-instance v4, LX/0vaZ;
+
+    invoke-direct {v4, v2, v0, v1}, LX/0vaZ;-><init>(ILjava/lang/Object;Ljava/lang/Object;)V
+
+    invoke-static {v1, v3, v0, v2}, LX/0pyc;->A03(Lcom/instagram/feed/media/Media;LX/0mln;LX/0pyc;I)LX/0vap;
+
+    move-result-object v7
+
+    const/16 v2, 0x15
+
+    new-instance v3, LX/0vaZ;
+
+    invoke-direct {v3, v2, v0, v1}, LX/0vaZ;-><init>(ILjava/lang/Object;Ljava/lang/Object;)V
+
+    goto/16 :goto_2
+
+    :pswitch_1
+    iget v4, v3, LX/0mln;->A0E:I
+
+    if-eqz v4, :cond_2
+
+    iget-object v4, v0, LX/0pyc;->A06:LX/0jbX;
+
+    invoke-virtual {v4}, LX/0jbX;->A00()LX/0Vk2;
+
+    move-result-object v6
+
+    sget-object v4, LX/0009;->A01:Ljava/lang/Integer;
+
+    new-instance v5, LX/0hf0;
+
+    invoke-direct {v5, v1, v4}, LX/0hf0;-><init>(Lcom/instagram/feed/media/Media;Ljava/lang/Integer;)V
+
+    invoke-static {v10}, LX/0019;->A09(Landroid/view/View;)Landroid/content/Context;
+
+    move-result-object v4
+
+    invoke-virtual {v6, v4, v5}, LX/0Vk2;->A02(Landroid/content/Context;LX/0hf0;)LX/0Rog;
+
+    move-result-object v4
+
+    iget v6, v4, LX/0Rog;->A00:I
+
+    :goto_0
+    iget-object v4, v0, LX/0pyc;->A08:LX/0lAQ;
+
+    iget-object v4, v4, LX/0lAQ;->A0E:LX/14ze;
+
+    invoke-static {v4}, LX/14ze;->A03(LX/14ze;)LX/0TCJ;
+
+    move-result-object v19
+
+    move-object/from16 v18, v10
+
+    check-cast v18, Lcom/facebook/litho/LithoView;
+
+    iget-object v4, v0, LX/0pyc;->A06:LX/0jbX;
+
+    iget-object v4, v4, LX/0jbX;->A0K:LX/14ze;
+
+    invoke-interface {v4}, LX/14ze;->getValue()Ljava/lang/Object;
+
+    const v5, -0x366ceb3
+
+    const-string v4, "itas-android"
+
+    invoke-static {v1, v4, v5, v2}, LX/0BRI;->A0k(Lcom/instagram/feed/media/Media;Ljava/lang/String;II)Ljava/lang/String;
+
+    move-result-object v5
+
+    const/4 v2, 0x7
+
+    new-instance v4, LX/0uab;
+
+    invoke-direct {v4, v2, v1, v3, v0}, LX/0uab;-><init>(ILjava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;)V
+
+    const/16 v9, 0x1c
+
+    new-instance v7, LX/0vbj;
+
+    move v8, v6
+
+    move-object v11, v3
+
+    move-object v12, v0
+
+    move-object v13, v1
+
+    invoke-direct/range {v7 .. v13}, LX/0vbj;-><init>(IILjava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;)V
+
+    const/16 v2, 0xe
+
+    invoke-static {v1, v3, v0, v2}, LX/0pyc;->A03(Lcom/instagram/feed/media/Media;LX/0mln;LX/0pyc;I)LX/0vap;
+
+    move-result-object v3
+
+    goto/16 :goto_2
+
+    :cond_2
+    const/4 v6, 0x0
+
+    goto :goto_0
+
+    :pswitch_2
+    iget-object v2, v0, LX/0pyc;->A08:LX/0lAQ;
+
+    iget-object v2, v2, LX/0lAQ;->A0Q:LX/14ze;
+
+    invoke-static {v2}, LX/14ze;->A03(LX/14ze;)LX/0TCJ;
+
+    move-result-object v9
+
+    move-object v8, v10
+
+    check-cast v8, Lcom/facebook/litho/LithoView;
+
+    iget-object v2, v0, LX/0pyc;->A06:LX/0jbX;
+
+    invoke-virtual {v2}, LX/0jbX;->A02()LX/0lmM;
+
+    invoke-static {v1}, LX/0fnk;->A00(Lcom/instagram/feed/media/Media;)LX/0JDH;
+
+    move-result-object v2
+
+    invoke-static {v2}, LX/001B;->A0i(LX/0bMz;)Ljava/lang/String;
+
+    move-result-object v2
+
+    const/16 v4, 0x15
+
+    invoke-static {v1, v3, v0, v4}, LX/0pyc;->A03(Lcom/instagram/feed/media/Media;LX/0mln;LX/0pyc;I)LX/0vap;
+
+    move-result-object v11
+
+    const/16 v4, 0x16
+
+    invoke-static {v1, v3, v0, v4}, LX/0pyc;->A03(Lcom/instagram/feed/media/Media;LX/0mln;LX/0pyc;I)LX/0vap;
+
+    move-result-object v12
+
+    const/16 v3, 0x22
+
+    goto/16 :goto_1
+
+    :pswitch_3
+    iget-object v4, v0, LX/0pyc;->A08:LX/0lAQ;
+
+    iget-object v4, v4, LX/0lAQ;->A0D:LX/14ze;
+
+    invoke-static {v4}, LX/14ze;->A03(LX/14ze;)LX/0TCJ;
+
+    move-result-object v11
+
+    check-cast v10, Lcom/facebook/litho/LithoView;
+
+    iget-object v4, v0, LX/0pyc;->A06:LX/0jbX;
+
+    iget-object v4, v4, LX/0jbX;->A0J:LX/14ze;
+
+    invoke-interface {v4}, LX/14ze;->getValue()Ljava/lang/Object;
+
+    const v5, 0x38756f65
+
+    const-string v4, "itas-android"
+
+    invoke-static {v1, v4, v5, v2}, LX/0BRI;->A0k(Lcom/instagram/feed/media/Media;Ljava/lang/String;II)Ljava/lang/String;
+
+    move-result-object v12
+
+    const/16 v2, 0xf
+
+    invoke-static {v1, v3, v0, v2}, LX/0pyc;->A03(Lcom/instagram/feed/media/Media;LX/0mln;LX/0pyc;I)LX/0vap;
+
+    move-result-object v13
+
+    const/16 v2, 0x10
+
+    invoke-static {v1, v3, v0, v2}, LX/0pyc;->A03(Lcom/instagram/feed/media/Media;LX/0mln;LX/0pyc;I)LX/0vap;
+
+    move-result-object v14
+
+    const/16 v2, 0x11
+
+    invoke-static {v1, v3, v0, v2}, LX/0pyc;->A03(Lcom/instagram/feed/media/Media;LX/0mln;LX/0pyc;I)LX/0vap;
+
+    move-result-object v15
+
+    const/16 v16, 0x160
+
+    invoke-static/range {v10 .. v17}, LX/0TCJ;->A02(Lcom/facebook/litho/LithoView;LX/0TCJ;Ljava/lang/String;Lkotlin/jvm/functions/Function0;Lkotlin/jvm/functions/Function0;Lkotlin/jvm/functions/Function0;IZ)V
+
+    return v17
+
+    :pswitch_4
+    iget-object v4, v0, LX/0pyc;->A08:LX/0lAQ;
+
+    iget-object v4, v4, LX/0lAQ;->A0J:LX/14ze;
+
+    invoke-static {v4}, LX/14ze;->A03(LX/14ze;)LX/0TCJ;
+
+    move-result-object v9
+
+    move-object v8, v10
+
+    check-cast v8, Lcom/facebook/litho/LithoView;
+
+    iget-object v4, v0, LX/0pyc;->A06:LX/0jbX;
+
+    iget-object v4, v4, LX/0jbX;->A0S:LX/14ze;
+
+    invoke-interface {v4}, LX/14ze;->getValue()Ljava/lang/Object;
+
+    const v5, 0x20565ee1
+
+    const-string v4, "itas-android"
+
+    invoke-static {v1, v4, v5, v2}, LX/0BRI;->A0k(Lcom/instagram/feed/media/Media;Ljava/lang/String;II)Ljava/lang/String;
+
+    move-result-object v2
+
+    const/16 v4, 0xb
+
+    invoke-static {v1, v3, v0, v4}, LX/0pyc;->A03(Lcom/instagram/feed/media/Media;LX/0mln;LX/0pyc;I)LX/0vap;
+
+    move-result-object v11
+
+    const/16 v19, 0x25
+
+    new-instance v12, LX/0vbA;
+
+    move-object/from16 v20, v10
+
+    move-object/from16 v21, v1
+
+    move-object/from16 v22, v3
+
+    move-object/from16 v23, v0
+
+    move-object/from16 v18, v12
+
+    invoke-direct/range {v18 .. v23}, LX/0vbA;-><init>(ILjava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;)V
+
+    const/16 v3, 0x21
+
+    goto :goto_1
+
+    :pswitch_5
+    iget-object v2, v0, LX/0pyc;->A08:LX/0lAQ;
+
+    iget-object v2, v2, LX/0lAQ;->A0R:LX/14ze;
+
+    invoke-static {v2}, LX/14ze;->A03(LX/14ze;)LX/0TCJ;
+
+    move-result-object v9
+
+    move-object v8, v10
+
+    check-cast v8, Lcom/facebook/litho/LithoView;
+
+    iget-object v2, v1, Lcom/instagram/feed/media/Media;->A09:LX/05Re;
+
+    iget-object v2, v2, LX/05Re;->AAg:Ljava/lang/String;
+
+    const/16 v4, 0x17
+
+    invoke-static {v1, v3, v0, v4}, LX/0pyc;->A03(Lcom/instagram/feed/media/Media;LX/0mln;LX/0pyc;I)LX/0vap;
+
+    move-result-object v11
+
+    const/16 v19, 0x27
+
+    new-instance v12, LX/0vbA;
+
+    move-object/from16 v20, v10
+
+    move-object/from16 v21, v1
+
+    move-object/from16 v22, v3
+
+    move-object/from16 v23, v0
+
+    move-object/from16 v18, v12
+
+    invoke-direct/range {v18 .. v23}, LX/0vbA;-><init>(ILjava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;)V
+
+    const/16 v3, 0x23
+
+    :goto_1
+    new-instance v1, LX/0vck;
+
+    invoke-direct {v1, v0, v3}, LX/0vck;-><init>(Ljava/lang/Object;I)V
+
+    iget-object v0, v0, LX/0pyc;->A0B:LX/14ze;
+
+    invoke-static {v0}, LX/001K;->A1a(LX/14ze;)Z
+
+    move-result v15
+
+    const/16 v14, 0x60
+
+    move-object v10, v2
+
+    move-object v13, v1
+
+    invoke-static/range {v8 .. v15}, LX/0TCJ;->A02(Lcom/facebook/litho/LithoView;LX/0TCJ;Ljava/lang/String;Lkotlin/jvm/functions/Function0;Lkotlin/jvm/functions/Function0;Lkotlin/jvm/functions/Function0;IZ)V
+
+    return v17
+
+    :pswitch_6
+    iget-object v2, v0, LX/0pyc;->A08:LX/0lAQ;
+
+    iget-object v2, v2, LX/0lAQ;->A0V:LX/14ze;
+
+    invoke-static {v2}, LX/14ze;->A03(LX/14ze;)LX/0TCJ;
+
+    move-result-object v19
+
+    move-object/from16 v18, v10
+
+    check-cast v18, Lcom/facebook/litho/LithoView;
+
+    iget-object v2, v0, LX/0pyc;->A06:LX/0jbX;
+
+    invoke-virtual {v2}, LX/0jbX;->A01()LX/0VkI;
+
+    invoke-static {v1}, LX/0ffi;->A00(Lcom/instagram/feed/media/Media;)LX/0IWf;
+
+    move-result-object v2
+
+    invoke-static {v2}, LX/001B;->A0i(LX/0bMz;)Ljava/lang/String;
+
+    move-result-object v5
+
+    const/16 v2, 0x8
+
+    new-instance v4, LX/0uab;
+
+    invoke-direct {v4, v2, v1, v3, v0}, LX/0uab;-><init>(ILjava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;)V
+
+    const/16 v2, 0x12
+
+    invoke-static {v1, v3, v0, v2}, LX/0pyc;->A03(Lcom/instagram/feed/media/Media;LX/0mln;LX/0pyc;I)LX/0vap;
+
+    move-result-object v7
+
+    const/16 v2, 0x1a
+
+    new-instance v3, LX/0uaC;
+
+    invoke-direct {v3, v2, v1, v0}, LX/0uaC;-><init>(ILjava/lang/Object;Ljava/lang/Object;)V
+
+    goto/16 :goto_2
+
+    :pswitch_7
+    sget-object v2, LX/0009;->A01:Ljava/lang/Integer;
+
+    new-instance v3, LX/0hf0;
+
+    invoke-direct {v3, v1, v2}, LX/0hf0;-><init>(Lcom/instagram/feed/media/Media;Ljava/lang/Integer;)V
+
+    iget-object v2, v0, LX/0pyc;->A08:LX/0lAQ;
+
+    iget-object v2, v2, LX/0lAQ;->A0M:LX/14ze;
+
+    invoke-static {v2}, LX/14ze;->A03(LX/14ze;)LX/0TCJ;
+
+    move-result-object v19
+
+    move-object/from16 v18, v10
+
+    check-cast v18, Lcom/facebook/litho/LithoView;
+
+    iget-object v1, v1, Lcom/instagram/feed/media/Media;->A09:LX/05Re;
+
+    iget-object v5, v1, LX/05Re;->AAg:Ljava/lang/String;
+
+    const/16 v1, 0x11
+
+    new-instance v4, LX/0ick;
+
+    invoke-direct {v4, v1, v3, v0}, LX/0ick;-><init>(ILjava/lang/Object;Ljava/lang/Object;)V
+
+    const/16 v1, 0x12
+
+    new-instance v7, LX/0ick;
+
+    invoke-direct {v7, v1, v3, v0}, LX/0ick;-><init>(ILjava/lang/Object;Ljava/lang/Object;)V
+
+    sget-object v3, LX/0uum;->A00:LX/0uum;
+
+    goto/16 :goto_2
+
+    :pswitch_8
+    iget-object v4, v0, LX/0pyc;->A08:LX/0lAQ;
+
+    iget-object v4, v4, LX/0lAQ;->A0B:LX/14ze;
+
+    invoke-static {v4}, LX/14ze;->A03(LX/14ze;)LX/0TCJ;
+
+    move-result-object v19
+
+    move-object/from16 v18, v10
+
+    check-cast v18, Lcom/facebook/litho/LithoView;
+
+    iget-object v4, v0, LX/0pyc;->A06:LX/0jbX;
+
+    iget-object v4, v4, LX/0jbX;->A0I:LX/14ze;
+
+    invoke-interface {v4}, LX/14ze;->getValue()Ljava/lang/Object;
+
+    const v5, -0x29b490f4
+
+    const-string v4, "itas-android"
+
+    invoke-static {v1, v4, v5, v2}, LX/0BRI;->A0k(Lcom/instagram/feed/media/Media;Ljava/lang/String;II)Ljava/lang/String;
+
+    move-result-object v5
+
+    const/16 v2, 0xa
+
+    invoke-static {v1, v3, v0, v2}, LX/0pyc;->A03(Lcom/instagram/feed/media/Media;LX/0mln;LX/0pyc;I)LX/0vap;
+
+    move-result-object v4
+
+    const/16 v8, 0x24
+
+    new-instance v7, LX/0vbA;
+
+    move-object v9, v10
+
+    move-object v10, v1
+
+    move-object v11, v3
+
+    move-object v12, v0
+
+    invoke-direct/range {v7 .. v12}, LX/0vbA;-><init>(ILjava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;)V
+
+    const/16 v2, 0x19
+
+    new-instance v3, LX/0uaC;
+
+    invoke-direct {v3, v2, v1, v0}, LX/0uaC;-><init>(ILjava/lang/Object;Ljava/lang/Object;)V
+
+    goto/16 :goto_2
+
+    :pswitch_9
+    iget-object v4, v0, LX/0pyc;->A08:LX/0lAQ;
+
+    iget-object v4, v4, LX/0lAQ;->A0F:LX/14ze;
+
+    invoke-static {v4}, LX/14ze;->A03(LX/14ze;)LX/0TCJ;
+
+    move-result-object v19
+
+    move-object/from16 v18, v10
+
+    check-cast v18, Lcom/facebook/litho/LithoView;
+
+    iget-object v4, v0, LX/0pyc;->A06:LX/0jbX;
+
+    iget-object v4, v4, LX/0jbX;->A0L:LX/14ze;
+
+    invoke-interface {v4}, LX/14ze;->getValue()Ljava/lang/Object;
+
+    const v5, 0x9f09ad5
+
+    const-string v4, "ig4a-instagram-schema"
+
+    invoke-static {v1, v4, v5, v2}, LX/0BRI;->A0k(Lcom/instagram/feed/media/Media;Ljava/lang/String;II)Ljava/lang/String;
+
+    move-result-object v5
+
+    const/16 v2, 0xc
+
+    invoke-static {v1, v3, v0, v2}, LX/0pyc;->A03(Lcom/instagram/feed/media/Media;LX/0mln;LX/0pyc;I)LX/0vap;
+
+    move-result-object v4
+
+    const/16 v8, 0x26
+
+    new-instance v7, LX/0vbA;
+
+    move-object v9, v10
+
+    move-object v10, v1
+
+    move-object v11, v3
+
+    move-object v12, v0
+
+    invoke-direct/range {v7 .. v12}, LX/0vbA;-><init>(ILjava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;)V
+
+    const/16 v2, 0xd
+
+    invoke-static {v1, v3, v0, v2}, LX/0pyc;->A03(Lcom/instagram/feed/media/Media;LX/0mln;LX/0pyc;I)LX/0vap;
+
+    move-result-object v3
+
+    goto/16 :goto_2
+
+    :pswitch_a
+    iget-object v2, v0, LX/0pyc;->A08:LX/0lAQ;
+
+    iget-object v2, v2, LX/0lAQ;->A06:LX/14ze;
+
+    invoke-static {v2}, LX/14ze;->A03(LX/14ze;)LX/0TCJ;
+
+    move-result-object v19
+
+    move-object/from16 v18, v10
+
+    check-cast v18, Lcom/facebook/litho/LithoView;
+
+    iget-object v2, v0, LX/0pyc;->A06:LX/0jbX;
+
+    iget-object v2, v2, LX/0jbX;->A0V:LX/14ze;
+
+    invoke-interface {v2}, LX/14ze;->getValue()Ljava/lang/Object;
+
+    invoke-static {v1}, LX/0fei;->A00(Lcom/instagram/feed/media/Media;)LX/0IVb;
+
+    move-result-object v2
+
+    invoke-static {v2}, LX/001B;->A0i(LX/0bMz;)Ljava/lang/String;
+
+    move-result-object v5
+
+    sget-object v4, LX/0urn;->A00:LX/0urn;
+
+    const/16 v2, 0x13
+
+    invoke-static {v1, v3, v0, v2}, LX/0pyc;->A03(Lcom/instagram/feed/media/Media;LX/0mln;LX/0pyc;I)LX/0vap;
+
+    move-result-object v7
+
+    sget-object v3, LX/0usm;->A00:LX/0usm;
+
+    goto/16 :goto_2
+
+    :pswitch_b
+    check-cast v10, Lcom/facebook/litho/LithoView;
+
+    invoke-direct {v0, v10, v6, v1, v3}, LX/0pyc;->A04(Lcom/facebook/litho/LithoView;LX/0Zry;Lcom/instagram/feed/media/Media;LX/0mln;)V
+
+    return v17
+
+    :pswitch_c
+    iget-object v4, v0, LX/0pyc;->A08:LX/0lAQ;
+
+    iget-object v4, v4, LX/0lAQ;->A07:LX/14ze;
+
+    invoke-static {v4}, LX/14ze;->A03(LX/14ze;)LX/0TCJ;
+
+    move-result-object v19
+
+    move-object/from16 v18, v10
+
+    check-cast v18, Lcom/facebook/litho/LithoView;
+
+    iget-object v4, v0, LX/0pyc;->A06:LX/0jbX;
+
+    iget-object v4, v4, LX/0jbX;->A0D:LX/14ze;
+
+    invoke-interface {v4}, LX/14ze;->getValue()Ljava/lang/Object;
+
+    const v5, -0x2ff4ad98    # -9.349734E9f
+
+    const-string v4, "ig4a-instagram-schema"
+
+    invoke-static {v1, v4, v5, v2}, LX/0BRI;->A0k(Lcom/instagram/feed/media/Media;Ljava/lang/String;II)Ljava/lang/String;
+
+    move-result-object v5
+
+    const/16 v2, 0x12
+
+    new-instance v4, LX/0vaZ;
+
+    invoke-direct {v4, v2, v0, v3}, LX/0vaZ;-><init>(ILjava/lang/Object;Ljava/lang/Object;)V
+
+    const/16 v2, 0x9
+
+    new-instance v7, LX/0uab;
+
+    invoke-direct {v7, v2, v1, v3, v0}, LX/0uab;-><init>(ILjava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;)V
+
+    sget-object v3, LX/0usn;->A00:LX/0usn;
+
+    goto :goto_2
+
+    :pswitch_d
+    iget-object v4, v0, LX/0pyc;->A08:LX/0lAQ;
+
+    iget-object v4, v4, LX/0lAQ;->A07:LX/14ze;
+
+    invoke-static {v4}, LX/14ze;->A03(LX/14ze;)LX/0TCJ;
+
+    move-result-object v19
+
+    move-object/from16 v18, v10
+
+    check-cast v18, Lcom/facebook/litho/LithoView;
+
+    iget-object v4, v0, LX/0pyc;->A06:LX/0jbX;
+
+    iget-object v4, v4, LX/0jbX;->A0E:LX/14ze;
+
+    invoke-interface {v4}, LX/14ze;->getValue()Ljava/lang/Object;
+
+    const v5, 0x32e55bf
+
+    const-string v4, "ig4a-instagram-schema"
+
+    invoke-static {v1, v4, v5, v2}, LX/0BRI;->A0k(Lcom/instagram/feed/media/Media;Ljava/lang/String;II)Ljava/lang/String;
+
+    move-result-object v5
+
+    const/16 v2, 0x13
+
+    new-instance v4, LX/0vaZ;
+
+    invoke-direct {v4, v2, v0, v3}, LX/0vaZ;-><init>(ILjava/lang/Object;Ljava/lang/Object;)V
+
+    const/16 v2, 0xa
+
+    new-instance v7, LX/0uab;
+
+    invoke-direct {v7, v2, v1, v3, v0}, LX/0uab;-><init>(ILjava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;)V
+
+    sget-object v3, LX/0utm;->A00:LX/0utm;
+
+    goto :goto_2
+
+    :pswitch_e
+    iget-object v3, v0, LX/0pyc;->A08:LX/0lAQ;
+
+    iget-object v3, v3, LX/0lAQ;->A09:LX/14ze;
+
+    invoke-static {v3}, LX/14ze;->A03(LX/14ze;)LX/0TCJ;
+
+    move-result-object v19
+
+    move-object/from16 v18, v10
+
+    check-cast v18, Lcom/facebook/litho/LithoView;
+
+    iget-object v3, v0, LX/0pyc;->A06:LX/0jbX;
+
+    iget-object v3, v3, LX/0jbX;->A0F:LX/14ze;
+
+    invoke-interface {v3}, LX/14ze;->getValue()Ljava/lang/Object;
+
+    const v4, 0x36688680
+
+    const-string v3, "ig4a-instagram-schema"
+
+    invoke-static {v1, v3, v4, v2}, LX/0BRI;->A0k(Lcom/instagram/feed/media/Media;Ljava/lang/String;II)Ljava/lang/String;
+
+    move-result-object v5
+
+    const/16 v2, 0x2e
+
+    new-instance v4, LX/0989;
+
+    invoke-direct {v4, v0, v2}, LX/0989;-><init>(Ljava/lang/Object;I)V
+
+    const/4 v2, 0x7
+
+    new-instance v7, LX/0WA0;
+
+    invoke-direct {v7, v2, v1, v0}, LX/0WA0;-><init>(ILjava/lang/Object;Ljava/lang/Object;)V
+
+    sget-object v3, LX/0utn;->A00:LX/0utn;
+
+    goto :goto_2
+
+    :pswitch_f
+    iget-object v2, v0, LX/0pyc;->A08:LX/0lAQ;
+
+    iget-object v2, v2, LX/0lAQ;->A0H:LX/14ze;
+
+    invoke-static {v2}, LX/14ze;->A03(LX/14ze;)LX/0TCJ;
+
+    move-result-object v19
+
+    move-object/from16 v18, v10
+
+    check-cast v18, Lcom/facebook/litho/LithoView;
+
+    iget-object v2, v1, Lcom/instagram/feed/media/Media;->A09:LX/05Re;
+
+    iget-object v5, v2, LX/05Re;->AAg:Ljava/lang/String;
+
+    const/16 v2, 0x16
+
+    new-instance v4, LX/0vaZ;
+
+    invoke-direct {v4, v2, v0, v1}, LX/0vaZ;-><init>(ILjava/lang/Object;Ljava/lang/Object;)V
+
+    const/16 v2, 0xe
+
+    new-instance v7, LX/0vhn;
+
+    invoke-direct {v7, v1, v3, v0, v2}, LX/0vhn;-><init>(Lcom/instagram/feed/media/Media;LX/0mln;LX/0pyc;I)V
+
+    sget-object v3, LX/0uun;->A00:LX/0uun;
+
+    :goto_2
+    check-cast v3, Lkotlin/jvm/functions/Function0;
+
+    move-object/from16 v20, v5
+
+    move-object/from16 v21, v4
+
+    move-object/from16 v22, v7
+
+    move-object/from16 v23, v3
+
+    invoke-static/range {v18 .. v23}, LX/0TCJ;->A01(Lcom/facebook/litho/LithoView;LX/0TCJ;Ljava/lang/String;Lkotlin/jvm/functions/Function0;Lkotlin/jvm/functions/Function0;Lkotlin/jvm/functions/Function0;)V
+
+    return v17
+
+    :cond_3
+    invoke-static {v1}, LX/0clx;->A00(Lcom/instagram/feed/media/Media;)V
+
+    const/4 v5, 0x0
+
+    :try_start_0
+    invoke-virtual {v6}, Ljava/lang/Enum;->ordinal()I
+
+    move-result v7
+
+    packed-switch v7, :pswitch_data_1
+
+    :pswitch_10
+    goto/16 :goto_4
+
+    :pswitch_11
+    iget v6, v3, LX/0mln;->A0E:I
+
+    if-eqz v6, :cond_4
+
+    iget-object v6, v0, LX/0pyc;->A06:LX/0jbX;
+
+    invoke-virtual {v6}, LX/0jbX;->A00()LX/0Vk2;
+
+    move-result-object v8
+
+    sget-object v6, LX/0009;->A01:Ljava/lang/Integer;
+
+    new-instance v7, LX/0hf0;
+
+    invoke-direct {v7, v1, v6}, LX/0hf0;-><init>(Lcom/instagram/feed/media/Media;Ljava/lang/Integer;)V
+
+    invoke-static {v10}, LX/0019;->A09(Landroid/view/View;)Landroid/content/Context;
+
+    move-result-object v6
+
+    invoke-virtual {v8, v6, v7}, LX/0Vk2;->A02(Landroid/content/Context;LX/0hf0;)LX/0Rog;
+
+    move-result-object v6
+
+    iget v7, v6, LX/0Rog;->A00:I
+
+    :goto_3
+    iget-object v6, v0, LX/0pyc;->A08:LX/0lAQ;
+
+    iget-object v6, v6, LX/0lAQ;->A0E:LX/14ze;
+
+    invoke-interface {v6}, LX/14ze;->getValue()Ljava/lang/Object;
+
+    move-result-object v19
+
+    check-cast v19, LX/0ZDF;
+
+    move-object/from16 v18, v10
+
+    check-cast v18, Lcom/facebook/litho/LithoView;
+
+    iget-object v6, v0, LX/0pyc;->A06:LX/0jbX;
+
+    iget-object v6, v6, LX/0jbX;->A0K:LX/14ze;
+
+    invoke-interface {v6}, LX/14ze;->getValue()Ljava/lang/Object;
+
+    const v8, -0x366ceb3
+
+    const-string v6, "itas-android"
+
+    invoke-static {v1, v6, v8, v2}, LX/0BRI;->A0k(Lcom/instagram/feed/media/Media;Ljava/lang/String;II)Ljava/lang/String;
+
+    move-result-object v20
+
+    const/4 v2, 0x7
+
+    new-instance v6, LX/0uab;
+
+    invoke-direct {v6, v2, v1, v3, v0}, LX/0uab;-><init>(ILjava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;)V
+
+    const/16 v13, 0x1c
+
+    new-instance v11, LX/0vbj;
+
+    move v12, v7
+
+    move-object v14, v10
+
+    move-object v15, v3
+
+    move-object/from16 v16, v0
+
+    move-object/from16 v17, v1
+
+    invoke-direct/range {v11 .. v17}, LX/0vbj;-><init>(IILjava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;)V
+
+    const/16 v2, 0xe
+
+    invoke-static {v1, v3, v0, v2}, LX/0pyc;->A03(Lcom/instagram/feed/media/Media;LX/0mln;LX/0pyc;I)LX/0vap;
+
+    move-result-object v23
+
+    move-object/from16 v22, v11
+
+    move-object/from16 v21, v6
+
+    invoke-static/range {v18 .. v23}, LX/0TCJ;->A01(Lcom/facebook/litho/LithoView;LX/0TCJ;Ljava/lang/String;Lkotlin/jvm/functions/Function0;Lkotlin/jvm/functions/Function0;Lkotlin/jvm/functions/Function0;)V
+
+    goto/16 :goto_5
+
+    :cond_4
+    const/4 v7, 0x0
+
+    goto :goto_3
+
+    :pswitch_12
+    iget-object v2, v0, LX/0pyc;->A08:LX/0lAQ;
+
+    iget-object v2, v2, LX/0lAQ;->A0Q:LX/14ze;
+
+    invoke-interface {v2}, LX/14ze;->getValue()Ljava/lang/Object;
+
+    move-result-object v11
+
+    check-cast v11, LX/0ZDc;
+
+    check-cast v10, Lcom/facebook/litho/LithoView;
+
+    iget-object v2, v0, LX/0pyc;->A06:LX/0jbX;
+
+    invoke-virtual {v2}, LX/0jbX;->A02()LX/0lmM;
+
+    invoke-static {v1}, LX/0fnk;->A00(Lcom/instagram/feed/media/Media;)LX/0JDH;
+
+    move-result-object v2
+
+    invoke-static {v2}, LX/001B;->A0i(LX/0bMz;)Ljava/lang/String;
+
+    move-result-object v12
+
+    const/16 v2, 0x15
+
+    invoke-static {v1, v3, v0, v2}, LX/0pyc;->A03(Lcom/instagram/feed/media/Media;LX/0mln;LX/0pyc;I)LX/0vap;
+
+    move-result-object v13
+
+    const/16 v2, 0x16
+
+    invoke-static {v1, v3, v0, v2}, LX/0pyc;->A03(Lcom/instagram/feed/media/Media;LX/0mln;LX/0pyc;I)LX/0vap;
+
+    move-result-object v14
+
+    const/16 v1, 0x22
+
+    new-instance v15, LX/0vck;
+
+    invoke-direct {v15, v0, v1}, LX/0vck;-><init>(Ljava/lang/Object;I)V
+
+    iget-object v0, v0, LX/0pyc;->A0B:LX/14ze;
+
+    invoke-static {v0}, LX/001K;->A1a(LX/14ze;)Z
+
+    move-result v17
+
+    const/16 v16, 0x60
+
+    invoke-static/range {v10 .. v17}, LX/0TCJ;->A02(Lcom/facebook/litho/LithoView;LX/0TCJ;Ljava/lang/String;Lkotlin/jvm/functions/Function0;Lkotlin/jvm/functions/Function0;Lkotlin/jvm/functions/Function0;IZ)V
+
+    goto/16 :goto_5
+
+    :pswitch_13
+    iget-object v6, v0, LX/0pyc;->A08:LX/0lAQ;
+
+    iget-object v6, v6, LX/0lAQ;->A0D:LX/14ze;
+
+    invoke-interface {v6}, LX/14ze;->getValue()Ljava/lang/Object;
+
+    move-result-object v11
+
+    check-cast v11, LX/0ZDV;
+
+    check-cast v10, Lcom/facebook/litho/LithoView;
+
+    iget-object v6, v0, LX/0pyc;->A06:LX/0jbX;
+
+    iget-object v6, v6, LX/0jbX;->A0J:LX/14ze;
+
+    invoke-interface {v6}, LX/14ze;->getValue()Ljava/lang/Object;
+
+    const v7, 0x38756f65
+
+    const-string v6, "itas-android"
+
+    invoke-static {v1, v6, v7, v2}, LX/0BRI;->A0k(Lcom/instagram/feed/media/Media;Ljava/lang/String;II)Ljava/lang/String;
+
+    move-result-object v12
+
+    const/16 v2, 0xf
+
+    invoke-static {v1, v3, v0, v2}, LX/0pyc;->A03(Lcom/instagram/feed/media/Media;LX/0mln;LX/0pyc;I)LX/0vap;
+
+    move-result-object v13
+
+    const/16 v2, 0x10
+
+    invoke-static {v1, v3, v0, v2}, LX/0pyc;->A03(Lcom/instagram/feed/media/Media;LX/0mln;LX/0pyc;I)LX/0vap;
+
+    move-result-object v14
+
+    const/16 v2, 0x11
+
+    invoke-static {v1, v3, v0, v2}, LX/0pyc;->A03(Lcom/instagram/feed/media/Media;LX/0mln;LX/0pyc;I)LX/0vap;
+
+    move-result-object v15
+
+    const/16 v16, 0x160
+
+    invoke-static/range {v10 .. v17}, LX/0TCJ;->A02(Lcom/facebook/litho/LithoView;LX/0TCJ;Ljava/lang/String;Lkotlin/jvm/functions/Function0;Lkotlin/jvm/functions/Function0;Lkotlin/jvm/functions/Function0;IZ)V
+
+    goto/16 :goto_5
+
+    :pswitch_14
+    iget-object v6, v0, LX/0pyc;->A08:LX/0lAQ;
+
+    iget-object v6, v6, LX/0lAQ;->A0J:LX/14ze;
+
+    invoke-interface {v6}, LX/14ze;->getValue()Ljava/lang/Object;
+
+    move-result-object v12
+
+    check-cast v12, LX/0ZD8;
+
+    move-object v11, v10
+
+    check-cast v11, Lcom/facebook/litho/LithoView;
+
+    iget-object v6, v0, LX/0pyc;->A06:LX/0jbX;
+
+    iget-object v6, v6, LX/0jbX;->A0S:LX/14ze;
+
+    invoke-interface {v6}, LX/14ze;->getValue()Ljava/lang/Object;
+
+    const v7, 0x20565ee1
+
+    const-string v6, "itas-android"
+
+    invoke-static {v1, v6, v7, v2}, LX/0BRI;->A0k(Lcom/instagram/feed/media/Media;Ljava/lang/String;II)Ljava/lang/String;
+
+    move-result-object v13
+
+    const/16 v2, 0xb
+
+    invoke-static {v1, v3, v0, v2}, LX/0pyc;->A03(Lcom/instagram/feed/media/Media;LX/0mln;LX/0pyc;I)LX/0vap;
+
+    move-result-object v14
+
+    const/16 v16, 0x25
+
+    new-instance v15, LX/0vbA;
+
+    move-object/from16 v17, v10
+
+    move-object/from16 v18, v1
+
+    move-object/from16 v19, v3
+
+    move-object/from16 v20, v0
+
+    invoke-direct/range {v15 .. v20}, LX/0vbA;-><init>(ILjava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;)V
+
+    const/16 v2, 0x21
+
+    new-instance v1, LX/0vck;
+
+    invoke-direct {v1, v0, v2}, LX/0vck;-><init>(Ljava/lang/Object;I)V
+
+    iget-object v0, v0, LX/0pyc;->A0B:LX/14ze;
+
+    invoke-static {v0}, LX/001K;->A1a(LX/14ze;)Z
+
+    move-result v18
+
+    const/16 v17, 0x60
+
+    move-object/from16 v16, v1
+
+    invoke-static/range {v11 .. v18}, LX/0TCJ;->A02(Lcom/facebook/litho/LithoView;LX/0TCJ;Ljava/lang/String;Lkotlin/jvm/functions/Function0;Lkotlin/jvm/functions/Function0;Lkotlin/jvm/functions/Function0;IZ)V
+
+    goto/16 :goto_5
+
+    :pswitch_15
+    iget-object v2, v0, LX/0pyc;->A08:LX/0lAQ;
+
+    iget-object v2, v2, LX/0lAQ;->A0R:LX/14ze;
+
+    invoke-interface {v2}, LX/14ze;->getValue()Ljava/lang/Object;
+
+    move-result-object v12
+
+    check-cast v12, LX/0ZD5;
+
+    move-object v11, v10
+
+    check-cast v11, Lcom/facebook/litho/LithoView;
+
+    iget-object v2, v1, Lcom/instagram/feed/media/Media;->A09:LX/05Re;
+
+    iget-object v13, v2, LX/05Re;->AAg:Ljava/lang/String;
+
+    const/16 v2, 0x17
+
+    invoke-static {v1, v3, v0, v2}, LX/0pyc;->A03(Lcom/instagram/feed/media/Media;LX/0mln;LX/0pyc;I)LX/0vap;
+
+    move-result-object v14
+
+    const/16 v16, 0x27
+
+    new-instance v15, LX/0vbA;
+
+    move-object/from16 v17, v10
+
+    move-object/from16 v18, v1
+
+    move-object/from16 v19, v3
+
+    move-object/from16 v20, v0
+
+    invoke-direct/range {v15 .. v20}, LX/0vbA;-><init>(ILjava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;)V
+
+    const/16 v2, 0x23
+
+    new-instance v1, LX/0vck;
+
+    invoke-direct {v1, v0, v2}, LX/0vck;-><init>(Ljava/lang/Object;I)V
+
+    iget-object v0, v0, LX/0pyc;->A0B:LX/14ze;
+
+    invoke-static {v0}, LX/001K;->A1a(LX/14ze;)Z
+
+    move-result v18
+
+    const/16 v17, 0x60
+
+    move-object/from16 v16, v1
+
+    invoke-static/range {v11 .. v18}, LX/0TCJ;->A02(Lcom/facebook/litho/LithoView;LX/0TCJ;Ljava/lang/String;Lkotlin/jvm/functions/Function0;Lkotlin/jvm/functions/Function0;Lkotlin/jvm/functions/Function0;IZ)V
+
+    goto/16 :goto_5
+
+    :pswitch_16
+    iget-object v2, v0, LX/0pyc;->A08:LX/0lAQ;
+
+    iget-object v2, v2, LX/0lAQ;->A0V:LX/14ze;
+
+    invoke-interface {v2}, LX/14ze;->getValue()Ljava/lang/Object;
+
+    move-result-object v11
+
+    check-cast v11, LX/0ZDY;
+
+    check-cast v10, Lcom/facebook/litho/LithoView;
+
+    iget-object v2, v0, LX/0pyc;->A06:LX/0jbX;
+
+    invoke-virtual {v2}, LX/0jbX;->A01()LX/0VkI;
+
+    invoke-static {v1}, LX/0ffi;->A00(Lcom/instagram/feed/media/Media;)LX/0IWf;
+
+    move-result-object v2
+
+    invoke-static {v2}, LX/001B;->A0i(LX/0bMz;)Ljava/lang/String;
+
+    move-result-object v12
+
+    const/16 v2, 0x8
+
+    new-instance v13, LX/0uab;
+
+    invoke-direct {v13, v2, v1, v3, v0}, LX/0uab;-><init>(ILjava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;)V
+
+    const/16 v2, 0x12
+
+    invoke-static {v1, v3, v0, v2}, LX/0pyc;->A03(Lcom/instagram/feed/media/Media;LX/0mln;LX/0pyc;I)LX/0vap;
+
+    move-result-object v14
+
+    const/16 v2, 0x1a
+
+    new-instance v15, LX/0uaC;
+
+    invoke-direct {v15, v2, v1, v0}, LX/0uaC;-><init>(ILjava/lang/Object;Ljava/lang/Object;)V
+
+    invoke-static/range {v10 .. v15}, LX/0TCJ;->A01(Lcom/facebook/litho/LithoView;LX/0TCJ;Ljava/lang/String;Lkotlin/jvm/functions/Function0;Lkotlin/jvm/functions/Function0;Lkotlin/jvm/functions/Function0;)V
+
+    goto/16 :goto_5
+
+    :pswitch_17
+    iget-object v6, v0, LX/0pyc;->A08:LX/0lAQ;
+
+    iget-object v6, v6, LX/0lAQ;->A0B:LX/14ze;
+
+    invoke-interface {v6}, LX/14ze;->getValue()Ljava/lang/Object;
+
+    move-result-object v18
+
+    check-cast v18, LX/0ZDU;
+
+    move-object/from16 v17, v10
+
+    check-cast v17, Lcom/facebook/litho/LithoView;
+
+    iget-object v6, v0, LX/0pyc;->A06:LX/0jbX;
+
+    iget-object v6, v6, LX/0jbX;->A0I:LX/14ze;
+
+    invoke-interface {v6}, LX/14ze;->getValue()Ljava/lang/Object;
+
+    const v7, -0x29b490f4
+
+    const-string v6, "itas-android"
+
+    invoke-static {v1, v6, v7, v2}, LX/0BRI;->A0k(Lcom/instagram/feed/media/Media;Ljava/lang/String;II)Ljava/lang/String;
+
+    move-result-object v19
+
+    const/16 v2, 0xa
+
+    invoke-static {v1, v3, v0, v2}, LX/0pyc;->A03(Lcom/instagram/feed/media/Media;LX/0mln;LX/0pyc;I)LX/0vap;
+
+    move-result-object v20
+
+    const/16 v12, 0x24
+
+    new-instance v11, LX/0vbA;
+
+    move-object v13, v10
+
+    move-object v14, v1
+
+    move-object v15, v3
+
+    move-object/from16 v16, v0
+
+    invoke-direct/range {v11 .. v16}, LX/0vbA;-><init>(ILjava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;)V
+
+    const/16 v3, 0x19
+
+    new-instance v2, LX/0uaC;
+
+    invoke-direct {v2, v3, v1, v0}, LX/0uaC;-><init>(ILjava/lang/Object;Ljava/lang/Object;)V
+
+    move-object/from16 v21, v11
+
+    move-object/from16 v22, v2
+
+    invoke-static/range {v17 .. v22}, LX/0TCJ;->A01(Lcom/facebook/litho/LithoView;LX/0TCJ;Ljava/lang/String;Lkotlin/jvm/functions/Function0;Lkotlin/jvm/functions/Function0;Lkotlin/jvm/functions/Function0;)V
+
+    goto/16 :goto_5
+
+    :pswitch_18
+    iget-object v6, v0, LX/0pyc;->A08:LX/0lAQ;
+
+    iget-object v6, v6, LX/0lAQ;->A0F:LX/14ze;
+
+    invoke-interface {v6}, LX/14ze;->getValue()Ljava/lang/Object;
+
+    move-result-object v18
+
+    check-cast v18, LX/0ZD7;
+
+    move-object/from16 v17, v10
+
+    check-cast v17, Lcom/facebook/litho/LithoView;
+
+    iget-object v6, v0, LX/0pyc;->A06:LX/0jbX;
+
+    iget-object v6, v6, LX/0jbX;->A0L:LX/14ze;
+
+    invoke-interface {v6}, LX/14ze;->getValue()Ljava/lang/Object;
+
+    const v7, 0x9f09ad5
+
+    const-string v6, "ig4a-instagram-schema"
+
+    invoke-static {v1, v6, v7, v2}, LX/0BRI;->A0k(Lcom/instagram/feed/media/Media;Ljava/lang/String;II)Ljava/lang/String;
+
+    move-result-object v19
+
+    const/16 v2, 0xc
+
+    invoke-static {v1, v3, v0, v2}, LX/0pyc;->A03(Lcom/instagram/feed/media/Media;LX/0mln;LX/0pyc;I)LX/0vap;
+
+    move-result-object v20
+
+    const/16 v12, 0x26
+
+    new-instance v11, LX/0vbA;
+
+    move-object v13, v10
+
+    move-object v14, v1
+
+    move-object v15, v3
+
+    move-object/from16 v16, v0
+
+    invoke-direct/range {v11 .. v16}, LX/0vbA;-><init>(ILjava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;)V
+
+    const/16 v2, 0xd
+
+    invoke-static {v1, v3, v0, v2}, LX/0pyc;->A03(Lcom/instagram/feed/media/Media;LX/0mln;LX/0pyc;I)LX/0vap;
+
+    move-result-object v22
+
+    move-object/from16 v21, v11
+
+    invoke-static/range {v17 .. v22}, LX/0TCJ;->A01(Lcom/facebook/litho/LithoView;LX/0TCJ;Ljava/lang/String;Lkotlin/jvm/functions/Function0;Lkotlin/jvm/functions/Function0;Lkotlin/jvm/functions/Function0;)V
+
+    goto/16 :goto_5
+
+    :pswitch_19
+    iget-object v2, v0, LX/0pyc;->A08:LX/0lAQ;
+
+    iget-object v2, v2, LX/0lAQ;->A06:LX/14ze;
+
+    invoke-interface {v2}, LX/14ze;->getValue()Ljava/lang/Object;
+
+    move-result-object v11
+
+    check-cast v11, LX/0ZD4;
+
+    check-cast v10, Lcom/facebook/litho/LithoView;
+
+    iget-object v2, v0, LX/0pyc;->A06:LX/0jbX;
+
+    iget-object v2, v2, LX/0jbX;->A0V:LX/14ze;
+
+    invoke-interface {v2}, LX/14ze;->getValue()Ljava/lang/Object;
+
+    invoke-static {v1}, LX/0fei;->A00(Lcom/instagram/feed/media/Media;)LX/0IVb;
+
+    move-result-object v2
+
+    invoke-static {v2}, LX/001B;->A0i(LX/0bMz;)Ljava/lang/String;
+
+    move-result-object v12
+
+    sget-object v13, LX/0urn;->A00:LX/0urn;
+
+    const/16 v2, 0x13
+
+    invoke-static {v1, v3, v0, v2}, LX/0pyc;->A03(Lcom/instagram/feed/media/Media;LX/0mln;LX/0pyc;I)LX/0vap;
+
+    move-result-object v14
+
+    sget-object v15, LX/0usm;->A00:LX/0usm;
+
+    invoke-static/range {v10 .. v15}, LX/0TCJ;->A01(Lcom/facebook/litho/LithoView;LX/0TCJ;Ljava/lang/String;Lkotlin/jvm/functions/Function0;Lkotlin/jvm/functions/Function0;Lkotlin/jvm/functions/Function0;)V
+
+    goto/16 :goto_5
+
+    :pswitch_1a
+    check-cast v10, Lcom/facebook/litho/LithoView;
+
+    invoke-direct {v0, v10, v6, v1, v3}, LX/0pyc;->A04(Lcom/facebook/litho/LithoView;LX/0Zry;Lcom/instagram/feed/media/Media;LX/0mln;)V
+
+    goto/16 :goto_5
+
+    :pswitch_1b
+    iget-object v6, v0, LX/0pyc;->A08:LX/0lAQ;
+
+    invoke-static {v6}, LX/0lAQ;->A00(LX/0lAQ;)LX/0ZD1;
+
+    move-result-object v11
+
+    check-cast v10, Lcom/facebook/litho/LithoView;
+
+    iget-object v6, v0, LX/0pyc;->A06:LX/0jbX;
+
+    iget-object v6, v6, LX/0jbX;->A0D:LX/14ze;
+
+    invoke-interface {v6}, LX/14ze;->getValue()Ljava/lang/Object;
+
+    const v7, -0x2ff4ad98    # -9.349734E9f
+
+    const-string v6, "ig4a-instagram-schema"
+
+    invoke-static {v1, v6, v7, v2}, LX/0BRI;->A0k(Lcom/instagram/feed/media/Media;Ljava/lang/String;II)Ljava/lang/String;
+
+    move-result-object v12
+
+    const/16 v2, 0x12
+
+    new-instance v13, LX/0vaZ;
+
+    invoke-direct {v13, v2, v0, v3}, LX/0vaZ;-><init>(ILjava/lang/Object;Ljava/lang/Object;)V
+
+    const/16 v2, 0x9
+
+    new-instance v14, LX/0uab;
+
+    invoke-direct {v14, v2, v1, v3, v0}, LX/0uab;-><init>(ILjava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;)V
+
+    sget-object v15, LX/0usn;->A00:LX/0usn;
+
+    invoke-static/range {v10 .. v15}, LX/0TCJ;->A01(Lcom/facebook/litho/LithoView;LX/0TCJ;Ljava/lang/String;Lkotlin/jvm/functions/Function0;Lkotlin/jvm/functions/Function0;Lkotlin/jvm/functions/Function0;)V
+
+    goto/16 :goto_5
+
+    :pswitch_1c
+    iget-object v6, v0, LX/0pyc;->A08:LX/0lAQ;
+
+    invoke-static {v6}, LX/0lAQ;->A00(LX/0lAQ;)LX/0ZD1;
+
+    move-result-object v11
+
+    check-cast v10, Lcom/facebook/litho/LithoView;
+
+    iget-object v6, v0, LX/0pyc;->A06:LX/0jbX;
+
+    iget-object v6, v6, LX/0jbX;->A0E:LX/14ze;
+
+    invoke-interface {v6}, LX/14ze;->getValue()Ljava/lang/Object;
+
+    const v7, 0x32e55bf
+
+    const-string v6, "ig4a-instagram-schema"
+
+    invoke-static {v1, v6, v7, v2}, LX/0BRI;->A0k(Lcom/instagram/feed/media/Media;Ljava/lang/String;II)Ljava/lang/String;
+
+    move-result-object v12
+
+    const/16 v2, 0x13
+
+    new-instance v13, LX/0vaZ;
+
+    invoke-direct {v13, v2, v0, v3}, LX/0vaZ;-><init>(ILjava/lang/Object;Ljava/lang/Object;)V
+
+    const/16 v2, 0xa
+
+    new-instance v14, LX/0uab;
+
+    invoke-direct {v14, v2, v1, v3, v0}, LX/0uab;-><init>(ILjava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;)V
+
+    sget-object v15, LX/0utm;->A00:LX/0utm;
+
+    invoke-static/range {v10 .. v15}, LX/0TCJ;->A01(Lcom/facebook/litho/LithoView;LX/0TCJ;Ljava/lang/String;Lkotlin/jvm/functions/Function0;Lkotlin/jvm/functions/Function0;Lkotlin/jvm/functions/Function0;)V
+
+    goto/16 :goto_5
+
+    :pswitch_1d
+    iget-object v3, v0, LX/0pyc;->A08:LX/0lAQ;
+
+    iget-object v3, v3, LX/0lAQ;->A09:LX/14ze;
+
+    invoke-interface {v3}, LX/14ze;->getValue()Ljava/lang/Object;
+
+    move-result-object v11
+
+    check-cast v11, LX/0ZD2;
+
+    check-cast v10, Lcom/facebook/litho/LithoView;
+
+    iget-object v3, v0, LX/0pyc;->A06:LX/0jbX;
+
+    iget-object v3, v3, LX/0jbX;->A0F:LX/14ze;
+
+    invoke-interface {v3}, LX/14ze;->getValue()Ljava/lang/Object;
+
+    const v6, 0x36688680
+
+    const-string v3, "ig4a-instagram-schema"
+
+    invoke-static {v1, v3, v6, v2}, LX/0BRI;->A0k(Lcom/instagram/feed/media/Media;Ljava/lang/String;II)Ljava/lang/String;
+
+    move-result-object v12
+
+    const/16 v2, 0x2e
+
+    new-instance v13, LX/0989;
+
+    invoke-direct {v13, v0, v2}, LX/0989;-><init>(Ljava/lang/Object;I)V
+
+    const/4 v2, 0x7
+
+    new-instance v14, LX/0WA0;
+
+    invoke-direct {v14, v2, v1, v0}, LX/0WA0;-><init>(ILjava/lang/Object;Ljava/lang/Object;)V
+
+    sget-object v15, LX/0utn;->A00:LX/0utn;
+
+    invoke-static/range {v10 .. v15}, LX/0TCJ;->A01(Lcom/facebook/litho/LithoView;LX/0TCJ;Ljava/lang/String;Lkotlin/jvm/functions/Function0;Lkotlin/jvm/functions/Function0;Lkotlin/jvm/functions/Function0;)V
+
+    goto :goto_5
+
+    :pswitch_1e
+    iget-object v2, v0, LX/0pyc;->A08:LX/0lAQ;
+
+    iget-object v2, v2, LX/0lAQ;->A0H:LX/14ze;
+
+    invoke-interface {v2}, LX/14ze;->getValue()Ljava/lang/Object;
+
+    move-result-object v11
+
+    check-cast v11, LX/0ZD3;
+
+    check-cast v10, Lcom/facebook/litho/LithoView;
+
+    iget-object v2, v1, Lcom/instagram/feed/media/Media;->A09:LX/05Re;
+
+    iget-object v12, v2, LX/05Re;->AAg:Ljava/lang/String;
+
+    const/16 v2, 0x16
+
+    new-instance v13, LX/0vaZ;
+
+    invoke-direct {v13, v2, v0, v1}, LX/0vaZ;-><init>(ILjava/lang/Object;Ljava/lang/Object;)V
+
+    const/16 v2, 0xe
+
+    new-instance v14, LX/0vhn;
+
+    invoke-direct {v14, v1, v3, v0, v2}, LX/0vhn;-><init>(Lcom/instagram/feed/media/Media;LX/0mln;LX/0pyc;I)V
+
+    sget-object v15, LX/0uun;->A00:LX/0uun;
+
+    invoke-static/range {v10 .. v15}, LX/0TCJ;->A01(Lcom/facebook/litho/LithoView;LX/0TCJ;Ljava/lang/String;Lkotlin/jvm/functions/Function0;Lkotlin/jvm/functions/Function0;Lkotlin/jvm/functions/Function0;)V
+
+    goto :goto_5
+
+    :pswitch_1f
+    sget-object v2, LX/0009;->A01:Ljava/lang/Integer;
+
+    new-instance v3, LX/0hf0;
+
+    invoke-direct {v3, v1, v2}, LX/0hf0;-><init>(Lcom/instagram/feed/media/Media;Ljava/lang/Integer;)V
+
+    iget-object v2, v0, LX/0pyc;->A08:LX/0lAQ;
+
+    iget-object v2, v2, LX/0lAQ;->A0M:LX/14ze;
+
+    invoke-interface {v2}, LX/14ze;->getValue()Ljava/lang/Object;
+
+    move-result-object v11
+
+    check-cast v11, LX/0ZD0;
+
+    check-cast v10, Lcom/facebook/litho/LithoView;
+
+    iget-object v1, v1, Lcom/instagram/feed/media/Media;->A09:LX/05Re;
+
+    iget-object v12, v1, LX/05Re;->AAg:Ljava/lang/String;
+
+    const/16 v1, 0x11
+
+    new-instance v13, LX/0ick;
+
+    invoke-direct {v13, v1, v3, v0}, LX/0ick;-><init>(ILjava/lang/Object;Ljava/lang/Object;)V
+
+    const/16 v1, 0x12
+
+    new-instance v14, LX/0ick;
+
+    invoke-direct {v14, v1, v3, v0}, LX/0ick;-><init>(ILjava/lang/Object;Ljava/lang/Object;)V
+
+    sget-object v15, LX/0uum;->A00:LX/0uum;
+
+    invoke-static/range {v10 .. v15}, LX/0TCJ;->A01(Lcom/facebook/litho/LithoView;LX/0TCJ;Ljava/lang/String;Lkotlin/jvm/functions/Function0;Lkotlin/jvm/functions/Function0;Lkotlin/jvm/functions/Function0;)V
+
+    goto :goto_5
+
+    :goto_4
+    if-eq v7, v9, :cond_5
+
+    const/4 v9, 0x0
+    :try_end_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+
+    :goto_5
+    iget-object v0, v4, LX/0TCJ;->A08:Ljava/lang/ThreadLocal;
+
+    invoke-virtual {v0, v5}, Ljava/lang/ThreadLocal;->set(Ljava/lang/Object;)V
+
+    return v9
+
+    :cond_5
+    :try_start_1
+    iget-object v6, v0, LX/0pyc;->A08:LX/0lAQ;
+
+    iget-object v6, v6, LX/0lAQ;->A0O:LX/14ze;
+
+    invoke-interface {v6}, LX/14ze;->getValue()Ljava/lang/Object;
+
+    move-result-object v11
+
+    check-cast v11, LX/0R7K;
+
+    check-cast v10, Lcom/facebook/litho/LithoView;
+
+    iget-object v6, v0, LX/0pyc;->A06:LX/0jbX;
+
+    iget-object v6, v6, LX/0jbX;->A0C:LX/14ze;
+
+    invoke-interface {v6}, LX/14ze;->getValue()Ljava/lang/Object;
+
+    const v7, -0x27ac1ae5
+
+    const-string v6, "ig4a-instagram-schema"
+
+    invoke-static {v1, v6, v7, v2}, LX/0BRI;->A0k(Lcom/instagram/feed/media/Media;Ljava/lang/String;II)Ljava/lang/String;
+
+    move-result-object v12
+
+    const/16 v2, 0x14
+
+    new-instance v13, LX/0vaZ;
+
+    invoke-direct {v13, v2, v0, v1}, LX/0vaZ;-><init>(ILjava/lang/Object;Ljava/lang/Object;)V
+
+    invoke-static {v1, v3, v0, v2}, LX/0pyc;->A03(Lcom/instagram/feed/media/Media;LX/0mln;LX/0pyc;I)LX/0vap;
+
+    move-result-object v14
+
+    const/16 v2, 0x15
+
+    new-instance v15, LX/0vaZ;
+
+    invoke-direct {v15, v2, v0, v1}, LX/0vaZ;-><init>(ILjava/lang/Object;Ljava/lang/Object;)V
+
+    invoke-static/range {v10 .. v15}, LX/0TCJ;->A01(Lcom/facebook/litho/LithoView;LX/0TCJ;Ljava/lang/String;Lkotlin/jvm/functions/Function0;Lkotlin/jvm/functions/Function0;Lkotlin/jvm/functions/Function0;)V
+
+    goto :goto_5
+    :try_end_1
+    .catchall {:try_start_1 .. :try_end_1} :catchall_0
+
+    :catchall_0
+    move-exception v1
+
+    iget-object v0, v4, LX/0TCJ;->A08:Ljava/lang/ThreadLocal;
+
+    invoke-virtual {v0, v5}, Ljava/lang/ThreadLocal;->set(Ljava/lang/Object;)V
+
+    throw v1
+
+    nop
+
+    :pswitch_data_0
+    .packed-switch 0x34
+        :pswitch_e
+        :pswitch_0
+        :pswitch_6
+        :pswitch_2
+        :pswitch_a
+        :pswitch_9
+        :pswitch_3
+        :pswitch_7
+        :pswitch_5
+        :pswitch_4
+        :pswitch_c
+        :pswitch_0
+        :pswitch_8
+        :pswitch_0
+        :pswitch_0
+        :pswitch_d
+        :pswitch_0
+        :pswitch_1
+        :pswitch_f
+        :pswitch_b
+        :pswitch_b
+        :pswitch_b
+        :pswitch_b
+        :pswitch_b
+        :pswitch_b
+    .end packed-switch
+
+    :pswitch_data_1
+    .packed-switch 0x34
+        :pswitch_1d
+        :pswitch_10
+        :pswitch_16
+        :pswitch_12
+        :pswitch_19
+        :pswitch_18
+        :pswitch_13
+        :pswitch_1f
+        :pswitch_15
+        :pswitch_14
+        :pswitch_1b
+        :pswitch_10
+        :pswitch_17
+        :pswitch_10
+        :pswitch_10
+        :pswitch_1c
+        :pswitch_10
+        :pswitch_11
+        :pswitch_1e
+        :pswitch_1a
+        :pswitch_1a
+        :pswitch_1a
+        :pswitch_1a
+        :pswitch_1a
+        :pswitch_1a
+    .end packed-switch
+.end method
+
+.method public final AZN(Lcom/instagram/feed/media/Media;LX/0mln;II)V
+    .locals 4
+
+    invoke-static {p1}, LX/0423;->A0s(Ljava/lang/Object;)V
+
+    invoke-static {}, LX/0Zry;->values()[LX/0Zry;
+
+    move-result-object v0
+
+    aget-object v3, v0, p3
+
+    iget-object v0, p0, LX/0pyc;->A07:LX/18yp;
+
+    invoke-interface {v0}, LX/18yp;->DE3()LX/0aJd;
+
+    move-result-object v0
+
+    if-eqz v0, :cond_1
+
+    const-string v0, "itemFactoryFor"
+
+    invoke-static {v0}, LX/0061;->A0r(Ljava/lang/String;)Ljava/lang/NullPointerException;
+
+    move-result-object v1
+
+    :cond_0
+    throw v1
+
+    :cond_1
+    invoke-static {}, Lcom/facebook/systrace/Systrace;->A0H()Z
+
+    move-result v0
+
+    if-eqz v0, :cond_2
+
+    iget-object v0, p0, LX/0pyc;->A0D:Ljava/lang/String;
+
+    invoke-static {v0}, LX/001B;->A0m(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    move-result-object v1
+
+    const-string v0, "#clear"
+
+    invoke-static {v0, v1}, LX/0005;->A0i(Ljava/lang/String;Ljava/lang/StringBuilder;)Ljava/lang/String;
+
+    move-result-object v1
+
+    const v0, 0x3e3ca35
+
+    invoke-static {v1, v0}, LX/06lw;->A01(Ljava/lang/String;I)V
+
+    :cond_2
+    :try_start_0
+    invoke-virtual {v3}, Ljava/lang/Enum;->ordinal()I
+
+    move-result v0
+
+    packed-switch v0, :pswitch_data_0
+
+    :pswitch_0
+    goto/16 :goto_0
+
+    :pswitch_1
+    iget-object v0, p0, LX/0pyc;->A08:LX/0lAQ;
+
+    iget-object v0, v0, LX/0lAQ;->A0V:LX/14ze;
+
+    invoke-interface {v0}, LX/14ze;->getValue()Ljava/lang/Object;
+
+    move-result-object v1
+
+    check-cast v1, LX/0ZDY;
+
+    iget-object v0, p0, LX/0pyc;->A06:LX/0jbX;
+
+    invoke-virtual {v0}, LX/0jbX;->A01()LX/0VkI;
+
+    invoke-static {p1}, LX/0ffi;->A00(Lcom/instagram/feed/media/Media;)LX/0IWf;
+
+    move-result-object v0
+
+    invoke-static {v0}, LX/001B;->A0i(LX/0bMz;)Ljava/lang/String;
+
+    move-result-object v0
+
+    invoke-virtual {v1, v0}, LX/0TCJ;->A09(Ljava/lang/String;)V
+
+    goto/16 :goto_0
+
+    :pswitch_2
+    iget-object v0, p0, LX/0pyc;->A08:LX/0lAQ;
+
+    iget-object v0, v0, LX/0lAQ;->A0Q:LX/14ze;
+
+    invoke-interface {v0}, LX/14ze;->getValue()Ljava/lang/Object;
+
+    move-result-object v1
+
+    check-cast v1, LX/0ZDc;
+
+    iget-object v0, p0, LX/0pyc;->A06:LX/0jbX;
+
+    invoke-virtual {v0}, LX/0jbX;->A02()LX/0lmM;
+
+    invoke-static {p1}, LX/0fnk;->A00(Lcom/instagram/feed/media/Media;)LX/0JDH;
+
+    move-result-object v0
+
+    invoke-static {v0}, LX/001B;->A0i(LX/0bMz;)Ljava/lang/String;
+
+    move-result-object v0
+
+    invoke-virtual {v1, v0}, LX/0TCJ;->A09(Ljava/lang/String;)V
+
+    goto/16 :goto_0
+
+    :pswitch_3
+    iget-object v0, p0, LX/0pyc;->A08:LX/0lAQ;
+
+    iget-object v0, v0, LX/0lAQ;->A06:LX/14ze;
+
+    invoke-interface {v0}, LX/14ze;->getValue()Ljava/lang/Object;
+
+    move-result-object v1
+
+    check-cast v1, LX/0ZD4;
+
+    iget-object v0, p0, LX/0pyc;->A06:LX/0jbX;
+
+    iget-object v0, v0, LX/0jbX;->A0V:LX/14ze;
+
+    invoke-interface {v0}, LX/14ze;->getValue()Ljava/lang/Object;
+
+    invoke-static {p1}, LX/0fei;->A00(Lcom/instagram/feed/media/Media;)LX/0IVb;
+
+    move-result-object v0
+
+    invoke-static {v0}, LX/001B;->A0i(LX/0bMz;)Ljava/lang/String;
+
+    move-result-object v0
+
+    invoke-virtual {v1, v0}, LX/0TCJ;->A09(Ljava/lang/String;)V
+
+    goto/16 :goto_0
+
+    :pswitch_4
+    iget-object v0, p0, LX/0pyc;->A08:LX/0lAQ;
+
+    iget-object v0, v0, LX/0lAQ;->A0F:LX/14ze;
+
+    invoke-interface {v0}, LX/14ze;->getValue()Ljava/lang/Object;
+
+    move-result-object v1
+
+    check-cast v1, LX/0ZD7;
+
+    iget-object v0, p0, LX/0pyc;->A06:LX/0jbX;
+
+    invoke-virtual {v0}, LX/0jbX;->A02()LX/0lmM;
+
+    invoke-static {p1}, LX/0fnk;->A00(Lcom/instagram/feed/media/Media;)LX/0JDH;
+
+    move-result-object v0
+
+    invoke-static {v0}, LX/001B;->A0i(LX/0bMz;)Ljava/lang/String;
+
+    move-result-object v0
+
+    invoke-virtual {v1, v0}, LX/0TCJ;->A09(Ljava/lang/String;)V
+
+    goto/16 :goto_0
+
+    :pswitch_5
+    iget-object v0, p0, LX/0pyc;->A08:LX/0lAQ;
+
+    iget-object v0, v0, LX/0lAQ;->A0D:LX/14ze;
+
+    invoke-interface {v0}, LX/14ze;->getValue()Ljava/lang/Object;
+
+    move-result-object v2
+
+    check-cast v2, LX/0ZDV;
+
+    iget-object v0, p0, LX/0pyc;->A06:LX/0jbX;
+
+    iget-object v0, v0, LX/0jbX;->A0J:LX/14ze;
+
+    invoke-interface {v0}, LX/14ze;->getValue()Ljava/lang/Object;
+
+    const v1, 0x38756f65
+
+    const-string v0, "itas-android"
+
+    invoke-static {p1, v2, v0, v1}, LX/0pyc;->A06(Lcom/instagram/feed/media/Media;LX/0TCJ;Ljava/lang/String;I)V
+
+    goto/16 :goto_0
+
+    :pswitch_6
+    iget-object v0, p0, LX/0pyc;->A08:LX/0lAQ;
+
+    iget-object v0, v0, LX/0lAQ;->A0M:LX/14ze;
+
+    invoke-interface {v0}, LX/14ze;->getValue()Ljava/lang/Object;
+
+    move-result-object v1
+
+    check-cast v1, LX/0ZD0;
+
+    iget-object v0, p1, Lcom/instagram/feed/media/Media;->A09:LX/05Re;
+
+    iget-object v0, v0, LX/05Re;->AAg:Ljava/lang/String;
+
+    invoke-virtual {v1, v0}, LX/0TCJ;->A09(Ljava/lang/String;)V
+
+    goto/16 :goto_0
+
+    :pswitch_7
+    iget-object v0, p0, LX/0pyc;->A08:LX/0lAQ;
+
+    iget-object v0, v0, LX/0lAQ;->A0R:LX/14ze;
+
+    invoke-interface {v0}, LX/14ze;->getValue()Ljava/lang/Object;
+
+    move-result-object v2
+
+    check-cast v2, LX/0ZD5;
+
+    iget-object v0, p0, LX/0pyc;->A06:LX/0jbX;
+
+    invoke-virtual {v0}, LX/0jbX;->A03()LX/0leP;
+
+    const v1, -0x7ce9fc8a
+
+    const-string v0, "itas-android"
+
+    invoke-static {p1, v2, v0, v1}, LX/0pyc;->A06(Lcom/instagram/feed/media/Media;LX/0TCJ;Ljava/lang/String;I)V
+
+    goto/16 :goto_0
+
+    :pswitch_8
+    iget-object v0, p0, LX/0pyc;->A08:LX/0lAQ;
+
+    iget-object v0, v0, LX/0lAQ;->A0J:LX/14ze;
+
+    invoke-interface {v0}, LX/14ze;->getValue()Ljava/lang/Object;
+
+    move-result-object v2
+
+    check-cast v2, LX/0ZD8;
+
+    iget-object v0, p0, LX/0pyc;->A06:LX/0jbX;
+
+    iget-object v0, v0, LX/0jbX;->A0S:LX/14ze;
+
+    invoke-interface {v0}, LX/14ze;->getValue()Ljava/lang/Object;
+
+    const v1, 0x20565ee1
+
+    const-string v0, "itas-android"
+
+    invoke-static {p1, v2, v0, v1}, LX/0pyc;->A06(Lcom/instagram/feed/media/Media;LX/0TCJ;Ljava/lang/String;I)V
+
+    goto/16 :goto_0
+
+    :pswitch_9
+    iget-object v0, p0, LX/0pyc;->A08:LX/0lAQ;
+
+    invoke-static {v0}, LX/0lAQ;->A00(LX/0lAQ;)LX/0ZD1;
+
+    move-result-object v2
+
+    iget-object v0, p0, LX/0pyc;->A06:LX/0jbX;
+
+    iget-object v0, v0, LX/0jbX;->A0D:LX/14ze;
+
+    invoke-interface {v0}, LX/14ze;->getValue()Ljava/lang/Object;
+
+    const v1, -0x2ff4ad98    # -9.349734E9f
+
+    const-string v0, "ig4a-instagram-schema"
+
+    invoke-static {p1, v2, v0, v1}, LX/0pyc;->A06(Lcom/instagram/feed/media/Media;LX/0TCJ;Ljava/lang/String;I)V
+
+    goto/16 :goto_0
+
+    :pswitch_a
+    iget-object v0, p0, LX/0pyc;->A08:LX/0lAQ;
+
+    iget-object v0, v0, LX/0lAQ;->A0B:LX/14ze;
+
+    invoke-interface {v0}, LX/14ze;->getValue()Ljava/lang/Object;
+
+    move-result-object v2
+
+    check-cast v2, LX/0ZDU;
+
+    iget-object v0, p0, LX/0pyc;->A06:LX/0jbX;
+
+    iget-object v0, v0, LX/0jbX;->A0I:LX/14ze;
+
+    invoke-interface {v0}, LX/14ze;->getValue()Ljava/lang/Object;
+
+    const v1, -0x29b490f4
+
+    const-string v0, "itas-android"
+
+    invoke-static {p1, v2, v0, v1}, LX/0pyc;->A06(Lcom/instagram/feed/media/Media;LX/0TCJ;Ljava/lang/String;I)V
+
+    goto :goto_0
+
+    :pswitch_b
+    iget-object v0, p0, LX/0pyc;->A08:LX/0lAQ;
+
+    invoke-static {v0}, LX/0lAQ;->A00(LX/0lAQ;)LX/0ZD1;
+
+    move-result-object v2
+
+    iget-object v0, p0, LX/0pyc;->A06:LX/0jbX;
+
+    iget-object v0, v0, LX/0jbX;->A0E:LX/14ze;
+
+    invoke-interface {v0}, LX/14ze;->getValue()Ljava/lang/Object;
+
+    const v1, 0x32e55bf
+
+    const-string v0, "ig4a-instagram-schema"
+
+    invoke-static {p1, v2, v0, v1}, LX/0pyc;->A06(Lcom/instagram/feed/media/Media;LX/0TCJ;Ljava/lang/String;I)V
+
+    goto :goto_0
+
+    :pswitch_c
+    iget-object v0, p0, LX/0pyc;->A08:LX/0lAQ;
+
+    iget-object v0, v0, LX/0lAQ;->A0E:LX/14ze;
+
+    invoke-interface {v0}, LX/14ze;->getValue()Ljava/lang/Object;
+
+    move-result-object v2
+
+    check-cast v2, LX/0ZDF;
+
+    iget-object v0, p0, LX/0pyc;->A06:LX/0jbX;
+
+    iget-object v0, v0, LX/0jbX;->A0K:LX/14ze;
+
+    invoke-interface {v0}, LX/14ze;->getValue()Ljava/lang/Object;
+
+    const v1, -0x366ceb3
+
+    const-string v0, "itas-android"
+
+    invoke-static {p1, v2, v0, v1}, LX/0pyc;->A06(Lcom/instagram/feed/media/Media;LX/0TCJ;Ljava/lang/String;I)V
+
+    goto :goto_0
+
+    :pswitch_d
+    iget-object v0, p0, LX/0pyc;->A08:LX/0lAQ;
+
+    iget-object v0, v0, LX/0lAQ;->A0H:LX/14ze;
+
+    invoke-interface {v0}, LX/14ze;->getValue()Ljava/lang/Object;
+
+    move-result-object v1
+
+    check-cast v1, LX/0ZD3;
+
+    iget-object v0, p1, Lcom/instagram/feed/media/Media;->A09:LX/05Re;
+
+    iget-object v0, v0, LX/05Re;->AAg:Ljava/lang/String;
+
+    invoke-virtual {v1, v0}, LX/0TCJ;->A09(Ljava/lang/String;)V
+
+    goto :goto_0
+
+    :pswitch_e
+    invoke-direct {p0, v3}, LX/0pyc;->A02(LX/0Zry;)LX/0QR6;
+
+    move-result-object v2
+
+    const-string v0, "null cannot be cast to non-null type instagram.features.feed.adapter.row.mediacta.MediaCTABarLithoBinder"
+
+    invoke-static {v2, v0}, LX/0423;->A15(Ljava/lang/Object;Ljava/lang/String;)V
+
+    check-cast v2, LX/0ZD4;
+
+    invoke-static {p1}, LX/0fei;->A00(Lcom/instagram/feed/media/Media;)LX/0IVb;
+
+    move-result-object v1
+
+    iget-object v0, p0, LX/0pyc;->A06:LX/0jbX;
+
+    iget-object v0, v0, LX/0jbX;->A0V:LX/14ze;
+
+    invoke-interface {v0}, LX/14ze;->getValue()Ljava/lang/Object;
+
+    invoke-static {v1}, LX/001B;->A0i(LX/0bMz;)Ljava/lang/String;
+
+    move-result-object v1
+
+    invoke-virtual {v3}, Ljava/lang/Enum;->name()Ljava/lang/String;
+
+    move-result-object v0
+
+    invoke-static {v1, v0}, LX/00Y8;->A0M(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object v0
+
+    invoke-virtual {v2, v0}, LX/0TCJ;->A09(Ljava/lang/String;)V
+
+    goto :goto_0
+    :try_end_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+
+    :catchall_0
+    move-exception v1
+
+    invoke-static {}, Lcom/facebook/systrace/Systrace;->A0H()Z
+
+    move-result v0
+
+    if-eqz v0, :cond_0
+
+    const v0, 0x1368acf8
+
+    invoke-static {v0}, LX/06lw;->A00(I)V
+
+    throw v1
+
+    :goto_0
+    invoke-static {}, Lcom/facebook/systrace/Systrace;->A0H()Z
+
+    move-result v0
+
+    if-eqz v0, :cond_3
+
+    const v0, -0x5ec9aa1f
+
+    invoke-static {v0}, LX/06lw;->A00(I)V
+
+    :cond_3
+    return-void
+
+    nop
+
+    :pswitch_data_0
+    .packed-switch 0x36
+        :pswitch_1
+        :pswitch_2
+        :pswitch_3
+        :pswitch_4
+        :pswitch_5
+        :pswitch_6
+        :pswitch_7
+        :pswitch_8
+        :pswitch_9
+        :pswitch_0
+        :pswitch_a
+        :pswitch_0
+        :pswitch_0
+        :pswitch_b
+        :pswitch_0
+        :pswitch_c
+        :pswitch_d
+        :pswitch_e
+        :pswitch_e
+        :pswitch_e
+        :pswitch_e
+        :pswitch_e
+        :pswitch_e
+    .end packed-switch
+.end method
+
+.method public final DE3()LX/0aJd;
+    .locals 1
+
+    iget-object v0, p0, LX/0pyc;->A07:LX/18yp;
+
+    invoke-interface {v0}, LX/18yp;->DE3()LX/0aJd;
+
+    move-result-object v0
+
+    return-object v0
+.end method
+
+.method public final FzG(Lcom/instagram/feed/media/Media;LX/0mln;Ljava/lang/Integer;Ljava/lang/String;II)V
+    .locals 20
+
+    move-object/from16 v1, p2
+
+    invoke-static {v1}, LX/0423;->A0t(Ljava/lang/Object;)V
+
+    invoke-static {}, LX/0Zry;->values()[LX/0Zry;
+
+    move-result-object v0
+
+    aget-object v14, v0, p5
+
+    move-object/from16 v13, p0
+
+    iget-object v0, v13, LX/0pyc;->A07:LX/18yp;
+
+    invoke-interface {v0}, LX/18yp;->DE3()LX/0aJd;
+
+    move-result-object v0
+
+    if-eqz v0, :cond_1
+
+    const-string v0, "itemFactoryFor"
+
+    invoke-static {v0}, LX/0061;->A0r(Ljava/lang/String;)Ljava/lang/NullPointerException;
+
+    move-result-object v1
+
+    :cond_0
+    throw v1
+
+    :cond_1
+    invoke-static {}, Lcom/facebook/systrace/Systrace;->A0H()Z
+
+    move-result v0
+
+    move-object/from16 v7, p3
+
+    if-eqz v0, :cond_2
+
+    iget-object v0, v13, LX/0pyc;->A0D:Ljava/lang/String;
+
+    invoke-static {v0}, LX/001B;->A0m(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    move-result-object v2
+
+    const-string v0, "#prepare_"
+
+    invoke-virtual {v2, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-static {v7}, LX/0eTn;->A00(Ljava/lang/Integer;)Ljava/lang/String;
+
+    move-result-object v0
+
+    invoke-static {v0, v2}, LX/0005;->A0i(Ljava/lang/String;Ljava/lang/StringBuilder;)Ljava/lang/String;
+
+    move-result-object v2
+
+    const v0, -0x38c5f4a8
+
+    invoke-static {v2, v0}, LX/06lw;->A01(Ljava/lang/String;I)V
+
+    :cond_2
+    :try_start_0
+    invoke-direct {v13, v14}, LX/0pyc;->A02(LX/0Zry;)LX/0QR6;
+
+    move-result-object v2
+
+    const/4 v15, 0x0
+
+    move-object/from16 v0, p1
+
+    move-object/from16 v9, p4
+
+    if-nez v2, :cond_3
+
+    invoke-virtual {v14}, Ljava/lang/Enum;->ordinal()I
+
+    move-result v2
+
+    goto/16 :goto_4
+
+    :cond_3
+    invoke-static {v0}, LX/0clx;->A00(Lcom/instagram/feed/media/Media;)V
+
+    const/4 v3, 0x0
+    :try_end_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_1
+
+    :try_start_1
+    invoke-virtual {v14}, Ljava/lang/Enum;->ordinal()I
+
+    move-result v4
+
+    packed-switch v4, :pswitch_data_0
+
+    :pswitch_0
+    goto/16 :goto_3
+
+    :pswitch_1
+    iget-object v4, v13, LX/0pyc;->A08:LX/0lAQ;
+
+    iget-object v4, v4, LX/0lAQ;->A0V:LX/14ze;
+
+    invoke-interface {v4}, LX/14ze;->getValue()Ljava/lang/Object;
+
+    move-result-object v6
+
+    check-cast v6, LX/0ZDY;
+
+    iget-object v4, v13, LX/0pyc;->A06:LX/0jbX;
+
+    invoke-virtual {v4}, LX/0jbX;->A01()LX/0VkI;
+
+    invoke-static {v0}, LX/0ffi;->A00(Lcom/instagram/feed/media/Media;)LX/0IWf;
+
+    move-result-object v4
+
+    invoke-static {v4}, LX/001B;->A0i(LX/0bMz;)Ljava/lang/String;
+
+    move-result-object v8
+
+    const/16 v4, 0xd
+
+    new-instance v10, LX/0uab;
+
+    invoke-direct {v10, v4, v0, v1, v13}, LX/0uab;-><init>(ILjava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;)V
+
+    const/16 v4, 0x25
+
+    invoke-static {v0, v1, v13, v4}, LX/0pyc;->A03(Lcom/instagram/feed/media/Media;LX/0mln;LX/0pyc;I)LX/0vap;
+
+    move-result-object v11
+
+    const/16 v1, 0x1c
+
+    new-instance v12, LX/0uaC;
+
+    invoke-direct {v12, v1, v0, v13}, LX/0uaC;-><init>(ILjava/lang/Object;Ljava/lang/Object;)V
+
+    goto/16 :goto_1
+
+    :pswitch_2
+    iget-object v4, v13, LX/0pyc;->A08:LX/0lAQ;
+
+    iget-object v4, v4, LX/0lAQ;->A0Q:LX/14ze;
+
+    invoke-interface {v4}, LX/14ze;->getValue()Ljava/lang/Object;
+
+    move-result-object v6
+
+    check-cast v6, LX/0ZDc;
+
+    iget-object v4, v13, LX/0pyc;->A06:LX/0jbX;
+
+    invoke-virtual {v4}, LX/0jbX;->A02()LX/0lmM;
+
+    invoke-static {v0}, LX/0fnk;->A00(Lcom/instagram/feed/media/Media;)LX/0JDH;
+
+    move-result-object v4
+
+    invoke-static {v4}, LX/001B;->A0i(LX/0bMz;)Ljava/lang/String;
+
+    move-result-object v8
+
+    const/16 v4, 0x18
+
+    invoke-static {v0, v1, v13, v4}, LX/0pyc;->A03(Lcom/instagram/feed/media/Media;LX/0mln;LX/0pyc;I)LX/0vap;
+
+    move-result-object v10
+
+    const/16 v4, 0x19
+
+    invoke-static {v0, v1, v13, v4}, LX/0pyc;->A03(Lcom/instagram/feed/media/Media;LX/0mln;LX/0pyc;I)LX/0vap;
+
+    move-result-object v11
+
+    const/16 v0, 0x24
+
+    new-instance v12, LX/0vck;
+
+    invoke-direct {v12, v13, v0}, LX/0vck;-><init>(Ljava/lang/Object;I)V
+
+    goto/16 :goto_2
+
+    :pswitch_3
+    iget-object v4, v13, LX/0pyc;->A08:LX/0lAQ;
+
+    iget-object v4, v4, LX/0lAQ;->A06:LX/14ze;
+
+    invoke-interface {v4}, LX/14ze;->getValue()Ljava/lang/Object;
+
+    move-result-object v6
+
+    check-cast v6, LX/0ZD4;
+
+    iget-object v4, v13, LX/0pyc;->A06:LX/0jbX;
+
+    iget-object v4, v4, LX/0jbX;->A0V:LX/14ze;
+
+    invoke-interface {v4}, LX/14ze;->getValue()Ljava/lang/Object;
+
+    invoke-static {v0}, LX/0fei;->A00(Lcom/instagram/feed/media/Media;)LX/0IVb;
+
+    move-result-object v4
+
+    invoke-static {v4}, LX/001B;->A0i(LX/0bMz;)Ljava/lang/String;
+
+    move-result-object v8
+
+    sget-object v10, LX/0uyn;->A00:LX/0uyn;
+
+    const/16 v4, 0x26
+
+    invoke-static {v0, v1, v13, v4}, LX/0pyc;->A03(Lcom/instagram/feed/media/Media;LX/0mln;LX/0pyc;I)LX/0vap;
+
+    move-result-object v11
+
+    sget-object v12, LX/0uzm;->A00:LX/0uzm;
+
+    goto/16 :goto_2
+
+    :pswitch_4
+    iget-object v4, v13, LX/0pyc;->A08:LX/0lAQ;
+
+    iget-object v4, v4, LX/0lAQ;->A0D:LX/14ze;
+
+    invoke-interface {v4}, LX/14ze;->getValue()Ljava/lang/Object;
+
+    move-result-object v6
+
+    check-cast v6, LX/0ZDV;
+
+    iget-object v4, v13, LX/0pyc;->A06:LX/0jbX;
+
+    iget-object v4, v4, LX/0jbX;->A0J:LX/14ze;
+
+    invoke-interface {v4}, LX/14ze;->getValue()Ljava/lang/Object;
+
+    const v5, 0x38756f65
+
+    const-string v4, "itas-android"
+
+    invoke-static {v0, v4, v5, v15}, LX/0BRI;->A0k(Lcom/instagram/feed/media/Media;Ljava/lang/String;II)Ljava/lang/String;
+
+    move-result-object v8
+
+    const/16 v4, 0x22
+
+    invoke-static {v0, v1, v13, v4}, LX/0pyc;->A03(Lcom/instagram/feed/media/Media;LX/0mln;LX/0pyc;I)LX/0vap;
+
+    move-result-object v10
+
+    const/16 v4, 0x23
+
+    invoke-static {v0, v1, v13, v4}, LX/0pyc;->A03(Lcom/instagram/feed/media/Media;LX/0mln;LX/0pyc;I)LX/0vap;
+
+    move-result-object v11
+
+    const/16 v4, 0x24
+
+    invoke-static {v0, v1, v13, v4}, LX/0pyc;->A03(Lcom/instagram/feed/media/Media;LX/0mln;LX/0pyc;I)LX/0vap;
+
+    move-result-object v12
+
+    goto :goto_0
+
+    :pswitch_5
+    iget-object v4, v13, LX/0pyc;->A08:LX/0lAQ;
+
+    iget-object v4, v4, LX/0lAQ;->A0F:LX/14ze;
+
+    invoke-interface {v4}, LX/14ze;->getValue()Ljava/lang/Object;
+
+    move-result-object v6
+
+    check-cast v6, LX/0ZD7;
+
+    iget-object v4, v13, LX/0pyc;->A06:LX/0jbX;
+
+    iget-object v4, v4, LX/0jbX;->A0L:LX/14ze;
+
+    invoke-interface {v4}, LX/14ze;->getValue()Ljava/lang/Object;
+
+    const v5, 0x9f09ad5
+
+    const-string v4, "ig4a-instagram-schema"
+
+    invoke-static {v0, v4, v5, v15}, LX/0BRI;->A0k(Lcom/instagram/feed/media/Media;Ljava/lang/String;II)Ljava/lang/String;
+
+    move-result-object v8
+
+    const/16 v4, 0x1d
+
+    invoke-static {v0, v1, v13, v4}, LX/0pyc;->A03(Lcom/instagram/feed/media/Media;LX/0mln;LX/0pyc;I)LX/0vap;
+
+    move-result-object v10
+
+    const/16 v4, 0x1f
+
+    invoke-static {v0, v1, v13, v4}, LX/0pyc;->A03(Lcom/instagram/feed/media/Media;LX/0mln;LX/0pyc;I)LX/0vap;
+
+    move-result-object v11
+
+    const/16 v4, 0x20
+
+    invoke-static {v0, v1, v13, v4}, LX/0pyc;->A03(Lcom/instagram/feed/media/Media;LX/0mln;LX/0pyc;I)LX/0vap;
+
+    move-result-object v12
+
+    :goto_0
+    invoke-static {v6}, LX/0vfn;->A01(Ljava/lang/Object;)LX/0vfn;
+
+    move-result-object v13
+
+    invoke-static {v6}, LX/0vfn;->A02(Ljava/lang/Object;)LX/0vfn;
+
+    move-result-object v14
+
+    const/4 v15, 0x1
+
+    invoke-virtual/range {v6 .. v15}, LX/0TCJ;->A08(Ljava/lang/Integer;Ljava/lang/String;Ljava/lang/String;Lkotlin/jvm/functions/Function0;Lkotlin/jvm/functions/Function0;Lkotlin/jvm/functions/Function0;Lkotlin/jvm/functions/Function0;Lkotlin/jvm/functions/Function0;Z)V
+
+    goto/16 :goto_3
+
+    :pswitch_6
+    sget-object v1, LX/0009;->A01:Ljava/lang/Integer;
+
+    new-instance v4, LX/0hf0;
+
+    invoke-direct {v4, v0, v1}, LX/0hf0;-><init>(Lcom/instagram/feed/media/Media;Ljava/lang/Integer;)V
+
+    iget-object v1, v13, LX/0pyc;->A08:LX/0lAQ;
+
+    iget-object v1, v1, LX/0lAQ;->A0M:LX/14ze;
+
+    invoke-interface {v1}, LX/14ze;->getValue()Ljava/lang/Object;
+
+    move-result-object v6
+
+    check-cast v6, LX/0ZD0;
+
+    iget-object v0, v0, Lcom/instagram/feed/media/Media;->A09:LX/05Re;
+
+    iget-object v8, v0, LX/05Re;->AAg:Ljava/lang/String;
+
+    const/16 v0, 0x13
+
+    new-instance v10, LX/0ick;
+
+    invoke-direct {v10, v0, v4, v13}, LX/0ick;-><init>(ILjava/lang/Object;Ljava/lang/Object;)V
+
+    const/16 v0, 0x14
+
+    new-instance v11, LX/0ick;
+
+    invoke-direct {v11, v0, v4, v13}, LX/0ick;-><init>(ILjava/lang/Object;Ljava/lang/Object;)V
+
+    sget-object v12, LX/0uxm;->A00:LX/0uxm;
+
+    goto/16 :goto_2
+
+    :pswitch_7
+    iget-object v4, v13, LX/0pyc;->A08:LX/0lAQ;
+
+    iget-object v4, v4, LX/0lAQ;->A0R:LX/14ze;
+
+    invoke-interface {v4}, LX/14ze;->getValue()Ljava/lang/Object;
+
+    move-result-object v6
+
+    check-cast v6, LX/0ZD5;
+
+    iget-object v4, v0, Lcom/instagram/feed/media/Media;->A09:LX/05Re;
+
+    iget-object v8, v4, LX/05Re;->AAg:Ljava/lang/String;
+
+    const/16 v4, 0x1c
+
+    invoke-static {v0, v1, v13, v4}, LX/0pyc;->A03(Lcom/instagram/feed/media/Media;LX/0mln;LX/0pyc;I)LX/0vap;
+
+    move-result-object v10
+
+    const/16 v4, 0xf
+
+    new-instance v11, LX/0vhn;
+
+    invoke-direct {v11, v0, v1, v13, v4}, LX/0vhn;-><init>(Lcom/instagram/feed/media/Media;LX/0mln;LX/0pyc;I)V
+
+    const/16 v0, 0x26
+
+    new-instance v12, LX/0vck;
+
+    invoke-direct {v12, v13, v0}, LX/0vck;-><init>(Ljava/lang/Object;I)V
+
+    goto/16 :goto_2
+
+    :pswitch_8
+    iget-object v4, v13, LX/0pyc;->A08:LX/0lAQ;
+
+    iget-object v4, v4, LX/0lAQ;->A0J:LX/14ze;
+
+    invoke-interface {v4}, LX/14ze;->getValue()Ljava/lang/Object;
+
+    move-result-object v6
+
+    check-cast v6, LX/0ZD8;
+
+    iget-object v4, v13, LX/0pyc;->A06:LX/0jbX;
+
+    iget-object v4, v4, LX/0jbX;->A0S:LX/14ze;
+
+    invoke-interface {v4}, LX/14ze;->getValue()Ljava/lang/Object;
+
+    const v5, 0x20565ee1
+
+    const-string v4, "itas-android"
+
+    invoke-static {v0, v4, v5, v15}, LX/0BRI;->A0k(Lcom/instagram/feed/media/Media;Ljava/lang/String;II)Ljava/lang/String;
+
+    move-result-object v8
+
+    const/16 v4, 0x1a
+
+    invoke-static {v0, v1, v13, v4}, LX/0pyc;->A03(Lcom/instagram/feed/media/Media;LX/0mln;LX/0pyc;I)LX/0vap;
+
+    move-result-object v10
+
+    const/16 v4, 0x1b
+
+    invoke-static {v0, v1, v13, v4}, LX/0pyc;->A03(Lcom/instagram/feed/media/Media;LX/0mln;LX/0pyc;I)LX/0vap;
+
+    move-result-object v11
+
+    const/16 v0, 0x25
+
+    new-instance v12, LX/0vck;
+
+    invoke-direct {v12, v13, v0}, LX/0vck;-><init>(Ljava/lang/Object;I)V
+
+    goto/16 :goto_2
+
+    :pswitch_9
+    iget-object v4, v13, LX/0pyc;->A08:LX/0lAQ;
+
+    iget-object v4, v4, LX/0lAQ;->A0B:LX/14ze;
+
+    invoke-interface {v4}, LX/14ze;->getValue()Ljava/lang/Object;
+
+    move-result-object v6
+
+    check-cast v6, LX/0ZDU;
+
+    iget-object v4, v13, LX/0pyc;->A06:LX/0jbX;
+
+    iget-object v4, v4, LX/0jbX;->A0I:LX/14ze;
+
+    invoke-interface {v4}, LX/14ze;->getValue()Ljava/lang/Object;
+
+    const v5, -0x29b490f4
+
+    const-string v4, "itas-android"
+
+    invoke-static {v0, v4, v5, v15}, LX/0BRI;->A0k(Lcom/instagram/feed/media/Media;Ljava/lang/String;II)Ljava/lang/String;
+
+    move-result-object v8
+
+    const/16 v4, 0x1e
+
+    invoke-static {v0, v1, v13, v4}, LX/0pyc;->A03(Lcom/instagram/feed/media/Media;LX/0mln;LX/0pyc;I)LX/0vap;
+
+    move-result-object v10
+
+    const/16 v4, 0x10
+
+    new-instance v11, LX/0vhn;
+
+    invoke-direct {v11, v0, v1, v13, v4}, LX/0vhn;-><init>(Lcom/instagram/feed/media/Media;LX/0mln;LX/0pyc;I)V
+
+    const/16 v1, 0x1b
+
+    new-instance v12, LX/0uaC;
+
+    invoke-direct {v12, v1, v0, v13}, LX/0uaC;-><init>(ILjava/lang/Object;Ljava/lang/Object;)V
+
+    :goto_1
+    invoke-static {v6}, LX/0vfn;->A01(Ljava/lang/Object;)LX/0vfn;
+
+    move-result-object v13
+
+    invoke-static {v6}, LX/0vfn;->A02(Ljava/lang/Object;)LX/0vfn;
+
+    move-result-object v14
+
+    const/4 v15, 0x1
+
+    invoke-virtual/range {v6 .. v15}, LX/0TCJ;->A08(Ljava/lang/Integer;Ljava/lang/String;Ljava/lang/String;Lkotlin/jvm/functions/Function0;Lkotlin/jvm/functions/Function0;Lkotlin/jvm/functions/Function0;Lkotlin/jvm/functions/Function0;Lkotlin/jvm/functions/Function0;Z)V
+
+    goto/16 :goto_3
+
+    :pswitch_a
+    iget-object v4, v13, LX/0pyc;->A08:LX/0lAQ;
+
+    invoke-static {v4}, LX/0lAQ;->A00(LX/0lAQ;)LX/0ZD1;
+
+    move-result-object v6
+
+    iget-object v4, v13, LX/0pyc;->A06:LX/0jbX;
+
+    iget-object v4, v4, LX/0jbX;->A0E:LX/14ze;
+
+    invoke-interface {v4}, LX/14ze;->getValue()Ljava/lang/Object;
+
+    const v5, 0x32e55bf
+
+    const-string v4, "ig4a-instagram-schema"
+
+    invoke-static {v0, v4, v5, v15}, LX/0BRI;->A0k(Lcom/instagram/feed/media/Media;Ljava/lang/String;II)Ljava/lang/String;
+
+    move-result-object v8
+
+    const/16 v4, 0x17
+
+    new-instance v10, LX/0vaZ;
+
+    invoke-direct {v10, v4, v13, v1}, LX/0vaZ;-><init>(ILjava/lang/Object;Ljava/lang/Object;)V
+
+    const/16 v4, 0xc
+
+    new-instance v11, LX/0uab;
+
+    invoke-direct {v11, v4, v0, v1, v13}, LX/0uab;-><init>(ILjava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;)V
+
+    sget-object v12, LX/0uvm;->A00:LX/0uvm;
+
+    goto :goto_2
+
+    :pswitch_b
+    iget v4, v1, LX/0mln;->A0E:I
+
+    if-eqz v4, :cond_4
+
+    iget-object v4, v13, LX/0pyc;->A06:LX/0jbX;
+
+    invoke-virtual {v4}, LX/0jbX;->A00()LX/0Vk2;
+
+    move-result-object v6
+
+    sget-object v4, LX/0009;->A01:Ljava/lang/Integer;
+
+    new-instance v5, LX/0hf0;
+
+    invoke-direct {v5, v0, v4}, LX/0hf0;-><init>(Lcom/instagram/feed/media/Media;Ljava/lang/Integer;)V
+
+    iget-object v4, v13, LX/0pyc;->A00:Landroid/content/Context;
+
+    invoke-virtual {v6, v4, v5}, LX/0Vk2;->A02(Landroid/content/Context;LX/0hf0;)LX/0Rog;
+
+    move-result-object v4
+
+    iget v15, v4, LX/0Rog;->A00:I
+
+    :cond_4
+    iget-object v4, v13, LX/0pyc;->A08:LX/0lAQ;
+
+    iget-object v4, v4, LX/0lAQ;->A0E:LX/14ze;
+
+    invoke-interface {v4}, LX/14ze;->getValue()Ljava/lang/Object;
+
+    move-result-object v6
+
+    check-cast v6, LX/0ZDF;
+
+    iget-object v4, v13, LX/0pyc;->A06:LX/0jbX;
+
+    iget-object v4, v4, LX/0jbX;->A0K:LX/14ze;
+
+    invoke-interface {v4}, LX/14ze;->getValue()Ljava/lang/Object;
+
+    const v4, -0x366ceb3
+
+    invoke-static {v0, v4}, LX/001B;->A0C(Lcom/instagram/feed/media/Media;I)LX/06cp;
+
+    move-result-object v4
+
+    invoke-static {v4}, LX/0019;->A0z(LX/06cp;)Ljava/lang/String;
+
+    move-result-object v8
+
+    const/16 v4, 0xb
+
+    new-instance v10, LX/0uab;
+
+    invoke-direct {v10, v4, v0, v1, v13}, LX/0uab;-><init>(ILjava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;)V
+
+    const/16 v16, 0x16
+
+    new-instance v11, LX/0iAO;
+
+    move-object v14, v11
+
+    move-object/from16 v17, v1
+
+    move-object/from16 v18, v0
+
+    move-object/from16 v19, v13
+
+    invoke-direct/range {v14 .. v19}, LX/0iAO;-><init>(IILjava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;)V
+
+    const/16 v4, 0x21
+
+    invoke-static {v0, v1, v13, v4}, LX/0pyc;->A03(Lcom/instagram/feed/media/Media;LX/0mln;LX/0pyc;I)LX/0vap;
+
+    move-result-object v12
+
+    invoke-static {v6}, LX/0vfn;->A01(Ljava/lang/Object;)LX/0vfn;
+
+    move-result-object v13
+
+    invoke-static {v6}, LX/0vfn;->A02(Ljava/lang/Object;)LX/0vfn;
+
+    move-result-object v14
+
+    const/4 v15, 0x1
+
+    invoke-virtual/range {v6 .. v15}, LX/0TCJ;->A08(Ljava/lang/Integer;Ljava/lang/String;Ljava/lang/String;Lkotlin/jvm/functions/Function0;Lkotlin/jvm/functions/Function0;Lkotlin/jvm/functions/Function0;Lkotlin/jvm/functions/Function0;Lkotlin/jvm/functions/Function0;Z)V
+
+    goto :goto_3
+
+    :pswitch_c
+    iget-object v4, v13, LX/0pyc;->A08:LX/0lAQ;
+
+    iget-object v4, v4, LX/0lAQ;->A0H:LX/14ze;
+
+    invoke-interface {v4}, LX/14ze;->getValue()Ljava/lang/Object;
+
+    move-result-object v6
+
+    check-cast v6, LX/0ZD3;
+
+    iget-object v4, v0, Lcom/instagram/feed/media/Media;->A09:LX/05Re;
+
+    iget-object v8, v4, LX/05Re;->AAg:Ljava/lang/String;
+
+    const/16 v4, 0x18
+
+    new-instance v10, LX/0vaZ;
+
+    invoke-direct {v10, v4, v13, v0}, LX/0vaZ;-><init>(ILjava/lang/Object;Ljava/lang/Object;)V
+
+    const/16 v4, 0x11
+
+    new-instance v11, LX/0vhn;
+
+    invoke-direct {v11, v0, v1, v13, v4}, LX/0vhn;-><init>(Lcom/instagram/feed/media/Media;LX/0mln;LX/0pyc;I)V
+
+    sget-object v12, LX/0uym;->A00:LX/0uym;
+
+    :goto_2
+    invoke-static {v6}, LX/0vfn;->A01(Ljava/lang/Object;)LX/0vfn;
+
+    move-result-object v13
+
+    invoke-static {v6}, LX/0vfn;->A02(Ljava/lang/Object;)LX/0vfn;
+
+    move-result-object v14
+
+    const/4 v15, 0x1
+
+    invoke-virtual/range {v6 .. v15}, LX/0TCJ;->A08(Ljava/lang/Integer;Ljava/lang/String;Ljava/lang/String;Lkotlin/jvm/functions/Function0;Lkotlin/jvm/functions/Function0;Lkotlin/jvm/functions/Function0;Lkotlin/jvm/functions/Function0;Lkotlin/jvm/functions/Function0;Z)V
+
+    goto :goto_3
+
+    :pswitch_d
+    move-object v15, v0
+
+    move-object/from16 v16, v1
+
+    move-object/from16 v17, v7
+
+    move-object/from16 v18, v9
+
+    invoke-direct/range {v13 .. v18}, LX/0pyc;->A05(LX/0Zry;Lcom/instagram/feed/media/Media;LX/0mln;Ljava/lang/Integer;Ljava/lang/String;)V
+    :try_end_1
+    .catchall {:try_start_1 .. :try_end_1} :catchall_0
+
+    :goto_3
+    :try_start_2
+    iget-object v0, v2, LX/0TCJ;->A08:Ljava/lang/ThreadLocal;
+
+    invoke-virtual {v0, v3}, Ljava/lang/ThreadLocal;->set(Ljava/lang/Object;)V
+
+    goto :goto_5
+
+    :goto_4
+    packed-switch v2, :pswitch_data_1
+    :try_end_2
+    .catchall {:try_start_2 .. :try_end_2} :catchall_1
+
+    :goto_5
+    :pswitch_e
+    invoke-static {}, Lcom/facebook/systrace/Systrace;->A0H()Z
+
+    move-result v0
+
+    if-eqz v0, :cond_5
+
+    const v0, 0x486ced7a
+
+    invoke-static {v0}, LX/06lw;->A00(I)V
+
+    :cond_5
+    return-void
+
+    :pswitch_f
+    :try_start_3
+    iget-object v2, v13, LX/0pyc;->A08:LX/0lAQ;
+
+    iget-object v2, v2, LX/0lAQ;->A0Q:LX/14ze;
+
+    invoke-interface {v2}, LX/14ze;->getValue()Ljava/lang/Object;
+
+    move-result-object v6
+
+    check-cast v6, LX/0ZDc;
+
+    iget-object v2, v13, LX/0pyc;->A06:LX/0jbX;
+
+    invoke-virtual {v2}, LX/0jbX;->A02()LX/0lmM;
+
+    invoke-static {v0}, LX/0fnk;->A00(Lcom/instagram/feed/media/Media;)LX/0JDH;
+
+    move-result-object v2
+
+    invoke-static {v2}, LX/001B;->A0i(LX/0bMz;)Ljava/lang/String;
+
+    move-result-object v8
+
+    const/16 v2, 0x18
+
+    invoke-static {v0, v1, v13, v2}, LX/0pyc;->A03(Lcom/instagram/feed/media/Media;LX/0mln;LX/0pyc;I)LX/0vap;
+
+    move-result-object v10
+
+    const/16 v2, 0x19
+
+    invoke-static {v0, v1, v13, v2}, LX/0pyc;->A03(Lcom/instagram/feed/media/Media;LX/0mln;LX/0pyc;I)LX/0vap;
+
+    move-result-object v11
+
+    const/16 v0, 0x24
+
+    new-instance v12, LX/0vck;
+
+    invoke-direct {v12, v13, v0}, LX/0vck;-><init>(Ljava/lang/Object;I)V
+
+    goto/16 :goto_7
+
+    :pswitch_10
+    iget-object v2, v13, LX/0pyc;->A08:LX/0lAQ;
+
+    iget-object v2, v2, LX/0lAQ;->A0V:LX/14ze;
+
+    invoke-interface {v2}, LX/14ze;->getValue()Ljava/lang/Object;
+
+    move-result-object v6
+
+    check-cast v6, LX/0ZDY;
+
+    iget-object v2, v13, LX/0pyc;->A06:LX/0jbX;
+
+    invoke-virtual {v2}, LX/0jbX;->A01()LX/0VkI;
+
+    invoke-static {v0}, LX/0ffi;->A00(Lcom/instagram/feed/media/Media;)LX/0IWf;
+
+    move-result-object v2
+
+    invoke-static {v2}, LX/001B;->A0i(LX/0bMz;)Ljava/lang/String;
+
+    move-result-object v8
+
+    const/16 v2, 0xd
+
+    new-instance v10, LX/0uab;
+
+    invoke-direct {v10, v2, v0, v1, v13}, LX/0uab;-><init>(ILjava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;)V
+
+    const/16 v2, 0x25
+
+    invoke-static {v0, v1, v13, v2}, LX/0pyc;->A03(Lcom/instagram/feed/media/Media;LX/0mln;LX/0pyc;I)LX/0vap;
+
+    move-result-object v11
+
+    const/16 v1, 0x1c
+
+    new-instance v12, LX/0uaC;
+
+    invoke-direct {v12, v1, v0, v13}, LX/0uaC;-><init>(ILjava/lang/Object;Ljava/lang/Object;)V
+
+    goto/16 :goto_7
+
+    :pswitch_11
+    iget-object v2, v13, LX/0pyc;->A08:LX/0lAQ;
+
+    iget-object v2, v2, LX/0lAQ;->A06:LX/14ze;
+
+    invoke-interface {v2}, LX/14ze;->getValue()Ljava/lang/Object;
+
+    move-result-object v6
+
+    check-cast v6, LX/0ZD4;
+
+    iget-object v2, v13, LX/0pyc;->A06:LX/0jbX;
+
+    iget-object v2, v2, LX/0jbX;->A0V:LX/14ze;
+
+    invoke-interface {v2}, LX/14ze;->getValue()Ljava/lang/Object;
+
+    invoke-static {v0}, LX/0fei;->A00(Lcom/instagram/feed/media/Media;)LX/0IVb;
+
+    move-result-object v2
+
+    invoke-static {v2}, LX/001B;->A0i(LX/0bMz;)Ljava/lang/String;
+
+    move-result-object v8
+
+    sget-object v10, LX/0uyn;->A00:LX/0uyn;
+
+    const/16 v2, 0x26
+
+    invoke-static {v0, v1, v13, v2}, LX/0pyc;->A03(Lcom/instagram/feed/media/Media;LX/0mln;LX/0pyc;I)LX/0vap;
+
+    move-result-object v11
+
+    sget-object v12, LX/0uzm;->A00:LX/0uzm;
+
+    invoke-static {v6}, LX/0vfn;->A01(Ljava/lang/Object;)LX/0vfn;
+
+    move-result-object v13
+
+    invoke-static {v6}, LX/0vfn;->A02(Ljava/lang/Object;)LX/0vfn;
+
+    move-result-object v14
+
+    const/4 v15, 0x1
+
+    invoke-virtual/range {v6 .. v15}, LX/0TCJ;->A08(Ljava/lang/Integer;Ljava/lang/String;Ljava/lang/String;Lkotlin/jvm/functions/Function0;Lkotlin/jvm/functions/Function0;Lkotlin/jvm/functions/Function0;Lkotlin/jvm/functions/Function0;Lkotlin/jvm/functions/Function0;Z)V
+
+    goto/16 :goto_5
+
+    :pswitch_12
+    iget-object v2, v13, LX/0pyc;->A08:LX/0lAQ;
+
+    iget-object v2, v2, LX/0lAQ;->A0F:LX/14ze;
+
+    invoke-interface {v2}, LX/14ze;->getValue()Ljava/lang/Object;
+
+    move-result-object v6
+
+    check-cast v6, LX/0ZD7;
+
+    iget-object v2, v13, LX/0pyc;->A06:LX/0jbX;
+
+    iget-object v2, v2, LX/0jbX;->A0L:LX/14ze;
+
+    invoke-interface {v2}, LX/14ze;->getValue()Ljava/lang/Object;
+
+    const v3, 0x9f09ad5
+
+    const-string v2, "ig4a-instagram-schema"
+
+    invoke-static {v0, v2, v3, v15}, LX/0BRI;->A0k(Lcom/instagram/feed/media/Media;Ljava/lang/String;II)Ljava/lang/String;
+
+    move-result-object v8
+
+    const/16 v2, 0x1d
+
+    invoke-static {v0, v1, v13, v2}, LX/0pyc;->A03(Lcom/instagram/feed/media/Media;LX/0mln;LX/0pyc;I)LX/0vap;
+
+    move-result-object v10
+
+    const/16 v2, 0x1f
+
+    invoke-static {v0, v1, v13, v2}, LX/0pyc;->A03(Lcom/instagram/feed/media/Media;LX/0mln;LX/0pyc;I)LX/0vap;
+
+    move-result-object v11
+
+    const/16 v2, 0x20
+
+    invoke-static {v0, v1, v13, v2}, LX/0pyc;->A03(Lcom/instagram/feed/media/Media;LX/0mln;LX/0pyc;I)LX/0vap;
+
+    move-result-object v12
+
+    goto/16 :goto_7
+
+    :pswitch_13
+    iget-object v2, v13, LX/0pyc;->A08:LX/0lAQ;
+
+    iget-object v2, v2, LX/0lAQ;->A0D:LX/14ze;
+
+    invoke-interface {v2}, LX/14ze;->getValue()Ljava/lang/Object;
+
+    move-result-object v6
+
+    check-cast v6, LX/0ZDV;
+
+    iget-object v2, v13, LX/0pyc;->A06:LX/0jbX;
+
+    iget-object v2, v2, LX/0jbX;->A0J:LX/14ze;
+
+    invoke-interface {v2}, LX/14ze;->getValue()Ljava/lang/Object;
+
+    const v3, 0x38756f65
+
+    const-string v2, "itas-android"
+
+    invoke-static {v0, v2, v3, v15}, LX/0BRI;->A0k(Lcom/instagram/feed/media/Media;Ljava/lang/String;II)Ljava/lang/String;
+
+    move-result-object v8
+
+    const/16 v2, 0x22
+
+    invoke-static {v0, v1, v13, v2}, LX/0pyc;->A03(Lcom/instagram/feed/media/Media;LX/0mln;LX/0pyc;I)LX/0vap;
+
+    move-result-object v10
+
+    const/16 v2, 0x23
+
+    invoke-static {v0, v1, v13, v2}, LX/0pyc;->A03(Lcom/instagram/feed/media/Media;LX/0mln;LX/0pyc;I)LX/0vap;
+
+    move-result-object v11
+
+    const/16 v2, 0x24
+
+    invoke-static {v0, v1, v13, v2}, LX/0pyc;->A03(Lcom/instagram/feed/media/Media;LX/0mln;LX/0pyc;I)LX/0vap;
+
+    move-result-object v12
+
+    goto/16 :goto_7
+
+    :pswitch_14
+    iget-object v2, v13, LX/0pyc;->A08:LX/0lAQ;
+
+    iget-object v2, v2, LX/0lAQ;->A0H:LX/14ze;
+
+    invoke-interface {v2}, LX/14ze;->getValue()Ljava/lang/Object;
+
+    move-result-object v6
+
+    check-cast v6, LX/0ZD3;
+
+    iget-object v2, v0, Lcom/instagram/feed/media/Media;->A09:LX/05Re;
+
+    iget-object v8, v2, LX/05Re;->AAg:Ljava/lang/String;
+
+    const/16 v2, 0x18
+
+    new-instance v10, LX/0vaZ;
+
+    invoke-direct {v10, v2, v13, v0}, LX/0vaZ;-><init>(ILjava/lang/Object;Ljava/lang/Object;)V
+
+    const/16 v2, 0x11
+
+    new-instance v11, LX/0vhn;
+
+    invoke-direct {v11, v0, v1, v13, v2}, LX/0vhn;-><init>(Lcom/instagram/feed/media/Media;LX/0mln;LX/0pyc;I)V
+
+    sget-object v12, LX/0uym;->A00:LX/0uym;
+
+    invoke-static {v6}, LX/0vfn;->A01(Ljava/lang/Object;)LX/0vfn;
+
+    move-result-object v13
+
+    invoke-static {v6}, LX/0vfn;->A02(Ljava/lang/Object;)LX/0vfn;
+
+    move-result-object v14
+
+    goto :goto_6
+
+    :pswitch_15
+    sget-object v1, LX/0009;->A01:Ljava/lang/Integer;
+
+    new-instance v2, LX/0hf0;
+
+    invoke-direct {v2, v0, v1}, LX/0hf0;-><init>(Lcom/instagram/feed/media/Media;Ljava/lang/Integer;)V
+
+    iget-object v1, v13, LX/0pyc;->A08:LX/0lAQ;
+
+    iget-object v1, v1, LX/0lAQ;->A0M:LX/14ze;
+
+    invoke-interface {v1}, LX/14ze;->getValue()Ljava/lang/Object;
+
+    move-result-object v6
+
+    check-cast v6, LX/0ZD0;
+
+    iget-object v0, v0, Lcom/instagram/feed/media/Media;->A09:LX/05Re;
+
+    iget-object v8, v0, LX/05Re;->AAg:Ljava/lang/String;
+
+    const/16 v0, 0x13
+
+    new-instance v10, LX/0ick;
+
+    invoke-direct {v10, v0, v2, v13}, LX/0ick;-><init>(ILjava/lang/Object;Ljava/lang/Object;)V
+
+    const/16 v0, 0x14
+
+    new-instance v11, LX/0ick;
+
+    invoke-direct {v11, v0, v2, v13}, LX/0ick;-><init>(ILjava/lang/Object;Ljava/lang/Object;)V
+
+    sget-object v12, LX/0uxm;->A00:LX/0uxm;
+
+    invoke-static {v6}, LX/0vfn;->A01(Ljava/lang/Object;)LX/0vfn;
+
+    move-result-object v13
+
+    invoke-static {v6}, LX/0vfn;->A02(Ljava/lang/Object;)LX/0vfn;
+
+    move-result-object v14
+
+    :goto_6
+    const/4 v15, 0x1
+
+    invoke-virtual/range {v6 .. v15}, LX/0TCJ;->A08(Ljava/lang/Integer;Ljava/lang/String;Ljava/lang/String;Lkotlin/jvm/functions/Function0;Lkotlin/jvm/functions/Function0;Lkotlin/jvm/functions/Function0;Lkotlin/jvm/functions/Function0;Lkotlin/jvm/functions/Function0;Z)V
+
+    goto/16 :goto_5
+
+    :pswitch_16
+    iget-object v2, v13, LX/0pyc;->A08:LX/0lAQ;
+
+    iget-object v2, v2, LX/0lAQ;->A0R:LX/14ze;
+
+    invoke-interface {v2}, LX/14ze;->getValue()Ljava/lang/Object;
+
+    move-result-object v6
+
+    check-cast v6, LX/0ZD5;
+
+    iget-object v2, v0, Lcom/instagram/feed/media/Media;->A09:LX/05Re;
+
+    iget-object v8, v2, LX/05Re;->AAg:Ljava/lang/String;
+
+    const/16 v2, 0x1c
+
+    invoke-static {v0, v1, v13, v2}, LX/0pyc;->A03(Lcom/instagram/feed/media/Media;LX/0mln;LX/0pyc;I)LX/0vap;
+
+    move-result-object v10
+
+    const/16 v2, 0xf
+
+    new-instance v11, LX/0vhn;
+
+    invoke-direct {v11, v0, v1, v13, v2}, LX/0vhn;-><init>(Lcom/instagram/feed/media/Media;LX/0mln;LX/0pyc;I)V
+
+    const/16 v0, 0x26
+
+    new-instance v12, LX/0vck;
+
+    invoke-direct {v12, v13, v0}, LX/0vck;-><init>(Ljava/lang/Object;I)V
+
+    goto/16 :goto_7
+
+    :pswitch_17
+    iget-object v2, v13, LX/0pyc;->A08:LX/0lAQ;
+
+    iget-object v2, v2, LX/0lAQ;->A0J:LX/14ze;
+
+    invoke-interface {v2}, LX/14ze;->getValue()Ljava/lang/Object;
+
+    move-result-object v6
+
+    check-cast v6, LX/0ZD8;
+
+    iget-object v2, v13, LX/0pyc;->A06:LX/0jbX;
+
+    iget-object v2, v2, LX/0jbX;->A0S:LX/14ze;
+
+    invoke-interface {v2}, LX/14ze;->getValue()Ljava/lang/Object;
+
+    const v3, 0x20565ee1
+
+    const-string v2, "itas-android"
+
+    invoke-static {v0, v2, v3, v15}, LX/0BRI;->A0k(Lcom/instagram/feed/media/Media;Ljava/lang/String;II)Ljava/lang/String;
+
+    move-result-object v8
+
+    const/16 v2, 0x1a
+
+    invoke-static {v0, v1, v13, v2}, LX/0pyc;->A03(Lcom/instagram/feed/media/Media;LX/0mln;LX/0pyc;I)LX/0vap;
+
+    move-result-object v10
+
+    const/16 v2, 0x1b
+
+    invoke-static {v0, v1, v13, v2}, LX/0pyc;->A03(Lcom/instagram/feed/media/Media;LX/0mln;LX/0pyc;I)LX/0vap;
+
+    move-result-object v11
+
+    const/16 v0, 0x25
+
+    new-instance v12, LX/0vck;
+
+    invoke-direct {v12, v13, v0}, LX/0vck;-><init>(Ljava/lang/Object;I)V
+
+    goto :goto_7
+
+    :pswitch_18
+    iget-object v2, v13, LX/0pyc;->A08:LX/0lAQ;
+
+    iget-object v2, v2, LX/0lAQ;->A0B:LX/14ze;
+
+    invoke-interface {v2}, LX/14ze;->getValue()Ljava/lang/Object;
+
+    move-result-object v6
+
+    check-cast v6, LX/0ZDU;
+
+    iget-object v2, v13, LX/0pyc;->A06:LX/0jbX;
+
+    iget-object v2, v2, LX/0jbX;->A0I:LX/14ze;
+
+    invoke-interface {v2}, LX/14ze;->getValue()Ljava/lang/Object;
+
+    const v3, -0x29b490f4
+
+    const-string v2, "itas-android"
+
+    invoke-static {v0, v2, v3, v15}, LX/0BRI;->A0k(Lcom/instagram/feed/media/Media;Ljava/lang/String;II)Ljava/lang/String;
+
+    move-result-object v8
+
+    const/16 v2, 0x1e
+
+    invoke-static {v0, v1, v13, v2}, LX/0pyc;->A03(Lcom/instagram/feed/media/Media;LX/0mln;LX/0pyc;I)LX/0vap;
+
+    move-result-object v10
+
+    const/16 v2, 0x10
+
+    new-instance v11, LX/0vhn;
+
+    invoke-direct {v11, v0, v1, v13, v2}, LX/0vhn;-><init>(Lcom/instagram/feed/media/Media;LX/0mln;LX/0pyc;I)V
+
+    const/16 v1, 0x1b
+
+    new-instance v12, LX/0uaC;
+
+    invoke-direct {v12, v1, v0, v13}, LX/0uaC;-><init>(ILjava/lang/Object;Ljava/lang/Object;)V
+
+    goto :goto_7
+
+    :pswitch_19
+    iget-object v2, v13, LX/0pyc;->A08:LX/0lAQ;
+
+    invoke-static {v2}, LX/0lAQ;->A00(LX/0lAQ;)LX/0ZD1;
+
+    move-result-object v6
+
+    iget-object v2, v13, LX/0pyc;->A06:LX/0jbX;
+
+    iget-object v2, v2, LX/0jbX;->A0E:LX/14ze;
+
+    invoke-interface {v2}, LX/14ze;->getValue()Ljava/lang/Object;
+
+    const v3, 0x32e55bf
+
+    const-string v2, "ig4a-instagram-schema"
+
+    invoke-static {v0, v2, v3, v15}, LX/0BRI;->A0k(Lcom/instagram/feed/media/Media;Ljava/lang/String;II)Ljava/lang/String;
+
+    move-result-object v8
+
+    const/16 v2, 0x17
+
+    new-instance v10, LX/0vaZ;
+
+    invoke-direct {v10, v2, v13, v1}, LX/0vaZ;-><init>(ILjava/lang/Object;Ljava/lang/Object;)V
+
+    const/16 v2, 0xc
+
+    new-instance v11, LX/0uab;
+
+    invoke-direct {v11, v2, v0, v1, v13}, LX/0uab;-><init>(ILjava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;)V
+
+    sget-object v12, LX/0uvm;->A00:LX/0uvm;
+
+    :goto_7
+    invoke-static {v6}, LX/0vfn;->A01(Ljava/lang/Object;)LX/0vfn;
+
+    move-result-object v13
+
+    invoke-static {v6}, LX/0vfn;->A02(Ljava/lang/Object;)LX/0vfn;
+
+    move-result-object v14
+
+    const/4 v15, 0x1
+
+    invoke-virtual/range {v6 .. v15}, LX/0TCJ;->A08(Ljava/lang/Integer;Ljava/lang/String;Ljava/lang/String;Lkotlin/jvm/functions/Function0;Lkotlin/jvm/functions/Function0;Lkotlin/jvm/functions/Function0;Lkotlin/jvm/functions/Function0;Lkotlin/jvm/functions/Function0;Z)V
+
+    goto/16 :goto_5
+
+    :pswitch_1a
+    iget v2, v1, LX/0mln;->A0E:I
+
+    if-eqz v2, :cond_6
+
+    iget-object v2, v13, LX/0pyc;->A06:LX/0jbX;
+
+    invoke-virtual {v2}, LX/0jbX;->A00()LX/0Vk2;
+
+    move-result-object v4
+
+    sget-object v2, LX/0009;->A01:Ljava/lang/Integer;
+
+    new-instance v3, LX/0hf0;
+
+    invoke-direct {v3, v0, v2}, LX/0hf0;-><init>(Lcom/instagram/feed/media/Media;Ljava/lang/Integer;)V
+
+    iget-object v2, v13, LX/0pyc;->A00:Landroid/content/Context;
+
+    invoke-virtual {v4, v2, v3}, LX/0Vk2;->A02(Landroid/content/Context;LX/0hf0;)LX/0Rog;
+
+    move-result-object v2
+
+    iget v15, v2, LX/0Rog;->A00:I
+
+    :cond_6
+    iget-object v2, v13, LX/0pyc;->A08:LX/0lAQ;
+
+    iget-object v2, v2, LX/0lAQ;->A0E:LX/14ze;
+
+    invoke-interface {v2}, LX/14ze;->getValue()Ljava/lang/Object;
+
+    move-result-object v6
+
+    check-cast v6, LX/0ZDF;
+
+    iget-object v2, v13, LX/0pyc;->A06:LX/0jbX;
+
+    iget-object v2, v2, LX/0jbX;->A0K:LX/14ze;
+
+    invoke-interface {v2}, LX/14ze;->getValue()Ljava/lang/Object;
+
+    const v2, -0x366ceb3
+
+    invoke-static {v0, v2}, LX/001B;->A0C(Lcom/instagram/feed/media/Media;I)LX/06cp;
+
+    move-result-object v2
+
+    invoke-static {v2}, LX/0019;->A0z(LX/06cp;)Ljava/lang/String;
+
+    move-result-object v8
+
+    const/16 v2, 0xb
+
+    new-instance v10, LX/0uab;
+
+    invoke-direct {v10, v2, v0, v1, v13}, LX/0uab;-><init>(ILjava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;)V
+
+    const/16 v16, 0x16
+
+    new-instance v11, LX/0iAO;
+
+    move-object v14, v11
+
+    move-object/from16 v17, v1
+
+    move-object/from16 v18, v0
+
+    move-object/from16 v19, v13
+
+    invoke-direct/range {v14 .. v19}, LX/0iAO;-><init>(IILjava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;)V
+
+    const/16 v2, 0x21
+
+    invoke-static {v0, v1, v13, v2}, LX/0pyc;->A03(Lcom/instagram/feed/media/Media;LX/0mln;LX/0pyc;I)LX/0vap;
+
+    move-result-object v12
+
+    invoke-static {v6}, LX/0vfn;->A01(Ljava/lang/Object;)LX/0vfn;
+
+    move-result-object v13
+
+    invoke-static {v6}, LX/0vfn;->A02(Ljava/lang/Object;)LX/0vfn;
+
+    move-result-object v14
+
+    const/4 v15, 0x1
+
+    invoke-virtual/range {v6 .. v15}, LX/0TCJ;->A08(Ljava/lang/Integer;Ljava/lang/String;Ljava/lang/String;Lkotlin/jvm/functions/Function0;Lkotlin/jvm/functions/Function0;Lkotlin/jvm/functions/Function0;Lkotlin/jvm/functions/Function0;Lkotlin/jvm/functions/Function0;Z)V
+
+    goto/16 :goto_5
+
+    :pswitch_1b
+    move-object v15, v0
+
+    move-object/from16 v16, v1
+
+    move-object/from16 v17, v7
+
+    move-object/from16 v18, v9
+
+    invoke-direct/range {v13 .. v18}, LX/0pyc;->A05(LX/0Zry;Lcom/instagram/feed/media/Media;LX/0mln;Ljava/lang/Integer;Ljava/lang/String;)V
+
+    goto/16 :goto_5
+    :try_end_3
+    .catchall {:try_start_3 .. :try_end_3} :catchall_1
+
+    :catchall_0
+    move-exception v1
+
+    :try_start_4
+    iget-object v0, v2, LX/0TCJ;->A08:Ljava/lang/ThreadLocal;
+
+    invoke-virtual {v0, v3}, Ljava/lang/ThreadLocal;->set(Ljava/lang/Object;)V
+
+    throw v1
+    :try_end_4
+    .catchall {:try_start_4 .. :try_end_4} :catchall_1
+
+    :catchall_1
+    move-exception v1
+
+    invoke-static {}, Lcom/facebook/systrace/Systrace;->A0H()Z
+
+    move-result v0
+
+    if-eqz v0, :cond_0
+
+    const v0, 0xb752197
+
+    invoke-static {v0}, LX/06lw;->A00(I)V
+
+    throw v1
+
+    nop
+
+    :pswitch_data_0
+    .packed-switch 0x36
+        :pswitch_1
+        :pswitch_2
+        :pswitch_3
+        :pswitch_5
+        :pswitch_4
+        :pswitch_6
+        :pswitch_7
+        :pswitch_8
+        :pswitch_0
+        :pswitch_0
+        :pswitch_9
+        :pswitch_0
+        :pswitch_0
+        :pswitch_a
+        :pswitch_0
+        :pswitch_b
+        :pswitch_c
+        :pswitch_d
+        :pswitch_d
+        :pswitch_d
+        :pswitch_d
+        :pswitch_d
+        :pswitch_d
+    .end packed-switch
+
+    :pswitch_data_1
+    .packed-switch 0x36
+        :pswitch_10
+        :pswitch_f
+        :pswitch_11
+        :pswitch_12
+        :pswitch_13
+        :pswitch_15
+        :pswitch_16
+        :pswitch_17
+        :pswitch_e
+        :pswitch_e
+        :pswitch_18
+        :pswitch_e
+        :pswitch_e
+        :pswitch_19
+        :pswitch_e
+        :pswitch_1a
+        :pswitch_14
+        :pswitch_1b
+        :pswitch_1b
+        :pswitch_1b
+        :pswitch_1b
+        :pswitch_1b
+        :pswitch_1b
+    .end packed-switch
+.end method

@@ -1,0 +1,55 @@
+.class public final LX/0qee;
+.super Ljava/lang/Object;
+.source ""
+
+# interfaces
+.implements Ljava/lang/Runnable;
+
+
+# instance fields
+.field public final synthetic A00:LX/0mGA;
+
+
+# direct methods
+.method public constructor <init>(LX/0mGA;)V
+    .locals 0
+
+    iput-object p1, p0, LX/0qee;->A00:LX/0mGA;
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final run()V
+    .locals 2
+
+    :try_start_0
+    iget-object v1, p0, LX/0qee;->A00:LX/0mGA;
+
+    iget-boolean v0, v1, LX/0mGA;->A02:Z
+
+    if-nez v0, :cond_0
+
+    iget-object v0, v1, LX/0mGA;->A01:Lkotlin/jvm/functions/Function0;
+
+    invoke-interface {v0}, Lkotlin/jvm/functions/Function0;->invoke()Ljava/lang/Object;
+    :try_end_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+
+    :cond_0
+    invoke-static {v1}, LX/0mGA;->A00(LX/0mGA;)V
+
+    return-void
+
+    :catchall_0
+    move-exception v1
+
+    iget-object v0, p0, LX/0qee;->A00:LX/0mGA;
+
+    invoke-static {v0}, LX/0mGA;->A00(LX/0mGA;)V
+
+    throw v1
+.end method

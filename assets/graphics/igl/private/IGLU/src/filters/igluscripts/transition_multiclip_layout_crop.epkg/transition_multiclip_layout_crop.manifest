@@ -1,0 +1,36 @@
+{
+  "schemaVersion": 1,
+  "sdkVersion": 1,
+  "identifier": "b4374f5f-df44-4ea2-b376-b343413a0c4c",
+  "displayName": "Layout crop",
+  "description": "[IG Edits] Transition name. With \"Layout crop\", the current clip closes to a horizontal line and opens again on the next clip.",
+  "iglu": {
+    "behavior": {
+      "type": "transition",
+      "durationMs": 967,
+      "curve": "linear"
+    },
+    "customization": [
+      {
+        "name": "duration",
+        "default": 0.967,
+        "min": 0.1,
+        "max": 5.0,
+        "displayName": "Duration",
+        "displayMethod": "time"
+      }
+    ]
+  },
+  "ios": {
+    "previewAsset": {
+      "handle": "AQAGb8g6NQAK"
+    }
+  },
+  "android": {
+    "previewAsset": {
+      "key": "6a29b50",
+      "handle": "AQAIaylKDMki",
+      "md5": "fed496171e053256b1d2f9eb76874964"
+    }
+  }
+}

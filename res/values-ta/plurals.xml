@@ -1,0 +1,2088 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="add_mentioned_users_success_message">
+        <item quantity="one">குறிப்பிடல் சேர்க்கப்பட்டது.</item>
+        <item quantity="other">குறிப்பிடல்கள் சேர்க்கப்பட்டன.</item>
+    </plurals>
+    <plurals name="agent_permission_requested_time_days">
+        <item quantity="other">%1$dநா. முன்பு</item>
+    </plurals>
+    <plurals name="agent_permission_requested_time_hours">
+        <item quantity="other">%1$dம.நே. முன்பு</item>
+    </plurals>
+    <plurals name="agent_permission_requested_time_minutes">
+        <item quantity="other">%1$dநி. முன்பு</item>
+    </plurals>
+    <plurals name="ai_character_memory_settings_delete_confirmation_body">
+        <item quantity="other">உங்கள் அசல் மெசேஜ் தொடர்ந்து உரையாடலில் இருக்கும், இப்போதும் அதை AI குறிப்பிடலாம்.</item>
+    </plurals>
+    <plurals name="ai_chat_messages_count_text">
+        <item quantity="one">1 மெசேஜ்</item>
+        <item quantity="other">%1$s மெசேஜ்கள்</item>
+    </plurals>
+    <plurals name="ai_home_chats_count">
+        <item quantity="one">%1$s மெசேஜ்</item>
+        <item quantity="other">%1$s மெசேஜ்கள்</item>
+    </plurals>
+    <plurals name="ai_memory_settings_delete_confirmation_body">
+        <item quantity="one">உங்கள் அசல் மெசேஜ் உரையாடலில் இருக்கும், அதை Meta AI இன்னும் குறிப்பிடலாம்.</item>
+        <item quantity="other">உங்கள் அசல் மெசேஜ்கள் உரையாடலில் இருக்கும், அதை Meta AI இன்னும் குறிப்பிடலாம்.</item>
+    </plurals>
+    <plurals name="ai_restyle_preset_usage_count_with_effect_label">
+        <item quantity="one">எஃபெக்ட் • %1$s ஸ்டோரியில் பயன்படுத்தப்பட்டுள்ளது</item>
+        <item quantity="other">எஃபெக்ட் • %1$s ஸ்டோரிகளில் பயன்படுத்தப்பட்டுள்ளது</item>
+    </plurals>
+    <plurals name="ai_restyle_preset_usage_count_without_effect_label">
+        <item quantity="one">%1$s ஸ்டோரியில் பயன்படுத்தப்பட்டுள்ளது</item>
+        <item quantity="other">%1$s ஸ்டோரிகளில் பயன்படுத்தப்பட்டுள்ளது</item>
+    </plurals>
+    <plurals name="ai_subscription_multiple_delete_popup_title">
+        <item quantity="one">1 புதுப்பிப்பை நீக்கவா?</item>
+        <item quantity="other">%1$d அறிவிப்புகளை நீக்கவா?</item>
+    </plurals>
+    <plurals name="alt_text_popup_description">
+        <item quantity="one">பார்வைத்திறன் குறைபாடு உள்ளவர்களுக்கு, உங்கள் படத்தை விவரிக்கும்.</item>
+        <item quantity="other">பார்வைத்திறன் குறைபாடு உள்ளவர்களுக்கு, உங்கள் படங்களை விவரிக்கும்.</item>
+    </plurals>
+    <plurals name="anonymous_comments_message">
+        <item quantity="one">{original_post} இல் 1 கருத்தைப் பாருங்கள்.</item>
+        <item quantity="other">{original_post} பதிவில் இருக்கும் %1$d கருத்துகளைக் காணலாம்.</item>
+    </plurals>
+    <plurals name="anonymous_likers_message">
+        <item quantity="one">{original_post} இல் 1 விருப்பத்தைப் பாருங்கள்.</item>
+        <item quantity="other">{original_post} இல் %1$d விருப்பங்களைக் காண்க.</item>
+    </plurals>
+    <plurals name="approve_x_comments_dialog_body">
+        <item quantity="one">1 கருத்தைத் தேர்ந்தெடுத்துள்ளீர்கள். பதிலை நீங்கள் அனுமதித்தால், அசல் கருத்தும் அனுமதிக்கப்படும்.</item>
+        <item quantity="other">%1$d கருத்துகளைத் தேர்ந்தெடுத்துள்ளீர்கள். பதிலை நீங்கள் அனுமதித்தால், அசல் கருத்தும் அனுமதிக்கப்படும்.</item>
+    </plurals>
+    <plurals name="approve_x_comments_dialog_primary_button">
+        <item quantity="one">கருத்தை அனுமதித்திடுக</item>
+        <item quantity="other">கருத்துகளை அனுமதித்திடுக</item>
+    </plurals>
+    <plurals name="approve_x_comments_dialog_title">
+        <item quantity="one">1 கருத்தை ஏற்கவா?</item>
+        <item quantity="other">%1$d கருத்துகளை அனுமதிக்கவா?</item>
+    </plurals>
+    <plurals name="approve_x_replies_dialog_title">
+        <item quantity="one">இந்தப் பதிலை அனுமதிக்க வேண்டுமா?</item>
+        <item quantity="other">இந்தப் பதில்களை அனுமதிக்கவா?</item>
+    </plurals>
+    <plurals name="attribution_story_template_plural_label">
+        <item quantity="one">%1$s ஸ்டோரி</item>
+        <item quantity="other">%1$s ஸ்டோரிக்கள்</item>
+    </plurals>
+    <plurals name="audience_picker_members_section_title">
+        <item quantity="one">1 நபர்</item>
+        <item quantity="other">%1$d பேர்</item>
+    </plurals>
+    <plurals name="audio_mix_attribution_abbreviated">
+        <item quantity="one">%1$s மற்றும் %2$d பிறர்</item>
+        <item quantity="other">%1$s மற்றும் %2$d பேர்</item>
+    </plurals>
+    <plurals name="audio_replace_sheet_headline">
+        <item quantity="one">உங்கள் ரீலில் உள்ள ஆடியோ ஒலித்தடம் இனி கிடைக்காது.</item>
+        <item quantity="other">உங்கள் ரீலில் உள்ள ஆடியோ ஒலித்தடங்கள் இனி கிடைக்காது.</item>
+    </plurals>
+    <plurals name="average_time_spent_hours">
+        <item quantity="other">%1$d மணிநேரம்</item>
+    </plurals>
+    <plurals name="average_time_spent_minutes">
+        <item quantity="one">%1$d நிமிடம்</item>
+        <item quantity="other">%1$d நிமிடங்கள்</item>
+    </plurals>
+    <plurals name="ayt_clips_gallery_max_selection_header">
+        <item quantity="one">1 படம் அல்லது வீடியோவைச் சேர்த்திடுக</item>
+        <item quantity="other">%1$d படங்கள் அல்லது வீடியோக்களைத் தேர்ந்தெடுங்கள்</item>
+    </plurals>
+    <plurals name="barcelona_community_cards_answers_this_week">
+        <item quantity="other">%1$s புதிய கார்டுகள் ·</item>
+    </plurals>
+    <plurals name="barcelona_community_cards_member_count_footer">
+        <item quantity="one">%1$s · %2$s உறுப்பினர்</item>
+        <item quantity="other">%1$s · %2$s உறுப்பினர்கள்</item>
+    </plurals>
+    <plurals name="basel_bottom_sheet_social_context_text_multiple_users">
+        <item quantity="other">&lt;b>%1$s&lt;/b> மற்றும் %2$s பேர் Edits செயலியில் உள்ளனர்</item>
+    </plurals>
+    <plurals name="basel_trimming_screen_time_ruler_second_label">
+        <item quantity="other">%1$dவி</item>
+    </plurals>
+    <plurals name="basketball_score_card_points">
+        <item quantity="one">புள்ளி</item>
+        <item quantity="other">புள்ளிகள்</item>
+    </plurals>
+    <plurals name="batch_follow_request_confirmation">
+        <item quantity="other">%1$s பின்தொடர்தல் கோரிக்கைகள் உறுதிசெய்யப்பட்டன.</item>
+    </plurals>
+    <plurals name="batch_follow_request_deleted_confirmation">
+        <item quantity="other">%1$s பின்தொடர்தல் கோரிக்கைகள் நீக்கப்பட்டன.</item>
+    </plurals>
+    <plurals name="batch_fr_confirmation_failed">
+        <item quantity="one">உங்கள் பின்தொடர்தல் கோரிக்கையை தற்போது உறுதிசெய்ய முடியாது. பிறகு மீண்டும் முயலவும்.</item>
+        <item quantity="other">உங்கள் பின்தொடர்தல் கோரிக்கைகளைத் தற்போது உறுதிசெய்ய முடியாது. பிறகு மீண்டும் முயலவும்.</item>
+    </plurals>
+    <plurals name="batch_fr_deletion_completed">
+        <item quantity="one">1 பின்தொடர்தல் கோரிக்கை நீக்கப்பட்டது.</item>
+        <item quantity="other">%1$s பின்தொடர்தல் கோரிக்கைகள் நீக்கப்பட்டன.</item>
+    </plurals>
+    <plurals name="batch_fr_deletion_failed">
+        <item quantity="other">உங்கள் பின்தொடர்தல் கோரிக்கையை தற்போது நீக்க முடியாது. பிறகு மீண்டும் முயலவும்.</item>
+    </plurals>
+    <plurals name="batch_fr_deletion_in_progress">
+        <item quantity="one">1 பின்தொடர்தல் கோரிக்கை நீக்கப்படுகிறது. இதற்குச் சிறிது நேரம் ஆகலாம்.</item>
+        <item quantity="other">%1$s பின்தொடர்தல் கோரிக்கைகள் நீக்கப்படுகின்றன. இதற்குச் சிறிது நேரம் ஆகலாம்.</item>
+    </plurals>
+    <plurals name="batch_non_recip_follow_failed">
+        <item quantity="one">உங்களைப் பின்தொடர்ந்த இந்தப் பயனரைப் பின்தொடர்வதற்கான உங்கள் கோரிக்கை தோல்வியடைந்தது. பிறகு மீண்டும் முயலவும்.</item>
+        <item quantity="other">உங்களைப் பின்தொடர்ந்த இந்தப் பயனர்களைப் பின்தொடர்வதற்கான உங்கள் கோரிக்கை தோல்வியடைந்தது. பிறகு மீண்டும் முயலவும்.</item>
+    </plurals>
+    <plurals name="batch_non_recip_remove_failed">
+        <item quantity="one">இந்தப் பயனரை அகற்றுவதற்கான உங்கள் கோரிக்கை தோல்வியடைந்தது. பிறகு மீண்டும் முயலவும்.</item>
+        <item quantity="other">இந்தப் பயனர்களை அகற்றுவதற்கான உங்கள் கோரிக்கை தோல்வியடைந்தது. பிறகு மீண்டும் முயலவும்.</item>
+    </plurals>
+    <plurals name="batch_non_recip_remove_success">
+        <item quantity="one">1 பின்தொடர்பவர் அகற்றப்பட்டார்</item>
+        <item quantity="other">%1$s பின்தொடர்பவர்கள் அகற்றப்பட்டனர்</item>
+    </plurals>
+    <plurals name="blend_midcard_recommended_for_x_and_n_others">
+        <item quantity="one">%1$s மற்றும் &lt;font face=sans-serif-medium>1 நபருக்கு&lt;/font></item>
+        <item quantity="other">%1$s மற்றும் &lt;font face=sans-serif-medium>%2$s பேருக்கு&lt;/font></item>
+    </plurals>
+    <plurals name="blend_participants_x_y_z_and_n_others">
+        <item quantity="one">&lt;b>%1$s, %2$s, %3$s&lt;/b> மற்றும் &lt;b>1 நபர்&lt;/b> இந்த பிளெண்டில் சேர்ந்துள்ளீர்கள்.</item>
+        <item quantity="other">&lt;b>%1$s, %2$s, %3$s&lt;/b> மற்றும் &lt;b>%4$s other&lt;/b> இந்த பிளெண்டில் சேர்ந்துள்ளீர்கள்.</item>
+    </plurals>
+    <plurals name="blend_recommended_for_x_and_n_others">
+        <item quantity="one">%1$s மற்றும் &lt;font face=sans-serif-medium>1 நபருக்குப்&lt;/font> பரிந்துரைக்கப்படுகிறது</item>
+        <item quantity="other">%1$s மற்றும் &lt;font face=sans-serif-medium>%2$s பேருக்குப்&lt;/font> பரிந்துரைக்கப்படுகிறது</item>
+    </plurals>
+    <plurals name="blend_recommended_for_x_y_and_n_others">
+        <item quantity="one">%1$s, %2$s மற்றும் &lt;font face=sans-serif-medium>1 நபருக்குப்&lt;/font> பரிந்துரைக்கப்படுகிறது</item>
+        <item quantity="other">%1$s, %2$s மற்றும் &lt;font face=sans-serif-medium>%3$s பேருக்குப்&lt;/font> பரிந்துரைக்கப்படுகிறது</item>
+    </plurals>
+    <plurals name="blend_recommended_for_x_y_z_and_n_others">
+        <item quantity="one">%1$s, %2$s, %3$s மற்றும் &lt;font face=sans-serif-medium>1 நபருக்குப்&lt;/font> பரிந்துரைக்கப்படுகிறது</item>
+        <item quantity="other">%1$s, %2$s, %3$s மற்றும் &lt;font face=sans-serif-medium>%4$s பேருக்குப்&lt;/font> பரிந்துரைக்கப்படுகிறது</item>
+    </plurals>
+    <plurals name="block_x_accounts_dialog_body">
+        <item quantity="one">1 கணக்கைத் தேர்ந்தெடுத்துள்ளீர்கள். Instagram இல் உங்களின் சுயவிவரம், பதிவுகள் அல்லது ஸ்டோரிகளை அவர்களால் கண்டறிய முடியாது.</item>
+        <item quantity="other">%1$d கணக்குகளைத் தேர்ந்தெடுத்துள்ளீர்கள். Instagram இல் உங்களின் சுயவிவரம், பதிவுகள் அல்லது ஸ்டோரிகளை அவர்களால் கண்டறிய முடியாது.</item>
+    </plurals>
+    <plurals name="block_x_accounts_dialog_primary_button">
+        <item quantity="one">கணக்கைத் தடுத்திடுக</item>
+        <item quantity="other">கணக்குகளை தடுத்திடுக</item>
+    </plurals>
+    <plurals name="block_x_accounts_dialog_title">
+        <item quantity="one">1 கணக்கைத் தடுக்கவா?</item>
+        <item quantity="other">%1$d கணக்குகளைத் தடுக்கவா?</item>
+    </plurals>
+    <plurals name="bloom_saved_reels_count">
+        <item quantity="one">%1$d ரீல்</item>
+        <item quantity="other">%1$d ரீல்ஸ்</item>
+    </plurals>
+    <plurals name="bottom_sheet_music_note_save_count">
+        <item quantity="other">%1$d பேர் Spotify இல் இந்தப் பாடலைச் சேர்த்துள்ளார்கள்</item>
+    </plurals>
+    <plurals name="bottom_sheet_spotify_note_save_count">
+        <item quantity="one">%1$d பேர் உங்கள் குறிப்பிலிருந்து பாடல்களை Spotify இல் சேர்த்துள்ளனர்</item>
+        <item quantity="other">உங்கள் குறிப்பிலிருந்து Spotifyக்கு %1$d பேர் பாடல்களைச் சேர்த்துள்ளனர்</item>
+    </plurals>
+    <plurals name="bugreporter_error_not_enough_characters">
+        <item quantity="one">குறைந்தது %1$d எழுத்துக்குறி கொண்ட விளக்கத்தை நிரப்புக</item>
+        <item quantity="other">குறைந்தது %1$d எழுத்துகளுடன் விவரத்தை நிரப்புக</item>
+    </plurals>
+    <plurals name="bugreporter_error_not_enough_words">
+        <item quantity="one">குறைந்தது %1$d சொற்கள் கொண்ட ஒரு விவரத்தை நிரப்பவும்</item>
+        <item quantity="other">குறைந்தது %1$d வார்த்தைகள் கொண்ட ஒரு விளக்கத்தை நிரப்புங்கள்</item>
+    </plurals>
+    <plurals name="bulk_block_confirmation_toast">
+        <item quantity="one">கணக்கு தடுக்கப்பட்டுள்ளது</item>
+        <item quantity="other">கணக்குகள் தடுக்கப்பட்டன</item>
+    </plurals>
+    <plurals name="carrera_review_interests_add_topics_button">
+        <item quantity="one">%1$d தலைப்பைச் சேர்த்திடுக</item>
+        <item quantity="other">%1$d தலைப்புகளைச் சேர்த்திடுக</item>
+    </plurals>
+    <plurals name="ccp_feed_comments_feedback_for_consumers">
+        <item quantity="one">Facebook இலிருந்து %1$s கருத்து</item>
+        <item quantity="other">Facebook இலிருந்து %1$s கருத்துகள்</item>
+    </plurals>
+    <plurals name="ccp_feed_comments_feedback_for_producers">
+        <item quantity="one">Facebook இலிருந்து %1$s கருத்தைப் பார்க்கவும்</item>
+        <item quantity="other">Facebook இல் இருந்து %1$s கருத்துக்களைக் காண்க</item>
+    </plurals>
+    <plurals name="ccp_feed_likes_and_reaction_feedback_for_consumers">
+        <item quantity="one">Facebook இல் இருந்து %1$s உணர்ச்சி</item>
+        <item quantity="other">Facebook இலிருந்து %1$sஉணர்ச்சிகள்</item>
+    </plurals>
+    <plurals name="ccp_feed_likes_and_reaction_feedback_for_producers">
+        <item quantity="one">Facebook இல் இருந்து %1$s உணர்ச்சிகளைக் காண்க</item>
+        <item quantity="other">Facebook இலிருந்து %1$s உணர்ச்சிகளைப் பாருங்கள்</item>
+    </plurals>
+    <plurals name="channel_label">
+        <item quantity="one">சேனல்</item>
+        <item quantity="other">சேனல்கள்</item>
+    </plurals>
+    <plurals name="channel_performance_recommended_actions_weekly_goal_completed_subtitle">
+        <item quantity="other">இந்த வாரம் நீங்கள் அனைத்தையும் முடித்துவிட்டீர்கள். புதிய பரிந்துரைக்கப்பட்ட செயல்களுக்கு %1$s நாட்களில் திரும்பி வாருங்கள்.</item>
+    </plurals>
+    <plurals name="channels_context_line">
+        <item quantity="one">%1$s • %2$s உறுப்பினர்</item>
+        <item quantity="other">%1$s • %2$s உறுப்பினர்கள்</item>
+    </plurals>
+    <plurals name="channels_context_line_without_type">
+        <item quantity="one">%1$s உறுப்பினர்</item>
+        <item quantity="other">%1$s உறுப்பினர்கள்</item>
+    </plurals>
+    <plurals name="chat_badge">
+        <item quantity="one">1 உரையாடல்</item>
+        <item quantity="other">(%1$d) உரையாடல்கள்</item>
+    </plurals>
+    <plurals name="clips_follow_prompt_followed_by_others_you_know">
+        <item quantity="one">உங்களுக்குத் தெரிந்த &lt;font face=sans-serif-medium>%1$s நபர்&lt;/font> பின்தொடர்கிறார்</item>
+        <item quantity="other">உங்களுக்குத் தெரிந்த &lt;font face=sans-serif-medium>%1$s பேர்&lt;/font> பின்தொடர்கிறார்கள்</item>
+    </plurals>
+    <plurals name="clips_follow_prompt_mutuals">
+        <item quantity="other">%1$s பொதுவான பின்தொடர்தல்கள்</item>
+    </plurals>
+    <plurals name="clips_hidden_products_attribution_text">
+        <item quantity="one">%1$d தயாரிப்பு மறைக்கப்பட்டுள்ளது</item>
+        <item quantity="other">%1$d தயாரிப்புகள் மறைக்கப்பட்டுள்ளன</item>
+    </plurals>
+    <plurals name="clips_only_preloading_suggested_fix">
+        <item quantity="one">1 பரிந்துரைக்கப்பட்ட திருத்தம்</item>
+        <item quantity="other">%1$d பரிந்துரைக்கப்படும் தீர்வுகள்</item>
+    </plurals>
+    <plurals name="clips_question_sticker_response_count_text">
+        <item quantity="one">%1$d பதில்</item>
+        <item quantity="other">%1$d பதில்கள்</item>
+    </plurals>
+    <plurals name="clips_reshare_series_episode_count">
+        <item quantity="other">%1$d எபிசோடுகள்</item>
+    </plurals>
+    <plurals name="clips_snippets_attribution_label">
+        <item quantity="one">{username1} இலிருந்து மீடியா விவரங்கள்</item>
+        <item quantity="other">{username1} மற்றும் {count} பேரிடமிருந்து பெறப்பட்ட மீடியா விவரங்கள்</item>
+    </plurals>
+    <plurals name="clips_timeline_auto_mix_completed_toast">
+        <item quantity="one">%1$d கிளிப்பில் ஆடியோ புதுப்பிக்கப்பட்டது</item>
+        <item quantity="other">%1$d கிளிப்களில் ஆடியோ புதுப்பிக்கப்பட்டன</item>
+    </plurals>
+    <plurals name="clips_timeline_auto_mix_sheet_adjust_volume">
+        <item quantity="one">%1$d கிளிப்பில் ஒலியளவைச் சரிசெய்க</item>
+        <item quantity="other">%1$d கிளிப்களில் ஒலியளவைச் சரிசெய்க</item>
+    </plurals>
+    <plurals name="clips_timeline_auto_mix_sheet_remove_noise">
+        <item quantity="one">%1$d கிளிப்பில் இரைச்சலை அகற்றுக</item>
+        <item quantity="other">%1$d கிளிப்களில் இரைச்சலை அகற்றுக</item>
+    </plurals>
+    <plurals name="clips_timeline_block_pick_count_msg">
+        <item quantity="other">இந்தக் காம்போவைப் பயன்படுத்த %1$d பொருட்களைத் தேர்வுசெய்யுங்கள்</item>
+    </plurals>
+    <plurals name="clips_timeline_bottomsheet_suggested_fix">
+        <item quantity="one">%1$s திருத்தம் பரிந்துரைக்கப்பட்டது</item>
+        <item quantity="other">%1$s பரிந்துரைக்கப்பட்ட திருத்தங்கள்</item>
+    </plurals>
+    <plurals name="clips_watch_full_video_view_count">
+        <item quantity="one">%1$s பார்வை</item>
+        <item quantity="other">%1$s பார்வைகள்</item>
+    </plurals>
+    <plurals name="collaborators_and_n_others">
+        <item quantity="other">மற்றும் &lt;b>%1$s %2$sபிறர் &lt;/b></item>
+    </plurals>
+    <plurals name="collaborators_w_and_n_others">
+        <item quantity="one">%1$s மற்றும் &lt;b>%2$s %3$sநபர்&lt;/b></item>
+        <item quantity="other">%1$s மற்றும் &lt;b>%2$s %3$sபேர்&lt;/b></item>
+    </plurals>
+    <plurals name="collection_post_count">
+        <item quantity="one">1 பதிவு</item>
+        <item quantity="other">%1$d பதிவுகள்</item>
+    </plurals>
+    <plurals name="comment_badge">
+        <item quantity="one">1 கருத்து</item>
+        <item quantity="other">%1$d கருத்துகள்</item>
+    </plurals>
+    <plurals name="comment_prompt_interactive_cta_reply_count">
+        <item quantity="one">%1$s பதில்</item>
+        <item quantity="other">%1$s பதில்கள்</item>
+    </plurals>
+    <plurals name="comment_prompt_reply_count">
+        <item quantity="one">பதில் · %1$s பதில்</item>
+        <item quantity="other">பதில் · %1$s பதில்கள்</item>
+    </plurals>
+    <plurals name="commented_by_x_and_n_others">
+        <item quantity="one">%1$s மற்றும் &lt;b>1 நபர்&lt;/b> கருத்து தெரிவித்துள்ளனர்</item>
+        <item quantity="other">%1$s மற்றும் &lt;b>%2$s பேர்&lt;/b> கருத்து தெரிவித்துள்ளனர்</item>
+    </plurals>
+    <plurals name="commented_by_x_y_z_and_n_others">
+        <item quantity="one">%1$s, %2$s, %3$s மற்றும் &lt;b>1 நபர்&lt;/b> கருத்து தெரிவித்துள்ளனர்</item>
+        <item quantity="other">%1$s, %2$s, %3$s மற்றும் &lt;b>%4$s பேர்&lt;/b> கருத்து தெரிவித்துள்ளனர்</item>
+    </plurals>
+    <plurals name="commerce_page_free_returns_within_days">
+        <item quantity="one">%1$d நாளுக்குள் &lt;b>இலவசத் திருப்பியனுப்புதல்&lt;/b></item>
+        <item quantity="other">%1$d நாட்களுக்குள் &lt;b>இலவசத் திருப்பியனுப்புதல்கள்&lt;/b></item>
+    </plurals>
+    <plurals name="commerce_page_merchant_follower_count">
+        <item quantity="one">· %1$s பின்தொடர்பவர்</item>
+        <item quantity="other">· %1$s பின்தொடர்பவர்கள்</item>
+    </plurals>
+    <plurals name="commerce_page_promo_ends_in_days">
+        <item quantity="one">%1$d நாளில் முடிவடைகிறது</item>
+        <item quantity="other">%1$d நாட்களில் முடிவடைகிறது</item>
+    </plurals>
+    <plurals name="commerce_page_reviews_count">
+        <item quantity="one">%1$d மதிப்புரை</item>
+        <item quantity="other">%1$d மதிப்புரைகள்</item>
+    </plurals>
+    <plurals name="commerce_page_reviews_star_count">
+        <item quantity="one">%1$d நட்சத்திரம்</item>
+        <item quantity="other">%1$d நட்சத்திரங்கள்</item>
+    </plurals>
+    <plurals name="commerce_page_seller_follower_count">
+        <item quantity="one">%1$s பின்தொடர்பவர்கள்</item>
+        <item quantity="other">%1$s followers</item>
+    </plurals>
+    <plurals name="countdown_sticker_day">
+        <item quantity="one">நாள்</item>
+        <item quantity="other">நாட்கள்</item>
+    </plurals>
+    <plurals name="countdown_sticker_hour">
+        <item quantity="other">மணிநேரம்</item>
+    </plurals>
+    <plurals name="countdown_sticker_minute">
+        <item quantity="one">நிமிடம்</item>
+        <item quantity="other">நிமிடங்கள்</item>
+    </plurals>
+    <plurals name="countdown_sticker_month">
+        <item quantity="one">மாதம்</item>
+        <item quantity="other">மாதங்கள்</item>
+    </plurals>
+    <plurals name="countdown_sticker_second">
+        <item quantity="one">வினாடி</item>
+        <item quantity="other">விநாடிகள்</item>
+    </plurals>
+    <plurals name="countdown_timer_days_remaining">
+        <item quantity="one">%1$d நாளில் நிறைவடைகிறது</item>
+        <item quantity="other">%1$d நாட்களில் நிறைவடைகிறது</item>
+    </plurals>
+    <plurals name="cutout_anything_sticker_not_saved_due_to_max_saved_limit_description">
+        <item quantity="one">%1$s விருப்பப்படியான ஸ்டிக்கரை மட்டுமே சேமிக்க முடியும்</item>
+        <item quantity="other">நீங்கள் %1$s பிரத்தியேக ஸ்டிக்கர்களை மட்டுமே சேமிக்கலாம்</item>
+    </plurals>
+    <plurals name="cutouts_multi_attribution_sheet_option">
+        <item quantity="one">கட்-அவுட் ஸ்டிக்கரைக் காண்க</item>
+        <item quantity="other">கட்-அவுட் ஸ்டிக்கர்களைக் காண்க</item>
+    </plurals>
+    <plurals name="desktop_browser_tasks_count">
+        <item quantity="one">%1$d உலாவிப் பணி</item>
+        <item quantity="other">%1$d உலாவிப் பணிகள்</item>
+    </plurals>
+    <plurals name="dialog_user_bulk_unblocked_title">
+        <item quantity="one">%1$d கணக்கு தடைநீக்கப்பட்டது</item>
+        <item quantity="other">%1$d கணக்குகள் தடைநீக்கப்பட்டன</item>
+    </plurals>
+    <plurals name="direct_activity_indicator_seen_by_count">
+        <item quantity="other">%1$s பேர் பார்த்துள்ளனர்</item>
+    </plurals>
+    <plurals name="direct_add_member_dialog_message_without_all">
+        <item quantity="one">இந்த உரையாடலில் இருந்து முந்தைய மெசேஜ்களை %1$s பார்ப்பார்.</item>
+        <item quantity="other">இந்த உரையாடலில் மேற்கொள்ளப்பட்ட முந்தைய மெசேஜ்கள் அவர்களுக்குக் காட்டப்படும்.</item>
+    </plurals>
+    <plurals name="direct_blocked_users_in_channel_title">
+        <item quantity="one">நீங்கள் தடை செய்துள்ள ஒருவர் இந்தச் சேனலில் உள்ளார்</item>
+        <item quantity="other">நீங்கள் தடுத்துள்ள %1$d கணக்குகள் இந்தச் சேனலில் உள்ளன</item>
+    </plurals>
+    <plurals name="direct_blocked_users_in_community_chat_title">
+        <item quantity="one">நீங்கள் தடுத்த ஒருவர் இந்த உரையாடலில் உள்ளார்</item>
+        <item quantity="other">நீங்கள் தடுத்துள்ள %1$d கணக்குகள் இந்த உரையாடலில் உள்ளன</item>
+    </plurals>
+    <plurals name="direct_blocked_users_in_group_title">
+        <item quantity="one">நீங்கள் தடுத்த ஒருவர் இந்த உரையாடலில் உள்ளார்</item>
+        <item quantity="other">நீங்கள் தடுத்துள்ள %1$d கணக்குகள் இந்த உரையாடலில் உள்ளன</item>
+    </plurals>
+    <plurals name="direct_broadcast_chats_max_collaborators_message">
+        <item quantity="one">ஒரு சேனலில் நீங்கள் ஒரே சமயத்தில் %1$d குழுமுயற்சி செய்பவரை மட்டுமே வைத்திருக்க முடியும்.</item>
+        <item quantity="other">ஒரு சேனலில் நீங்கள் ஒரே சமயத்தில் %1$d குழுமுயற்சி செய்பவர்களை மட்டுமே வைத்திருக்க முடியும்.</item>
+    </plurals>
+    <plurals name="direct_community_chat_join_requests">
+        <item quantity="one">உரையாடலில் சேர்வதற்கான கோரிக்கை (%1$s)</item>
+        <item quantity="other">உரையாடலில் சேர்வதற்கான கோரிக்கைகள் (%1$s)</item>
+    </plurals>
+    <plurals name="direct_community_chat_sticker_subtitle">
+        <item quantity="one">சமூக உரையாடல் • %1$s உறுப்பினர்</item>
+        <item quantity="other">சமூக உரையாடல் • %1$s உறுப்பினர்கள்</item>
+    </plurals>
+    <plurals name="direct_community_chat_waitlist">
+        <item quantity="other">காத்திருப்பவர்கள் (%1$s)</item>
+    </plurals>
+    <plurals name="direct_cutout_stickers_deletion_dialog_message">
+        <item quantity="one">இந்த ஸ்டிக்கருடன் பிறர் உருவாக்கிய எந்த ரீல்ஸும், ஸ்டோரிகளும் நீக்கப்படும். நீங்கள் உருவாக்கிய ரீல்ஸும் ஸ்டோரிகளும் நீக்கப்படாது, எனினும் இந்த ஸ்டிக்கரை நீங்கள் மீண்டும் அணுகவோ பயன்படுத்தவோ முடியாது.</item>
+        <item quantity="other">இந்த ஸ்டிக்கர்களுடன் பிறர் உருவாக்கும் எந்த ரீல்ஸும், ஸ்டோரிகளும் நீக்கப்படும். நீங்கள் உருவாக்கிய ரீல்ஸும் ஸ்டோரிகளும் நீக்கப்படாது, எனினும் இந்த ஸ்டிக்கர்களை நீங்கள் மீண்டும் அணுகவோ பயன்படுத்தவோ முடியாது.</item>
+    </plurals>
+    <plurals name="direct_cutout_stickers_deletion_dialog_title">
+        <item quantity="one">%1$d ஸ்டிக்கரை நீக்கவா?</item>
+        <item quantity="other">%1$d ஸ்டிக்கர்களை நீக்கவா?</item>
+    </plurals>
+    <plurals name="direct_cutout_stickers_deletion_failed">
+        <item quantity="one">%1$d ஸ்டிக்கரை நீக்க முடியவில்லை. மீண்டும் முயலுங்கள்.</item>
+        <item quantity="other">%1$d ஸ்டிக்கர்களை நீக்க முடியவில்லை. மீண்டும் முயலுங்கள்.</item>
+    </plurals>
+    <plurals name="direct_delete_message_toast">
+        <item quantity="one">உங்களுக்காக %1$d மெசேஜ் நீக்கப்பட்டது.</item>
+        <item quantity="other">%1$d மெசேஜ்கள் உங்களுக்காக நீக்கப்பட்டன.</item>
+    </plurals>
+    <plurals name="direct_digest_is_active_x_hours_ago">
+        <item quantity="one">1 ம.நே முன்பு செயல்நிலையில்</item>
+        <item quantity="other">%1$d மணிநேரத்திற்கு முன்பு செயலில்</item>
+    </plurals>
+    <plurals name="direct_digest_is_active_x_mins_ago">
+        <item quantity="one">செயலில் 1 நிமிடத்திற்கு முன்பு</item>
+        <item quantity="other">%1$d நி முன்பு செயலில் இருந்தார்</item>
+    </plurals>
+    <plurals name="direct_faq_import_bottom_button_footer">
+        <item quantity="one">அதிகபட்சமாக 1 கேள்வியைத் தேர்ந்தெடுங்கள்</item>
+        <item quantity="other">%1$d கேள்விகள் வரை தேர்ந்தெடுங்கள்</item>
+    </plurals>
+    <plurals name="direct_faq_import_max_limit_reached_message">
+        <item quantity="one">நீங்கள் 1 கேள்விக்கு மேல் இறக்கமதி செய்ய முடியாது</item>
+        <item quantity="other">%1$d கேள்விகளுக்கும் மேல் நீங்கள் இறக்க முடியாது</item>
+    </plurals>
+    <plurals name="direct_feature_limits_blocked_composer_title_days">
+        <item quantity="one">%1$s நாளுக்கு உங்களால் மெசேஜ்களை அனுப்ப முடியாது</item>
+        <item quantity="other">%1$s நாட்களுக்கு உங்களால் மெசேஜ்களை அனுப்ப முடியாது</item>
+    </plurals>
+    <plurals name="direct_feature_limits_blocked_composer_title_hours">
+        <item quantity="other">%1$s மணிநேரத்திற்கு நீங்கள் மெசேஜ்களை அனுப்ப முடியாது</item>
+    </plurals>
+    <plurals name="direct_fragment_broadcast_chats_members_subtitle">
+        <item quantity="one">%1$s உறுப்பினர்</item>
+        <item quantity="other">%1$s உறுப்பினர்கள்</item>
+    </plurals>
+    <plurals name="direct_frequently_asked_questions_headline_in_feed">
+        <item quantity="one">அடிக்கடி கேட்கப்படும் கேள்வி</item>
+        <item quantity="other">அடிக்கடி கேட்கப்படும் கேள்விகள்</item>
+    </plurals>
+    <plurals name="direct_inbox_discovery_channels_custom_snippet_social_context">
+        <item quantity="one">%1$s மற்றும் 1 உறுப்பினர் சேர்ந்துள்ளனர்</item>
+        <item quantity="other">%1$s இணைந்துள்ளார் + %2$s உறுப்பினர்கள்</item>
+    </plurals>
+    <plurals name="direct_max_recipients_reached_body">
+        <item quantity="other">குழுவில் மொத்தமாக இருக்க வேண்டிய பயனர்களின் எண்ணிக்கை வரம்பு %1$s. இந்தக் குழுவை உருவாக்குவதை முடிக்கக் குழுவில் உங்களையும் சேர்த்து %1$s உறுப்பினர்கள் மட்டுமே இருக்குமாறு குறையுங்கள்.</item>
+    </plurals>
+    <plurals name="direct_media_composer_send_button_description">
+        <item quantity="one">அனுப்பு</item>
+        <item quantity="other">%1$s அனுப்புக</item>
+    </plurals>
+    <plurals name="direct_message_pending_secondary_title">
+        <item quantity="one">%1$s நாளில் காலாவதியாகும்</item>
+        <item quantity="other">%1$s நாட்களில் காலாவதியாகும்</item>
+    </plurals>
+    <plurals name="direct_messages">
+        <item quantity="one">1 மெசேஜ்</item>
+        <item quantity="other">%1$d மெசேஜ்கள்</item>
+    </plurals>
+    <plurals name="direct_notification_summary_more_messages">
+        <item quantity="other">%1$d கூடுதல் செய்திகள்</item>
+    </plurals>
+    <plurals name="direct_pending_group_messages_banner_expired">
+        <item quantity="one">சேர்க்கப்பட்ட 7 நாட்களுக்குள் உங்களைப் பின்தொடராததால், %1$s அகற்றப்பட்டார்.</item>
+        <item quantity="other">சேர்க்கப்பட்ட 7 நாட்களுக்குள் உங்களைப் பின்தொடராததால், %1$s நீக்கப்பட்டனர்.</item>
+    </plurals>
+    <plurals name="direct_pending_group_messages_banner_pending">
+        <item quantity="other">%1$s நிலுவையில் உள்ளார். 7 நாட்களுக்குள் உங்களைப் பின்தொடரவில்லை என்றால் அவர் நீக்கப்படுவார். அவரைப் பின்தொடர இது உங்களுக்கு உதவலாம்.</item>
+    </plurals>
+    <plurals name="direct_pending_requests_action_bar">
+        <item quantity="one">%1$d கோரிக்கை</item>
+        <item quantity="other">%1$d கோரிக்கைகள்</item>
+    </plurals>
+    <plurals name="direct_permissions_choice_delete_revamp_bottom_sheet_body">
+        <item quantity="one">இந்த அரட்டையில் உள்ள புதிய மெசேஜ்களைத் தானாகவே மறைக்கப்பட்ட கோரிக்கைகளுக்கான கோப்புறைக்கு அனுப்புவதன் மூலம் அவற்றையும் நீங்கள் மறைக்கலாம்.</item>
+        <item quantity="other">இந்த அரட்டைகளில் உள்ள புதிய மெசேஜ்களைத் தானாகவே மறைக்கப்பட்ட கோரிக்கைகளுக்கான கோப்புறைக்கு அனுப்புவதன் மூலம் அவற்றையும் நீங்கள் மறைக்கலாம்.</item>
+    </plurals>
+    <plurals name="direct_permissions_choice_delete_revamp_bottom_sheet_body_spam">
+        <item quantity="other">"இந்த உரையாடலில் உள்ள புதிய மெசேஜ்களை அதுவாகவே 'ஸ்பேம் கோப்புறைக்கு' அனுப்புவதன் மூலம் அவற்றையும் நீங்கள் மறைக்கலாம்."</item>
+    </plurals>
+    <plurals name="direct_permissions_choice_delete_revamp_bottom_sheet_title">
+        <item quantity="one">மெசேஜ் கோரிக்கையை நீக்கவா?</item>
+        <item quantity="other">மெசேஜ் கோரிக்கைகளை நீக்கவா?</item>
+    </plurals>
+    <plurals name="direct_permissions_choice_delete_x_chats">
+        <item quantity="one">நிரந்ரமாக நீக்கலாமா?</item>
+        <item quantity="other">%1$d உரையாடல்களை நிரந்தரமாக நீக்க வேண்டுமா?</item>
+    </plurals>
+    <plurals name="direct_permissions_inviter_follower_count_with_string_parameter">
+        <item quantity="one">1 பின்தொடர்பவர்</item>
+        <item quantity="other">%1$s பின்தொடர்பவர்கள்</item>
+    </plurals>
+    <plurals name="direct_poll_message_total_votes_text">
+        <item quantity="one">%1$s வாக்கு</item>
+        <item quantity="other">%1$s வாக்குகள்</item>
+    </plurals>
+    <plurals name="direct_scheduled_message_bar_header">
+        <item quantity="one">%1$d திட்டமிடப்பட்ட மெசேஜ்</item>
+        <item quantity="other">%1$d திட்டமிடப்பட்ட மெசேஜ்கள்</item>
+    </plurals>
+    <plurals name="direct_search_see_all_threads">
+        <item quantity="other">எல்லாம் காண்க (%1$d)</item>
+    </plurals>
+    <plurals name="direct_thread_agents_requests_title">
+        <item quantity="other">Muses சேர்வதற்கான கோரிக்கைகள் (%1$d)</item>
+    </plurals>
+    <plurals name="direct_thread_agents_section_title">
+        <item quantity="other">Muse ஏஜென்ட்டுகள் (%1$d)</item>
+    </plurals>
+    <plurals name="direct_thread_n_new_messages">
+        <item quantity="one">1 புதிய மெசேஜ்</item>
+        <item quantity="other">%1$d புதிய மெசேஜ்கள்</item>
+    </plurals>
+    <plurals name="direct_thread_n_unwatched_reels">
+        <item quantity="one">1 பார்க்காத ரீல்</item>
+        <item quantity="other">பார்க்கப்படாத %1$d ரீல்ஸ்</item>
+    </plurals>
+    <plurals name="direct_threads">
+        <item quantity="one">1 கலந்துரையாடல்</item>
+        <item quantity="other">%1$d கலந்துரையாடல்கள்</item>
+    </plurals>
+    <plurals name="direct_welcome_message_edit_character_limit_reached_error">
+        <item quantity="one">வரவேற்பு மெசேஜில் 1 எழுத்து மட்டுமே இருக்க வேண்டும்.</item>
+        <item quantity="other">வரவேற்பு மெசேஜில் %1$d எழுத்துகள் மட்டுமே இருக்க வேண்டும்.</item>
+    </plurals>
+    <plurals name="distribution_chart_views_text">
+        <item quantity="one">%1$s பார்வை</item>
+        <item quantity="other">%1$s பார்வைகள்</item>
+    </plurals>
+    <plurals name="dmm_after_viewed_action_log_turn_on_message_expiration_duration_days_for_after_send_messages">
+        <item quantity="one">புதிய மெசேஜ்கள் அனுப்பப்பட்ட %1$d நாளுக்குப் பிறகு மறைந்துவிடும்.</item>
+        <item quantity="other">புதிய மெசேஜ்கள் அனுப்பப்பட்ட %1$d நாட்களுக்குப் பிறகு மறைந்துவிடும்.</item>
+    </plurals>
+    <plurals name="dmm_after_viewed_action_log_turn_on_message_expiration_duration_days_for_after_viewed_messages">
+        <item quantity="one">அனைவரும் பார்த்ததும், புதிய மெசேஜ்களும் உணர்ச்சிகளும் %1$d நாளில் அதுவாகவே மறைந்துவிடும்.</item>
+        <item quantity="other">அனைவரும் பார்த்ததும், புதிய மெசேஜ்களும் உணர்ச்சிகளும் %1$d நாட்களில் அதுவாகவே மறைந்துவிடும்.</item>
+    </plurals>
+    <plurals name="dmm_after_viewed_action_log_turn_on_message_expiration_duration_hours_for_after_send_messages">
+        <item quantity="one">புதிய மெசேஜ்கள் அனுப்பப்பட்ட %1$d மணிநேரத்திற்குப் பிறகு மறைந்துவிடும்.</item>
+        <item quantity="other">புதிய மெசேஜ்கள் அனுப்பப்பட்ட %1$d மணிநேரங்களுக்குப் பிறகு மறைந்துவிடும்.</item>
+    </plurals>
+    <plurals name="dmm_after_viewed_action_log_turn_on_message_expiration_duration_hours_for_after_viewed_messages">
+        <item quantity="other">அனைவரும் பார்த்ததும், புதிய மெசேஜ்களும் உணர்ச்சிகளும் %1$d மணிநேரத்தில் மறைந்து விடும்.</item>
+    </plurals>
+    <plurals name="dmm_after_viewed_action_log_turn_on_message_expiration_duration_minutes_for_after_send_messages">
+        <item quantity="one">புதிய மெசேஜ்கள் அனுப்பப்பட்ட %1$d நிமிடத்திற்குப் பிறகு மறைந்துவிடும்.</item>
+        <item quantity="other">புதிய மெசேஜ்கள் அனுப்பப்பட்ட %1$d நிமிடங்களுக்குப் பிறகு மறைந்துவிடும்.</item>
+    </plurals>
+    <plurals name="dmm_after_viewed_action_log_turn_on_message_expiration_duration_minutes_for_after_viewed_messages">
+        <item quantity="one">அனைவரும் பார்த்து %1$d நிமிடம் ஆனதும் புதிய மெசேஜ்களும் உணர்ச்சிகளும் மறைந்துவிடும்.</item>
+        <item quantity="other">அனைவரும் பார்த்ததும், புதிய மெசேஜ்களும் உணர்ச்சிகளும் %1$d நிமிடங்களில் தானாகவே மறைந்து விடும்.</item>
+    </plurals>
+    <plurals name="dmm_after_viewed_action_log_turn_on_message_expiration_duration_seconds_for_after_send_messages">
+        <item quantity="one">புதிய மெசேஜ்கள் அனுப்பப்பட்ட %1$d நொடிகளில் மறைந்துவிடும்.</item>
+        <item quantity="other">புதிய மெசேஜ்கள் அனுப்பப்பட்ட %1$d வினாடிகளில் மறைந்துவிடும்.</item>
+    </plurals>
+    <plurals name="dmm_after_viewed_action_log_turn_on_message_expiration_duration_seconds_for_after_viewed_messages">
+        <item quantity="other">அனைவரும் பார்த்ததும், புதிய மெசேஜ்களும் உணர்ச்சிகளும் %1$d வினாடிகளில் அதுவாகவே மறைந்துவிடும்.</item>
+    </plurals>
+    <plurals name="event_join_requests_banner_body">
+        <item quantity="other">இந்தக் குழு உரையாடலில் சேர்வதற்கான %1$d கோரிக்கைகள்.</item>
+    </plurals>
+    <plurals name="exo_controls_fastforward_by_amount_description">
+        <item quantity="one">%d வினாடி ஃபாஸ்ட் ஃபார்வர்ட் ஆகும்</item>
+        <item quantity="other">%d வினாடிகள் ஃபாஸ்ட் ஃபார்வர்ட் ஆகும்</item>
+    </plurals>
+    <plurals name="exo_controls_rewind_by_amount_description">
+        <item quantity="one">%d வினாடி ரீவைண்ட் ஆகும்</item>
+        <item quantity="other">%d வினாடிகள் ரீவைண்ட் ஆகும்</item>
+    </plurals>
+    <plurals name="feed_products_hidden_row">
+        <item quantity="one">இந்தப் பதிவிலிருந்து %1$d தயாரிப்பு மறைக்கப்பட்டுள்ளது</item>
+        <item quantity="other">இந்தப் பதிவிலிருந்து %1$d தயாரிப்புகள் மறைக்கப்பட்டுள்ளன</item>
+    </plurals>
+    <plurals name="feed_shopping_pill_shop_products">
+        <item quantity="one">தயாரிப்பை ஷாப் செய்க</item>
+        <item quantity="other">தயாரிப்புகளை ஷாப் செய்க</item>
+    </plurals>
+    <plurals name="find_similar_detected_products">
+        <item quantity="one">%1$d தயாரிப்பு கண்டறியப்பட்டது</item>
+        <item quantity="other">%1$d தயாரிப்புகள் கண்டறியப்பட்டன</item>
+    </plurals>
+    <plurals name="follow_badge">
+        <item quantity="one">ஒருவர் பின்தொடர்கிறார்</item>
+        <item quantity="other">%1$d பின்தொடர்கிறார்கள்</item>
+    </plurals>
+    <plurals name="follow_count">
+        <item quantity="one">1 நபர் பின்தொடர்கிறார்</item>
+        <item quantity="other">%1$d பேர் பின்தொடர்கிறார்கள்</item>
+    </plurals>
+    <plurals name="followed_by_x_and_n_others">
+        <item quantity="one">%1$s மற்றும் &lt;font face=sans-serif-medium>1 நபர்&lt;/font> பின்தொடர்கிறார்</item>
+        <item quantity="other">%1$s மற்றும் &lt;font face=sans-serif-medium>%2$s பேர்&lt;/font> பின்தொடர்கிறார்கள்</item>
+    </plurals>
+    <plurals name="followed_by_x_plus_n">
+        <item quantity="one">%1$s +1 நபர் பின்தொடர்கிறார்</item>
+        <item quantity="other">%1$s +%2$s பேர் பின்தொடர்கிறார்கள்</item>
+    </plurals>
+    <plurals name="followed_by_x_plus_n_others">
+        <item quantity="one">%1$s&lt;font face=sans-serif-medium> +1 நபரால் &lt;/font> பின்தொடரப்படுகிறார்</item>
+        <item quantity="other">%1$s&lt;font face=sans-serif-medium> +%2$s பிறரால் &lt;/font> பின்தொடரப்படுகிறார்</item>
+    </plurals>
+    <plurals name="followed_by_x_y_and_n_others">
+        <item quantity="one">%1$s, %2$s மற்றும் &lt;font face=sans-serif-medium>1 நபர்&lt;/font> பின்தொடர்கிறார்கள்</item>
+        <item quantity="other">%1$s, %2$s மற்றும் &lt;font face=sans-serif-medium>%3$s நபர்கள்&lt;/font> பின்தொடர்கின்றனர்</item>
+    </plurals>
+    <plurals name="followed_by_x_y_z_and_n_others">
+        <item quantity="one">%1$s, %2$s, %3$s மற்றும் &lt;font face=sans-serif-medium>1 நபர்&lt;/font> பின்தொடர்கின்றனர்</item>
+        <item quantity="other">%1$s, %2$s, %3$s மற்றும் &lt;font face=sans-serif-medium>%4$s பேர்&lt;/font> பின்தொடர்கிறார்கள்</item>
+    </plurals>
+    <plurals name="followers_with_count">
+        <item quantity="one">%1$s நபர் பின்தொடர்கிறார்</item>
+        <item quantity="other">%1$s பேர் பின்தொடர்கின்றனர்</item>
+    </plurals>
+    <plurals name="following_tab_limited_list_footer_text">
+        <item quantity="one">மற்றும் &lt;b>%1$s கணக்கு&lt;/b></item>
+        <item quantity="other">மேலும் &lt;b>%1$s கணக்குகள்&lt;/b></item>
+    </plurals>
+    <plurals name="friend_apps_instants_new_count">
+        <item quantity="one">%1$d புதியது</item>
+        <item quantity="other">%1$d புதியவை</item>
+    </plurals>
+    <plurals name="friend_apps_notes_new_count">
+        <item quantity="one">%1$d புதியது</item>
+        <item quantity="other">%1$d புதியவை</item>
+    </plurals>
+    <plurals name="friend_map_event_liked_by_formatted_count">
+        <item quantity="other">%1$s பேர் விரும்பியுள்ளனர்</item>
+    </plurals>
+    <plurals name="friend_map_event_liked_by_username_and_others">
+        <item quantity="other">%1$s + %2$s பேர் விரும்பியுள்ளனர்</item>
+    </plurals>
+    <plurals name="full_screen_reel_reshare_attribution_others_label">
+        <item quantity="other">%1$s மற்றும் %2$d பேர்</item>
+    </plurals>
+    <plurals name="gallery_formats_picker_edit_selection_n_photos">
+        <item quantity="one">%1$d படம்</item>
+        <item quantity="other">%1$d படங்கள்</item>
+    </plurals>
+    <plurals name="gallery_formats_picker_edit_selection_n_photos_one_video">
+        <item quantity="one">%1$d படம் மற்றும் 1 வீடியோ</item>
+        <item quantity="other">%1$d படங்கள் மற்றும் 1 வீடியோ</item>
+    </plurals>
+    <plurals name="gallery_formats_picker_edit_selection_n_videos">
+        <item quantity="one">%1$d வீடியோ</item>
+        <item quantity="other">%1$d வீடியோக்கள்</item>
+    </plurals>
+    <plurals name="gallery_formats_picker_edit_selection_one_photo_n_videos">
+        <item quantity="one">1 படம் மற்றும் %1$d வீடியோ</item>
+        <item quantity="other">1 படம் மற்றும் %1$d வீடியோக்கள்</item>
+    </plurals>
+    <plurals name="gallery_reframe_replace_x_clips">
+        <item quantity="other">%1$d கிளிப்புகளை மாற்றீடு செய்யுங்கள்</item>
+    </plurals>
+    <plurals name="gallery_unplayable_media_some_left_message">
+        <item quantity="one">%1$d வீடியோவை இந்தச் சாதனத்தில் எடிட் செய்ய முடியாது என்பதால் அது அகற்றப்பட்டது. உங்களின் பிற பதிவுகள் சேர்க்கப்படும்.</item>
+        <item quantity="other">%1$d வீடியோக்களை இந்தச் சாதனத்தில் எடிட் செய்ய முடியாது என்பதால் அவை அகற்றப்பட்டன. உங்களின் பிற பதிவுகள் சேர்க்கப்படும்.</item>
+    </plurals>
+    <plurals name="game_hub_catalog_play_count">
+        <item quantity="one">%1$s இயக்கம்</item>
+        <item quantity="other">%1$s இயக்கங்கள்</item>
+    </plurals>
+    <plurals name="game_hub_high_score">
+        <item quantity="other">அதிகபட்ச ஸ்கோர்: %1$s புள்ளிகள்</item>
+    </plurals>
+    <plurals name="granted_extension_time_hours">
+        <item quantity="other">மேலும் %1$d மணிநேரம்</item>
+    </plurals>
+    <plurals name="granted_extension_time_minutes">
+        <item quantity="one">மேலும் %1$d நிமிடம்</item>
+        <item quantity="other">மேலும் %1$d நிமிடங்கள்</item>
+    </plurals>
+    <plurals name="grid_carousel_n_photos_one_video">
+        <item quantity="one">%3$d வரிசை %4$d நெடுவரிசையில் %2$s இன் %1$d படம் மற்றும் 1 வீடியோ</item>
+        <item quantity="other">%3$d வரிசை %4$d நெடுவரிசையில் %2$s இன் %1$d படங்கள் மற்றும் 1 வீடியோ</item>
+    </plurals>
+    <plurals name="grid_carousel_one_photo_n_videos">
+        <item quantity="other">%3$d வரிசை %4$d நெடுவரிசையில் %2$s இன் 1 படம் மற்றும் %1$d வீடியோக்கள்</item>
+    </plurals>
+    <plurals name="group_follower_heading">
+        <item quantity="one">1 பின்தொடர்பவர்</item>
+        <item quantity="other">%1$s பின்தொடர்பவர்கள்</item>
+    </plurals>
+    <plurals name="group_link_preview_subscribers">
+        <item quantity="one">%1$d சந்தாதாரர்</item>
+        <item quantity="other">%1$d சந்தாதாரர்கள்</item>
+    </plurals>
+    <plurals name="hall_pass_followers_count">
+        <item quantity="one">1 பின்தொடர்பவர்</item>
+        <item quantity="other">%1$d பின்தொடர்பவர்கள்</item>
+    </plurals>
+    <plurals name="hatch_agent_permission_checkout_expires_in_hours">
+        <item quantity="other">%1$d மணிநேரத்தில் காலாவதியாகும்</item>
+    </plurals>
+    <plurals name="hatch_agent_permission_checkout_expires_in_minutes">
+        <item quantity="other">%1$d நிமிடங்களில் காலாவதியாகும்</item>
+    </plurals>
+    <plurals name="hatch_agent_permission_composer_review">
+        <item quantity="one">%1$d பணியைச் சரிபார்க்க வேண்டும்</item>
+        <item quantity="other">%1$d பணிகளைச் சரிபார்க்க வேண்டும்</item>
+    </plurals>
+    <plurals name="hatch_agent_permission_flight_passenger_count">
+        <item quantity="other">%1$d பயணிகள்</item>
+    </plurals>
+    <plurals name="hatch_agent_permission_pending_card_text">
+        <item quantity="one">%1$d பணியைச் சரிபார்க்க வேண்டும்</item>
+        <item quantity="other">%1$d பணிகளைச் சரிபார்க்க வேண்டும்</item>
+    </plurals>
+    <plurals name="hatch_agent_permission_shopify_item_count">
+        <item quantity="one">%1$d பொருள்</item>
+        <item quantity="other">%1$d பொருட்கள்</item>
+    </plurals>
+    <plurals name="hatch_chat_inbox_unread">
+        <item quantity="one">%1$d படிக்காத மெசேஜ்</item>
+        <item quantity="other">%1$d படிக்காத மெசேஜ்கள்</item>
+    </plurals>
+    <plurals name="hatch_connector_catalog_custom_count">
+        <item quantity="one">%1$d கனெக்டர்</item>
+        <item quantity="other">%1$d கனெக்டர்கள்</item>
+    </plurals>
+    <plurals name="hatch_facepile_one_friend_and_others">
+        <item quantity="one">%1$s மற்றும் %2$d நபர் Museஐப் பயன்படுத்துகின்றனர்.</item>
+        <item quantity="other">%1$s மற்றும் %2$d பேர் Museஐப் பயன்படுத்துகின்றனர்.</item>
+    </plurals>
+    <plurals name="hatch_facepile_three_friends_and_others">
+        <item quantity="other">%1$s, %2$s, %3$s மற்றும் %4$d பேர் Museஐப் பயன்படுத்துகின்றனர்.</item>
+    </plurals>
+    <plurals name="hatch_facepile_two_friends_and_others">
+        <item quantity="one">%1$s, %2$s மற்றும் %3$d நபர் Museஐப் பயன்படுத்துகின்றனர்.</item>
+        <item quantity="other">%1$s, %2$s மற்றும் %3$d பேர் Museஐப் பயன்படுத்துகின்றனர்.</item>
+    </plurals>
+    <plurals name="hatch_flight_details_carry_on_bags">
+        <item quantity="one">%1$d கையில் எடுத்துச் செல்லும் பைகள்</item>
+        <item quantity="other">கையில் எடுத்துச் செல்லும் %1$d பைகள்</item>
+    </plurals>
+    <plurals name="hatch_flight_details_checked_bags">
+        <item quantity="one">%1$d செக்-இன் செய்யப்பட்ட பைகள்</item>
+        <item quantity="other">%1$d சரிபார்க்கப்பட்ட பைகள்</item>
+    </plurals>
+    <plurals name="hatch_flight_stops">
+        <item quantity="one">%1$d நிறுத்தம்</item>
+        <item quantity="other">%1$d நிறுத்தங்கள்</item>
+    </plurals>
+    <plurals name="hatch_generic_list_flight_stops">
+        <item quantity="other">%1$d நிறுத்தங்கள்</item>
+    </plurals>
+    <plurals name="hatch_image_options_multi_selection_message">
+        <item quantity="one">விருப்பத்தேர்வு %1$s</item>
+        <item quantity="other">விருப்பத்தேர்வுகள் %1$s</item>
+    </plurals>
+    <plurals name="hatch_image_options_use_images">
+        <item quantity="one">%1$d படத்தைப் பயன்படுத்துங்கள்</item>
+        <item quantity="other">%1$d படங்களைப் பயன்படுத்துங்கள்</item>
+    </plurals>
+    <plurals name="hatch_pdp_returns_free_for_days">
+        <item quantity="other">%1$d நாட்களுக்கு இலவசத் திருப்பியனுப்புதல்கள்</item>
+    </plurals>
+    <plurals name="hatch_pdp_returns_window">
+        <item quantity="other">%1$d நாள் திருப்பியனுப்புதல்கள்</item>
+    </plurals>
+    <plurals name="hatch_permission_expiry_hours">
+        <item quantity="other">தற்காலிகக் கார்டு %1$d மணிநேரத்தில் காலாவதியாகும்</item>
+    </plurals>
+    <plurals name="hatch_product_items_count">
+        <item quantity="one">%1$d தயாரிப்பு</item>
+        <item quantity="other">%1$d பொருட்கள்</item>
+    </plurals>
+    <plurals name="hatch_shopping_cart_item_count">
+        <item quantity="one">%1$d பொருள்</item>
+        <item quantity="other">%1$d பொருட்கள்</item>
+    </plurals>
+    <plurals name="highlight_unseen_count">
+        <item quantity="one">1 புதிய ஹைலைட்</item>
+        <item quantity="other">%1$d புதிய கவனயீர்ப்புகள்</item>
+    </plurals>
+    <plurals name="highlight_update_text">
+        <item quantity="one">கவனயீர்ப்பில் சேர்க்கப்பட்டது</item>
+        <item quantity="other">கவனயீர்ப்புகளில் சேர்க்கப்பட்டது</item>
+    </plurals>
+    <plurals name="horizontal_notification_text">
+        <item quantity="one">%1$d அறிவிப்பு</item>
+        <item quantity="other">%1$d அறிவிப்புகள்</item>
+    </plurals>
+    <plurals name="igd_inbox_thread_batch_deletion_snack_bar_message">
+        <item quantity="one">உரையாடல் நீக்கப்பட்டது.</item>
+        <item quantity="other">உரையாடல்கள் நீக்கப்பட்டன.</item>
+    </plurals>
+    <plurals name="igds_carousel_dot_position">
+        <item quantity="other">பக்கம் %1$d/ %2$d</item>
+    </plurals>
+    <plurals name="iglive_audience_mode_close_friends_edit_option_close_friends_added">
+        <item quantity="one">%1$d நபர்</item>
+        <item quantity="other">%1$d பேர்</item>
+    </plurals>
+    <plurals name="iglive_chain_preview_main_text_with_guest">
+        <item quantity="one">%1$s மற்றும் 1 நபர் நேரலையில் உள்ளார்</item>
+        <item quantity="other">%1$s மற்றும் %2$d பேர் நேரலையில் உள்ளனர்</item>
+    </plurals>
+    <plurals name="iglive_chain_preview_whos_watching_text">
+        <item quantity="one">%1$d பேர் பார்க்கிறார்கள்</item>
+        <item quantity="other">%1$d பயனர்கள் பார்க்கிறார்கள்</item>
+    </plurals>
+    <plurals name="iglive_gift_goal_gift_price">
+        <item quantity="one">%1$d நட்சத்திரம்</item>
+        <item quantity="other">%1$d நட்சத்திரங்கள்</item>
+    </plurals>
+    <plurals name="iglive_leaderboard_facepile_description">
+        <item quantity="one">%1$s பயனர் பார்க்கிறார்</item>
+        <item quantity="other">%1$s பயனர்கள் பார்க்கின்றனர்</item>
+    </plurals>
+    <plurals name="iglive_presence_text">
+        <item quantity="one">பின்தொடர்பவர்களில் %1$d பேர் தற்போது செயலில் உள்ளனர்</item>
+        <item quantity="other">இப்போது %1$d பின்தொடர்பவர்கள் செயலில் உள்ளனர்</item>
+    </plurals>
+    <plurals name="impression_count">
+        <item quantity="one">1 தோன்றல்</item>
+        <item quantity="other">%1$d தோன்றல்கள்</item>
+    </plurals>
+    <plurals name="inbox_folder_request_thread_move_dialog_title">
+        <item quantity="one">%1$s இன் செய்திகளை இதற்கு நகர்த்துதல்:</item>
+        <item quantity="other">குழுவில் இருந்து மெசேஜ்களை இதற்கு நகர்த்து:</item>
+    </plurals>
+    <plurals name="insights_hidden_products_body">
+        <item quantity="one">உங்கள் உள்ளடக்கத்தில் இந்தத் தயாரிப்பு காட்டப்படவில்லை என்பதால் அது மறைக்கப்பட்டது. அடுத்த முறை, நீங்கள் பிரத்தியேகமாகக் காட்டுவதை மட்டும் சேருங்கள். இதன் மூலம் பிறர் அதைத் தட்டி வாங்கலாம். %1$s</item>
+        <item quantity="other">இந்தத் தயாரிப்புகள் உங்கள் உள்ளடக்கத்தில் காட்டப்படாததால், அவை மறைக்கப்பட்டன. அடுத்த முறை, நீங்கள் பிரத்தியேகமாகக் காட்டுவதை மட்டும் சேருங்கள். இதன் மூலம் பிறர் அதைத் தட்டி வாங்கலாம். %1$s</item>
+    </plurals>
+    <plurals name="insights_hidden_products_title">
+        <item quantity="one">மறைக்கப்பட்ட தயாரிப்பைச் சரிபார்த்தல்</item>
+        <item quantity="other">மறைக்கப்பட்ட தயாரிப்புகளைச் சரிபார்த்தல்</item>
+    </plurals>
+    <plurals name="lead_ad_otp_screen_code_resend_countdown">
+        <item quantity="one">புதிய குறியீடு அனுப்பப்பட 1 விநாடி உள்ளது.</item>
+        <item quantity="other">புதிய குறியீட்டை அனுப்ப %1$d விநாடிகள் மீதம் உள்ளன.</item>
+    </plurals>
+    <plurals name="lead_ad_post_submission_otp_screen_code_resend_countdown">
+        <item quantity="one">குறியீட்டைப் பெறவில்லையா? %1$d வினாடிக்குப் பிறகு அதை அனுப்பலாம்.</item>
+        <item quantity="other">குறியீட்டைப் பெறவில்லையா? %1$d வினாடிகளுக்குப் பிறகு அதை அனுப்பலாம்.</item>
+    </plurals>
+    <plurals name="lead_ad_whatsapp_otp_screen_code_resend_countdown">
+        <item quantity="one">குறியீட்டைப் பெறவில்லையா? 1 வினாடிக்குப் பிறகு அதை மீண்டும் அனுப்பலாம் அல்லது மற்றொரு சரிபார்ப்பு முறையைத் தேர்வுசெய்யலாம்.</item>
+        <item quantity="other">குறியீட்டைப் பெறவில்லையா? %1$d வினாடிகளுக்குப் பிறகு அதை மீண்டும் அனுப்பலாம் அல்லது மற்றொரு சரிபார்ப்பு முறையைத் தேர்வுசெய்யலாம்.</item>
+    </plurals>
+    <plurals name="lead_ads_multi_submit_continue_with_businesses_button">
+        <item quantity="one">%1$d பிசினஸுடன் தொடர்க</item>
+        <item quantity="other">%1$d பிசினஸ்களுடன் தொடர்க</item>
+    </plurals>
+    <plurals name="lead_gen_consumer_form_discard_confirmation_steps_left">
+        <item quantity="one">நிறைவுசெய்ய இன்னும் %1$d படி உள்ளது</item>
+        <item quantity="other">நிறைவுசெய்ய இன்னும் %1$d படிகள் உள்ளன</item>
+    </plurals>
+    <plurals name="like_badge">
+        <item quantity="one">1 விருப்பம்</item>
+        <item quantity="other">%1$d விருப்பங்கள்</item>
+    </plurals>
+    <plurals name="like_count">
+        <item quantity="one">1 விருப்பம்</item>
+        <item quantity="other">%1$d விருப்பங்கள்</item>
+    </plurals>
+    <plurals name="liked_by_x_and_n_others">
+        <item quantity="one">%1$s மற்றும் &lt;font face=sans-serif-medium>1 நபர்&lt;/font> விரும்பினர்</item>
+        <item quantity="other">%1$s மற்றும் &lt;font face=sans-serif-medium>%2$s பேர்&lt;/font> விரும்பினர்</item>
+    </plurals>
+    <plurals name="liked_by_x_plus_n">
+        <item quantity="one">%1$s +1 நபரும் விரும்பியுள்ளனர்</item>
+        <item quantity="other">%1$s +%2$s பேர் விரும்பியுள்ளனர்</item>
+    </plurals>
+    <plurals name="liked_by_x_y_and_n_others">
+        <item quantity="one">%1$s, %2$s மற்றும் &lt;font face=sans-serif-medium>1 நபர்&lt;/font> விரும்பினர்</item>
+        <item quantity="other">%1$s, %2$s மற்றும் &lt;font face=sans-serif-medium>%3$s பேர்&lt;/font> விரும்பினர்</item>
+    </plurals>
+    <plurals name="liked_by_x_y_z_and_n_others">
+        <item quantity="one">%1$s, %2$s, %3$s மற்றும் &lt;font face=sans-serif-medium>1 நபர்&lt;/font> விரும்பினர்</item>
+        <item quantity="other">%1$s, %2$s, %3$s மற்றும் &lt;font face=sans-serif-medium>%4$s பலர்&lt;/font> விரும்பியுள்ளனர்</item>
+    </plurals>
+    <plurals name="limits_plus_reminder_day_unit">
+        <item quantity="one">நாள்</item>
+        <item quantity="other">நாட்கள்</item>
+    </plurals>
+    <plurals name="limits_plus_reminder_week_unit">
+        <item quantity="one">வாரம்</item>
+        <item quantity="other">வாரங்கள்</item>
+    </plurals>
+    <plurals name="limits_plus_when_row_subtext_day">
+        <item quantity="one">1 நாளில்</item>
+        <item quantity="other">%1$d நாட்களில்</item>
+    </plurals>
+    <plurals name="limits_plus_when_row_subtext_week">
+        <item quantity="one">1 வாரத்தில்</item>
+        <item quantity="other">%1$d வாரங்களில்</item>
+    </plurals>
+    <plurals name="live_in_reels_watching_now_social_context">
+        <item quantity="one">%1$s நபர் இப்போது பார்க்கிறார்</item>
+        <item quantity="other">%1$s நபர்கள் இப்போது பார்க்கின்றனர்</item>
+    </plurals>
+    <plurals name="live_preview_in_reels_viewer_count_social_context">
+        <item quantity="one">%1$s நபர் இப்போது பார்த்துக் கொண்டிருக்கிறார்</item>
+        <item quantity="other">%1$s பேர் இப்போது பார்த்துக் கொண்டிருக்கிறார்கள்</item>
+    </plurals>
+    <plurals name="live_question_like_count">
+        <item quantity="one">1 விருப்பம்</item>
+        <item quantity="other">%1$d விருப்பங்கள்</item>
+    </plurals>
+    <plurals name="location_list_title">
+        <item quantity="one">%1$d இடம்</item>
+        <item quantity="other">%1$d இடங்கள்</item>
+    </plurals>
+    <plurals name="longform_upload_failed_reels_unavailable">
+        <item quantity="one">%1$d ரீலைச் சேர்க்க முடியவில்லை</item>
+        <item quantity="other">%1$d ரீல்ஸைச் சேர்க்க முடியவில்லை</item>
+    </plurals>
+    <plurals name="longform_upload_posted_reels_linked">
+        <item quantity="one">%1$d ரீல்கள் பகிரப்பட்டன</item>
+        <item quantity="other">%1$d ரீல்ஸ் பகிரப்பட்டன</item>
+    </plurals>
+    <plurals name="longform_upload_uploading_video_with_reels">
+        <item quantity="one">உங்கள் வீடியோவும் %1$d ரீலும் பதிவேற்றப்படுகின்றன</item>
+        <item quantity="other">உங்கள் வீடியோ மற்றும் %1$d ரீல்ஸைப் பதிவேற்றுங்கள்</item>
+    </plurals>
+    <plurals name="loot_canvas_item_detail_added_by_friends">
+        <item quantity="other">%1$d நண்பர்களால் சேர்க்கப்பட்டது</item>
+    </plurals>
+    <plurals name="loot_inventory_added_by_count">
+        <item quantity="other">%1$d பேர் சேர்த்துள்ளனர்</item>
+    </plurals>
+    <plurals name="madrid_connections_follow_all">
+        <item quantity="other">எல்லாம் பின்தொடர்க (%1$d)</item>
+    </plurals>
+    <plurals name="madrid_connections_follow_selected">
+        <item quantity="other">பின்தொடர்க (%1$d)</item>
+    </plurals>
+    <plurals name="madrid_ig_request_mutual_connections_count">
+        <item quantity="other">%1$d பொதுவான இணைப்புகள்</item>
+    </plurals>
+    <plurals name="madrid_ig_request_mutual_followers_count">
+        <item quantity="one">பொதுவான %1$d பின்தொடர்பவர்</item>
+        <item quantity="other">பொதுவான %1$d பின்தொடர்பவர்கள்</item>
+    </plurals>
+    <plurals name="madrid_ig_request_mutual_followers_with_name">
+        <item quantity="other">%1$s மற்றும் %2$d பேர்</item>
+    </plurals>
+    <plurals name="media_event_sheet_liked_by_count">
+        <item quantity="other">%1$s பேர்</item>
+    </plurals>
+    <plurals name="media_event_sheet_liked_by_username_and_others">
+        <item quantity="one">%1$s மற்றும் %2$s நபர்</item>
+        <item quantity="other">%1$s மற்றும் %2$s பேர்</item>
+    </plurals>
+    <plurals name="meta_one_edit_link_time_remaining">
+        <item quantity="one">Meta One · திருத்துவதற்கு %1$d நிமிடம் உள்ளது</item>
+        <item quantity="other">Meta One · திருத்துவதற்கு %1$d நிமிடங்கள் உள்ளன</item>
+    </plurals>
+    <plurals name="meta_one_upgrade_dialog_current_links">
+        <item quantity="other">%1$d இணைப்புகள்</item>
+    </plurals>
+    <plurals name="meta_one_upgrade_dialog_more_links">
+        <item quantity="other">மேலும் %1$d இணைப்புகள்</item>
+    </plurals>
+    <plurals name="meta_verified_edit_link_time_remaining">
+        <item quantity="other">திருத்துவதற்கு %1$d நிமிடங்கள் உள்ளன</item>
+    </plurals>
+    <plurals name="moonshot_camera_new_instants_count">
+        <item quantity="one">%1$d புதியது</item>
+        <item quantity="other">%1$d புதியவை</item>
+    </plurals>
+    <plurals name="msys_add_friend_banner_subtitle">
+        <item quantity="one">%1$d பொதுவான நண்பர்</item>
+        <item quantity="other">%1$d பொதுவான நண்பர்கள்</item>
+    </plurals>
+    <plurals name="msys_ds_4xu0wn">
+        <item quantity="one">படத்தை அனுப்பியுள்ளார்</item>
+        <item quantity="other">%1$d படங்களை அனுப்பியுள்ளார்</item>
+    </plurals>
+    <plurals name="msys_ds_FqxrU">
+        <item quantity="one">%1$d புதிய நண்பர்</item>
+        <item quantity="other">%1$d புதிய நண்பர்கள்</item>
+    </plurals>
+    <plurals name="msys_ds_Tey2G">
+        <item quantity="one">%1$s படத்தை அனுப்பியுள்ளார்</item>
+        <item quantity="other">%1$s, %2$d படங்களை அனுப்பியுள்ளார்</item>
+    </plurals>
+    <plurals name="msys_ds_l81ip">
+        <item quantity="one">படம் அனுப்பியுள்ளீர்கள்</item>
+        <item quantity="other">%1$d படங்களை அனுப்பியுள்ளீர்கள்</item>
+    </plurals>
+    <plurals name="msys_ds_lceem">
+        <item quantity="one">%1$s படத்தை அனுப்பியுள்ளார்.</item>
+        <item quantity="other">%1$s, %2$d படங்களை அனுப்பியுள்ளார்.</item>
+    </plurals>
+    <plurals name="msys_frx_report_confirmation_title_multiple_participants">
+        <item quantity="one">%1$s, %2$s மற்றும் %3$d பங்கேற்பாளருடனான கலந்துரையாடலைப் புகாரளிக்கவா?</item>
+        <item quantity="other">%1$s, %2$s மற்றும் %3$d பங்கேற்பாளர்களுடனான கலந்துரையாடலைப் புகாரளிக்கவா?</item>
+    </plurals>
+    <plurals name="msys_gcu_countdown_banner_duration_in_days">
+        <item quantity="other">%1$d நாட்களில்</item>
+    </plurals>
+    <plurals name="msys_gcu_countdown_banner_duration_in_hours">
+        <item quantity="other">%1$d மணி நேரங்களில்</item>
+    </plurals>
+    <plurals name="msys_group_invite_unconnected_members_context_line">
+        <item quantity="one">%1$d உறுப்பினருடன் நீங்கள் இணைக்கப்படவில்லை</item>
+        <item quantity="other">%1$d உறுப்பினர்களுடன் நீங்கள் இணைக்கப்படவில்லை</item>
+    </plurals>
+    <plurals name="msys_homebase_authorize_newly_enabled_admin_message">
+        <item quantity="one">%1$s இந்த அரட்டைக்கு Homebaseஐ உருவாக்கியுள்ளார். நிகழ்வுகளையும் பணிகளையும் உருவாக்க, அடுத்த %2$d மெசேஜ் AI உடன் பகிரப்படும்.</item>
+        <item quantity="other">%1$s இந்த அரட்டைக்கு Homebaseஐ உருவாக்கியுள்ளார். நிகழ்வுகளையும் பணிகளையும் உருவாக்க, அடுத்த %2$d மெசேஜ்கள் AI உடன் பகிரப்படும்.</item>
+    </plurals>
+    <plurals name="msys_homebase_authorize_reauthorized_admin_message">
+        <item quantity="one">%1$s இந்த அரட்டையில் அடுத்த %2$d மெசேஜுக்கு Homebase AI மெசேஜ் பகிர்வை மீண்டும் தொடங்கியுள்ளார்.</item>
+        <item quantity="other">%1$s இந்த அரட்டையில் அடுத்த %2$d மெசேஜ்களுக்கு Homebase AI மெசேஜ் பகிர்வை மீண்டும் தொடங்கியுள்ளார்.</item>
+    </plurals>
+    <plurals name="msys_homebase_local_authorize_newly_enabled_admin_message">
+        <item quantity="one">இந்த அரட்டைக்கான Homebaseஐ உருவாக்கியுள்ளீர்கள். நிகழ்வுகளையும் பணிகளையும் உருவாக்க அடுத்த %1$d மெசேஜ் AI உடன் பகிரப்படும்.</item>
+        <item quantity="other">இந்த அரட்டைக்கான Homebaseஐ உருவாக்கியுள்ளீர்கள். நிகழ்வுகளையும் பணிகளையும் உருவாக்க அடுத்த %1$d மெசேஜ்கள் AI உடன் பகிரப்படும்.</item>
+    </plurals>
+    <plurals name="msys_homebase_local_authorize_reauthorized_admin_message">
+        <item quantity="one">இந்த அரட்டையில் அடுத்த %1$d மெசேஜுக்கு Homebase AI மெசேஜ் பகிர்வை மீண்டும் தொடங்கியுள்ளீர்கள்.</item>
+        <item quantity="other">இந்த அரட்டையில் அடுத்த %1$d மெசேஜ்களுக்கு Homebase AI மெசேஜ் பகிர்வை மீண்டும் தொடங்கியுள்ளீர்கள்.</item>
+    </plurals>
+    <plurals name="msys_jewel_aggregate_message_request_body">
+        <item quantity="one">உங்களுக்கு ஒரு புதிய மெசேஜ் கோரிக்கை வந்துள்ளது</item>
+        <item quantity="other">உங்களுக்கு %1$d புதிய மெசேஜ் கோரிக்கைகள் வந்துள்ளன</item>
+    </plurals>
+    <plurals name="msys_local_user_added_many_participants_to_group">
+        <item quantity="one">%1$s மற்றும் %2$d நபரைக் குழுவில் சேர்த்துள்ளீர்கள்.</item>
+        <item quantity="other">%1$s மற்றும் %2$d பேரை குழுவில் சேர்த்துள்ளீர்கள்.</item>
+    </plurals>
+    <plurals name="msys_local_user_removed_many_patricipants_from_group">
+        <item quantity="one">%1$s என்பவரையும் %2$d நபரையும் குழுவிலிருந்து அகற்றியுள்ளீர்கள்.</item>
+        <item quantity="other">%1$s என்பவரையும் %2$d பேரையும் குழுவிலிருந்து அகற்றியுள்ளீர்கள்.</item>
+    </plurals>
+    <plurals name="msys_lsrtc__call__unnamed_raised_hands">
+        <item quantity="other">%1$d கைகளை உயர்த்தியுள்ளனர்</item>
+    </plurals>
+    <plurals name="msys_lsrtc__rooms__pending_join_requests">
+        <item quantity="other">%1$d நபர்கள் சேர்வதற்குக் காத்திருக்கின்றனர்</item>
+    </plurals>
+    <plurals name="msys_magic_word_changed_by_theme_multiple">
+        <item quantity="one">%2$s இலிருந்து %1$d வார்த்தை அலங்காரம் சேர்க்கப்பட்டது %3$s</item>
+        <item quantity="other">%2$s இலிருந்து %1$d வார்த்தை அலங்காரங்கள் சேர்க்கப்பட்டன %3$s</item>
+    </plurals>
+    <plurals name="msys_magic_word_changed_with_adding_and_removing_by_local_user">
+        <item quantity="one">%1$d வார்த்தை அலங்காரத்தை மாற்றியுள்ளீர்கள்.</item>
+        <item quantity="other">%1$d வார்த்தை அலங்காரங்களை மாற்றியுள்ளீர்கள்.</item>
+    </plurals>
+    <plurals name="msys_magic_word_changed_with_adding_and_removing_by_other_user">
+        <item quantity="one">%2$d வார்த்தை அலங்காரத்தை %1$s மாற்றிள்ளார்.</item>
+        <item quantity="other">%2$d வார்த்தை அலங்காரங்களை %1$s மாற்றியுள்ளார்.</item>
+    </plurals>
+    <plurals name="msys_magic_word_changed_with_multiple_adding_by_local_user">
+        <item quantity="one">%1$d வார்த்தை அலங்காரத்தை அமைத்துள்ளீர்கள் %2$s</item>
+        <item quantity="other">%1$d வார்த்தை அலங்காரங்களை அமைத்துள்ளீர்கள் %2$s</item>
+    </plurals>
+    <plurals name="msys_magic_word_changed_with_multiple_adding_by_other_user">
+        <item quantity="one">%2$d வார்த்தை அலங்காரத்தை %1$s அமைத்துள்ளார் %3$s</item>
+        <item quantity="other">%2$d வார்த்தை அலங்காரங்களை %1$s அமைத்துள்ளார் %3$s</item>
+    </plurals>
+    <plurals name="msys_magic_word_changed_with_multiple_removing_by_local_user">
+        <item quantity="one">%1$d வார்த்தை அலங்காரத்தை அகற்றியுள்ளீர்கள்.</item>
+        <item quantity="other">%1$d வார்த்தை அலங்காரங்களை அகற்றியுள்ளீர்கள்.</item>
+    </plurals>
+    <plurals name="msys_magic_word_changed_with_multiple_removing_by_other_user">
+        <item quantity="one">%2$d வார்த்தை அலங்காரத்தை %1$s அகற்றியுள்ளார்.</item>
+        <item quantity="other">%2$d வார்த்தை அலங்காரங்களை %1$s அகற்றியுள்ளார்.</item>
+    </plurals>
+    <plurals name="msys_n_days">
+        <item quantity="one">%1$d நாள்</item>
+        <item quantity="other">%1$d நாட்கள்</item>
+    </plurals>
+    <plurals name="msys_n_hours">
+        <item quantity="other">%1$d மணிநேரம்</item>
+    </plurals>
+    <plurals name="msys_n_minutes">
+        <item quantity="one">%1$d நிமிடம்</item>
+        <item quantity="other">%1$d நிமிடங்கள்</item>
+    </plurals>
+    <plurals name="msys_n_seconds">
+        <item quantity="one">%1$d நொடி</item>
+        <item quantity="other">%1$d நொடிகள்</item>
+    </plurals>
+    <plurals name="msys_notification_n_days_ago">
+        <item quantity="one">%1$d நாளுக்கு முன்பு</item>
+        <item quantity="other">%1$d நாட்களுக்கு முன்பு</item>
+    </plurals>
+    <plurals name="msys_notification_n_hours_ago">
+        <item quantity="other">%1$d மணிநேரத்திற்கு முன்பு</item>
+    </plurals>
+    <plurals name="msys_notification_n_minutes_ago">
+        <item quantity="one">%1$d நிமிடத்திற்கு முன்பு</item>
+        <item quantity="other">%1$d நிமிடங்களுக்கு முன்பு</item>
+    </plurals>
+    <plurals name="msys_notification_n_seconds_ago">
+        <item quantity="one">%1$d விநாடிக்கு முன்பு</item>
+        <item quantity="other">%1$d விநாடிகளுக்கு முன்பு</item>
+    </plurals>
+    <plurals name="msys_participant_added_local_user_and_many_participants_to_group">
+        <item quantity="one">%1$s அவர்கள் உங்களையும் %2$d நபரையும் குழுவில் சேர்த்துள்ளார்.</item>
+        <item quantity="other">%1$s அவர்கள் உங்களையும் %2$d பேரையும் குழுவில் சேர்த்துள்ளார்.</item>
+    </plurals>
+    <plurals name="msys_participant_added_many_other_participants_to_group">
+        <item quantity="one">%1$s அவர்கள் குழுவில் %2$s மற்றும் %3$d நபரைச் சேர்த்துள்ளார்.</item>
+        <item quantity="other">%1$s அவர்கள் %2$s மற்றும் %3$d பேரைக் குழுவில் சேர்த்துள்ளார்.</item>
+    </plurals>
+    <plurals name="msys_participant_removed_local_user_and_many_users_from_group">
+        <item quantity="one">%1$s அவர்கள் உங்களையும் %2$d நபரையும் குழுவிலிருந்து அகற்றியுள்ளார்.</item>
+        <item quantity="other">%1$s அவர்கள் குழுவிலிருந்து உங்களையும் %2$d பேரையும் அகற்றியுள்ளார்.</item>
+    </plurals>
+    <plurals name="msys_participant_removed_many_other_participants_from_group">
+        <item quantity="one">%1$s அவர்கள் %2$s என்பவரையும் %3$d நபரையும் குழுவிலிருந்து அகற்றியுள்ளார்.</item>
+        <item quantity="other">%1$s அவர்கள் %2$s மற்றும் %3$d பேரை குழுவிலிருந்து அகற்றியுள்ளார்.</item>
+    </plurals>
+    <plurals name="msys_people_will_see_chat_history">
+        <item quantity="one">இவரால் அரட்டை வரலாற்றைப் பார்க்க முடியும்</item>
+        <item quantity="other">இவர்களால் அரட்டை வரலாற்றைப் பார்க்க முடியும்</item>
+    </plurals>
+    <plurals name="msys_pinned_banner_storytelling_prompt_count">
+        <item quantity="one">%1$d கேட்டல்</item>
+        <item quantity="other">%1$d கேட்டல்கள்</item>
+    </plurals>
+    <plurals name="msys_pinned_banner_storytelling_response_count">
+        <item quantity="one">%1$d பதில்</item>
+        <item quantity="other">%1$d பதில்கள்</item>
+    </plurals>
+    <plurals name="msys_shared_album_local_user_added_to_album">
+        <item quantity="one">%2$s ஆல்பத்தில் %1$d பதிவைச் சேர்த்துள்ளீர்கள்.</item>
+        <item quantity="other">%2$s ஆல்பத்தில் %1$d பதிவுகளைச் சேர்த்துள்ளீர்கள்.</item>
+    </plurals>
+    <plurals name="msys_shared_album_local_user_removed_album_content">
+        <item quantity="one">%2$s என்ற ஆல்பத்திலிருந்து %1$d பொருளை நீங்கள் அகற்றியுள்ளீர்கள்.</item>
+        <item quantity="other">%2$sஎன்ற ஆல்பத்திலிருந்து %1$d பொருட்களை நீங்கள் அகற்றியுள்ளீர்கள்.</item>
+    </plurals>
+    <plurals name="msys_shared_album_participant_added_to_album">
+        <item quantity="one">%3$s ஆல்பத்தில் %1$s பதிவை %2$d சேர்த்துள்ளார்.</item>
+        <item quantity="other">%3$s ஆல்பத்தில் %1$s பதிவுகளை %2$d சேர்த்துள்ளார்.</item>
+    </plurals>
+    <plurals name="msys_shared_album_participant_removed_album_content">
+        <item quantity="one">%3$sஎன்ற ஆல்பத்திலிருந்து %2$d பொருள் %1$s அவர்களால் அகற்றப்பட்டது.</item>
+        <item quantity="other">%3$sஎன்ற ஆல்பத்திலிருந்து %2$d பொருட்கள் %1$s அவர்களால் அகற்றப்பட்டது.</item>
+    </plurals>
+    <plurals name="msys_unknown_user_add_local_user_and_many_participants_to_group">
+        <item quantity="one">நீங்களும் %1$d நபரும் குழுவில் சேர்க்கப்பட்டுள்ளீர்கள்.</item>
+        <item quantity="other">நீங்களும் %1$d பேரும் குழுவில் சேர்க்கப்பட்டுள்ளீர்கள்.</item>
+    </plurals>
+    <plurals name="msys_unknown_user_added_many_participants_to_group">
+        <item quantity="one">%1$s மற்றும் %2$d நபர் குழுவில் சேர்க்கப்பட்டுள்ளனர்.</item>
+        <item quantity="other">%1$s அவர்களும் %2$d பேரும் குழுவில் சேர்க்கப்பட்டுள்ளனர்.</item>
+    </plurals>
+    <plurals name="msys_unknown_user_removed_local_user_and_many_participants_from_group">
+        <item quantity="one">நீங்களும் %1$d நபரும் குழுவிலிருந்து அகற்றப்பட்டுள்ளீர்கள்.</item>
+        <item quantity="other">குழுவிலிருந்து நீங்களும் %1$d பேரும் அகற்றப்பட்டுள்ளீர்கள்.</item>
+    </plurals>
+    <plurals name="msys_unknown_user_removed_many_participants_from_group">
+        <item quantity="one">%1$s மற்றும் %2$d நபர் குழுவிலிருந்து அகற்றப்பட்டுள்ளனர்.</item>
+        <item quantity="other">%1$s மற்றும் %2$d பேர் குழுவிலிருந்து அகற்றப்பட்டுள்ளனர்.</item>
+    </plurals>
+    <plurals name="msys_you_added_people">
+        <item quantity="one">%1$d நபரைச் சேர்த்துள்ளீர்கள்</item>
+        <item quantity="other">%1$d பேரைச் சேர்த்துள்ளீர்கள்</item>
+    </plurals>
+    <plurals name="msys_you_added_people_with_names">
+        <item quantity="one">%1$s, %2$s மற்றும் ஒருவரைச் சேர்த்துள்ளீர்கள்</item>
+        <item quantity="other">%1$s, %2$s மற்றும் %3$d பேரைச் சேர்த்துள்ளீர்கள்</item>
+    </plurals>
+    <plurals name="msys_you_sent_photos">
+        <item quantity="one">படத்தை அனுப்பியுள்ளீர்கள்.</item>
+        <item quantity="other">%1$d படங்களை அனுப்பியுள்ளீர்கள்.</item>
+    </plurals>
+    <plurals name="multi_author_story_view_count_nux_photo_title_plural">
+        <item quantity="one">%1$s மற்றும் ஒருவரின் கதையில் உங்கள் படம் உள்ளது.</item>
+        <item quantity="other">உங்கள் படம் %1$s கதை மற்றும் பிற %2$s கதைகளில் உள்ளது.</item>
+    </plurals>
+    <plurals name="multi_author_story_view_count_nux_video_title_plural">
+        <item quantity="one">உங்கள் வீடியோ %1$s கதை மற்றும் ஒரு கதையில் உள்ளது.</item>
+        <item quantity="other">உங்கள் வீடியோ %1$s மற்றும் %2$s பேரின் கதைகளில் உள்ளது.</item>
+    </plurals>
+    <plurals name="multi_effects_with_title_styled">
+        <item quantity="one">&lt;b>%1$s&lt;/b> மற்றும் %3$s எஃபெக்ட்</item>
+        <item quantity="other">&lt;b>%1$s&lt;/b> மற்றும் %3$s எஃபெக்ட்டுகள்</item>
+    </plurals>
+    <plurals name="multi_select_count">
+        <item quantity="other">%1$d தேர்வுசெய்யப்பட்டன</item>
+    </plurals>
+    <plurals name="multi_select_dialog_delete_channel_title">
+        <item quantity="one">%1$d சேனலை நீக்கவா?</item>
+        <item quantity="other">%1$d சேனல்களை நீக்கவா?</item>
+    </plurals>
+    <plurals name="multi_select_dialog_delete_chat_title">
+        <item quantity="one">%1$d உரையாடலை நீக்கவா?</item>
+        <item quantity="other">%1$d உரையாடல்களை நீக்கவா?</item>
+    </plurals>
+    <plurals name="multi_select_footer_button_accept">
+        <item quantity="other">ஏற்றுக்கொள்க (%1$d)</item>
+    </plurals>
+    <plurals name="multi_select_footer_button_delete">
+        <item quantity="other">நீக்குக (%1$d)</item>
+    </plurals>
+    <plurals name="multi_select_footer_button_folder_general">
+        <item quantity="other">பொது (%1$d)</item>
+    </plurals>
+    <plurals name="multi_select_footer_button_folder_primary">
+        <item quantity="other">முதன்மை (%1$d)</item>
+    </plurals>
+    <plurals name="n_people_follow_p_feedback_row">
+        <item quantity="one">&lt;font face=sans-serif-medium>1 நபர்&lt;/font> %1$s அவர்களைப் பின்தொடர்கிறார்</item>
+        <item quantity="other">&lt;font face=sans-serif-medium>%1$s பேர்&lt;/font> %2$s அவர்களைப் பின்தொடர்கின்றனர்</item>
+    </plurals>
+    <plurals name="new_leads_count">
+        <item quantity="one">1 புதிய லீடைப் பெற்றுள்ளீர்கள்.</item>
+        <item quantity="other">%1$d புதிய லீட்களைப் பெற்றுள்ளீர்கள்.</item>
+    </plurals>
+    <plurals name="new_post_badge">
+        <item quantity="one">1 புதிய பதிவு</item>
+        <item quantity="other">புதிய பதிவுகள்</item>
+    </plurals>
+    <plurals name="note_tray_friend_map_entrypoint_nearby_label">
+        <item quantity="one">%1$s + %2$d அருகிலுள்ளார்கள்</item>
+        <item quantity="other">%1$s + அருகிலுள்ள %2$d பயனர்கள்</item>
+    </plurals>
+    <plurals name="note_tray_friend_map_entrypoint_sharing_label">
+        <item quantity="one">%1$s + 1 நபர்</item>
+        <item quantity="other">%1$s + %2$d பேர்</item>
+    </plurals>
+    <plurals name="notes_comments_count_label">
+        <item quantity="one">%1$d கருத்து</item>
+        <item quantity="other">%1$d கருத்துகள்</item>
+    </plurals>
+    <plurals name="notes_dsp_self_note_save_count_text">
+        <item quantity="one">%1$d நண்பர், இசைச் செயலியில் சேர்த்துள்ளார்</item>
+        <item quantity="other">%1$d நண்பர்கள், இசைச் செயலியில் சேர்த்துள்ளனர்</item>
+    </plurals>
+    <plurals name="notes_poll_response_count_label">
+        <item quantity="one">%1$d பதில்</item>
+        <item quantity="other">%1$d பதில்கள்</item>
+    </plurals>
+    <plurals name="notes_view_comments_count_label">
+        <item quantity="one">%1$d கருத்தைக் காண்க</item>
+        <item quantity="other">%1$d கருத்துகளைக் காண்க</item>
+    </plurals>
+    <plurals name="notification_badge">
+        <item quantity="one">1 அறிவிப்பு</item>
+        <item quantity="other">%1$d அறிவிப்புகள்</item>
+    </plurals>
+    <plurals name="num_collections_formatted">
+        <item quantity="one">1 தயாரிப்புத் தொகுப்பு</item>
+        <item quantity="other">%1$d தயாரிப்புத் தொகுப்புகள்</item>
+    </plurals>
+    <plurals name="num_products_formatted">
+        <item quantity="one">1 தயாரிப்பு</item>
+        <item quantity="other">%1$d தயாரிப்புகள்</item>
+    </plurals>
+    <plurals name="number_of_comments">
+        <item quantity="one">%1$s கருத்து</item>
+        <item quantity="other">%1$s கருத்துகள்</item>
+    </plurals>
+    <plurals name="number_of_likes">
+        <item quantity="one">%1$s விருப்பம்</item>
+        <item quantity="other">%1$s விருப்பங்கள்</item>
+    </plurals>
+    <plurals name="number_of_plays">
+        <item quantity="one">%1$s இயக்கம்</item>
+        <item quantity="other">%1$s இயக்கங்கள்</item>
+    </plurals>
+    <plurals name="number_of_posts">
+        <item quantity="one">%1$s இன் பதிவு</item>
+        <item quantity="other">%1$s இன் இடுகைகள்</item>
+    </plurals>
+    <plurals name="number_of_public_posts">
+        <item quantity="one">%1$s இன் பொது பதிவு</item>
+        <item quantity="other">%1$s இன் பொது இடுகைகள்</item>
+    </plurals>
+    <plurals name="number_of_reactions">
+        <item quantity="one">%1$s விருப்பம் அல்லது உணர்ச்சி</item>
+        <item quantity="other">%1$s விருப்பங்கள் மற்றும் உணர்ச்சிகள்</item>
+    </plurals>
+    <plurals name="number_of_shares">
+        <item quantity="one">%1$s பகிர்வு</item>
+        <item quantity="other">%1$s பகிர்வுகள்</item>
+    </plurals>
+    <plurals name="number_of_views">
+        <item quantity="one">%1$s பார்வை</item>
+        <item quantity="other">%1$s பார்வைகள்</item>
+    </plurals>
+    <plurals name="on_this_day_subtitle">
+        <item quantity="one">1 ஆண்டுக்கு முன்பு இன்று.</item>
+        <item quantity="other">இன்றைக்கு %1$d ஆண்டுகளுக்கு முன்பு</item>
+    </plurals>
+    <plurals name="on_x_countries">
+        <item quantity="one">(1 நாடு) இல்</item>
+        <item quantity="other">இயக்கப்பட்டுள்ளது (%1$d நாடுகள்)</item>
+    </plurals>
+    <plurals name="our_story_people_count">
+        <item quantity="one">%1$d நபர்</item>
+        <item quantity="other">%1$d பேர்</item>
+    </plurals>
+    <plurals name="partnered_with_x_and_n_others">
+        <item quantity="one">%1$s மற்றும் &lt;font face=sans-serif-medium> 1 நபர்&lt;/font> உடன் கூட்டாளர் ஆகியுள்ளார்</item>
+        <item quantity="other">%1$s மற்றும் &lt;font face=sans-serif-medium>%2$s பேருடன்&lt;/font> உடன் கூட்டாளர் ஆகியுள்ளார்</item>
+    </plurals>
+    <plurals name="pending_group_adds_others_not_added_plurals_toast">
+        <item quantity="one">%1$s மற்றும் %2$d பேர் சேர்க்கப்பட்டனர்.</item>
+        <item quantity="other">%1$s மற்றும் %2$d பேர் சேர்க்கப்படவில்லை.</item>
+    </plurals>
+    <plurals name="pending_promoted_posts">
+        <item quantity="one">உங்களிடம் 1 விளம்பரம் நிலுவையிலுள்ளது.</item>
+        <item quantity="other">உங்களிடம் %1$d விளம்பரங்கள் நிலுவையில் உள்ளன.</item>
+    </plurals>
+    <plurals name="personal_dictionary_description_too_long_error">
+        <item quantity="one">விவரங்கள், %1$d எழுத்து வரை இருக்கலாம்.</item>
+        <item quantity="other">விவரங்கள், %1$d எழுத்துகள் வரை இருக்கலாம்.</item>
+    </plurals>
+    <plurals name="personal_dictionary_keyword_too_long_error">
+        <item quantity="one">குறிச்சொற்கள் %1$d எழுத்துகள் வரை இருக்கலாம்.</item>
+        <item quantity="other">குறிச்சொற்களில் %1$d எழுத்துகள் வரை இருக்கலாம்.</item>
+    </plurals>
+    <plurals name="plus_n_followers">
+        <item quantity="one">+%1$s பின்தொடர்பவர்</item>
+        <item quantity="other">+%1$s பின்தொடர்பவர்கள்</item>
+    </plurals>
+    <plurals name="pocket_install_sheet_social_context_multiple">
+        <item quantity="one">%1$s மற்றும் %2$d நபர் Pocket பயன்படுத்துகின்றனர்</item>
+        <item quantity="other">%1$s மற்றும் %2$d நபர்கள் Pocket பயன்படுத்துகின்றனர்</item>
+    </plurals>
+    <plurals name="post_live_broadcaster_user_pay_summary_info">
+        <item quantity="one">1 பேட்ஜிலிருந்து உத்தேசமாக %1$s பெற்றுள்ளீர்கள்.</item>
+        <item quantity="other">%2$s பேட்ஜ்கள் மூலம் %1$s உத்தேசிக்கப்பட்ட வருமானத்தைப் பெற்றுள்ளீர்கள்.</item>
+    </plurals>
+    <plurals name="post_live_viewer_count">
+        <item quantity="one">%1$s உங்கள் நேரலை வீடியோவைப் பார்த்துள்ளார்.</item>
+        <item quantity="other">%1$s, %2$s, +%3$d பேர் உங்கள் நேரலை வீடியோவைப் பார்த்துள்ளனர்.</item>
+    </plurals>
+    <plurals name="post_live_viewer_user_pay_summary_info">
+        <item quantity="one">நீங்கள் பேட்ஜை வாங்கியுள்ளீர்கள். பேட்ஜை வாங்கியுள்ளவர்களின் பட்டியல் %1$sக்குக் காட்டப்படும்.</item>
+        <item quantity="other">நீங்கள் %2$d பேட்ஜ்களை வாங்கியுள்ளீர்கள். பேட்ஜ்களை வாங்கியுள்ளவர்களின் பட்டியல் %1$sக்குக் காட்டப்படும்.</item>
+    </plurals>
+    <plurals name="preferred_languages_add_sheet_add_button">
+        <item quantity="one">மொழியைச் சேர்த்திடுக</item>
+        <item quantity="other">மொழிகளைச் சேர்த்திடுக</item>
+    </plurals>
+    <plurals name="preloads_montage_threads_badge_headline">
+        <item quantity="one">Threads இல் %1$d படிக்காத அறிவிப்பு உள்ளது</item>
+        <item quantity="other">Threads இல் %1$d படிக்காத அறிவிப்புகள் உள்ளன</item>
+    </plurals>
+    <plurals name="premium_reactions_likes_sheet_header">
+        <item quantity="one">1 பிரீமியம் உணர்ச்சியைக் கொண்டுள்ளது.</item>
+        <item quantity="other">%1$s பிரீமியம் உணர்ச்சிகளைக் கொண்டுள்ளது.</item>
+    </plurals>
+    <plurals name="premium_reactions_likes_sheet_header_crossposted">
+        <item quantity="one">Instagram இல் இருந்து 1 பிரீமியம் உணர்ச்சி, Facebook இல் இருந்து %2$s உணர்ச்சிகள் மற்றும் இரண்டு செயலிகளிலிருந்தும் %3$s பார்வைகள் உள்ளடங்கும்.</item>
+        <item quantity="other">Instagram இல் இருந்து %1$s பிரீமியம் உணர்ச்சிகள், Facebook இல் இருந்து %2$s உணர்ச்சிகள் மற்றும் இரண்டு செயலிகளிலிருந்தும் %3$s பார்வைகள் உள்ளடங்கும்.</item>
+    </plurals>
+    <plurals name="premium_reactions_likes_sheet_header_crossposted_no_fb_reactions">
+        <item quantity="one">%1$s பிரீமியம் உணர்ச்சிகள் மற்றும் Facebook இலிருந்து %2$s பார்வை உள்ளடங்கும்.</item>
+        <item quantity="other">%1$s பிரீமியம் உணர்ச்சிகள் மற்றும் Facebook இலிருந்து %2$s பார்வைகள் உள்ளடங்கும்.</item>
+    </plurals>
+    <plurals name="product_tag_relevance_tip_composer_alert">
+        <item quantity="one">இந்தத் தயாரிப்பு, உங்கள் ரீலில் காட்டப்படாமல் இருக்கலாம். %1$s</item>
+        <item quantity="other">இந்தத் தயாரிப்புகள் உங்கள் ரீலில் காட்டப்படாமல் இருக்கலாம். %1$s</item>
+    </plurals>
+    <plurals name="product_tag_relevance_tip_composer_alert_enforced">
+        <item quantity="one">இந்தத் தயாரிப்பு, உங்கள் ரீலில் காட்டப்படாது. %1$s</item>
+        <item quantity="other">இந்தத் தயாரிப்புகள் உங்கள் ரீலில் காட்டப்படாது. %1$s</item>
+    </plurals>
+    <plurals name="product_tag_relevance_tip_composer_upsell">
+        <item quantity="one">இந்த ரீலில், தயாரிப்பு இணைப்பைத் திறந்திடுக. %1$s</item>
+        <item quantity="other">இந்த ரீலில் தயாரிப்பு இணைப்புகளைத் திறந்திடுங்கள். %1$s</item>
+    </plurals>
+    <plurals name="product_tag_relevance_tip_details_footer">
+        <item quantity="one">நீங்கள் இப்போதும் பகிரலாம், ஆனால் இந்தத் தயாரிப்பு காட்டப்படாமல் இருக்கலாம். நீங்கள் மாற்றங்களைச் செய்யும்போது, நாங்கள் மீண்டும் சரிபார்ப்போம்.</item>
+        <item quantity="other">நீங்கள் பகிரலாம், ஆனால் இந்தத் தயாரிப்புகள் காட்டப்படாமல் இருக்கலாம். நீங்கள் மாற்றங்களைச் செய்யும்போது மீண்டும் சரிபார்ப்போம்.</item>
+    </plurals>
+    <plurals name="product_tag_relevance_tip_details_footer_enforced">
+        <item quantity="one">நீங்கள் இப்போதும் பகிரலாம். ஆனால் இந்தத் தயாரிப்பு காட்டப்படாது. நீங்கள் மாற்றங்களைச் செய்யும்போது மீண்டும் சரிபார்ப்போம்.</item>
+        <item quantity="other">நீங்கள் இப்போதும் பகிரலாம். ஆனால் இந்தத் தயாரிப்புகள் காட்டப்படாது. நீங்கள் மாற்றங்களைச் செய்யும்போது மீண்டும் சரிபார்ப்போம்.</item>
+    </plurals>
+    <plurals name="product_tag_relevance_tip_details_link_subtitle">
+        <item quantity="one">உங்கள் வீடியோவில் தயாரிப்பு தெளிவாகத் தோன்றும்போது மட்டுமே தயாரிப்பு இணைப்பு காட்டப்படும்.</item>
+        <item quantity="other">உங்கள் வீடியோவில் தயாரிப்புகள் தெளிவாகத் தோன்றும்போது மட்டுமே தயாரிப்பு இணைப்புகள் காட்டப்படும்.</item>
+    </plurals>
+    <plurals name="product_tag_relevance_tip_details_link_title">
+        <item quantity="one">இந்த ரீலில், தயாரிப்பு இணைப்பு காட்டப்படாமல் இருக்கலாம்</item>
+        <item quantity="other">இந்த ரீலில் தயாரிப்பு இணைப்புகள் காட்டப்படாமல் போகலாம்</item>
+    </plurals>
+    <plurals name="product_tag_relevance_tip_details_link_title_enforced">
+        <item quantity="one">இந்த ரீலில் தயாரிப்புக்கான இணைப்பு காட்டப்படாது</item>
+        <item quantity="other">இந்த ரீலில் தயாரிப்பு இணைப்புகள் காட்டப்படாது</item>
+    </plurals>
+    <plurals name="product_tagging_post_product_limit_reached">
+        <item quantity="one">நீங்கள் %1$d தயாரிப்பு வரை மட்டுமே சேர்க்கலாம். புதிதாக ஒன்றைச் சேர்க்க ஏற்கெனவே உள்ள ஒன்றை அகற்றுங்கள்.</item>
+        <item quantity="other">நீங்கள் %1$d தயாரிப்புகள் வரை மட்டுமே சேர்க்கலாம். புதிதாக ஒன்றைச் சேர்க்க ஏற்கெனவே உள்ள ஒன்றை அகற்றுங்கள்.</item>
+    </plurals>
+    <plurals name="product_tagging_suggested_products">
+        <item quantity="one">பரிந்துரை உள்ளது</item>
+        <item quantity="other">பரிந்துரைகள் உள்ளன</item>
+    </plurals>
+    <plurals name="profile_header_followers_lc">
+        <item quantity="one">பின்தொடர்பவர்</item>
+        <item quantity="other">பின்தொடர்பவர்கள்</item>
+    </plurals>
+    <plurals name="profile_picture_update_text">
+        <item quantity="other">புதிய சுயவிவரப் படம்</item>
+    </plurals>
+    <plurals name="profile_user_list_follower_with_count">
+        <item quantity="one">%1$s பின்தொடர்பவர்</item>
+        <item quantity="other">%1$s பேர் பின்தொடர்கின்றனர்</item>
+    </plurals>
+    <plurals name="profile_user_list_group_profile_admins_with_count">
+        <item quantity="one">%1$s நிர்வாகி</item>
+        <item quantity="other">%1$s நிர்வாகிகள்</item>
+    </plurals>
+    <plurals name="profile_user_list_group_profile_blocked_with_count">
+        <item quantity="other">%1$s தடுக்கப்பட்டுள்ளனர்</item>
+    </plurals>
+    <plurals name="profile_user_list_group_profile_members_with_count">
+        <item quantity="one">%1$s உறுப்பினர்</item>
+        <item quantity="other">%1$s உறுப்பினர்கள்</item>
+    </plurals>
+    <plurals name="promote_ad_tools_n_ads_overlay">
+        <item quantity="one">%1$d விளம்பரம்</item>
+        <item quantity="other">%1$d விளம்பரங்கள்</item>
+    </plurals>
+    <plurals name="prompt_used_by_people">
+        <item quantity="one">&lt;b> %1$s&lt;/b> மற்றும் &lt;b> 1 நபர்&lt;/b> இந்த கதையில் சேர்க்கபட்டுள்ளது.</item>
+        <item quantity="other">&lt;b>%1$s&lt;/b> மற்றும் &lt;b> %2$sபிறர்&lt;/b> இதில் சேர்க்கபட்டுள்ளீர்கள்.</item>
+    </plurals>
+    <plurals name="quick_snap_archive_delete_confirmation_title">
+        <item quantity="one">உடனடிப் படத்தை நீக்கவா?</item>
+        <item quantity="other">%1$d instantsஐ நீக்கவா?</item>
+    </plurals>
+    <plurals name="quick_snap_archive_shared_with_people_count">
+        <item quantity="other">%1$d பேர்</item>
+    </plurals>
+    <plurals name="quick_snap_archive_video_duration_seconds">
+        <item quantity="other">%1$dவி</item>
+    </plurals>
+    <plurals name="quick_snap_camera_mention_chip_count">
+        <item quantity="one">%1$d நபர்கள்</item>
+        <item quantity="other">%1$d பேர்</item>
+    </plurals>
+    <plurals name="quick_snap_camera_mention_limit_toast">
+        <item quantity="one">நீங்கள் %1$d நபர் வரை குறிப்பிடலாம்</item>
+        <item quantity="other">நீங்கள் %1$d பேர் வரை குறிப்பிடலாம்</item>
+    </plurals>
+    <plurals name="quick_snap_corner_stack_arc_text_new">
+        <item quantity="one">%1$s புதியது</item>
+        <item quantity="other">%1$s புதியவை</item>
+    </plurals>
+    <plurals name="quick_snap_moods_v2_other_participant_content_description">
+        <item quantity="one">வேறு %1$d நபர்கள் பயன்படுத்தியுள்ளனர்</item>
+        <item quantity="other">%1$d பேர் பயன்படுத்தியது</item>
+    </plurals>
+    <plurals name="quick_snap_viewer_mention_chip_count">
+        <item quantity="one">%1$d நபர்கள்</item>
+        <item quantity="other">%1$d பேர்</item>
+    </plurals>
+    <plurals name="quiz_voter_count_on_surfaces">
+        <item quantity="one">%1$s பதில் · பதிலளித்திடுக</item>
+        <item quantity="other">%1$s பதில்கள் · விடைகள்</item>
+    </plurals>
+    <plurals name="quiz_voter_count_on_surfaces_voted_viewer">
+        <item quantity="one">%1$s பதில் · காண்க</item>
+        <item quantity="other">%1$s பதில்கள் · காண்க</item>
+    </plurals>
+    <plurals name="recipient_picker_close_friends_count">
+        <item quantity="one">1 நபர்</item>
+        <item quantity="other">%1$s பேர்</item>
+    </plurals>
+    <plurals name="reel_dashboard_poll_result_option_tally_label">
+        <item quantity="one">%1$sக்கான வாக்கு</item>
+        <item quantity="other">%1$sக்கான வாக்குகள்</item>
+    </plurals>
+    <plurals name="reel_dashboard_slider_results_summary">
+        <item quantity="one">1 நபர் பதிலளித்துள்ளார். இது சராசரி பதில்.</item>
+        <item quantity="other">%1$d பேர் பதிலளித்துள்ளனர். இது சராசரியான பதில்.</item>
+    </plurals>
+    <plurals name="reel_netego_threads_in_stories_likes">
+        <item quantity="one">%1$s விருப்பம்</item>
+        <item quantity="other">%1$s விருப்பங்கள்</item>
+    </plurals>
+    <plurals name="reel_netego_threads_in_stories_replies">
+        <item quantity="one">%1$s பதில்</item>
+        <item quantity="other">%1$s பதில்கள்</item>
+    </plurals>
+    <plurals name="reel_products_hidden_snackbar_message">
+        <item quantity="one">உங்கள் ரீலில் காட்டப்படாததால், %1$d தயாரிப்பு மறைக்கப்பட்டுள்ளது.</item>
+        <item quantity="other">உங்கள் ரீலில் காட்டப்படாததால், %1$d தயாரிப்புகள் மறைக்கப்பட்டுள்ளன.</item>
+    </plurals>
+    <plurals name="reel_story_digest_header_button_accessibility_label">
+        <item quantity="one">மேலும் %1$d ஸ்டோரி</item>
+        <item quantity="other">மேலும் %1$d ஸ்டோரிகள்</item>
+    </plurals>
+    <plurals name="reel_story_digest_header_button_label">
+        <item quantity="other">மேலும் %1$d</item>
+    </plurals>
+    <plurals name="reel_story_friend_digest_attribution_label_with_count">
+        <item quantity="one">மேலும் %1$d ஸ்டோரி</item>
+        <item quantity="other">மேலும் %1$d ஸ்டோரிகள்</item>
+    </plurals>
+    <plurals name="remove_spam_followers_title_plu">
+        <item quantity="one">1 பின்தொடர்பவரை அகற்ற வேண்டுமா?</item>
+        <item quantity="other">%1$s பின்தொடர்பவர்களை அகற்றவா?</item>
+    </plurals>
+    <plurals name="remove_x_non_recip_followers_confirmation">
+        <item quantity="one">1 பின்தொடர்பவரை அகற்ற விரும்புகிறீர்களா?</item>
+        <item quantity="other">%1$s பின்தொடர்பவர்களை அகற்ற விரும்புகிறீர்களா?</item>
+    </plurals>
+    <plurals name="removed_spam_followers_async_title">
+        <item quantity="one">%1$s பின்தொடர்பவர் நீக்கப்படுகிறார்</item>
+        <item quantity="other">%1$s பின்தொடர்பவர்கள் நீக்கப்படுகிறார்கள்</item>
+    </plurals>
+    <plurals name="removed_spam_followers_sync_title">
+        <item quantity="one">%1$s பின்தொடர்பவர் அகற்றப்பட்டார்.</item>
+        <item quantity="other">%1$s பின்தொடர்பவர்கள் அகற்றப்பட்டனர்.</item>
+    </plurals>
+    <plurals name="reposted_by_x_and_n_others">
+        <item quantity="one">%1$s மற்றும் &lt;font face=sans-serif-medium> 1 நபர் &lt;/font> மீண்டும் பதிவிட்டுள்ளனர்</item>
+        <item quantity="other">%1$s மற்றும் &lt;font face=sans-serif-medium>%2$s நபர்கள் &lt;/font> மீண்டும் பதிவிட்டுள்ளனர்</item>
+    </plurals>
+    <plurals name="reshare_metadata_text">
+        <item quantity="one">%1$s மறுபகிர்வு</item>
+        <item quantity="other">%1$s மறுபகிர்தல்கள்</item>
+    </plurals>
+    <plurals name="restrict_group_chat_warning_message_user_overflow">
+        <item quantity="one">நீங்கள் தடுத்துள்ள %1$s, %2$s மற்றும் %3$d கணக்கு</item>
+        <item quantity="other">நீங்கள் தடுத்துள்ள %1$s, %2$s மற்றும் %3$d கணக்குகள்</item>
+    </plurals>
+    <plurals name="rff_message_sender_footer_text">
+        <item quantity="one">1 பரிந்துரை அனுப்பியுள்ளீர்கள்.</item>
+        <item quantity="other">%1$d பரிந்துரைகளை அனுப்பியுள்ளீர்கள்.</item>
+    </plurals>
+    <plurals name="rff_message_sent_confirmation">
+        <item quantity="one">%1$d பரிந்துரை அனுப்பப்பட்டது.</item>
+        <item quantity="other">%1$d பரிந்துரைகள் அனுப்பப்பட்டன.</item>
+    </plurals>
+    <plurals name="riff_error_not_saved_due_to_max_saved_limit_description">
+        <item quantity="one">%1$s விருப்பப்படியான ஸ்டிக்கரை மட்டுமே சேர்க்க முடியும்</item>
+        <item quantity="other">நீங்கள் %1$s பிரத்தியேக ஸ்டிக்கர்களை மட்டுமே சேமிக்கலாம்</item>
+    </plurals>
+    <plurals name="row_comment_combined_crosspost_threads_only">
+        <item quantity="one">Threads இல் %1$s பதில்களைக் காணுங்கள்</item>
+        <item quantity="other">Threads இல் %1$s பதில்களைக் காண்க</item>
+    </plurals>
+    <plurals name="saved_collection_add_collaborator_dialog_title_more_than_two_users_username_text">
+        <item quantity="one">%1$s, %2$s மற்றும் %3$d நபர்</item>
+        <item quantity="other">%1$s, %2$s மற்றும்%3$d பேர்</item>
+    </plurals>
+    <plurals name="search_social_context_new_post">
+        <item quantity="one">புதிய பதிவு</item>
+        <item quantity="other">புதிய பதிவுகள்</item>
+    </plurals>
+    <plurals name="search_social_context_x_new_post">
+        <item quantity="one">1 புதிய பதிவு</item>
+        <item quantity="other">%1$s புதிய பதிவுகள்</item>
+    </plurals>
+    <plurals name="segmented_video_block_blacklist_subtitle">
+        <item quantity="one">1 வீடியோ சில நாடுகளில் தடைசெய்யப்பட்டுள்ளது.</item>
+        <item quantity="other">%1$d வீடியோக்கள் சில நாடுகளில் தடுக்கப்பட்டன.</item>
+    </plurals>
+    <plurals name="segmented_video_block_global_subtitle">
+        <item quantity="one">1 வீடியோ தடைசெய்யப்பட்டுள்ளது.</item>
+        <item quantity="other">%1$d வீடியோக்கள் தடுக்கப்பட்டன</item>
+    </plurals>
+    <plurals name="segmented_video_block_whitelist_subtitle">
+        <item quantity="one">1 வீடியோ சில நாடுகளில் மட்டுமே கிடைக்கிறது.</item>
+        <item quantity="other">சில நாடுகளில் %1$d வீடியோக்கள் மட்டுமே கிடைக்கின்றன.</item>
+    </plurals>
+    <plurals name="selection_max_reached">
+        <item quantity="one">ஒரே நேரத்தில் 1 கருத்தை மட்டுமே தேர்ந்தெடுக்க முடியும்.</item>
+        <item quantity="other">ஒரே நேரத்தில் %1$d கருத்துகளை மட்டுமே தேர்ந்தெடுக்க முடியும்.</item>
+    </plurals>
+    <plurals name="series_insights_episode_likes_content_description">
+        <item quantity="one">எபிசோடு %1$d, %2$s விருப்பம்</item>
+        <item quantity="other">எபிசோடு %1$d, %2$s விருப்பங்கள்</item>
+    </plurals>
+    <plurals name="series_insights_episode_views_content_description">
+        <item quantity="one">எபிசோட் %1$d, %2$s பார்வை</item>
+        <item quantity="other">எபிசோட் %1$d, %2$s பார்வைகள்</item>
+    </plurals>
+    <plurals name="settings_panavision_public_bottom_sheet_follow_request_label">
+        <item quantity="one">நிலுவையில் உள்ள பின்தொடர்தல் கோரிக்கைகள் அனைத்தும் நீங்கள் இப்போது நீக்கும் வரை அதுவாகவே அனுமதிக்கப்படும். நிலுவையில் உள்ள %1$s பின்தொடர்தல் கோரிக்கையை மதிப்பாய்வு செய்க</item>
+        <item quantity="other">நிலுவையில் உள்ள பின்தொடர்தல் கோரிக்கைகள் அனைத்தும் நீங்கள் இப்போது நீக்கும் வரை அதுவாகவே அனுமதிக்கப்படும். நிலுவையில் உள்ள %1$s பின்தொடர்தல் கோரிக்கைகளைப் பாருங்கள்.</item>
+    </plurals>
+    <plurals name="sfd_comment_sheet_more_comments">
+        <item quantity="one">மேலும் %1$s கருத்து</item>
+        <item quantity="other">மேலும் %1$s கருத்துகள்</item>
+    </plurals>
+    <plurals name="share_count_text">
+        <item quantity="one">%1$s பகிர்தல்</item>
+        <item quantity="other">%1$s பகிர்தல்கள்</item>
+    </plurals>
+    <plurals name="sharesheet_creator_guidance_bottomsheet_subtitle">
+        <item quantity="one">Instagram இல் உங்கள் ரீலைப் பகிர்வதற்கு முன்பு, அதை மேம்படுத்துவதற்கான வாய்ப்பு எங்களுக்கு உள்ளது.</item>
+        <item quantity="other">Instagram இல் பகிர்வதற்கு முன்பாக உங்கள் ரீலை மேம்படுத்துவதற்கு %1$d வாய்ப்புகளைக் கண்டறிந்தோம்.</item>
+    </plurals>
+    <plurals name="sharesheet_creator_guidance_bottomsheet_title">
+        <item quantity="one">பரிந்துரைக்கப்படும் தீர்வு</item>
+        <item quantity="other">பரிந்துரைக்கப்படும் தீர்வுகள்</item>
+    </plurals>
+    <plurals name="shop_selector_product_count_label">
+        <item quantity="one">%1$s தயாரிப்பு</item>
+        <item quantity="other">%1$s தயாரிப்புகள்</item>
+    </plurals>
+    <plurals name="shopping_cart_count_content_description">
+        <item quantity="one">உங்கள் கார்ட்டில் 1 பொருள் உள்ளது</item>
+        <item quantity="other">%1$d பொருட்கள் உங்கள் கார்ட்டில் உள்ளன</item>
+    </plurals>
+    <plurals name="short_drama_episode_count">
+        <item quantity="one">%1$d எபிசோட்</item>
+        <item quantity="other">%1$d எபிசோடுகள்</item>
+    </plurals>
+    <plurals name="short_drama_feed_series_attribution_from_others">
+        <item quantity="other">%1$s மற்றும் %2$d பேரிடம் இருந்து</item>
+    </plurals>
+    <plurals name="short_drama_select_reels_added_episodes">
+        <item quantity="one">தொடரில் %1$d எபிசோட் சேர்க்கப்பட்டது.</item>
+        <item quantity="other">தொடரில் %1$d எபிசோட்கள் சேர்க்கப்பட்டன.</item>
+    </plurals>
+    <plurals name="short_drama_select_reels_remaining_capacity_reached">
+        <item quantity="one">இந்தத் தொடரில் மேலும் %1$d எபிசோட் வரை மட்டுமே சேர்க்க முடியும்.</item>
+        <item quantity="other">இந்தத் தொடரில் மேலும் %1$d எபிசோடுகள் வரை மட்டுமே நீங்கள் சேர்க்கலாம்.</item>
+    </plurals>
+    <plurals name="sidechat_summarize_message">
+        <item quantity="one">எனது %1$d படிக்காத மெசேஜைச் சுருக்குக</item>
+        <item quantity="other">எனது %1$d படிக்காத மெசேஜ்களைச் சுருக்குக</item>
+    </plurals>
+    <plurals name="spam_follow_requests_subtitle">
+        <item quantity="one">%1$s பின்தொடர்தல் கோரிக்கை</item>
+        <item quantity="other">%1$s பின்தொடர்தல் கோரிக்கைகள்</item>
+    </plurals>
+    <plurals name="standalone_fundraiser_sticker_social_context">
+        <item quantity="one">%1$s நபர் நன்கொடை அளித்துள்ளார் · %2$s திரட்டப்பட்டுள்ளது</item>
+        <item quantity="other">%1$s நபர்கள் நன்கொடை அளித்துள்ளனர் · %2$s திரட்டப்பட்டுள்ளது</item>
+    </plurals>
+    <plurals name="standalone_fundraiser_with_cohost_label">
+        <item quantity="one">&lt;b>%1$s&lt;/b> மற்றும் &lt;b>1 other&lt;/b></item>
+        <item quantity="other">&lt;b>%1$s&lt;/b> மற்றும் &lt;b>%2$s others&lt;/b></item>
+    </plurals>
+    <plurals name="status_task_schedule_interval_hours">
+        <item quantity="other">ஒவ்வொரு %1$d மணிநேரமும்</item>
+    </plurals>
+    <plurals name="status_task_schedule_interval_minutes">
+        <item quantity="one">%1$d நிமிடங்களுக்கு ஒருமுறை</item>
+        <item quantity="other">ஒவ்வொரு %1$d நிமிடங்களுக்கும்</item>
+    </plurals>
+    <plurals name="status_task_schedule_interval_seconds">
+        <item quantity="one">ஒவ்வொரு %1$d வினாடிக்கும்</item>
+        <item quantity="other">%1$d வினாடிகளுக்கு ஒருமுறை</item>
+    </plurals>
+    <plurals name="sticker_category_card_previews_description">
+        <item quantity="one">%1$s, %2$d முன்னோட்டத்தைக் காட்டுகிறது</item>
+        <item quantity="other">%1$s, %2$d முன்னோட்டங்களைக் காட்டுகிறது</item>
+    </plurals>
+    <plurals name="sticker_count_limit">
+        <item quantity="one">இந்த ஸ்டிக்கரை ஒரு ஸ்டோரிக்கு ஒருமுறைக்கு மேல் சேர்க்க முடியாது</item>
+        <item quantity="other">இந்த ஸ்டிக்கரை ஒரு கதைக்கு %1$d தடவைக்கு மேல் சேர்க்க முடியாது</item>
+    </plurals>
+    <plurals name="stories_inapp_notification_title_and_others">
+        <item quantity="other">%1$s மற்றும் %2$d பேர்</item>
+    </plurals>
+    <plurals name="story_chaining_midcard_more_authors">
+        <item quantity="other">%1$d பேர்</item>
+    </plurals>
+    <plurals name="story_count_label">
+        <item quantity="one">%1$d ஸ்டோரி</item>
+        <item quantity="other">%1$d ஸ்டோரிக்கள்</item>
+    </plurals>
+    <plurals name="story_drafts_confirmation_title">
+        <item quantity="one">வரைவை நீக்க வேண்டுமா?</item>
+        <item quantity="other">வரைவுகளை நீக்கவா?</item>
+    </plurals>
+    <plurals name="story_superlike_viewer_text_for_heart_count">
+        <item quantity="one">%1$d சூப்பர் ஹார்ட்</item>
+        <item quantity="other">%1$d சூப்பர் ஹார்ட்டுகள்</item>
+    </plurals>
+    <plurals name="support_unread_messages_count">
+        <item quantity="one">1 படிக்காதது</item>
+        <item quantity="other">%1$d படிக்கதவை</item>
+    </plurals>
+    <plurals name="switcher_unpacked_notifs_birthday_reminder_string">
+        <item quantity="one">%1$d பிறந்தநாள் நினைவூட்டல்</item>
+        <item quantity="other">%1$d பிறந்தநாள் நினைவூட்டல்கள்</item>
+    </plurals>
+    <plurals name="switcher_unpacked_notifs_birthday_reminder_string_with_extras">
+        <item quantity="one">%1$d பிறந்தநாள் நினைவூட்டல் மற்றும் கூடுதலாக %2$d</item>
+        <item quantity="other">%1$d பிறந்தநாள் நினைவூட்டல்கள் மற்றும் கூடுதலாக %2$d</item>
+    </plurals>
+    <plurals name="switcher_unpacked_notifs_chat_string">
+        <item quantity="one">%1$d உரையாடல்</item>
+        <item quantity="other">%1$d அரட்டைகள்</item>
+    </plurals>
+    <plurals name="switcher_unpacked_notifs_chat_string_with_extras">
+        <item quantity="one">%1$d உரையாடல் மற்றும் %2$d</item>
+        <item quantity="other">%1$d அரட்டைகள் மற்றும் %2$d</item>
+    </plurals>
+    <plurals name="switcher_unpacked_notifs_comment_string">
+        <item quantity="one">%1$d கருத்து</item>
+        <item quantity="other">%1$d கருத்துகள்</item>
+    </plurals>
+    <plurals name="switcher_unpacked_notifs_comment_string_with_extras">
+        <item quantity="one">%1$d கருத்து மேலும் %2$d</item>
+        <item quantity="other">%1$d கருத்துகள் மேலும் %2$d</item>
+    </plurals>
+    <plurals name="switcher_unpacked_notifs_follow_string">
+        <item quantity="one">%1$d பின்தொடர்தல்</item>
+        <item quantity="other">%1$d பின்தொடர்தல்கள்</item>
+    </plurals>
+    <plurals name="switcher_unpacked_notifs_follow_string_with_extras">
+        <item quantity="one">%1$d பின்தொடர்தல் மேலும் %2$d</item>
+        <item quantity="other">%1$d பின்தொடர்தல்கள் மேலும் %2$d</item>
+    </plurals>
+    <plurals name="switcher_unpacked_notifs_friend_request_string">
+        <item quantity="one">%1$d நட்புக்கான அழைப்பு</item>
+        <item quantity="other">%1$d நட்புக்கான அழைப்புகள்</item>
+    </plurals>
+    <plurals name="switcher_unpacked_notifs_friend_request_string_with_extras">
+        <item quantity="one">%1$d நட்புக்கான அழைப்பு மற்றும் %2$d</item>
+        <item quantity="other">%1$d நட்புக்கான அழைப்புகள் மற்றும் %2$d</item>
+    </plurals>
+    <plurals name="switcher_unpacked_notifs_friend_update_string">
+        <item quantity="one">%1$d நண்பர் அறிவிப்பு</item>
+        <item quantity="other">%1$d நண்பர் அறிவிப்புகள்</item>
+    </plurals>
+    <plurals name="switcher_unpacked_notifs_friend_update_string_with_extras">
+        <item quantity="one">%1$d நண்பர் அறிவிப்பு மற்றும் %2$d</item>
+        <item quantity="other">%1$d நண்பர் அறிவிப்புகள் மற்றும் %2$d</item>
+    </plurals>
+    <plurals name="switcher_unpacked_notifs_group_update_string">
+        <item quantity="one">%1$d குழு அறிவிப்பு</item>
+        <item quantity="other">%1$d குழு அறிவிப்புகள்</item>
+    </plurals>
+    <plurals name="switcher_unpacked_notifs_group_update_string_with_extras">
+        <item quantity="one">%1$d குழு அறிவிப்பு மற்றும் %2$d</item>
+        <item quantity="other">%1$d குழு அறிவிப்புகள் மற்றும் %2$d</item>
+    </plurals>
+    <plurals name="switcher_unpacked_notifs_like_string">
+        <item quantity="one">%1$d விருப்பம்</item>
+        <item quantity="other">%1$d விருப்பங்கள்</item>
+    </plurals>
+    <plurals name="switcher_unpacked_notifs_like_string_with_extras">
+        <item quantity="one">%1$d விருப்பம் மேலும் %2$d</item>
+        <item quantity="other">%1$d விருப்பங்கள் மேலும் %2$d</item>
+    </plurals>
+    <plurals name="switcher_unpacked_notifs_reaction_string">
+        <item quantity="one">%1$d உணர்ச்சி</item>
+        <item quantity="other">%1$d உணர்ச்சிகள்</item>
+    </plurals>
+    <plurals name="switcher_unpacked_notifs_reaction_string_with_extras">
+        <item quantity="one">%1$d உணர்ச்சி மற்றும் %2$d</item>
+        <item quantity="other">%1$d உணர்ச்சிகள் மற்றும் %2$d</item>
+    </plurals>
+    <plurals name="tagged_accounts_plural">
+        <item quantity="other">அடையாளமிடப்பட்ட கணக்குகள்:</item>
+    </plurals>
+    <plurals name="template_eligibility_blocked_many">
+        <item quantity="other">இந்த ரீலில் உள்ள சில கருவிகள் டெம்ப்ளேட்டுகளில் ஆதரிக்கப்படவில்லை: %1$s, %2$s மற்றும் %3$d கருவிகள். அவற்றை அகற்றிவிட்டு, மீண்டும் முயலுங்கள்.</item>
+    </plurals>
+    <plurals name="template_eligibility_unsupported_many">
+        <item quantity="other">இந்த ரீலில் உள்ள சில கருவிகள் டெம்ப்ளேட்டுகளில் ஆதரிக்கப்படவில்லை: %1$s, %2$s மற்றும் %3$d கருவிகள்.</item>
+    </plurals>
+    <plurals name="text_format_language_filter_number_of_fonts">
+        <item quantity="one">%1$d எழுத்துக்குறி</item>
+        <item quantity="other">%1$d எழுத்துக்குறிகள்</item>
+    </plurals>
+    <plurals name="thread_title_suffix_n_others">
+        <item quantity="one">... மற்றும் ஒருவர்</item>
+        <item quantity="other">… மற்றும் %1$d பேர்</item>
+    </plurals>
+    <plurals name="thread_title_x_and_n_others">
+        <item quantity="one">%1$s மற்றும் 1 நபர்</item>
+        <item quantity="other">%1$s மற்றும் %2$d பேர்</item>
+    </plurals>
+    <plurals name="thread_title_x_y_and_n_others">
+        <item quantity="one">%1$s, %2$s மற்றும் ஒருவர்</item>
+        <item quantity="other">%1$s, %2$s மற்றும் %3$s பேர்</item>
+    </plurals>
+    <plurals name="thread_title_x_y_z_and_n_others">
+        <item quantity="one">%1$s, %2$s மற்றும் ஒருவர்</item>
+        <item quantity="other">%1$s, %2$s, %3$s மேலும் %4$s மற்றவர்கள்</item>
+    </plurals>
+    <plurals name="trending_midcard_participant_count">
+        <item quantity="one">+%1$s ஸ்டோரி</item>
+        <item quantity="other">+%1$s ஸ்டோரிகள்</item>
+    </plurals>
+    <plurals name="trending_sheet_story_count">
+        <item quantity="one">%1$s ஸ்டோரி</item>
+        <item quantity="other">%1$s ஸ்டோரிகள்</item>
+    </plurals>
+    <plurals name="tt_daily_limit_near_body_blocking">
+        <item quantity="one">இன்றைக்கு %2$s செயலியைப் பயன்படுத்துவதற்கான நேரம் முடிய %1$d நிமிடமே உள்ளது.</item>
+        <item quantity="other">இன்றைக்கு %2$s செயலியைப் பயன்படுத்துவதற்கான நேரம் முடிய %1$d நிமிடங்களே உள்ளன.</item>
+    </plurals>
+    <plurals name="tt_daily_limit_request_more_time_minutes">
+        <item quantity="one">மேலும் %1$d நிமிடம் பயன்படுத்த அனுமதி கேட்டிடுக</item>
+        <item quantity="other">மேலும் %1$d நிமிடங்கள் பயன்படுத்த அனுமதி கேட்டிடுக</item>
+    </plurals>
+    <plurals name="tt_duration_hours">
+        <item quantity="other">%1$d மணிநேரம்</item>
+    </plurals>
+    <plurals name="tt_duration_minutes">
+        <item quantity="one">%1$d நிமிடம்</item>
+        <item quantity="other">%1$d நிமிடங்கள்</item>
+    </plurals>
+    <plurals name="twinbox_accept_request_dialog_title">
+        <item quantity="one">மெசேஜை அனுமதிக்கவா?</item>
+        <item quantity="other">மெசேஜ்களை அனுமதிக்கவா?</item>
+    </plurals>
+    <plurals name="unfollow_flagged_accounts_async_title">
+        <item quantity="other">%1$s கணக்கைப் பின்தொடர்வதை நிறுத்துகிறது</item>
+    </plurals>
+    <plurals name="unfollow_flagged_accounts_sync_title">
+        <item quantity="one">%1$s கணக்குகளைப் பின்தொடர்வதை நிறுத்திவிட்டீர்கள்.</item>
+        <item quantity="other">%1$s கணக்குகளைப் பின்தொடர்வதை நிறுத்துக.</item>
+    </plurals>
+    <plurals name="unfollow_flagged_accounts_title_plu">
+        <item quantity="other">கொடியிடப்பட்ட %1$s கணக்குகளைப் பின்தொடர்வதை நிறுத்த வேண்டுமா?</item>
+    </plurals>
+    <plurals name="unfollow_x_following_failed">
+        <item quantity="one">இந்தப் பயனரைப் பின்தொடர்வதை நிறுத்துவதற்கான உங்கள் கோரிக்கை தோல்வியடைந்தது. பிறகு மீண்டும் முயலவும்.</item>
+        <item quantity="other">இந்தப் பயனர்களைப் பின்தொடர்வதை நிறுத்துவதற்கான உங்கள் கோரிக்கை தோல்வியடைந்தது. பிறகு மீண்டும் முயலவும்.</item>
+    </plurals>
+    <plurals name="unfollow_x_following_success">
+        <item quantity="one">1 கணக்கைப் பின்தொடர்வதை நிறுத்தியுள்ளீர்கள்</item>
+        <item quantity="other">%1$s கணக்குகளை பின்தொடர்வதை நிறுத்தியுள்ளீர்கள்</item>
+    </plurals>
+    <plurals name="unified_feedback_comments_from_fb">
+        <item quantity="one">%1$s கருத்து</item>
+        <item quantity="other">%1$s கருத்துகள்</item>
+    </plurals>
+    <plurals name="unified_feedback_plays_from_fb">
+        <item quantity="one">%1$s இயக்கம்</item>
+        <item quantity="other">%1$s இயக்கங்கள்</item>
+    </plurals>
+    <plurals name="unified_feedback_reactions_from_fb">
+        <item quantity="one">%1$s உணர்ச்சி</item>
+        <item quantity="other">%1$s உணர்ச்சிகள்</item>
+    </plurals>
+    <plurals name="unified_feedback_views_from_fb">
+        <item quantity="one">%1$s பார்வை</item>
+        <item quantity="other">%1$s பார்வைகள்</item>
+    </plurals>
+    <plurals name="unseen_like_notification">
+        <item quantity="one">1 புதிய விருப்பம் கிடைத்துள்ளது</item>
+        <item quantity="other">%1$d புதிய விருப்பங்கள் உள்ளன</item>
+    </plurals>
+    <plurals name="updated_days_ago_label">
+        <item quantity="one">%1$d நாளுக்கு முன்பு புதுப்பிக்கப்பட்டது</item>
+        <item quantity="other">%1$d நாட்களுக்கு முன்பு புதுப்பிக்கப்பட்டது</item>
+    </plurals>
+    <plurals name="updated_hours_ago_label">
+        <item quantity="one">%1$d மணிநேரத்திற்கு முன்பு மாற்றியமைக்கப்பட்டது</item>
+        <item quantity="other">%1$d மணிநேரத்திற்கு முன்பு புதுப்பிக்கப்பட்டது</item>
+    </plurals>
+    <plurals name="updated_mins_ago_label">
+        <item quantity="one">%1$d நிமிடங்களுக்கு முன் புதுப்பிக்கப்பட்டது</item>
+        <item quantity="other">%1$d நிமிடங்களுக்கு முன்பு பதிவேற்றப்பட்டது</item>
+    </plurals>
+    <plurals name="user_pay_badges_thanks_sticker_list_supporters_title">
+        <item quantity="one">1 ஆதரவாளர்</item>
+        <item quantity="other">%1$d ஆதரவாளர்கள்</item>
+    </plurals>
+    <plurals name="user_pay_badges_thanks_sticker_notified_supporters_number">
+        <item quantity="one">உங்களின் மிகவும் சமீபத்திய நேரலை வீடியோவில் இருந்து 1 பேட்ஜ்கள் ஆதரவாளர்களுக்கு, இந்த ஸ்டோரியை நீங்கள் பகிரும்போது தெரிவிக்கப்படும். காண்க</item>
+        <item quantity="other">உங்களின் மிகவும் சமீபத்திய நேரலை வீடியோவின் %1$d பேட்ஜ்கள் ஆதரவாளர்களுக்கு, இந்த ஸ்டோரியை நீங்கள் பகிரும்போது தெரிவிக்கப்படும். காண்க</item>
+    </plurals>
+    <plurals name="videocall_join_multiple_blocked_user_message">
+        <item quantity="one">இந்த அழைப்பில் நீங்கள் தடுத்துள்ள %1$s, %2$s மற்றும் 1 நபர் உள்ளனர்.</item>
+        <item quantity="other">இந்த அழைப்பில் நீங்கள் தடுத்துள்ள %1$s, %2$s மற்றும் %3$d பேர் உள்ளனர்.</item>
+    </plurals>
+    <plurals name="view_count">
+        <item quantity="one">1 பார்வை</item>
+        <item quantity="other">%1$d பார்வைகள்</item>
+    </plurals>
+    <plurals name="view_x_more_replies">
+        <item quantity="one">மேலும் %1$d பதிலைக் காண்க</item>
+        <item quantity="other">மேலும் %1$d பதில்களைக் காண்க</item>
+    </plurals>
+    <plurals name="view_x_previous_replies">
+        <item quantity="one">முந்தைய %1$d பதிலைப் பாருங்கள்</item>
+        <item quantity="other">%1$d முந்தைய பதில்களைக் காண்க</item>
+    </plurals>
+    <plurals name="voter_count_on_surfaces">
+        <item quantity="one">%1$s பதில் · வாக்களித்திடுக</item>
+        <item quantity="other">%1$s பதில்கள் · வாக்களித்திடுக</item>
+    </plurals>
+    <plurals name="voter_count_on_surfaces_voted_viewer">
+        <item quantity="one">%1$s பதில் · காண்க</item>
+        <item quantity="other">%1$s பதில்கள் · காண்க</item>
+    </plurals>
+    <plurals name="voters_count">
+        <item quantity="one">%1$s பதில்</item>
+        <item quantity="other">%1$s பதில்கள்</item>
+    </plurals>
+    <plurals name="x_and_n_others_follow_p">
+        <item quantity="one">%1$s மற்றும் &lt;font face=sans-serif-medium>1 நபர்&lt;/font> %2$s அவர்களைப் பின்தொடர்கின்றனர்</item>
+        <item quantity="other">%1$s மற்றும் &lt;font face=sans-serif-medium>%2$s பேர்&lt;/font> %3$s அவர்களைப் பின்தொடர்கின்றனர்</item>
+    </plurals>
+    <plurals name="x_and_n_others_replied">
+        <item quantity="one">%1$s மற்றும் &lt;b>1 நபர்&lt;/b> பதிலளித்துள்ளனர்</item>
+        <item quantity="other">%1$s மற்றும் &lt;b>%2$s பேர்&lt;/b> பதிலளித்துள்ளனர்</item>
+    </plurals>
+    <plurals name="x_and_n_others_replied_with_action">
+        <item quantity="one">%1$s மற்றும் &lt;b>1 நபர்&lt;/b> பதிலளித்துள்ளனர் · &lt;b>பதிலளித்திடுக&lt;/b></item>
+        <item quantity="other">%1$s மற்றும் &lt;b>%2$s பேர்&lt;/b> பதிலளித்துள்ளனர் · &lt;b>பதிலளித்திடுக&lt;/b></item>
+    </plurals>
+    <plurals name="x_and_n_others_voted">
+        <item quantity="one">%1$s மற்றும் &lt;b>1 நபர்&lt;/b> வாக்களித்துள்ளார்</item>
+        <item quantity="other">%1$s, &lt;b>%2$s பேர்&lt;/b> வாக்களித்துள்ளனர்</item>
+    </plurals>
+    <plurals name="x_and_n_others_voted_on_surfaces">
+        <item quantity="one">%1$s மற்றும் &lt;b>ஒருவர்&lt;/b> வாக்களித்துள்ளனர் · &lt;b>வாக்களித்திடுக&lt;/b></item>
+        <item quantity="other">%1$s மற்றும் &lt;b>%2$s நபர்கள்&lt;/b> வாக்களித்துள்ளனர் · &lt;b>வாக்களித்திடுக&lt;/b></item>
+    </plurals>
+    <plurals name="x_and_n_others_voted_on_surfaces_voted_viewer">
+        <item quantity="one">%1$s மற்றும் &lt;b>ஒருவர்&lt;/b> வாக்களித்துள்ளனர் · &lt;b>பார்வையிடுக&lt;/b></item>
+        <item quantity="other">%1$s மற்றும் &lt;b>%2$s நபர்கள்&lt;/b> வாக்களித்துள்ளனர் · &lt;b>பார்வையிடுக&lt;/b></item>
+    </plurals>
+    <plurals name="x_brand_partners">
+        <item quantity="one">%1$d பிராண்ட் கூட்டாளர்</item>
+        <item quantity="other">%1$d பிராண்ட் கூட்டாளர்கள்</item>
+    </plurals>
+    <plurals name="x_chats_started">
+        <item quantity="one">1 கலந்துரையாடல் துவங்கியது</item>
+        <item quantity="other">%1$s கலந்துரையாடல்கள் துவங்கின</item>
+    </plurals>
+    <plurals name="x_comments_deleted">
+        <item quantity="one">கருத்து நீக்கப்பட்டது.</item>
+        <item quantity="other">%1$d கருத்துகள் நீக்கப்பட்டன.</item>
+    </plurals>
+    <plurals name="x_days">
+        <item quantity="one">%1$s நாள்</item>
+        <item quantity="other">%1$sநாட்கள்</item>
+    </plurals>
+    <plurals name="x_days_ago">
+        <item quantity="one">%1$s நாள் முன்பு</item>
+        <item quantity="other">%1$s நாட்களுக்கு முன்பு</item>
+    </plurals>
+    <plurals name="x_days_left">
+        <item quantity="one">%1$s நாள் உள்ளது</item>
+        <item quantity="other">%1$s நாட்கள் உள்ளன</item>
+    </plurals>
+    <plurals name="x_hours">
+        <item quantity="other">%1$s மணிநேரம்</item>
+    </plurals>
+    <plurals name="x_hours_ago">
+        <item quantity="one">%1$s மணிநேரம்</item>
+        <item quantity="other">%1$s மணிநேரம் முன்பு</item>
+    </plurals>
+    <plurals name="x_hours_left">
+        <item quantity="other">%1$s மணிநேரம் உள்ளது</item>
+    </plurals>
+    <plurals name="x_locations">
+        <item quantity="one">%1$d இருப்பிடம்</item>
+        <item quantity="other">%1$d இடங்கள்</item>
+    </plurals>
+    <plurals name="x_minutes">
+        <item quantity="one">%1$s நிமிடம்</item>
+        <item quantity="other">%1$s நிமிடங்கள்</item>
+    </plurals>
+    <plurals name="x_minutes_ago">
+        <item quantity="one">%1$s நிமிடம் முன்பு</item>
+        <item quantity="other">%1$s நிமிடங்களுக்கு முன்பு</item>
+    </plurals>
+    <plurals name="x_minutes_left">
+        <item quantity="one">%1$s நிமிடம் உள்ளது</item>
+        <item quantity="other">%1$s நிமிடங்கள் உள்ளன</item>
+    </plurals>
+    <plurals name="x_new_post">
+        <item quantity="one">1 புதிய பதிவு</item>
+        <item quantity="other">%1$d புதிய பதிவுகள்</item>
+    </plurals>
+    <plurals name="x_people">
+        <item quantity="one">1 பயனர்</item>
+        <item quantity="other">%1$d பேர்</item>
+    </plurals>
+    <plurals name="x_replies_deleted">
+        <item quantity="one">பதில் நீக்கப்பட்டது.</item>
+        <item quantity="other">%1$d பதில்கள் நீக்கப்பட்டன.</item>
+    </plurals>
+    <plurals name="x_seconds">
+        <item quantity="one">%1$s வினாடி</item>
+        <item quantity="other">%1$s வினாடிகள்</item>
+    </plurals>
+    <plurals name="x_seconds_ago">
+        <item quantity="one">%1$s நொடி முன்பு</item>
+        <item quantity="other">%1$s நொடிகளுக்கு முன்பு</item>
+    </plurals>
+    <plurals name="x_seconds_left">
+        <item quantity="one">%1$s நொடி உள்ளது</item>
+        <item quantity="other">%1$s நொடிகள் உள்ளன</item>
+    </plurals>
+    <plurals name="x_selected">
+        <item quantity="one">1 தேர்ந்தெடுக்கப்பட்டது</item>
+        <item quantity="other">%1$d தேர்ந்தெடுக்கப்பட்டன</item>
+    </plurals>
+    <plurals name="x_weeks">
+        <item quantity="one">%1$s வாரம்</item>
+        <item quantity="other">%1$s வாரங்கள்</item>
+    </plurals>
+    <plurals name="x_weeks_ago">
+        <item quantity="one">%1$s வாரம் முன்பு</item>
+        <item quantity="other">%1$s வாரங்களுக்கு முன்பு</item>
+    </plurals>
+    <plurals name="x_weeks_left">
+        <item quantity="one">%1$s வாரம் மீதமுள்ளது</item>
+        <item quantity="other">%1$s வாரங்கள் மீதமுள்ளன</item>
+    </plurals>
+    <plurals name="x_y_and_n_others_replied">
+        <item quantity="one">%1$s, %2$s மற்றும் &lt;b>1 நபர்&lt;/b> பதிலளித்துள்ளனர்</item>
+        <item quantity="other">%1$s, %2$s மற்றும் &lt;b>%3$s பேர்&lt;/b> பதிலளித்துள்ளனர்</item>
+    </plurals>
+    <plurals name="x_y_and_n_others_replied_with_action">
+        <item quantity="one">%1$s, %2$s மற்றும் &lt;b>1 நபர்&lt;/b> பதிலளித்துள்ளனர் · &lt;b>பதிலளித்திடுக&lt;/b></item>
+        <item quantity="other">%1$s, %2$s மற்றும் &lt;b>%3$s பேர்&lt;/b> பதிலளித்துள்ளனர் · &lt;b>பதிலளித்திடுக&lt;/b></item>
+    </plurals>
+    <plurals name="x_y_and_n_others_voted">
+        <item quantity="one">%1$s, %2$s மற்றும் &lt;b>1 நபர்&lt;/b> வாக்களித்துள்ளனர்</item>
+        <item quantity="other">%1$s, %2$s மற்றும் &lt;b>%3$s பேர்&lt;/b> வாக்களித்துள்ளனர்</item>
+    </plurals>
+    <plurals name="x_y_and_n_others_voted_on_surfaces">
+        <item quantity="one">%1$s, %2$s மற்றும் &lt;b>ஒருவர்&lt;/b> வாக்களித்துள்ளனர் · &lt;b>வாக்களித்திடுக&lt;/b></item>
+        <item quantity="other">%1$s, %2$s மற்றும் &lt;b>%3$s நபர்கள்&lt;/b> வாக்களித்துள்ளனர் · &lt;b>வாக்களித்திடுக&lt;/b></item>
+    </plurals>
+    <plurals name="x_y_and_n_others_voted_on_surfaces_voted_viewer">
+        <item quantity="one">%1$s, %2$s மற்றும் &lt;b>ஒருவர்&lt;/b> வாக்களித்துள்ளனர் · &lt;b>பார்வையிடுக&lt;/b></item>
+        <item quantity="other">%1$s, %2$s மற்றும் &lt;b>%3$s நபர்கள்&lt;/b> வாக்களித்துள்ளனர் · &lt;b>பார்வையிடுக&lt;/b></item>
+    </plurals>
+    <plurals name="x_y_z_and_n_others_follow_p">
+        <item quantity="one">%1$s, %2$s, %3$s மற்றும் &lt;font face=sans-serif-medium>1 நபர்&lt;/font> %4$s அவர்களைப் பின்தொடர்கின்றனர்</item>
+        <item quantity="other">%1$s, %2$s, %3$s மற்றும் &lt;font face=sans-serif-medium>%4$s பேர்&lt;/font> %5$s அவர்களைப் பின்தொடர்கின்றனர்</item>
+    </plurals>
+    <plurals name="xmds_bottom_section_f3_header_text">
+        <item quantity="one">பிற சுயவிவரம்</item>
+        <item quantity="other">பிற சுயவிவரங்கள்</item>
+    </plurals>
+    <plurals name="xpost_continuity_post_reply_count_subtitle">
+        <item quantity="one">இந்தப் பதிவு Threads இல் %1$s பதிலைப் பெற்றுள்ளது</item>
+        <item quantity="other">இந்தப் பதிவு Threads இல் %1$s பதில்களைப் பெற்றுள்ளது</item>
+    </plurals>
+    <plurals name="xpost_continuity_reel_reply_count_subtitle">
+        <item quantity="one">இந்த ரீல் Threads இல் %1$s பதிலைப் பெற்றுள்ளது</item>
+        <item quantity="other">இந்த ரீல் Threads இல் %1$s பதில்களைப் பெற்றுள்ளது</item>
+    </plurals>
+    <plurals name="xpost_continuity_reply_count_title">
+        <item quantity="one">Threads இல் %1$s பதிலைக் காண்க</item>
+        <item quantity="other">Threads இல் %1$s பதில்களைக் காண்க</item>
+    </plurals>
+    <plurals name="xpost_continuity_social_proof_others">
+        <item quantity="one">%1$s மற்றும் 1 நபர் Threads இல் பதிலளித்துள்ளனர்</item>
+        <item quantity="other">%1$s மற்றும் %2$d பேர் Threads இல் பதிலளித்துள்ளனர்</item>
+    </plurals>
+    <plurals name="zar_confirm_birthday_label_with_age">
+        <item quantity="one">பிறந்தநாள் (%1$d வயது)</item>
+        <item quantity="other">பிறந்தநாள் (%1$dவயது)</item>
+    </plurals>
+    <plurals name="zar_facepile_count_only">
+        <item quantity="other">நீங்கள் பின்தொடர்பவர்களில் %1$d பேர் ஏற்கெனவே Facebook இல் உள்ளனர்.</item>
+    </plurals>
+    <plurals name="zar_facepile_names_and_others">
+        <item quantity="other">நீங்கள் பின்தொடரும் %1$s மற்றும் %2$d பேர் ஏற்கெனவே Facebook இல் உள்ளனர்.</item>
+    </plurals>
+    <plurals name="zari_a11y_post_preview">
+        <item quantity="one">%1$s இன் பதிவு, %2$s, %3$d உணர்ச்சி</item>
+        <item quantity="other">%1$s இன் பதிவு, %2$s, %3$d உணர்ச்சிகள்</item>
+    </plurals>
+</resources>

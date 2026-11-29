@@ -1,0 +1,140 @@
+.class public abstract LX/0ZfZ;
+.super Ljava/lang/Object;
+.source ""
+
+
+# static fields
+.field public static final A00:[Ljava/lang/String;
+
+
+# direct methods
+.method public static constructor <clinit>()V
+    .locals 6
+
+    const-string v0, "fb_friends"
+
+    const-string v1, "fb_friends_of_friends"
+
+    const-string v2, "people_with_your_phone_number"
+
+    const-string v3, "others_on_fb"
+
+    const-string v4, "fb_messaged_your_page"
+
+    const-string v5, "fb_liked_or_followed_your_page"
+
+    filled-new-array/range {v0 .. v5}, [Ljava/lang/String;
+
+    move-result-object v0
+
+    sput-object v0, LX/0ZfZ;->A00:[Ljava/lang/String;
+
+    return-void
+.end method
+
+.method public static final A00(Ljava/lang/String;)Ljava/lang/String;
+    .locals 2
+
+    invoke-static {p0}, LX/0423;->A10(Ljava/lang/Object;)V
+
+    invoke-static {p0}, LX/010p;->A1I(Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object p0
+
+    invoke-virtual {p0}, Ljava/lang/String;->hashCode()I
+
+    move-result v0
+
+    const-string v1, "NEON_MARKER"
+
+    sparse-switch v0, :sswitch_data_0
+
+    :goto_0
+    const/4 v1, 0x0
+
+    :cond_0
+    return-object v1
+
+    :sswitch_0
+    const-string v1, "ERASER"
+
+    goto :goto_1
+
+    :sswitch_1
+    const-string v1, "ARROW"
+
+    goto :goto_1
+
+    :sswitch_2
+    const-string v0, "NEON"
+
+    invoke-virtual {p0, v0}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+
+    move-result v0
+
+    goto :goto_2
+
+    :sswitch_3
+    const-string v1, "PEN"
+
+    goto :goto_1
+
+    :sswitch_4
+    const-string v1, "MARKER"
+
+    :goto_1
+    :sswitch_5
+    invoke-virtual {p0, v1}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+
+    move-result v0
+
+    :goto_2
+    if-nez v0, :cond_0
+
+    goto :goto_0
+
+    nop
+
+    :sswitch_data_0
+    .sparse-switch
+        -0x78e077c6 -> :sswitch_4
+        -0x3a3c993d -> :sswitch_5
+        0x134f9 -> :sswitch_3
+        0x2481d6 -> :sswitch_2
+        0x3ba7be9 -> :sswitch_1
+        0x7a60b68c -> :sswitch_0
+    .end sparse-switch
+.end method
+
+.method public static final A01(Ljava/lang/String;)Z
+    .locals 1
+
+    const/16 v0, 0x363
+
+    invoke-static {v0}, LX/0122;->A00(I)Ljava/lang/String;
+
+    move-result-object v0
+
+    invoke-virtual {v0, p0}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+
+    move-result v0
+
+    if-nez v0, :cond_0
+
+    const-string v0, "feed_caption"
+
+    invoke-virtual {v0, p0}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+
+    move-result v0
+
+    if-nez v0, :cond_0
+
+    const/4 v0, 0x0
+
+    return v0
+
+    :cond_0
+    const/4 v0, 0x1
+
+    return v0
+.end method

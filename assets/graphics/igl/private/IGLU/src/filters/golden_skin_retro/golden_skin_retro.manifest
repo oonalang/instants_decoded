@@ -1,0 +1,44 @@
+{
+  "schemaVersion": 1,
+  "sdkVersion": 1,
+  "identifier": "846505763614000",
+  "displayName": "Golden skin retrô",
+  "description": "[IG Edits] Video effect name. With \"Golden skin retrô\", the creator gets a soft, warm retro fade color grade with golden contour, blush, lips and eyeliner tracked to the face.",
+  "iglu": {
+    "legacyId": 3312
+  },
+  "assets": [
+    {
+      "name": "golden_skin_retro_lut.png",
+      "assetHash": "cc2aa69235b4579a8be66b4dc9654e9adb053b0a83ac39f289d85ce22f1fe04e",
+      "hubAssetId": "1419354646923300"
+    },
+    {
+      "name": "golden_skin_retro_makeup.png",
+      "assetHash": "1243b6cdbbd394db17b2804687bdddf3b97a016c3a545f5aa1b8320e121dadbf",
+      "hubAssetId": "2199075260994597"
+    },
+    {
+      "name": "golden_skin_retro_makeup_normal.png",
+      "assetHash": "01e6dc8474d443bbd06223f6810339f498f643398da55c949910ebd9ec70f44f",
+      "hubAssetId": "2162343004709098"
+    }
+  ],
+  "ios": {
+    "previewAsset": {
+      "handle": "AQBoRWaySIpI"
+    }
+  },
+  "android": {
+    "previewAsset": {
+      "key": "a040cd29",
+      "handle": "AQALju3n0luk",
+      "md5": "194ac4711601df8e5905412742887668"
+    }
+  },
+  "desktop": {
+    "previewAsset": {
+      "handle": "GIMDYTPjDUQFp-IGAEOTSU42WeUqbhQoAAAD"
+    }
+  }
+}

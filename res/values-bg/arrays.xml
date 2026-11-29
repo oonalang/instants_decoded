@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="add_comment_for_non_self_hint_variants">
+        <item>Добавете коментар за %1$s</item>
+        <item>Започнете разговора...</item>
+        <item>Какво мислите за това?</item>
+    </string-array>
+    <string-array name="add_comment_for_non_self_hint_variants_with_comments">
+        <item>Добавете коментар за %1$s</item>
+        <item>Включете се в разговора...</item>
+        <item>Какво мислите за това?</item>
+    </string-array>
+    <string-array name="comments_sorting_options">
+        <item>Водещи коментари</item>
+        <item>Първо най-новите</item>
+    </string-array>
+    <string-array name="exo_controls_playback_speeds">
+        <item>0,25x</item>
+        <item>0,5x</item>
+        <item>0,75x</item>
+        <item>Нормално</item>
+        <item>1,25x</item>
+        <item>1,5x</item>
+        <item>2x</item>
+    </string-array>
+    <string-array name="notes_birthday_blocked_words">
+        <item>почивай в мир</item>
+        <item>rip</item>
+        <item>почивай в мир</item>
+        <item>починал</item>
+        <item>в любяща памет</item>
+        <item>замина си твърде рано</item>
+        <item>почивай в рая</item>
+        <item>омраза</item>
+        <item>гадно</item>
+        <item>ужасно</item>
+        <item>😭</item>
+        <item>🥺</item>
+        <item>😢</item>
+        <item>😥</item>
+        <item>😪</item>
+        <item>😓</item>
+        <item>😔</item>
+        <item>☹️</item>
+        <item>😕</item>
+        <item>🙁</item>
+        <item>😟</item>
+        <item>😞</item>
+        <item>🪦</item>
+        <item>💔</item>
+        <item>🕊</item>
+        <item>🤬</item>
+        <item>😡</item>
+        <item>⚰️</item>
+        <item>⚱</item>
+        <item>❤️‍🩹</item>
+    </string-array>
+    <string-array name="notes_birthday_trigger_words">
+        <item>честит рожден ден</item>
+        <item>честит рожден ден</item>
+        <item>чрд</item>
+        <item>вибрации на рожден ден</item>
+        <item>пожелай си нещо</item>
+        <item>рожден ден на кралицата</item>
+        <item>рожден ден на краля</item>
+        <item>моят рожден ден</item>
+        <item>🎂</item>
+        <item>🎁</item>
+        <item>🎈</item>
+        <item>🥳</item>
+        <item>🎉</item>
+    </string-array>
+    <string-array name="quiz_sticker_answer_row_hint_text">
+        <item>Опция 1</item>
+        <item>Опция 2</item>
+        <item>Опция 3</item>
+        <item>Опция 4</item>
+    </string-array>
+    <string-array name="quiz_sticker_answer_row_options">
+        <item>А</item>
+        <item>Б</item>
+        <item>В</item>
+        <item>Д</item>
+    </string-array>
+</resources>

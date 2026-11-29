@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="add_comment_for_non_self_hint_variants">
+        <item>%1$s님에게 댓글 추가</item>
+        <item>대화를 시작해보세요...</item>
+        <item>회원님의 생각을 남겨보세요.</item>
+    </string-array>
+    <string-array name="add_comment_for_non_self_hint_variants_with_comments">
+        <item>%1$s님에게 댓글 추가</item>
+        <item>대화 참여하기...</item>
+        <item>회원님의 생각을 남겨보세요.</item>
+    </string-array>
+    <string-array name="comments_sorting_options">
+        <item>관련성 높은 댓글</item>
+        <item>날짜 내림차순</item>
+    </string-array>
+    <string-array name="exo_controls_playback_speeds">
+        <item>0.25배속</item>
+        <item>0.5배속</item>
+        <item>0.75배속</item>
+        <item>보통</item>
+        <item>1.25배속</item>
+        <item>1.5배속</item>
+        <item>2배속</item>
+    </string-array>
+    <string-array name="notes_birthday_blocked_words">
+        <item>명복, 추모</item>
+        <item>RIP</item>
+        <item>편히 잠드소서</item>
+        <item>사망</item>
+        <item>추억하며</item>
+        <item>요절</item>
+        <item>영면</item>
+        <item>증오, 혐오</item>
+        <item>별로예요</item>
+        <item>별로예요</item>
+        <item>😭</item>
+        <item>🥺</item>
+        <item>😢</item>
+        <item>😥</item>
+        <item>😪</item>
+        <item>😓</item>
+        <item>😔</item>
+        <item>☹️</item>
+        <item>😕</item>
+        <item>🙁</item>
+        <item>😟</item>
+        <item>😞</item>
+        <item>🪦</item>
+        <item>💔</item>
+        <item>🕊</item>
+        <item>🤬</item>
+        <item>😡</item>
+        <item>⚰️</item>
+        <item>⚱</item>
+        <item>❤️‍🩹</item>
+    </string-array>
+    <string-array name="notes_birthday_trigger_words">
+        <item>생일 축하합니다</item>
+        <item>생일 축하해요</item>
+        <item>생축</item>
+        <item>생일 분위기</item>
+        <item>소원을 비세요</item>
+        <item>생일을 맞이한 주인공</item>
+        <item>생일을 맞이한 주인공</item>
+        <item>내 생일</item>
+        <item>🎂</item>
+        <item>🎁</item>
+        <item>🎈</item>
+        <item>🥳</item>
+        <item>🎉</item>
+    </string-array>
+    <string-array name="quiz_sticker_answer_row_hint_text">
+        <item>옵션 1</item>
+        <item>옵션 2</item>
+        <item>옵션 3</item>
+        <item>옵션 4</item>
+    </string-array>
+</resources>

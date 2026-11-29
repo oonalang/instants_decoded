@@ -1,0 +1,55 @@
+.class public abstract LX/0fmX;
+.super Ljava/lang/Object;
+.source ""
+
+
+# static fields
+.field public static final A00:Landroid/util/Property;
+
+.field public static final A01:Landroid/util/Property;
+
+.field public static final A02:LX/0cna;
+
+
+# direct methods
+.method public static constructor <clinit>()V
+    .locals 2
+
+    sget v1, Landroid/os/Build$VERSION;->SDK_INT:I
+
+    const/16 v0, 0x1d
+
+    if-lt v1, v0, :cond_0
+
+    new-instance v0, LX/0I4T;
+
+    invoke-direct {v0}, LX/0I4T;-><init>()V
+
+    :goto_0
+    sput-object v0, LX/0fmX;->A02:LX/0cna;
+
+    const/4 v1, 0x6
+
+    new-instance v0, LX/0E78;
+
+    invoke-direct {v0, v1}, LX/0E78;-><init>(I)V
+
+    sput-object v0, LX/0fmX;->A01:Landroid/util/Property;
+
+    const/4 v1, 0x7
+
+    new-instance v0, LX/0E78;
+
+    invoke-direct {v0, v1}, LX/0E78;-><init>(I)V
+
+    sput-object v0, LX/0fmX;->A00:Landroid/util/Property;
+
+    return-void
+
+    :cond_0
+    new-instance v0, LX/0I4a;
+
+    invoke-direct {v0}, Ljava/lang/Object;-><init>()V
+
+    goto :goto_0
+.end method
