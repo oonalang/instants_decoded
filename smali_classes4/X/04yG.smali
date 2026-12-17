@@ -1,0 +1,74 @@
+.class public final LX/04yG;
+.super Ljava/lang/Object;
+.source ""
+
+# interfaces
+.implements LX/00hd;
+
+
+# instance fields
+.field public A00:Landroid/content/Context;
+
+.field public A01:Lcom/instagram/common/session/UserSession;
+
+
+# virtual methods
+.method public final Afk(Ljava/lang/Class;)LX/00he;
+    .locals 3
+
+    iget-object v2, p0, LX/04yG;->A00:Landroid/content/Context;
+
+    iget-object v0, p0, LX/04yG;->A01:Lcom/instagram/common/session/UserSession;
+
+    invoke-static {v2}, LX/0996;->A0j(Ljava/lang/Object;)V
+
+    invoke-static {v0}, LX/0996;->A0k(Ljava/lang/Object;)V
+
+    new-instance v1, LX/00XJ;
+
+    invoke-direct {v1}, LX/00he;-><init>()V
+
+    iput-object v2, v1, LX/00XJ;->A00:Landroid/content/Context;
+
+    iput-object v0, v1, LX/00XJ;->A01:Lcom/instagram/common/session/UserSession;
+
+    sget-object v0, LX/04mF;->A00:LX/04mF;
+
+    invoke-static {v0}, LX/0Rr3;->A02(Ljava/lang/Object;)LX/0P3O;
+
+    move-result-object v0
+
+    iput-object v0, v1, LX/00XJ;->A02:LX/07qf;
+
+    invoke-static {v0}, LX/04bp;->A03(LX/07qf;)LX/04bq;
+
+    move-result-object v0
+
+    iput-object v0, v1, LX/00XJ;->A03:LX/07qh;
+
+    const/4 v0, 0x0
+
+    sput v0, Lredex/$StoreFenceHelper;->DUMMY_VOLATILE:I
+
+    return-object v1
+.end method
+
+.method public final synthetic AgK(LX/00qq;Ljava/lang/Class;)LX/00he;
+    .locals 1
+
+    invoke-static {p0, p2}, LX/00os;->A01(LX/00hd;Ljava/lang/Class;)LX/00he;
+
+    move-result-object v0
+
+    return-object v0
+.end method
+
+.method public final synthetic AgL(LX/00qq;LX/03fB;)LX/00he;
+    .locals 1
+
+    invoke-static {p0, p1, p2}, LX/00os;->A00(LX/00hd;LX/00qq;LX/03fB;)LX/00he;
+
+    move-result-object v0
+
+    return-object v0
+.end method

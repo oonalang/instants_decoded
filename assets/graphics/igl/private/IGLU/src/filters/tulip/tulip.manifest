@@ -1,0 +1,44 @@
+{
+  "schemaVersion": 1,
+  "sdkVersion": 1,
+  "identifier": "7414F73D-7FEF-4401-A5A7-C59539B7393E",
+  "displayName": "Tulip",
+  "description": "[IG Edits] Video effect name. With \"Tulip\", the creator gets a face-tracked LUT color grade, makeup texture, and a tulip flower decal centered near the eye.",
+  "ios": {
+    "previewAsset": {
+      "handle": "AQANuWQj4tA5"
+    }
+  },
+  "android": {
+    "previewAsset": {
+      "key": "24ce8602",
+      "handle": "AQAPGnZa82LX",
+      "md5": "1e73fcac37ca9d3a41486f908bd41c47"
+    }
+  },
+  "iglu": {
+    "legacyId": 3198
+  },
+  "assets": [
+    {
+      "name": "tulip_face_texture.png",
+      "assetHash": "79371b3aa72dc96214b7427289640a6bec77eb050c8078ecb1c990d2a18af902",
+      "hubAssetId": "1518029033421084"
+    },
+    {
+      "name": "tulip_decal.png",
+      "assetHash": "a8a9d5dfcac572ca338c720f1b48ba348cc3a76e4611bfed275334dc6427cb81",
+      "hubAssetId": "1674980827592344"
+    },
+    {
+      "name": "tulip_lut.png",
+      "assetHash": "99168a4685a184fa8f276412a04a315c4ce0e028caa8f2517b98f12180b5d26e",
+      "hubAssetId": "4703940863224738"
+    }
+  ],
+  "desktop": {
+    "previewAsset": {
+      "handle": "GPjUtjQNJvEc9G4GABfAn4LOrNIzbhQoAABZ"
+    }
+  }
+}

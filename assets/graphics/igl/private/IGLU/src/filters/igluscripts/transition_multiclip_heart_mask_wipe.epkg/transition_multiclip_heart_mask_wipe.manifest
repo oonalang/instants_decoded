@@ -1,0 +1,36 @@
+{
+  "schemaVersion": 1,
+  "sdkVersion": 1,
+  "identifier": "db6b3a42-c922-4ebd-a7f0-5edd1c3bc4ed",
+  "displayName": "Heart mask wipe",
+  "description": "[IG Edits] Transition name. With \"Heart mask wipe\", the next clip grows out of a heart shape over the current one.",
+  "iglu": {
+    "behavior": {
+      "type": "transition",
+      "durationMs": 700,
+      "curve": "linear"
+    },
+    "customization": [
+      {
+        "name": "duration",
+        "default": 0.7,
+        "min": 0.1,
+        "max": 5.0,
+        "displayName": "Duration",
+        "displayMethod": "time"
+      }
+    ]
+  },
+  "ios": {
+    "previewAsset": {
+      "handle": "AQAF3heGXGNN"
+    }
+  },
+  "android": {
+    "previewAsset": {
+      "key": "48d00b5",
+      "handle": "AQADRAhnjJMG",
+      "md5": "b298215821610e467fe1025d50c5bb1b"
+    }
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "schemaVersion": 1,
+  "sdkVersion": 1,
+  "identifier": "video_dither",
+  "displayName": "Retro Dither",
+  "description": "[IG Camera] Filter name. Redraws the image in a few colors with a retro pixel dithering pattern, like an old computer screen.",
+  "iglu": {}
+}

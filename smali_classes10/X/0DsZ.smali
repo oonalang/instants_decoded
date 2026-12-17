@@ -1,0 +1,15 @@
+.class public final LX/0DsZ;
+.super Ljava/lang/Object;
+.source ""
+
+
+# instance fields
+.field public A00:F
+
+.field public A01:F
+
+.field public A02:LX/0BVR;
+
+.field public A03:LX/0IQp;
+
+.field public A04:Z

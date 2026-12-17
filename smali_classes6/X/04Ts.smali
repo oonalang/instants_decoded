@@ -1,0 +1,81 @@
+.class public final LX/04Ts;
+.super Lcom/facebook/kotlin/compilerplugins/dataclassgenerate/superclass/DataClassSuper;
+.source ""
+
+# interfaces
+.implements LX/0mCc;
+
+
+# instance fields
+.field public A00:I
+
+
+# virtual methods
+.method public final bridge synthetic DtD(Ljava/lang/Object;)Z
+    .locals 3
+
+    check-cast p1, LX/04Ts;
+
+    const/4 v2, 0x0
+
+    invoke-static {p1, v2}, LX/0996;->A0n(Ljava/lang/Object;I)V
+
+    iget v1, p1, LX/04Ts;->A00:I
+
+    iget v0, p0, LX/04Ts;->A00:I
+
+    if-ne v1, v0, :cond_0
+
+    const/4 v2, 0x1
+
+    :cond_0
+    return v2
+.end method
+
+.method public final equals(Ljava/lang/Object;)Z
+    .locals 4
+
+    const/4 v3, 0x1
+
+    if-eq p0, p1, :cond_1
+
+    instance-of v0, p1, LX/04Ts;
+
+    const/4 v2, 0x0
+
+    if-eqz v0, :cond_0
+
+    check-cast p1, LX/04Ts;
+
+    iget v1, p0, LX/04Ts;->A00:I
+
+    iget v0, p1, LX/04Ts;->A00:I
+
+    if-eq v1, v0, :cond_1
+
+    :cond_0
+    return v2
+
+    :cond_1
+    return v3
+.end method
+
+.method public final bridge synthetic getKey()Ljava/lang/Object;
+    .locals 1
+
+    iget v0, p0, LX/04Ts;->A00:I
+
+    invoke-static {v0}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
+
+    move-result-object v0
+
+    return-object v0
+.end method
+
+.method public final hashCode()I
+    .locals 1
+
+    iget v0, p0, LX/04Ts;->A00:I
+
+    return v0
+.end method

@@ -1,0 +1,140 @@
+.class public final LX/02rs;
+.super LX/02rm;
+.source ""
+
+
+# direct methods
+.method public constructor <init>()V
+    .locals 0
+
+    .line 0
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    .line 1
+    .line 2
+    .line 3
+    return-void
+.end method
+
+
+# virtual methods
+.method public final bridge synthetic A01()Ljava/lang/Object;
+    .locals 2
+
+    .line 0
+    const/4 v1, 0x2
+
+    .line 1
+    new-instance v0, LX/01bu;
+
+    .line 2
+    .line 3
+    invoke-direct {v0}, LX/01bt;-><init>()V
+
+    .line 4
+    .line 5
+    .line 6
+    invoke-virtual {v0, v1}, LX/01bt;->AxR(I)V
+
+    .line 7
+    .line 8
+    .line 9
+    return-object v0
+.end method
+
+.method public final bridge synthetic Akb(LX/02xb;Ljava/lang/Object;Ljava/lang/Object;)Lcom/google/common/util/concurrent/ListenableFuture;
+    .locals 1
+
+    .line 0
+    check-cast p2, LX/01bs;
+
+    .line 1
+    .line 2
+    invoke-static {p1}, LX/0996;->A0j(Ljava/lang/Object;)V
+
+    .line 3
+    .line 4
+    .line 5
+    invoke-static {p2, p1}, LX/05wh;->A01(LX/01bs;LX/02xb;)V
+
+    .line 6
+    .line 7
+    .line 8
+    sget-object v0, LX/04tk;->A01:Lcom/google/common/util/concurrent/ListenableFuture;
+
+    .line 9
+    .line 10
+    return-object v0
+.end method
+
+.method public final CnE()Ljava/lang/String;
+    .locals 1
+
+    .line 0
+    const-string v0, "ig_io_perf_stats"
+
+    .line 1
+    .line 2
+    return-object v0
+.end method
+
+.method public final CnF()I
+    .locals 1
+
+    .line 0
+    const/16 v0, 0xa
+
+    .line 1
+    .line 2
+    return v0
+.end method
+
+.method public final D9G()Ljava/lang/Class;
+    .locals 1
+
+    .line 0
+    const-class v0, LX/01bs;
+
+    .line 1
+    .line 2
+    return-object v0
+.end method
+
+.method public final Dvy(LX/05hf;)Z
+    .locals 1
+
+    .line 0
+    invoke-static {p1}, LX/0996;->A0j(Ljava/lang/Object;)V
+
+    .line 1
+    .line 2
+    .line 3
+    const/4 v0, 0x1
+
+    .line 4
+    return v0
+.end method
+
+.method public final bridge synthetic GaL(Ljava/lang/Object;)V
+    .locals 1
+
+    .line 0
+    check-cast p1, LX/01bs;
+
+    .line 1
+    .line 2
+    if-eqz p1, :cond_0
+
+    .line 3
+    .line 4
+    const/4 v0, 0x2
+
+    .line 5
+    invoke-interface {p1, v0}, LX/01bs;->AxS(I)V
+
+    .line 6
+    .line 7
+    .line 8
+    :cond_0
+    return-void
+.end method

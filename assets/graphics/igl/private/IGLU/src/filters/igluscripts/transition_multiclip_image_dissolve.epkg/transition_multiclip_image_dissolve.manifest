@@ -1,0 +1,36 @@
+{
+  "schemaVersion": 1,
+  "sdkVersion": 1,
+  "identifier": "b6cf3ce8-db0f-46c7-b973-d235e9f16268",
+  "displayName": "Image dissolve",
+  "description": "[IG Edits] Transition name. With \"Image dissolve\", the next clip dissolves in over the current one, its brightest areas first.",
+  "iglu": {
+    "behavior": {
+      "type": "transition",
+      "durationMs": 1500,
+      "curve": "linear"
+    },
+    "customization": [
+      {
+        "name": "duration",
+        "default": 1.5,
+        "min": 0.1,
+        "max": 5.0,
+        "displayName": "Duration",
+        "displayMethod": "time"
+      }
+    ]
+  },
+  "ios": {
+    "previewAsset": {
+      "handle": "AQAGAuwgLOre"
+    }
+  },
+  "android": {
+    "previewAsset": {
+      "key": "8aaee18a",
+      "handle": "AQAFFBficBOA",
+      "md5": "d588c64e7de5d3f9a357bd5e7caab68f"
+    }
+  }
+}

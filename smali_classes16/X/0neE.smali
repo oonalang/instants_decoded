@@ -1,0 +1,30 @@
+.class public final LX/0neE;
+.super Ljava/lang/Object;
+.source ""
+
+# interfaces
+.implements LX/0plI;
+
+
+# virtual methods
+.method public final FWe()V
+    .locals 0
+
+    return-void
+.end method
+
+.method public final GVT()Z
+    .locals 1
+
+    const/4 v0, 0x0
+
+    return v0
+.end method
+
+.method public final GXZ()Z
+    .locals 1
+
+    const/4 v0, 0x1
+
+    return v0
+.end method

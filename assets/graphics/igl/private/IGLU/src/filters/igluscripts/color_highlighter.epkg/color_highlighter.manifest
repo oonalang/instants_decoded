@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "sdkVersion": 1,
+  "identifier": "457629568574286",
+  "displayName": "Color Highlighter",
+  "description": "[IG Edits] Video effect name. With \"Color Highlighter\", the creator can apply a Spark-ported colour splash that keeps one picked colour and turns everything else black and white.",
+  "iglu": {
+    "legacyId": 3447
+  },
+  "assets": [],
+  "ios": {
+    "previewAsset": {
+      "handle": "AQAEAmOboSCK"
+    }
+  },
+  "android": {
+    "previewAsset": {
+      "key": "217ab27",
+      "handle": "AQAFHFysQDfA",
+      "md5": "dc1b4b9138fdfb349cff35ce910bcf6e"
+    }
+  }
+}

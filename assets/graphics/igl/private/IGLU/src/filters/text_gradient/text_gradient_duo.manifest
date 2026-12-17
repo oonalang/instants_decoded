@@ -1,0 +1,8 @@
+{
+  "schemaVersion": 1,
+  "sdkVersion": 1,
+  "identifier": "text_gradient_duo",
+  "displayName": "Double Gradient",
+  "description": "[IG Edits] Text effect name. With \"Double Gradient\", the creator can fill text with a diagonal two-stop hue-shifted gradient driven by a per-paragraph 0.75*(st.x+0.5-0.5*st.y) ramp.",
+  "iglu": {}
+}

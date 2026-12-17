@@ -1,0 +1,71 @@
+.class public interface abstract Lcom/meta/webview/chromium/membrane/AppHostedChromium;
+.super Ljava/lang/Object;
+.source ""
+
+
+# virtual methods
+.method public abstract createHeliumView(Landroid/content/Context;)Lcom/meta/webview/chromium/membrane/HeliumView;
+    .annotation system Ldalvik/annotation/MethodParameters;
+        accessFlags = {
+            0x0
+        }
+        names = {
+            "context"
+        }
+    .end annotation
+.end method
+
+.method public abstract createWebViewFactoryProvider(Landroid/webkit/WebViewDelegate;Landroid/content/Context;Lcom/meta/webview/chromium/membrane/WebViewEmbedderOptions;)Lcom/meta/webview/chromium/membrane/AppHostedWebViewFactoryProvider;
+    .annotation system Ldalvik/annotation/MethodParameters;
+        accessFlags = {
+            0x0,
+            0x0,
+            0x0
+        }
+        names = {
+            "delegate",
+            "embedderContext",
+            "options"
+        }
+    .end annotation
+.end method
+
+.method public abstract getCrashDatabasePath()Ljava/lang/String;
+.end method
+
+.method public abstract getDefaultUserAgent(Landroid/content/Context;)Ljava/lang/String;
+    .annotation system Ldalvik/annotation/MethodParameters;
+        accessFlags = {
+            0x0
+        }
+        names = {
+            "context"
+        }
+    .end annotation
+.end method
+
+.method public abstract getEarlyNetworkService()Lcom/meta/webview/chromium/membrane/MembraneEarlyNetworkService;
+.end method
+
+.method public abstract getHeliumWebViewExtensions(Landroid/webkit/WebView;)Lcom/meta/webview/chromium/membrane/HeliumWebViewExtensions;
+    .annotation system Ldalvik/annotation/MethodParameters;
+        accessFlags = {
+            0x0
+        }
+        names = {
+            "webview"
+        }
+    .end annotation
+.end method
+
+.method public abstract getMembraneApiVersion()I
+.end method
+
+.method public abstract getMembraneUmaRecorder()Lcom/meta/webview/chromium/membrane/MembraneUmaRecorder;
+.end method
+
+.method public abstract getNamedJavaScriptExpressionCache()Lcom/meta/webview/chromium/membrane/MembraneNamedJavaScriptExpressionCache;
+.end method
+
+.method public abstract triggerDumpWithoutCrashing()V
+.end method

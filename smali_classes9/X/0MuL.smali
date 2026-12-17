@@ -1,0 +1,258 @@
+.class public final LX/0MuL;
+.super Ljava/lang/Object;
+.source ""
+
+
+# annotations
+.annotation runtime Lkotlin/Deprecated;
+.end annotation
+
+
+# static fields
+.field public static A00:LX/0ILn;
+
+.field public static A01:LX/0ILn;
+
+.field public static A02:Ljava/lang/Integer;
+
+.field public static final A03:LX/0MuL;
+
+
+# direct methods
+.method public static constructor <clinit>()V
+    .locals 1
+
+    new-instance v0, LX/0MuL;
+
+    invoke-direct {v0}, Ljava/lang/Object;-><init>()V
+
+    sput-object v0, LX/0MuL;->A03:LX/0MuL;
+
+    return-void
+.end method
+
+.method public constructor <init>()V
+    .locals 0
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    return-void
+.end method
+
+.method public static final A00(Landroid/content/Context;)V
+    .locals 1
+
+    invoke-static {p0}, LX/06km;->A00(Landroid/content/Context;)Z
+
+    move-result v0
+
+    invoke-virtual {p0}, Landroid/content/Context;->getTheme()Landroid/content/res/Resources$Theme;
+
+    move-result-object p0
+
+    invoke-static {v0}, Ljava/lang/Boolean;->valueOf(Z)Ljava/lang/Boolean;
+
+    move-result-object v0
+
+    filled-new-array {p0, v0}, [Ljava/lang/Object;
+
+    move-result-object v0
+
+    invoke-static {v0}, Ljava/util/Arrays;->hashCode([Ljava/lang/Object;)I
+
+    move-result p0
+
+    sget-object v0, LX/0MuL;->A02:Ljava/lang/Integer;
+
+    if-eqz v0, :cond_0
+
+    invoke-virtual {v0}, Ljava/lang/Number;->intValue()I
+
+    move-result v0
+
+    if-eq p0, v0, :cond_1
+
+    :cond_0
+    const/4 v0, 0x0
+
+    sput-object v0, LX/0MuL;->A00:LX/0ILn;
+
+    :cond_1
+    invoke-static {p0}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
+
+    move-result-object v0
+
+    sput-object v0, LX/0MuL;->A02:Ljava/lang/Integer;
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final A01(Landroid/content/Context;)LX/0ILn;
+    .locals 10
+
+    invoke-static {p1}, LX/0996;->A0j(Ljava/lang/Object;)V
+
+    invoke-static {p1}, LX/0MuL;->A00(Landroid/content/Context;)V
+
+    sget-object v0, LX/0MuL;->A00:LX/0ILn;
+
+    if-nez v0, :cond_0
+
+    invoke-static {p1}, LX/0113;->A01(Landroid/content/Context;)I
+
+    move-result v9
+
+    const v0, 0x7f040ddf
+
+    const v1, 0x7f040ddf
+
+    invoke-static {p1, v0}, LX/06kh;->A0M(Landroid/content/Context;I)I
+
+    move-result v8
+
+    const v0, 0x7f040dd8
+
+    invoke-static {p1, v0}, LX/06kh;->A0M(Landroid/content/Context;I)I
+
+    move-result v7
+
+    const v0, 0x7f040ddb
+
+    invoke-static {p1, v0}, LX/06kh;->A0M(Landroid/content/Context;I)I
+
+    move-result v6
+
+    invoke-static {p1, v1}, LX/06kh;->A0M(Landroid/content/Context;I)I
+
+    move-result v5
+
+    const v0, 0x7f040603
+
+    invoke-static {p1, v0}, LX/06kh;->A0M(Landroid/content/Context;I)I
+
+    move-result v4
+
+    const v0, 0x7f040606
+
+    invoke-static {p1, v0}, LX/06kh;->A0M(Landroid/content/Context;I)I
+
+    move-result v3
+
+    invoke-static {p1}, LX/06kh;->A0D(Landroid/content/Context;)I
+
+    move-result v2
+
+    const v0, 0x7f04081d
+
+    invoke-static {p1, v0}, LX/06kh;->A0P(Landroid/content/Context;I)I
+
+    const/4 v0, 0x1
+
+    new-instance v1, LX/0ILn;
+
+    invoke-direct {v1}, Ljava/lang/Object;-><init>()V
+
+    iput v8, v1, LX/0ILn;->A05:I
+
+    iput v7, v1, LX/0ILn;->A08:I
+
+    iput v6, v1, LX/0ILn;->A03:I
+
+    iput v5, v1, LX/0ILn;->A06:I
+
+    iput v9, v1, LX/0ILn;->A07:I
+
+    iput v4, v1, LX/0ILn;->A02:I
+
+    iput v3, v1, LX/0ILn;->A01:I
+
+    iput v2, v1, LX/0ILn;->A00:I
+
+    iput v9, v1, LX/0ILn;->A04:I
+
+    iput-boolean v0, v1, LX/0ILn;->A09:Z
+
+    const/4 v0, 0x0
+
+    sput v0, Lredex/$StoreFenceHelper;->DUMMY_VOLATILE:I
+
+    sput-object v1, LX/0MuL;->A00:LX/0ILn;
+
+    return-object v1
+
+    :cond_0
+    return-object v0
+.end method
+
+.method public final A02(Landroid/content/Context;)LX/0ILn;
+    .locals 7
+
+    invoke-static {p1}, LX/0MuL;->A00(Landroid/content/Context;)V
+
+    sget-object v6, LX/0MuL;->A01:LX/0ILn;
+
+    if-nez v6, :cond_0
+
+    invoke-static {p1}, LX/06kh;->A0A(Landroid/content/Context;)I
+
+    move-result v0
+
+    invoke-virtual {p1, v0}, Landroid/content/Context;->getColor(I)I
+
+    move-result v5
+
+    const v0, 0x7f0407fb
+
+    invoke-static {p1}, LX/01TN;->A03(Landroid/content/Context;)I
+
+    move-result v4
+
+    invoke-static {p1}, LX/06kh;->A06(Landroid/content/Context;)I
+
+    move-result v3
+
+    invoke-static {p1}, LX/06kh;->A0A(Landroid/content/Context;)I
+
+    move-result v2
+
+    invoke-static {p1, v0}, LX/06kh;->A0P(Landroid/content/Context;I)I
+
+    invoke-static {p1}, LX/01TN;->A03(Landroid/content/Context;)I
+
+    move-result v1
+
+    const/4 v0, 0x0
+
+    new-instance v6, LX/0ILn;
+
+    invoke-direct {v6}, Ljava/lang/Object;-><init>()V
+
+    iput v5, v6, LX/0ILn;->A05:I
+
+    iput v5, v6, LX/0ILn;->A08:I
+
+    iput v5, v6, LX/0ILn;->A03:I
+
+    iput v5, v6, LX/0ILn;->A06:I
+
+    iput v4, v6, LX/0ILn;->A07:I
+
+    iput v3, v6, LX/0ILn;->A02:I
+
+    iput v3, v6, LX/0ILn;->A01:I
+
+    iput v2, v6, LX/0ILn;->A00:I
+
+    iput v1, v6, LX/0ILn;->A04:I
+
+    iput-boolean v0, v6, LX/0ILn;->A09:Z
+
+    sput v0, Lredex/$StoreFenceHelper;->DUMMY_VOLATILE:I
+
+    sput-object v6, LX/0MuL;->A01:LX/0ILn;
+
+    :cond_0
+    return-object v6
+.end method

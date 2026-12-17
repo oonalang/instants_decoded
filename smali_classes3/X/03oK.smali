@@ -1,0 +1,30 @@
+.class public interface abstract LX/03oK;
+.super Ljava/lang/Object;
+.source ""
+
+# interfaces
+.implements LX/00dP;
+
+
+# static fields
+.field public static final A00:LX/03BJ;
+
+
+# direct methods
+.method public static constructor <clinit>()V
+    .locals 1
+
+    sget-object v0, LX/03BJ;->A00:LX/03BJ;
+
+    sput-object v0, LX/03oK;->A00:LX/03BJ;
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public abstract BRG()LX/03oJ;
+.end method
+
+.method public abstract DTr()LX/0DFX;
+.end method

@@ -1,0 +1,15 @@
+{
+  "schemaVersion": 1,
+  "sdkVersion": 1,
+  "identifier": "text_paint",
+  "displayName": "Art Project",
+  "description": "[IG Edits] Text effect name. With \"Art Project\", the creator can render text as wet brushstrokes with dilated edges, blurred bevel and Perlin-noise displaced choked alpha.",
+  "assets": [
+    {
+      "name": "perlin_noise.png",
+      "assetHash": "42393e620664a372495800bfcf40ca960aa0ab3e2ddfe42fbfe2b86098d33000",
+      "hubAssetId": "1259354255546062"
+    }
+  ],
+  "iglu": {}
+}

@@ -1,0 +1,36 @@
+{
+  "schemaVersion": 1,
+  "sdkVersion": 1,
+  "identifier": "72e8d1c5-d119-40d6-8bf0-68ea8f1a0581",
+  "displayName": "Shape wipe square",
+  "description": "[IG Edits] Transition name. With \"Shape wipe square\", the next clip grows out of a square shape over the current one.",
+  "iglu": {
+    "behavior": {
+      "type": "transition",
+      "durationMs": 700,
+      "curve": "linear"
+    },
+    "customization": [
+      {
+        "name": "duration",
+        "default": 0.7,
+        "min": 0.1,
+        "max": 5.0,
+        "displayName": "Duration",
+        "displayMethod": "time"
+      }
+    ]
+  },
+  "ios": {
+    "previewAsset": {
+      "handle": "AQAGAqhDOaUk"
+    }
+  },
+  "android": {
+    "previewAsset": {
+      "key": "50999e95",
+      "handle": "AQAF7ggvUlEM",
+      "md5": "fe6dabda84a2d3800d4f942afb0230f3"
+    }
+  }
+}

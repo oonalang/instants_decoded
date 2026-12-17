@@ -1,0 +1,84 @@
+.class public final LX/0ntE;
+.super Ljava/lang/Object;
+.source ""
+
+# interfaces
+.implements LX/0xc2;
+
+
+# instance fields
+.field public final $t:I
+
+.field public final A00:Ljava/lang/Object;
+
+
+# direct methods
+.method public constructor <init>(Ljava/lang/Object;I)V
+    .locals 0
+
+    iput p2, p0, LX/0ntE;->$t:I
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    iput-object p1, p0, LX/0ntE;->A00:Ljava/lang/Object;
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final Ad1(LX/0nCT;J)V
+    .locals 2
+
+    iget v1, p0, LX/0ntE;->$t:I
+
+    if-eqz v1, :cond_1
+
+    const/4 v0, 0x1
+
+    if-eq v1, v0, :cond_0
+
+    const/4 v0, 0x2
+
+    if-eq v1, v0, :cond_2
+
+    iget-object v0, p0, LX/0ntE;->A00:Ljava/lang/Object;
+
+    check-cast v0, LX/0fhI;
+
+    iget-object v0, v0, LX/0fhI;->A03:[LX/0zAt;
+
+    invoke-static {p1, v0, p2, p3}, LX/0kKp;->A01(LX/0nCT;[LX/0zAt;J)V
+
+    return-void
+
+    :cond_0
+    iget-object v0, p0, LX/0ntE;->A00:Ljava/lang/Object;
+
+    check-cast v0, LX/0oGH;
+
+    iget-object v0, v0, LX/0oGH;->A0I:[LX/0zAt;
+
+    goto :goto_0
+
+    :cond_1
+    iget-object v0, p0, LX/0ntE;->A00:Ljava/lang/Object;
+
+    check-cast v0, LX/0oGC;
+
+    iget-object v0, v0, LX/0oGC;->A0K:[LX/0zAt;
+
+    goto :goto_0
+
+    :cond_2
+    iget-object v0, p0, LX/0ntE;->A00:Ljava/lang/Object;
+
+    check-cast v0, LX/0fNQ;
+
+    iget-object v0, v0, LX/0fNQ;->A03:[LX/0zAt;
+
+    :goto_0
+    invoke-static {p1, v0, p2, p3}, LX/0kKp;->A00(LX/0nCT;[LX/0zAt;J)V
+
+    return-void
+.end method

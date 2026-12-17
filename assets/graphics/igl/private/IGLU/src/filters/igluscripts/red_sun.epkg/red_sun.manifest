@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "sdkVersion": 1,
+  "identifier": "571681700240476",
+  "displayName": "Red Sun",
+  "description": "[IG Edits] Video effect name. With \"Red Sun\", the creator can apply a Spark-ported deep red monochrome grade with a vignette, an intro flash and a light pulse.",
+  "iglu": {
+    "legacyId": 3440
+  },
+  "assets": [],
+  "ios": {
+    "previewAsset": {
+      "handle": "AQAFPtvBQuNs"
+    }
+  },
+  "android": {
+    "previewAsset": {
+      "key": "e32be62e",
+      "handle": "AQAI9jT6fN_j",
+      "md5": "b19bacf8de56e68a36b66994069f9efa"
+    }
+  }
+}

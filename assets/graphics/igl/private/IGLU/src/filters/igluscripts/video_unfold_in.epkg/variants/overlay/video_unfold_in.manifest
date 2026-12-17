@@ -1,0 +1,46 @@
+{
+  "android": {
+    "previewAsset": {
+      "handle": "AQAJEYbQgmfJ",
+      "key": "31b5a174",
+      "md5": "8411f0fa50c65d1861db69cb253ffa14"
+    }
+  },
+  "assets": [
+    {
+      "assetHash": "3e52f21aa96d1cf649c00466685d048d79f1ccb8f565f1b0efd56ee127cca2df",
+      "hubAssetId": "1668176594910566",
+      "name": "spriteTex.png"
+    }
+  ],
+  "description": "[IG Edits] Video effect name. With \"Unfold In\", the creator can reveal the subject as unfolding paper blooms into view.",
+  "displayName": "Unfold In",
+  "iglu": {
+    "behavior": {
+      "curve": "linear",
+      "durationMs": 1600,
+      "type": "fixedIntro"
+    },
+    "customization": [
+      {
+        "default": 3.0,
+        "displayMethod": "time",
+        "displayName": "Duration",
+        "displayNameDescription": "[IG Edits] Slider label controlling how long a video effect's animation lasts; exact units and range vary per effect (seconds or normalized).",
+        "max": 5.0,
+        "min": 0.5,
+        "name": "duration"
+      }
+    ],
+    "legacyId": 5169,
+    "subject": {
+      "overlay": true
+    }
+  },
+  "ios": {
+    "previewAsset": {
+      "handle": "AQAEDeDN5u7z"
+    }
+  },
+  "schemaVersion": 1
+}

@@ -1,0 +1,78 @@
+.class public final LX/0rBU;
+.super Ljava/lang/Object;
+.source ""
+
+# interfaces
+.implements LX/0yAw;
+
+
+# direct methods
+.method public constructor <init>()V
+    .locals 0
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final A00(I)LX/0rFi;
+    .locals 3
+
+    sget-object v0, LX/0rFi;->A03:LX/14dz;
+
+    invoke-static {v0}, LX/0258;->A0s(LX/14dz;)Ljava/util/Iterator;
+
+    move-result-object v2
+
+    :cond_0
+    invoke-interface {v2}, Ljava/util/Iterator;->hasNext()Z
+
+    move-result v0
+
+    if-eqz v0, :cond_1
+
+    invoke-interface {v2}, Ljava/util/Iterator;->next()Ljava/lang/Object;
+
+    move-result-object v1
+
+    move-object v0, v1
+
+    check-cast v0, LX/0rFi;
+
+    iget v0, v0, LX/0rFi;->A00:I
+
+    if-ne v0, p1, :cond_0
+
+    :goto_0
+    check-cast v1, LX/0rFi;
+
+    if-nez v1, :cond_2
+
+    const/4 v1, 0x0
+
+    new-instance v0, LX/0c0p;
+
+    invoke-direct {v0, p1, v1}, LX/0rFi;-><init>(ILjava/lang/String;)V
+
+    return-object v0
+
+    :cond_1
+    const/4 v1, 0x0
+
+    goto :goto_0
+
+    :cond_2
+    return-object v1
+.end method
+
+.method public final bridge synthetic Ax6(I)LX/0yCk;
+    .locals 1
+
+    invoke-virtual {p0, p1}, LX/0rBU;->A00(I)LX/0rFi;
+
+    move-result-object v0
+
+    return-object v0
+.end method

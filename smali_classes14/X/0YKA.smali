@@ -1,0 +1,65 @@
+.class public final LX/0YKA;
+.super Ljava/lang/Object;
+.source ""
+
+# interfaces
+.implements LX/0mFy;
+
+
+# instance fields
+.field public A00:LX/0M8U;
+
+.field public A01:LX/0M9V;
+
+
+# virtual methods
+.method public final EiE(Landroid/graphics/Bitmap;LX/1Gcm;)V
+    .locals 1
+
+    iget-object v0, p0, LX/0YKA;->A01:LX/0M9V;
+
+    iget-object v0, v0, LX/0M9V;->A00:Ljava/io/IOException;
+
+    if-eqz v0, :cond_1
+
+    if-eqz p1, :cond_0
+
+    invoke-interface {p2, p1}, LX/1Gcm;->Fmo(Landroid/graphics/Bitmap;)V
+
+    :cond_0
+    throw v0
+
+    :cond_1
+    return-void
+.end method
+
+.method public final F7P()V
+    .locals 2
+
+    iget-object v1, p0, LX/0YKA;->A00:LX/0M8U;
+
+    monitor-enter v1
+
+    :try_start_0
+    iget-object v0, v1, LX/0M8U;->A05:[B
+
+    array-length v0, v0
+
+    iput v0, v1, LX/0M8U;->A00:I
+    :try_end_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+
+    monitor-exit v1
+
+    return-void
+
+    :catchall_0
+    move-exception v0
+
+    :try_start_1
+    monitor-exit v1
+    :try_end_1
+    .catchall {:try_start_1 .. :try_end_1} :catchall_0
+
+    throw v0
+.end method

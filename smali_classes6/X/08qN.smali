@@ -1,0 +1,173 @@
+.class public abstract LX/08qN;
+.super Ljava/lang/Object;
+.source ""
+
+
+# direct methods
+.method public static A00(LX/08Gy;Ljava/lang/Integer;)V
+    .locals 6
+
+    const/4 v4, 0x0
+
+    const/4 v3, 0x1
+
+    invoke-virtual {p1}, Ljava/lang/Number;->intValue()I
+
+    move-result v1
+
+    const/16 v2, 0x8
+
+    const-string v5, "Required value was null."
+
+    if-eqz v1, :cond_4
+
+    if-eq v1, v3, :cond_1
+
+    const/4 v0, 0x2
+
+    if-eq v1, v0, :cond_0
+
+    invoke-static {}, LX/0ubI;->A00()LX/0ubI;
+
+    move-result-object v0
+
+    throw v0
+
+    :cond_0
+    iget-object v0, p0, LX/08Gy;->A04:LX/0oaZ;
+
+    invoke-interface {v0, v2}, LX/0oaZ;->setVisibility(I)V
+
+    iget-object v1, p0, LX/08Gy;->A01:Landroid/view/View;
+
+    if-eqz v1, :cond_5
+
+    invoke-virtual {v1, v4}, Landroid/view/View;->setFocusable(Z)V
+
+    const/4 v0, 0x0
+
+    invoke-virtual {v1, v0}, Landroid/view/View;->setContentDescription(Ljava/lang/CharSequence;)V
+
+    return-void
+
+    :cond_1
+    iget-object v0, p0, LX/08Gy;->A04:LX/0oaZ;
+
+    invoke-interface {v0, v4}, LX/0oaZ;->setVisibility(I)V
+
+    iget-object v1, p0, LX/08Gy;->A02:Landroid/widget/ImageView;
+
+    if-eqz v1, :cond_3
+
+    const v0, 0x7f081228
+
+    invoke-virtual {v1, v0}, Landroid/widget/ImageView;->setImageResource(I)V
+
+    iget-object v1, p0, LX/08Gy;->A02:Landroid/widget/ImageView;
+
+    invoke-static {v1}, LX/0996;->A0l(Ljava/lang/Object;)V
+
+    const v0, -0x3243920e
+
+    invoke-static {v1, v4, v0}, LX/0Ycu;->A0S(Landroid/view/View;II)V
+
+    iget-object v1, p0, LX/08Gy;->A03:Landroid/widget/TextView;
+
+    if-eqz v1, :cond_2
+
+    const v0, 0x3da53071
+
+    invoke-static {v1, v2, v0}, LX/0Ycu;->A0S(Landroid/view/View;II)V
+
+    iget-object v2, p0, LX/08Gy;->A01:Landroid/view/View;
+
+    if-eqz v2, :cond_5
+
+    invoke-virtual {v2, v3}, Landroid/view/View;->setFocusable(Z)V
+
+    invoke-virtual {v2}, Landroid/view/View;->getContext()Landroid/content/Context;
+
+    move-result-object v1
+
+    const v0, 0x7f134e21
+
+    invoke-static {v1, v2, v0}, LX/010p;->A13(Landroid/content/Context;Landroid/view/View;I)V
+
+    return-void
+
+    :cond_2
+    invoke-static {v5}, LX/0017;->A0v(Ljava/lang/String;)Ljava/lang/IllegalStateException;
+
+    move-result-object v0
+
+    throw v0
+
+    :cond_3
+    invoke-static {v5}, LX/0017;->A0v(Ljava/lang/String;)Ljava/lang/IllegalStateException;
+
+    move-result-object v0
+
+    throw v0
+
+    :cond_4
+    iget-object v0, p0, LX/08Gy;->A04:LX/0oaZ;
+
+    invoke-interface {v0, v4}, LX/0oaZ;->setVisibility(I)V
+
+    iget-object v1, p0, LX/08Gy;->A02:Landroid/widget/ImageView;
+
+    if-eqz v1, :cond_7
+
+    const v0, 0x7f081115
+
+    invoke-virtual {v1, v0}, Landroid/widget/ImageView;->setImageResource(I)V
+
+    iget-object v1, p0, LX/08Gy;->A02:Landroid/widget/ImageView;
+
+    invoke-static {v1}, LX/0996;->A0l(Ljava/lang/Object;)V
+
+    const v0, -0x30b0b674
+
+    invoke-static {v1, v4, v0}, LX/0Ycu;->A0S(Landroid/view/View;II)V
+
+    iget-object v1, p0, LX/08Gy;->A03:Landroid/widget/TextView;
+
+    if-eqz v1, :cond_6
+
+    const v0, 0x430281d8
+
+    invoke-static {v1, v2, v0}, LX/0Ycu;->A0S(Landroid/view/View;II)V
+
+    iget-object v2, p0, LX/08Gy;->A01:Landroid/view/View;
+
+    if-eqz v2, :cond_5
+
+    invoke-virtual {v2, v3}, Landroid/view/View;->setFocusable(Z)V
+
+    invoke-virtual {v2}, Landroid/view/View;->getContext()Landroid/content/Context;
+
+    move-result-object v1
+
+    const v0, 0x7f136d45
+
+    invoke-static {v1, v2, v0}, LX/010p;->A13(Landroid/content/Context;Landroid/view/View;I)V
+
+    return-void
+
+    :cond_5
+    return-void
+
+    :cond_6
+    invoke-static {v5}, LX/0017;->A0v(Ljava/lang/String;)Ljava/lang/IllegalStateException;
+
+    move-result-object v0
+
+    throw v0
+
+    :cond_7
+    invoke-static {v5}, LX/0017;->A0v(Ljava/lang/String;)Ljava/lang/IllegalStateException;
+
+    move-result-object v0
+
+    throw v0
+.end method

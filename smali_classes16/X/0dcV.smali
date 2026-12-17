@@ -1,0 +1,86 @@
+.class public abstract synthetic LX/0dcV;
+.super Ljava/lang/Object;
+.source ""
+
+
+# direct methods
+.method public static A00(Lcom/instagram/api/schemas/BaselColorFilterElement;I)Ljava/lang/Object;
+    .locals 1
+
+    const v0, -0x4c1fb1c7
+
+    if-eq p1, v0, :cond_2
+
+    const v0, -0x402dbe20
+
+    if-eq p1, v0, :cond_1
+
+    const v0, 0x61fd551
+
+    if-eq p1, v0, :cond_0
+
+    invoke-static {p1}, LX/0005;->A0J(I)Ljava/lang/IllegalArgumentException;
+
+    move-result-object v0
+
+    throw v0
+
+    :cond_0
+    invoke-interface {p0}, Lcom/instagram/api/schemas/BaselColorFilterElement;->CDq()Ljava/lang/Integer;
+
+    move-result-object v0
+
+    return-object v0
+
+    :cond_1
+    invoke-interface {p0}, Lcom/instagram/api/schemas/BaselColorFilterElement;->DP0()Lcom/instagram/api/schemas/BaselTimelineTrackInfo;
+
+    move-result-object v0
+
+    return-object v0
+
+    :cond_2
+    invoke-interface {p0}, Lcom/instagram/api/schemas/BaselColorFilterElement;->BNu()Lcom/instagram/api/schemas/BaselColorFilterInfo;
+
+    move-result-object v0
+
+    return-object v0
+.end method
+
+.method public static A01(Lcom/instagram/api/schemas/BaselColorFilterElement;)Ljava/util/Map;
+    .locals 3
+
+    new-instance v2, Ljava/util/LinkedHashMap;
+
+    invoke-direct {v2}, Ljava/util/LinkedHashMap;-><init>()V
+
+    invoke-interface {p0}, Lcom/instagram/api/schemas/BaselColorFilterElement;->BNu()Lcom/instagram/api/schemas/BaselColorFilterInfo;
+
+    move-result-object v1
+
+    const-string v0, "color_filter_info"
+
+    invoke-static {v1, v0, v2}, LX/0Yc9;->A08(LX/06cr;Ljava/lang/Object;Ljava/util/Map;)V
+
+    const-string v1, "layer"
+
+    invoke-interface {p0}, Lcom/instagram/api/schemas/BaselColorFilterElement;->CDq()Ljava/lang/Integer;
+
+    move-result-object v0
+
+    invoke-static {v1, v0, v2}, LX/0Yc9;->A0B(Ljava/lang/Object;Ljava/lang/Object;Ljava/util/Map;)V
+
+    invoke-interface {p0}, Lcom/instagram/api/schemas/BaselColorFilterElement;->DP0()Lcom/instagram/api/schemas/BaselTimelineTrackInfo;
+
+    move-result-object v1
+
+    const-string/jumbo v0, "timeline_track_info"
+
+    invoke-static {v1, v0, v2}, LX/0Yc9;->A08(LX/06cr;Ljava/lang/Object;Ljava/util/Map;)V
+
+    invoke-static {v2}, LX/0RuH;->A0G(Ljava/util/Map;)Ljava/util/Map;
+
+    move-result-object v0
+
+    return-object v0
+.end method

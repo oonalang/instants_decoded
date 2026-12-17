@@ -1,0 +1,65 @@
+.class public final LX/0TRB;
+.super LX/0TSZ;
+.source ""
+
+
+# instance fields
+.field public A00:I
+
+.field public A01:LX/0TTa;
+
+.field public A02:Ljava/lang/Integer;
+
+
+# virtual methods
+.method public final apply()V
+    .locals 3
+
+    invoke-virtual {p0}, LX/0TSZ;->A09()LX/0TTi;
+
+    iget-object v0, p0, LX/0TRB;->A02:Ljava/lang/Integer;
+
+    invoke-virtual {v0}, Ljava/lang/Number;->intValue()I
+
+    move-result v1
+
+    const/4 v2, 0x3
+
+    const/4 v0, 0x1
+
+    if-eq v1, v0, :cond_2
+
+    if-eq v1, v2, :cond_2
+
+    const/4 v0, 0x4
+
+    if-eq v1, v0, :cond_1
+
+    const/4 v0, 0x5
+
+    if-eq v1, v0, :cond_0
+
+    const/4 v2, 0x0
+
+    :cond_0
+    :goto_0
+    iget-object v1, p0, LX/0TRB;->A01:LX/0TTa;
+
+    iput v2, v1, LX/0TTa;->A00:I
+
+    iget v0, p0, LX/0TRB;->A00:I
+
+    iput v0, v1, LX/0TTa;->A01:I
+
+    return-void
+
+    :cond_1
+    const/4 v2, 0x2
+
+    goto :goto_0
+
+    :cond_2
+    const/4 v2, 0x1
+
+    goto :goto_0
+.end method

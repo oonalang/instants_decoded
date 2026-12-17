@@ -1,0 +1,36 @@
+{
+  "schemaVersion": 1,
+  "sdkVersion": 1,
+  "identifier": "4fa39ac8-bfac-4e6b-9305-21fd67ebf1e7",
+  "displayName": "Jump cut",
+  "description": "[IG Edits] Transition name. With \"Jump cut\", the next clip jumps in with a quick zoom over the current one.",
+  "iglu": {
+    "behavior": {
+      "type": "transition",
+      "durationMs": 700,
+      "curve": "linear"
+    },
+    "customization": [
+      {
+        "name": "duration",
+        "default": 0.7,
+        "min": 0.1,
+        "max": 5.0,
+        "displayName": "Duration",
+        "displayMethod": "time"
+      }
+    ]
+  },
+  "ios": {
+    "previewAsset": {
+      "handle": "AQAGG_YbmaoK"
+    }
+  },
+  "android": {
+    "previewAsset": {
+      "key": "c058516c",
+      "handle": "AQAF_tP-yZA5",
+      "md5": "c5c967dcff5ef2c42d9e6ee5d7b1ddf1"
+    }
+  }
+}

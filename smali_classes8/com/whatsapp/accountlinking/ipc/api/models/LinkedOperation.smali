@@ -1,0 +1,97 @@
+.class public abstract Lcom/whatsapp/accountlinking/ipc/api/models/LinkedOperation;
+.super Lcom/whatsapp/accountlinking/ipc/api/models/Operation;
+.source ""
+
+
+# annotations
+.annotation runtime Lkotlinx/serialization/Polymorphic;
+.end annotation
+
+.annotation runtime Lkotlinx/serialization/Serializable;
+.end annotation
+
+
+# static fields
+.field public static final $cachedSerializer$delegate:LX/14dz;
+
+.field public static final Companion:Lcom/whatsapp/accountlinking/ipc/api/models/LinkedOperation$Companion;
+
+
+# direct methods
+.method public static synthetic $r8$lambda$mDovhCy5aYGZ-qVeQHMkbWmnKJ8()LX/00QC;
+    .locals 1
+
+    const-class v0, Lcom/whatsapp/accountlinking/ipc/api/models/LinkedOperation;
+
+    invoke-static {v0}, Lkotlinx/serialization/PolymorphicSerializer;->A00(Ljava/lang/Class;)Lkotlinx/serialization/PolymorphicSerializer;
+
+    move-result-object v0
+
+    return-object v0
+.end method
+
+.method public static constructor <clinit>()V
+    .locals 1
+
+    new-instance v0, Lcom/whatsapp/accountlinking/ipc/api/models/LinkedOperation$Companion;
+
+    invoke-direct {v0}, Ljava/lang/Object;-><init>()V
+
+    sput-object v0, Lcom/whatsapp/accountlinking/ipc/api/models/LinkedOperation;->Companion:Lcom/whatsapp/accountlinking/ipc/api/models/LinkedOperation$Companion;
+
+    const/16 v0, 0x9
+
+    invoke-static {v0}, LX/0JxO;->A00(I)LX/14dz;
+
+    move-result-object v0
+
+    sput-object v0, Lcom/whatsapp/accountlinking/ipc/api/models/LinkedOperation;->$cachedSerializer$delegate:LX/14dz;
+
+    return-void
+.end method
+
+.method public constructor <init>()V
+    .locals 0
+
+    .line 268435456
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    .line 268435457
+    .line 268435458
+    .line 268435459
+    return-void
+.end method
+
+.method public synthetic constructor <init>(ILX/0HbC;)V
+    .locals 0
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    return-void
+.end method
+
+.method public static final synthetic _init_$_anonymous_()LX/00QC;
+    .locals 1
+
+    const-class v0, Lcom/whatsapp/accountlinking/ipc/api/models/LinkedOperation;
+
+    invoke-static {v0}, Lkotlinx/serialization/PolymorphicSerializer;->A00(Ljava/lang/Class;)Lkotlinx/serialization/PolymorphicSerializer;
+
+    move-result-object v0
+
+    return-object v0
+.end method
+
+.method public static final synthetic access$get$cachedSerializer$delegate$cp()LX/14dz;
+    .locals 1
+
+    sget-object v0, Lcom/whatsapp/accountlinking/ipc/api/models/LinkedOperation;->$cachedSerializer$delegate:LX/14dz;
+
+    return-object v0
+.end method
+
+.method public static final synthetic write$Self(Lcom/whatsapp/accountlinking/ipc/api/models/LinkedOperation;LX/03dL;Lkotlinx/serialization/descriptors/SerialDescriptor;)V
+    .locals 0
+
+    return-void
+.end method

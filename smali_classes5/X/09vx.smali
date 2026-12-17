@@ -1,0 +1,40 @@
+.class public final LX/09vx;
+.super Ljava/lang/Object;
+.source ""
+
+# interfaces
+.implements Ljava/io/Serializable;
+
+
+# static fields
+.field public static final A00:LX/09vx;
+
+
+# direct methods
+.method public static constructor <clinit>()V
+    .locals 2
+
+    new-instance v1, LX/09vx;
+
+    invoke-direct {v1}, Ljava/lang/Object;-><init>()V
+
+    const/4 v0, 0x0
+
+    sput v0, Lredex/$StoreFenceHelper;->DUMMY_VOLATILE:I
+
+    sput-object v1, LX/09vx;->A00:LX/09vx;
+
+    return-void
+.end method
+
+.method public constructor <init>()V
+    .locals 1
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    const/4 v0, 0x0
+
+    sput v0, Lredex/$StoreFenceHelper;->DUMMY_VOLATILE:I
+
+    return-void
+.end method

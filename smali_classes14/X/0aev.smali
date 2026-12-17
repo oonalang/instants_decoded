@@ -1,0 +1,56 @@
+.class public final LX/0aev;
+.super Ljava/lang/Object;
+.source ""
+
+# interfaces
+.implements LX/0mbq;
+
+
+# instance fields
+.field public A00:LX/0ZTN;
+
+
+# virtual methods
+.method public final CL4()LX/0mrj;
+    .locals 2
+
+    iget-object v1, p0, LX/0aev;->A00:LX/0ZTN;
+
+    sget-object v0, LX/0mrj;->A01:LX/0HTb;
+
+    invoke-virtual {v1, v0}, LX/0ZTN;->BPX(LX/0HTb;)LX/0msf;
+
+    move-result-object v0
+
+    check-cast v0, LX/0mrj;
+
+    return-object v0
+.end method
+
+.method public final synthetic Dwa()Z
+    .locals 1
+
+    const/4 v0, 0x0
+
+    return v0
+.end method
+
+.method public final destroy()V
+    .locals 1
+
+    iget-object v0, p0, LX/0aev;->A00:LX/0ZTN;
+
+    invoke-virtual {v0}, LX/0ZTN;->destroy()V
+
+    return-void
+.end method
+
+.method public final resume()V
+    .locals 1
+
+    iget-object v0, p0, LX/0aev;->A00:LX/0ZTN;
+
+    invoke-virtual {v0}, LX/0ZTN;->resume()V
+
+    return-void
+.end method

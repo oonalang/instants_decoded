@@ -1,0 +1,8 @@
+{
+  "schemaVersion": 1,
+  "sdkVersion": 1,
+  "identifier": "text_screen_leak",
+  "displayName": "Retro Screen",
+  "description": "[IG Edits] Text effect name. With \"Retro Screen\", the creator can render text with a CRT-style blue chromatic-aberration leak, pixel-blind tile mask and jittery RGB channel offsets.",
+  "iglu": {}
+}

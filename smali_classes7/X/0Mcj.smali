@@ -1,0 +1,20 @@
+.class public interface abstract LX/0Mcj;
+.super Ljava/lang/Object;
+.source ""
+
+
+# virtual methods
+.method public abstract Eaz()V
+.end method
+
+.method public abstract EtG(Landroid/view/View;Lcom/instagram/common/gallery/model/GalleryItem;)Z
+.end method
+
+.method public abstract EuM(Z)V
+.end method
+
+.method public abstract Evh()V
+.end method
+
+.method public abstract FOQ(Lcom/instagram/common/gallery/Medium;Ljava/lang/String;)V
+.end method

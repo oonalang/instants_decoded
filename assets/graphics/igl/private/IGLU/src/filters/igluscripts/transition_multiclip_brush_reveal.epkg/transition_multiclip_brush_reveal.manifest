@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "sdkVersion": 1,
+  "identifier": "27e1ddc6-e930-44df-afd8-70f367683995",
+  "displayName": "Brush reveal",
+  "description": "[IG Edits] Transition name. With \"Brush reveal\", the next clip is painted in with brush strokes over the current one.",
+  "iglu": {
+    "behavior": {
+      "type": "transition",
+      "durationMs": 700,
+      "curve": "linear"
+    },
+    "customization": [
+      {
+        "name": "duration",
+        "default": 0.7,
+        "min": 0.1,
+        "max": 5.0,
+        "displayName": "Duration",
+        "displayMethod": "time"
+      }
+    ]
+  },
+  "assets": [
+    {
+      "name": "brushout.png",
+      "assetHash": "fc02e18c4b89e56365e6fba75dee5b9bf6e6795465bd55811ae416852e465b78",
+      "hubAssetId": "2104621856813108"
+    }
+  ],
+  "ios": {
+    "previewAsset": {
+      "handle": "AQAKpb1VZzFg"
+    }
+  },
+  "android": {
+    "previewAsset": {
+      "key": "dbdf1f7f",
+      "handle": "AQAEGnRF1Y8m",
+      "md5": "f92933d4a506172c9aa68356df18f91a"
+    }
+  }
+}

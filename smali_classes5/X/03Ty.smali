@@ -1,0 +1,197 @@
+.class public final LX/03Ty;
+.super LX/02e9;
+.source ""
+
+# interfaces
+.implements LX/0Ltg;
+.implements LX/0loi;
+
+
+# static fields
+.field public static final __redex_internal_original_name:Ljava/lang/String; = "TwoFacAuthenticatorAppDownloadFragment"
+
+
+# direct methods
+.method public constructor <init>()V
+    .locals 0
+
+    invoke-direct {p0}, LX/02e9;-><init>()V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final A2r(Landroid/os/Bundle;Landroid/view/LayoutInflater;Landroid/view/ViewGroup;)Landroid/view/View;
+    .locals 6
+
+    const v0, 0x521e90fc
+
+    invoke-static {v0}, LX/06bl;->A02(I)I
+
+    move-result v3
+
+    const/4 v1, 0x0
+
+    invoke-static {p2, v1}, LX/0996;->A0n(Ljava/lang/Object;I)V
+
+    const v0, 0x7f0e10b0
+
+    invoke-virtual {p2, v0, p3, v1}, Landroid/view/LayoutInflater;->inflate(ILandroid/view/ViewGroup;Z)Landroid/view/View;
+
+    move-result-object v4
+
+    const v0, 0x7f0b32c7
+
+    invoke-virtual {v4, v0}, Landroid/view/View;->requireViewById(I)Landroid/view/View;
+
+    move-result-object v5
+
+    check-cast v5, Lcom/instagram/igds/components/headline/IgdsHeadline;
+
+    const v0, 0x7f081923
+
+    invoke-virtual {v5, v0, v1}, Lcom/instagram/igds/components/headline/IgdsHeadline;->GCE(IZ)V
+
+    const v0, 0x7f136a91
+
+    invoke-virtual {v5, v0}, Lcom/instagram/igds/components/headline/IgdsHeadline;->setHeadline(I)V
+
+    const v0, 0x7f136a8e
+
+    invoke-static {p0, v0}, LX/0026;->A0z(Landroidx/fragment/app/Fragment;I)Ljava/lang/String;
+
+    move-result-object v1
+
+    const v0, 0x7f136a8f
+
+    invoke-static {p0, v0}, LX/0026;->A0z(Landroidx/fragment/app/Fragment;I)Ljava/lang/String;
+
+    move-result-object v2
+
+    invoke-static {v1}, LX/0029;->A0g(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    move-result-object v1
+
+    const-string v0, "\n\n"
+
+    invoke-static {v0, v2, v1}, LX/0032;->A0x(Ljava/lang/String;Ljava/lang/String;Ljava/lang/StringBuilder;)Ljava/lang/String;
+
+    move-result-object v0
+
+    invoke-virtual {v5, v0}, Lcom/instagram/igds/components/headline/IgdsHeadline;->setBody(Ljava/lang/CharSequence;)V
+
+    const v0, 0x7f0b1ef5
+
+    invoke-virtual {v4, v0}, Landroid/view/View;->requireViewById(I)Landroid/view/View;
+
+    move-result-object v2
+
+    check-cast v2, LX/014X;
+
+    const v0, 0x7f136a90
+
+    invoke-static {p0, v2, v0}, LX/00C1;->A1A(Landroidx/fragment/app/Fragment;LX/014X;I)V
+
+    const/16 v0, 0x2e
+
+    invoke-static {p0, v0}, LX/08aj;->A00(Ljava/lang/Object;I)LX/08aj;
+
+    move-result-object v0
+
+    invoke-virtual {v2, v0}, LX/014X;->setPrimaryActionOnClickListener(Landroid/view/View$OnClickListener;)V
+
+    const v0, 0x7f136a92
+
+    invoke-virtual {p0, v0}, Landroidx/fragment/app/Fragment;->A28(I)Ljava/lang/CharSequence;
+
+    move-result-object v1
+
+    const/16 v0, 0x2f
+
+    invoke-static {p0, v0}, LX/08aj;->A00(Ljava/lang/Object;I)LX/08aj;
+
+    move-result-object v0
+
+    invoke-virtual {v2, v1, v0}, LX/014X;->setSecondaryAction(Ljava/lang/CharSequence;Landroid/view/View$OnClickListener;)V
+
+    invoke-static {p0}, LX/09tl;->A01(LX/06lg;)V
+
+    const v0, 0x7f8d5f12
+
+    invoke-static {v0, v3}, LX/06bl;->A09(II)V
+
+    return-object v4
+.end method
+
+.method public final A2s(Landroid/os/Bundle;)V
+    .locals 3
+
+    const v0, -0xb247cc3
+
+    invoke-static {v0}, LX/06bl;->A02(I)I
+
+    move-result v2
+
+    invoke-super {p0, p1}, LX/06lg;->A2s(Landroid/os/Bundle;)V
+
+    invoke-virtual {p0}, LX/02e9;->A3T()Lcom/instagram/common/session/UserSession;
+
+    move-result-object v1
+
+    sget-object v0, LX/0009;->A0u:Ljava/lang/Integer;
+
+    invoke-static {v1, v0}, LX/07vy;->A00(Lcom/instagram/common/session/UserSession;Ljava/lang/Integer;)V
+
+    const v0, -0x55b7865a
+
+    invoke-static {v0, v2}, LX/06bl;->A09(II)V
+
+    return-void
+.end method
+
+.method public final Acb(LX/0UcU;)V
+    .locals 1
+
+    invoke-static {p1}, LX/0996;->A0j(Ljava/lang/Object;)V
+
+    const v0, 0x7f136af1
+
+    invoke-virtual {p0, v0}, Landroidx/fragment/app/Fragment;->A29(I)Ljava/lang/String;
+
+    move-result-object v0
+
+    invoke-virtual {p1, v0}, LX/0UcU;->A1d(Ljava/lang/String;)V
+
+    return-void
+.end method
+
+.method public final EXg()Z
+    .locals 3
+
+    invoke-virtual {p0}, Landroidx/fragment/app/Fragment;->A26()LX/00gy;
+
+    move-result-object v2
+
+    invoke-static {}, LX/00K4;->A0Z()Ljava/lang/String;
+
+    move-result-object v1
+
+    const/4 v0, 0x0
+
+    invoke-virtual {v2, v1, v0}, LX/00gy;->A0x(Ljava/lang/String;I)V
+
+    const/4 v0, 0x1
+
+    return v0
+.end method
+
+.method public final getModuleName()Ljava/lang/String;
+    .locals 1
+
+    invoke-static {}, LX/07zj;->A00()Ljava/lang/String;
+
+    move-result-object v0
+
+    return-object v0
+.end method

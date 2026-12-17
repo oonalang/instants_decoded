@@ -1,0 +1,33 @@
+.class public final LX/0VnY;
+.super Ljava/lang/Object;
+.source ""
+
+
+# static fields
+.field public static final A01:LX/0VnY;
+
+
+# instance fields
+.field public volatile A00:Z
+
+
+# direct methods
+.method public static constructor <clinit>()V
+    .locals 1
+
+    new-instance v0, LX/0VnY;
+
+    invoke-direct {v0}, Ljava/lang/Object;-><init>()V
+
+    sput-object v0, LX/0VnY;->A01:LX/0VnY;
+
+    return-void
+.end method
+
+.method public constructor <init>()V
+    .locals 0
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    return-void
+.end method

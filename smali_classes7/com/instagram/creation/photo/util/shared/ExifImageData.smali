@@ -1,0 +1,139 @@
+.class public final Lcom/instagram/creation/photo/util/shared/ExifImageData;
+.super Ljava/lang/Object;
+.source ""
+
+# interfaces
+.implements Landroid/os/Parcelable;
+
+
+# static fields
+.field public static final CREATOR:Landroid/os/Parcelable$Creator;
+
+
+# instance fields
+.field public A00:I
+
+.field public A01:Ljava/lang/Double;
+
+.field public A02:Ljava/lang/Double;
+
+.field public final A03:Ljava/util/HashMap;
+
+
+# direct methods
+.method public static constructor <clinit>()V
+    .locals 2
+
+    const/16 v1, 0xd
+
+    new-instance v0, LX/0Eb2;
+
+    invoke-direct {v0, v1}, LX/0Eb2;-><init>(I)V
+
+    sput-object v0, Lcom/instagram/creation/photo/util/shared/ExifImageData;->CREATOR:Landroid/os/Parcelable$Creator;
+
+    return-void
+.end method
+
+.method public constructor <init>()V
+    .locals 1
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    invoke-static {}, LX/0017;->A1A()Ljava/util/HashMap;
+
+    move-result-object v0
+
+    iput-object v0, p0, Lcom/instagram/creation/photo/util/shared/ExifImageData;->A03:Ljava/util/HashMap;
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final describeContents()I
+    .locals 1
+
+    const/4 v0, 0x0
+
+    return v0
+.end method
+
+.method public final writeToParcel(Landroid/os/Parcel;I)V
+    .locals 4
+
+    invoke-static {p1}, LX/0996;->A0j(Ljava/lang/Object;)V
+
+    iget-object v0, p0, Lcom/instagram/creation/photo/util/shared/ExifImageData;->A01:Ljava/lang/Double;
+
+    const-wide/high16 v2, 0x4069000000000000L    # 200.0
+
+    if-eqz v0, :cond_1
+
+    invoke-virtual {v0}, Ljava/lang/Number;->doubleValue()D
+
+    move-result-wide v0
+
+    :goto_0
+    invoke-virtual {p1, v0, v1}, Landroid/os/Parcel;->writeDouble(D)V
+
+    iget-object v0, p0, Lcom/instagram/creation/photo/util/shared/ExifImageData;->A02:Ljava/lang/Double;
+
+    if-eqz v0, :cond_0
+
+    invoke-virtual {v0}, Ljava/lang/Number;->doubleValue()D
+
+    move-result-wide v2
+
+    :cond_0
+    invoke-virtual {p1, v2, v3}, Landroid/os/Parcel;->writeDouble(D)V
+
+    iget v0, p0, Lcom/instagram/creation/photo/util/shared/ExifImageData;->A00:I
+
+    invoke-virtual {p1, v0}, Landroid/os/Parcel;->writeInt(I)V
+
+    iget-object v1, p0, Lcom/instagram/creation/photo/util/shared/ExifImageData;->A03:Ljava/util/HashMap;
+
+    invoke-virtual {v1}, Ljava/util/AbstractMap;->size()I
+
+    move-result v0
+
+    invoke-virtual {p1, v0}, Landroid/os/Parcel;->writeInt(I)V
+
+    invoke-static {v1}, LX/0026;->A19(Ljava/util/AbstractMap;)Ljava/util/Iterator;
+
+    move-result-object v2
+
+    :goto_1
+    invoke-interface {v2}, Ljava/util/Iterator;->hasNext()Z
+
+    move-result v0
+
+    if-eqz v0, :cond_2
+
+    invoke-static {v2}, LX/0017;->A1D(Ljava/util/Iterator;)Ljava/util/Map$Entry;
+
+    move-result-object v0
+
+    invoke-static {v0}, LX/0017;->A17(Ljava/util/Map$Entry;)Ljava/lang/String;
+
+    move-result-object v1
+
+    invoke-static {v0}, LX/0061;->A0m(Ljava/util/Map$Entry;)Ljava/lang/String;
+
+    move-result-object v0
+
+    invoke-virtual {p1, v1}, Landroid/os/Parcel;->writeString(Ljava/lang/String;)V
+
+    invoke-virtual {p1, v0}, Landroid/os/Parcel;->writeString(Ljava/lang/String;)V
+
+    goto :goto_1
+
+    :cond_1
+    const-wide/high16 v0, 0x4069000000000000L    # 200.0
+
+    goto :goto_0
+
+    :cond_2
+    return-void
+.end method

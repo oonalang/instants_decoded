@@ -1,0 +1,124 @@
+.class public final LX/0Qfi;
+.super Ljava/lang/Object;
+.source ""
+
+# interfaces
+.implements LX/0Ugc;
+
+
+# instance fields
+.field public A00:LX/0PC3;
+
+.field public A01:LX/0Gld;
+
+
+# direct methods
+.method public constructor <init>()V
+    .locals 2
+
+    sget-object v1, LX/0Gld;->A05:LX/0Gld;
+
+    sget-object v0, LX/0PC3;->A08:LX/0PC3;
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    iput-object v1, p0, LX/0Qfi;->A01:LX/0Gld;
+
+    iput-object v0, p0, LX/0Qfi;->A00:LX/0PC3;
+
+    const/4 v0, 0x0
+
+    sput v0, Lredex/$StoreFenceHelper;->DUMMY_VOLATILE:I
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final B99(Landroid/content/Context;Z)I
+    .locals 1
+
+    const v0, 0x7f0407bd
+
+    if-eqz p2, :cond_0
+
+    const v0, 0x7f0407f1
+
+    :cond_0
+    invoke-static {p1, v0}, LX/0029;->A02(Landroid/content/Context;I)I
+
+    move-result v0
+
+    return v0
+.end method
+
+.method public final BVt(LX/0Ugh;)Ljava/lang/String;
+    .locals 1
+
+    const v0, 0x7f136dcc
+
+    invoke-static {p1, v0}, LX/0NbV;->A0z(LX/0Ugh;I)Ljava/lang/String;
+
+    move-result-object v0
+
+    return-object v0
+.end method
+
+.method public final C1n()LX/0NbX;
+    .locals 1
+
+    const/4 v0, 0x0
+
+    return-object v0
+.end method
+
+.method public final C2d(Landroid/content/Context;Z)I
+    .locals 1
+
+    invoke-static {p1}, LX/0996;->A0j(Ljava/lang/Object;)V
+
+    const v0, 0x7f04078a
+
+    if-eqz p2, :cond_0
+
+    const v0, 0x7f040789
+
+    :cond_0
+    invoke-static {p1, v0}, LX/0029;->A02(Landroid/content/Context;I)I
+
+    move-result v0
+
+    return v0
+.end method
+
+.method public final CeU()LX/0PC3;
+    .locals 1
+
+    iget-object v0, p0, LX/0Qfi;->A00:LX/0PC3;
+
+    return-object v0
+.end method
+
+.method public final CeY()LX/0NbX;
+    .locals 1
+
+    const/4 v0, 0x0
+
+    return-object v0
+.end method
+
+.method public final D75()Z
+    .locals 1
+
+    const/4 v0, 0x0
+
+    return v0
+.end method
+
+.method public final DM1()LX/0Gld;
+    .locals 1
+
+    iget-object v0, p0, LX/0Qfi;->A01:LX/0Gld;
+
+    return-object v0
+.end method

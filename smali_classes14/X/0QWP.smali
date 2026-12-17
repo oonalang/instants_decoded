@@ -1,0 +1,982 @@
+.class public final LX/0QWP;
+.super Ljava/lang/Object;
+.source ""
+
+
+# instance fields
+.field public A00:D
+
+.field public A01:D
+
+.field public A02:D
+
+.field public A03:F
+
+.field public A04:F
+
+.field public A05:F
+
+.field public A06:F
+
+.field public A07:I
+
+.field public A08:I
+
+.field public A09:I
+
+.field public A0A:I
+
+.field public A0B:I
+
+.field public A0C:I
+
+.field public A0D:I
+
+.field public A0E:I
+
+.field public A0F:I
+
+.field public A0G:I
+
+.field public A0H:I
+
+.field public A0I:I
+
+.field public A0J:I
+
+.field public A0K:I
+
+.field public A0L:I
+
+.field public A0M:I
+
+.field public A0N:I
+
+.field public A0O:I
+
+.field public A0P:I
+
+.field public A0Q:J
+
+.field public A0R:J
+
+.field public A0S:J
+
+.field public A0T:LX/0XXN;
+
+.field public A0U:LX/0XXN;
+
+.field public A0V:LX/0XXN;
+
+.field public A0W:LX/0XXN;
+
+.field public A0X:LX/0XXN;
+
+.field public A0Y:Ljava/lang/Integer;
+
+.field public A0Z:Ljava/lang/String;
+
+.field public A0a:Ljava/util/List;
+
+.field public A0b:Ljava/util/List;
+
+.field public A0c:Z
+
+.field public A0d:Z
+
+.field public A0e:Z
+
+.field public A0f:Z
+
+.field public A0g:Z
+
+.field public A0h:Z
+
+.field public A0i:Z
+
+.field public A0j:Z
+
+.field public A0k:Z
+
+.field public A0l:Z
+
+.field public A0m:Z
+
+.field public A0n:Z
+
+.field public A0o:Z
+
+.field public A0p:Z
+
+.field public A0q:Z
+
+.field public A0r:Z
+
+.field public A0s:Z
+
+.field public A0t:Z
+
+.field public A0u:Z
+
+.field public A0v:Z
+
+.field public A0w:Z
+
+.field public A0x:Z
+
+.field public A0y:Z
+
+.field public A0z:Z
+
+.field public A10:Z
+
+.field public A11:Z
+
+.field public A12:Z
+
+.field public A13:Z
+
+.field public A14:Z
+
+.field public A15:Z
+
+.field public A16:Z
+
+.field public A17:Z
+
+.field public A18:Z
+
+.field public A19:Z
+
+.field public A1A:Z
+
+.field public A1B:Z
+
+.field public A1C:Z
+
+.field public A1D:Z
+
+.field public A1E:Z
+
+.field public A1F:Z
+
+.field public A1G:Z
+
+.field public A1H:Z
+
+.field public A1I:Z
+
+.field public A1J:Z
+
+.field public A1K:Z
+
+.field public A1L:Z
+
+.field public A1M:Z
+
+.field public A1N:Z
+
+.field public A1O:Z
+
+.field public A1P:Z
+
+.field public A1Q:Z
+
+.field public A1R:Z
+
+.field public A1S:Z
+
+.field public A1T:Z
+
+.field public A1U:Z
+
+.field public A1V:Z
+
+.field public A1W:Z
+
+.field public A1X:Z
+
+.field public A1Y:Z
+
+.field public A1Z:Z
+
+.field public A1a:Z
+
+.field public A1b:Z
+
+.field public A1c:Z
+
+.field public A1d:Z
+
+.field public A1e:Z
+
+.field public A1f:Z
+
+.field public A1g:Z
+
+.field public A1h:Z
+
+.field public A1i:Z
+
+.field public A1j:Z
+
+.field public A1k:Z
+
+.field public A1l:Z
+
+.field public A1m:Z
+
+.field public A1n:Z
+
+.field public A1o:[F
+
+.field public A1p:[I
+
+.field public A1q:[I
+
+
+# virtual methods
+.method public final A00()Ljava/lang/String;
+    .locals 3
+
+    invoke-static {}, LX/0061;->A0o()Ljava/lang/StringBuilder;
+
+    move-result-object v2
+
+    iget-boolean v0, p0, LX/0QWP;->A13:Z
+
+    if-eqz v0, :cond_0
+
+    const-string v0, "focusMode="
+
+    invoke-virtual {v2, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    iget v0, p0, LX/0QWP;->A0D:I
+
+    invoke-virtual {v2, v0}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+
+    :cond_0
+    iget-boolean v0, p0, LX/0QWP;->A1L:Z
+
+    if-eqz v0, :cond_1
+
+    const-string v0, "lensFocusDistance="
+
+    invoke-virtual {v2, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    iget v0, p0, LX/0QWP;->A05:F
+
+    invoke-virtual {v2, v0}, Ljava/lang/StringBuilder;->append(F)Ljava/lang/StringBuilder;
+
+    :cond_1
+    iget-boolean v0, p0, LX/0QWP;->A0h:Z
+
+    if-eqz v0, :cond_2
+
+    const-string v0, ",autoExposureEnabled="
+
+    invoke-virtual {v2, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    iget-boolean v0, p0, LX/0QWP;->A0g:Z
+
+    invoke-virtual {v2, v0}, Ljava/lang/StringBuilder;->append(Z)Ljava/lang/StringBuilder;
+
+    :cond_2
+    iget-boolean v0, p0, LX/0QWP;->A0c:Z
+
+    if-eqz v0, :cond_3
+
+    const-string v0, ",antibanding="
+
+    invoke-virtual {v2, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    iget v0, p0, LX/0QWP;->A07:I
+
+    invoke-virtual {v2, v0}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+
+    :cond_3
+    iget-boolean v0, p0, LX/0QWP;->A0t:Z
+
+    if-eqz v0, :cond_4
+
+    const-string v0, ",colorEffect="
+
+    invoke-virtual {v2, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    iget v0, p0, LX/0QWP;->A09:I
+
+    invoke-virtual {v2, v0}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+
+    :cond_4
+    iget-boolean v0, p0, LX/0QWP;->A0j:Z
+
+    if-eqz v0, :cond_5
+
+    const-string v0, ",autoExposureLock="
+
+    invoke-virtual {v2, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    iget-boolean v0, p0, LX/0QWP;->A0i:Z
+
+    invoke-virtual {v2, v0}, Ljava/lang/StringBuilder;->append(Z)Ljava/lang/StringBuilder;
+
+    :cond_5
+    iget-boolean v0, p0, LX/0QWP;->A0n:Z
+
+    if-eqz v0, :cond_6
+
+    const-string v0, ",autoWhiteBalanceLock="
+
+    invoke-virtual {v2, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    iget-boolean v0, p0, LX/0QWP;->A0m:Z
+
+    invoke-virtual {v2, v0}, Ljava/lang/StringBuilder;->append(Z)Ljava/lang/StringBuilder;
+
+    :cond_6
+    iget-boolean v0, p0, LX/0QWP;->A10:Z
+
+    if-eqz v0, :cond_7
+
+    const-string v0, ",flashMode="
+
+    invoke-virtual {v2, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    iget v0, p0, LX/0QWP;->A0C:I
+
+    invoke-virtual {v2, v0}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+
+    :cond_7
+    iget-boolean v0, p0, LX/0QWP;->A0w:Z
+
+    if-eqz v0, :cond_8
+
+    const-string v0, ",exposureCompensation="
+
+    invoke-virtual {v2, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    iget v0, p0, LX/0QWP;->A0B:I
+
+    invoke-virtual {v2, v0}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+
+    :cond_8
+    iget-boolean v0, p0, LX/0QWP;->A12:Z
+
+    if-eqz v0, :cond_9
+
+    const-string v0, ",focusAreas="
+
+    invoke-virtual {v2, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    iget-object v0, p0, LX/0QWP;->A0a:Ljava/util/List;
+
+    invoke-virtual {v0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    invoke-static {v0}, LX/0WmE;->A03(Ljava/util/List;)Ljava/lang/String;
+
+    move-result-object v0
+
+    invoke-virtual {v2, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    :cond_9
+    iget-boolean v0, p0, LX/0QWP;->A1I:Z
+
+    if-eqz v0, :cond_a
+
+    const-string v0, ",jpegQuality="
+
+    invoke-virtual {v2, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    iget v0, p0, LX/0QWP;->A0F:I
+
+    invoke-virtual {v2, v0}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+
+    :cond_a
+    iget-boolean v0, p0, LX/0QWP;->A1J:Z
+
+    if-eqz v0, :cond_b
+
+    const-string v0, ",jpegThumbnailQuality="
+
+    invoke-virtual {v2, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    iget v0, p0, LX/0QWP;->A0G:I
+
+    invoke-virtual {v2, v0}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+
+    :cond_b
+    iget-boolean v0, p0, LX/0QWP;->A1K:Z
+
+    if-eqz v0, :cond_c
+
+    const-string v0, ",jpegThumbnailSize="
+
+    invoke-virtual {v2, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    iget-object v0, p0, LX/0QWP;->A0T:LX/0XXN;
+
+    invoke-virtual {v0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    invoke-static {v0, v2}, LX/0XXN;->A03(LX/0XXN;Ljava/lang/StringBuilder;)V
+
+    :cond_c
+    iget-boolean v0, p0, LX/0QWP;->A1P:Z
+
+    if-eqz v0, :cond_d
+
+    const-string v0, ",meteringAreas="
+
+    invoke-virtual {v2, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    iget-object v0, p0, LX/0QWP;->A0b:Ljava/util/List;
+
+    invoke-virtual {v0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    invoke-static {v0}, LX/0WmE;->A03(Ljava/util/List;)Ljava/lang/String;
+
+    move-result-object v0
+
+    invoke-virtual {v2, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    :cond_d
+    iget-boolean v0, p0, LX/0QWP;->A1T:Z
+
+    if-eqz v0, :cond_e
+
+    const-string v0, ",pictureFormat="
+
+    invoke-virtual {v2, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    iget v0, p0, LX/0QWP;->A0J:I
+
+    invoke-virtual {v2, v0}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+
+    :cond_e
+    iget-boolean v0, p0, LX/0QWP;->A1U:Z
+
+    if-eqz v0, :cond_f
+
+    const-string v0, ",pictureSize="
+
+    invoke-virtual {v2, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    iget-object v0, p0, LX/0QWP;->A0U:LX/0XXN;
+
+    invoke-virtual {v0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    invoke-static {v0, v2}, LX/0XXN;->A03(LX/0XXN;Ljava/lang/StringBuilder;)V
+
+    :cond_f
+    iget-boolean v0, p0, LX/0QWP;->A1m:Z
+
+    if-eqz v0, :cond_10
+
+    const-string v0, ",yuvPictureSize="
+
+    invoke-virtual {v2, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    iget-object v0, p0, LX/0QWP;->A0X:LX/0XXN;
+
+    invoke-virtual {v0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    invoke-static {v0, v2}, LX/0XXN;->A03(LX/0XXN;Ljava/lang/StringBuilder;)V
+
+    :cond_10
+    iget-boolean v0, p0, LX/0QWP;->A1V:Z
+
+    if-eqz v0, :cond_11
+
+    const-string v0, ",previewFormat="
+
+    invoke-virtual {v2, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    iget v0, p0, LX/0QWP;->A0K:I
+
+    invoke-virtual {v2, v0}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+
+    :cond_11
+    iget-boolean v0, p0, LX/0QWP;->A1X:Z
+
+    if-eqz v0, :cond_12
+
+    const-string v0, ",previewFrameRate="
+
+    invoke-virtual {v2, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    iget v0, p0, LX/0QWP;->A0L:I
+
+    invoke-virtual {v2, v0}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+
+    :cond_12
+    iget-boolean v0, p0, LX/0QWP;->A1W:Z
+
+    if-eqz v0, :cond_13
+
+    const-string v0, ",previewFrameRateRange="
+
+    invoke-virtual {v2, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    iget-object v1, p0, LX/0QWP;->A1q:[I
+
+    invoke-virtual {v1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    const/4 v0, 0x0
+
+    aget v0, v1, v0
+
+    invoke-virtual {v2, v0}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+
+    const/16 v0, 0x2d
+
+    invoke-virtual {v2, v0}, Ljava/lang/StringBuilder;->append(C)Ljava/lang/StringBuilder;
+
+    const/4 v0, 0x1
+
+    aget v0, v1, v0
+
+    invoke-virtual {v2, v0}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+
+    :cond_13
+    iget-boolean v0, p0, LX/0QWP;->A1Y:Z
+
+    if-eqz v0, :cond_14
+
+    const-string v0, ",previewSize="
+
+    invoke-virtual {v2, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    iget-object v0, p0, LX/0QWP;->A0V:LX/0XXN;
+
+    invoke-virtual {v0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    invoke-static {v0, v2}, LX/0XXN;->A03(LX/0XXN;Ljava/lang/StringBuilder;)V
+
+    :cond_14
+    iget-boolean v0, p0, LX/0QWP;->A1d:Z
+
+    if-eqz v0, :cond_15
+
+    const-string v0, ",sceneMode="
+
+    invoke-virtual {v2, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    iget v0, p0, LX/0QWP;->A0M:I
+
+    invoke-virtual {v2, v0}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+
+    :cond_15
+    iget-boolean v0, p0, LX/0QWP;->A1k:Z
+
+    if-eqz v0, :cond_16
+
+    const-string v0, ",videoStabilizationEnabled="
+
+    invoke-virtual {v2, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    iget-boolean v0, p0, LX/0QWP;->A1j:Z
+
+    invoke-virtual {v2, v0}, Ljava/lang/StringBuilder;->append(Z)Ljava/lang/StringBuilder;
+
+    :cond_16
+    iget-boolean v0, p0, LX/0QWP;->A1a:Z
+
+    if-eqz v0, :cond_17
+
+    const-string v0, ",previewStabilizationEnabled="
+
+    invoke-virtual {v2, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    iget-boolean v0, p0, LX/0QWP;->A1Z:Z
+
+    invoke-virtual {v2, v0}, Ljava/lang/StringBuilder;->append(Z)Ljava/lang/StringBuilder;
+
+    :cond_17
+    iget-boolean v0, p0, LX/0QWP;->A1R:Z
+
+    if-eqz v0, :cond_18
+
+    const-string v0, ",opticalStabilizationEnabled="
+
+    invoke-virtual {v2, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    iget-boolean v0, p0, LX/0QWP;->A1Q:Z
+
+    invoke-virtual {v2, v0}, Ljava/lang/StringBuilder;->append(Z)Ljava/lang/StringBuilder;
+
+    :cond_18
+    iget-boolean v0, p0, LX/0QWP;->A1i:Z
+
+    if-eqz v0, :cond_19
+
+    const-string v0, ",videoSize="
+
+    invoke-virtual {v2, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    iget-object v0, p0, LX/0QWP;->A0W:LX/0XXN;
+
+    invoke-virtual {v0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    invoke-static {v0, v2}, LX/0XXN;->A03(LX/0XXN;Ljava/lang/StringBuilder;)V
+
+    :cond_19
+    iget-boolean v0, p0, LX/0QWP;->A1g:Z
+
+    if-eqz v0, :cond_1a
+
+    const-string v0, ",videoRecorderFrameRate="
+
+    invoke-virtual {v2, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    iget-object v0, p0, LX/0QWP;->A0Y:Ljava/lang/Integer;
+
+    invoke-virtual {v0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    invoke-virtual {v2, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
+
+    :cond_1a
+    iget-boolean v0, p0, LX/0QWP;->A1l:Z
+
+    if-eqz v0, :cond_1b
+
+    const-string v0, ",whiteBalance="
+
+    invoke-virtual {v2, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    iget v0, p0, LX/0QWP;->A0O:I
+
+    invoke-virtual {v2, v0}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+
+    :cond_1b
+    iget-boolean v0, p0, LX/0QWP;->A1n:Z
+
+    if-eqz v0, :cond_1c
+
+    const-string v0, ",zoom="
+
+    invoke-virtual {v2, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    iget v0, p0, LX/0QWP;->A0P:I
+
+    invoke-virtual {v2, v0}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+
+    :cond_1c
+    iget-boolean v0, p0, LX/0QWP;->A1e:Z
+
+    if-eqz v0, :cond_1d
+
+    const-string v0, ",smoothZoom="
+
+    invoke-virtual {v2, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    iget v0, p0, LX/0QWP;->A06:F
+
+    invoke-virtual {v2, v0}, Ljava/lang/StringBuilder;->append(F)Ljava/lang/StringBuilder;
+
+    :cond_1d
+    iget-boolean v0, p0, LX/0QWP;->A1E:Z
+
+    if-eqz v0, :cond_1e
+
+    const-string v0, ",hdrSceneModeEnabled="
+
+    invoke-virtual {v2, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    iget-boolean v0, p0, LX/0QWP;->A1D:Z
+
+    invoke-virtual {v2, v0}, Ljava/lang/StringBuilder;->append(Z)Ljava/lang/StringBuilder;
+
+    :cond_1e
+    iget-boolean v0, p0, LX/0QWP;->A1c:Z
+
+    if-eqz v0, :cond_1f
+
+    const-string v0, ",recordingHint="
+
+    invoke-virtual {v2, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    iget-boolean v0, p0, LX/0QWP;->A1b:Z
+
+    invoke-virtual {v2, v0}, Ljava/lang/StringBuilder;->append(Z)Ljava/lang/StringBuilder;
+
+    :cond_1f
+    iget-boolean v0, p0, LX/0QWP;->A16:Z
+
+    if-eqz v0, :cond_20
+
+    const-string v0, ",gpsAltitude="
+
+    invoke-virtual {v2, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    iget-wide v0, p0, LX/0QWP;->A00:D
+
+    invoke-virtual {v2, v0, v1}, Ljava/lang/StringBuilder;->append(D)Ljava/lang/StringBuilder;
+
+    :cond_20
+    iget-boolean v0, p0, LX/0QWP;->A17:Z
+
+    if-eqz v0, :cond_21
+
+    const-string v0, ",gpsLatitude="
+
+    invoke-virtual {v2, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    iget-wide v0, p0, LX/0QWP;->A01:D
+
+    invoke-virtual {v2, v0, v1}, Ljava/lang/StringBuilder;->append(D)Ljava/lang/StringBuilder;
+
+    :cond_21
+    iget-boolean v0, p0, LX/0QWP;->A18:Z
+
+    if-eqz v0, :cond_22
+
+    const-string v0, ",gpsLongitude="
+
+    invoke-virtual {v2, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    iget-wide v0, p0, LX/0QWP;->A02:D
+
+    invoke-virtual {v2, v0, v1}, Ljava/lang/StringBuilder;->append(D)Ljava/lang/StringBuilder;
+
+    :cond_22
+    iget-boolean v0, p0, LX/0QWP;->A19:Z
+
+    if-eqz v0, :cond_23
+
+    const-string v0, ",gpsProcessingMethod="
+
+    invoke-virtual {v2, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    iget-object v0, p0, LX/0QWP;->A0Z:Ljava/lang/String;
+
+    invoke-virtual {v2, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    :cond_23
+    iget-boolean v0, p0, LX/0QWP;->A1A:Z
+
+    if-eqz v0, :cond_24
+
+    const-string v0, ",gpsTimestamp="
+
+    invoke-virtual {v2, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    iget-wide v0, p0, LX/0QWP;->A0R:J
+
+    invoke-virtual {v2, v0, v1}, Ljava/lang/StringBuilder;->append(J)Ljava/lang/StringBuilder;
+
+    :cond_24
+    iget-boolean v0, p0, LX/0QWP;->A1S:Z
+
+    if-eqz v0, :cond_25
+
+    const-string v0, ",photoRotation="
+
+    invoke-virtual {v2, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    iget v0, p0, LX/0QWP;->A0I:I
+
+    invoke-virtual {v2, v0}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+
+    :cond_25
+    iget-boolean v0, p0, LX/0QWP;->A1H:Z
+
+    if-eqz v0, :cond_26
+
+    const-string v0, ",isoSensitivity="
+
+    invoke-virtual {v2, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    iget v0, p0, LX/0QWP;->A0E:I
+
+    invoke-virtual {v2, v0}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+
+    :cond_26
+    iget-boolean v0, p0, LX/0QWP;->A0z:Z
+
+    if-eqz v0, :cond_27
+
+    const-string v0, ",exposureTime="
+
+    invoke-virtual {v2, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    iget-wide v0, p0, LX/0QWP;->A0Q:J
+
+    invoke-virtual {v2, v0, v1}, Ljava/lang/StringBuilder;->append(J)Ljava/lang/StringBuilder;
+
+    :cond_27
+    iget-boolean v0, p0, LX/0QWP;->A0u:Z
+
+    if-eqz v0, :cond_28
+
+    const-string v0, ",control3aMode="
+
+    invoke-virtual {v2, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    iget v0, p0, LX/0QWP;->A0A:I
+
+    invoke-virtual {v2, v0}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+
+    :cond_28
+    iget-boolean v0, p0, LX/0QWP;->A0d:Z
+
+    if-eqz v0, :cond_29
+
+    const-string v0, ",aperture="
+
+    invoke-virtual {v2, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    iget v0, p0, LX/0QWP;->A03:F
+
+    invoke-virtual {v2, v0}, Ljava/lang/StringBuilder;->append(F)Ljava/lang/StringBuilder;
+
+    :cond_29
+    iget-boolean v0, p0, LX/0QWP;->A0q:Z
+
+    if-eqz v0, :cond_2a
+
+    const-string v0, ",colorCorrectionGains="
+
+    invoke-virtual {v2, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    iget-object v0, p0, LX/0QWP;->A1o:[F
+
+    invoke-virtual {v2, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
+
+    :cond_2a
+    iget-boolean v0, p0, LX/0QWP;->A0r:Z
+
+    if-eqz v0, :cond_2b
+
+    const-string v0, ",colorCorrectionMode="
+
+    invoke-virtual {v2, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    iget v0, p0, LX/0QWP;->A08:I
+
+    invoke-virtual {v2, v0}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+
+    :cond_2b
+    iget-boolean v0, p0, LX/0QWP;->A0s:Z
+
+    if-eqz v0, :cond_2c
+
+    const-string v0, ",colorCorrectionTransform="
+
+    invoke-virtual {v2, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    iget-object v0, p0, LX/0QWP;->A1p:[I
+
+    invoke-virtual {v2, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
+
+    :cond_2c
+    iget-boolean v0, p0, LX/0QWP;->A15:Z
+
+    if-eqz v0, :cond_2d
+
+    const-string v0, ",frameMetaDataEnabled="
+
+    invoke-virtual {v2, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    iget-boolean v0, p0, LX/0QWP;->A14:Z
+
+    invoke-virtual {v2, v0}, Ljava/lang/StringBuilder;->append(Z)Ljava/lang/StringBuilder;
+
+    :cond_2d
+    iget-boolean v0, p0, LX/0QWP;->A1O:Z
+
+    if-eqz v0, :cond_2e
+
+    const-string v0, ",lowLightMode="
+
+    invoke-virtual {v2, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    iget v0, p0, LX/0QWP;->A0H:I
+
+    invoke-virtual {v2, v0}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+
+    :cond_2e
+    iget-boolean v0, p0, LX/0QWP;->A0p:Z
+
+    if-eqz v0, :cond_2f
+
+    const-string v0, ",bokehMode="
+
+    invoke-virtual {v2, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    iget-boolean v0, p0, LX/0QWP;->A0o:Z
+
+    invoke-virtual {v2, v0}, Ljava/lang/StringBuilder;->append(Z)Ljava/lang/StringBuilder;
+
+    :cond_2f
+    iget-boolean v0, p0, LX/0QWP;->A11:Z
+
+    if-eqz v0, :cond_30
+
+    const-string v0, ",flashStrength="
+
+    invoke-virtual {v2, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    iget v0, p0, LX/0QWP;->A04:F
+
+    invoke-virtual {v2, v0}, Ljava/lang/StringBuilder;->append(F)Ljava/lang/StringBuilder;
+
+    :cond_30
+    iget-boolean v0, p0, LX/0QWP;->A1f:Z
+
+    if-eqz v0, :cond_31
+
+    const-string v0, ",streamUseCase="
+
+    invoke-virtual {v2, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    iget-wide v0, p0, LX/0QWP;->A0S:J
+
+    invoke-virtual {v2, v0, v1}, Ljava/lang/StringBuilder;->append(J)Ljava/lang/StringBuilder;
+
+    :cond_31
+    iget-boolean v0, p0, LX/0QWP;->A1C:Z
+
+    if-eqz v0, :cond_32
+
+    const-string v0, ",hdrHLG10CreationEnabled="
+
+    invoke-virtual {v2, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    iget-boolean v0, p0, LX/0QWP;->A1B:Z
+
+    invoke-virtual {v2, v0}, Ljava/lang/StringBuilder;->append(Z)Ljava/lang/StringBuilder;
+
+    :cond_32
+    iget-boolean v0, p0, LX/0QWP;->A1N:Z
+
+    if-eqz v0, :cond_33
+
+    const-string v0, ",lowLightBoostModeEnabled="
+
+    invoke-virtual {v2, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    iget-boolean v0, p0, LX/0QWP;->A1M:Z
+
+    invoke-virtual {v2, v0}, Ljava/lang/StringBuilder;->append(Z)Ljava/lang/StringBuilder;
+
+    :cond_33
+    iget-boolean v0, p0, LX/0QWP;->A0v:Z
+
+    if-eqz v0, :cond_34
+
+    const/4 v0, 0x0
+
+    invoke-virtual {v0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    invoke-static {}, LX/0002;->createAndThrow()LX/0002;
+
+    move-result-object v0
+
+    throw v0
+
+    :cond_34
+    invoke-virtual {v2}, Ljava/lang/Object;->toString()Ljava/lang/String;
+
+    move-result-object v0
+
+    return-object v0
+.end method

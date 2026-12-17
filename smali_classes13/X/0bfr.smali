@@ -1,0 +1,16 @@
+.class public final LX/0bfr;
+.super Ljava/lang/Object;
+.source ""
+
+# interfaces
+.implements LX/0kAW;
+
+
+# instance fields
+.field public A00:Landroid/graphics/Rect;
+
+.field public A01:Landroid/view/View;
+
+.field public A02:LX/0IP2;
+
+.field public A03:LX/0P7f;

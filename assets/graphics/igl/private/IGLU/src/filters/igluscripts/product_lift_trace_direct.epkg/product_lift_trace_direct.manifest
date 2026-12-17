@@ -1,0 +1,280 @@
+{
+  "schemaVersion": 1,
+  "sdkVersion": 1,
+  "identifier": "195211cc-525c-4244-b0a1-389c25a6c0bb",
+  "displayName": "Product Lift Trace Direct",
+  "description": "[IG Visual Discovery] Product highlight effect name. With \"Product Lift Trace Direct\", a long-pressed product lifts and is traced while similar products load.",
+  "iglu": {
+    "behavior": {
+      "type": "fixedIntro",
+      "durationMs": 5000,
+      "curve": "linear"
+    },
+    "customization": [
+      {
+        "name": "expandPeak",
+        "default": 0.06,
+        "min": 0,
+        "max": 0.2
+      },
+      {
+        "name": "expandIn",
+        "default": 0.35,
+        "min": 0.05,
+        "max": 2
+      },
+      {
+        "name": "expandOvershoot",
+        "default": 0.7,
+        "min": 0,
+        "max": 3
+      },
+      {
+        "name": "settleDuration",
+        "default": 0.35,
+        "min": 0.05,
+        "max": 2
+      },
+      {
+        "name": "traceStart",
+        "default": 0.4,
+        "min": 0,
+        "max": 3
+      },
+      {
+        "name": "firstGlow",
+        "default": 1,
+        "min": 1,
+        "max": 3
+      },
+      {
+        "name": "pivotLift",
+        "default": 0.6,
+        "min": 0,
+        "max": 1
+      },
+      {
+        "name": "shadowOpacity",
+        "default": 0.25,
+        "min": 0,
+        "max": 1
+      },
+      {
+        "name": "shadowOffset",
+        "default": 5,
+        "min": 0,
+        "max": 30
+      },
+      {
+        "name": "shadowBlur",
+        "default": 10,
+        "min": 0,
+        "max": 40
+      },
+      {
+        "name": "holeReach",
+        "default": 2,
+        "min": 0,
+        "max": 20
+      },
+      {
+        "name": "holeReachLift",
+        "default": 8,
+        "min": 0,
+        "max": 40
+      },
+      {
+        "name": "restUnderlay",
+        "default": 0.22,
+        "min": 0,
+        "max": 1
+      },
+      {
+        "name": "focusDim",
+        "default": 0.15,
+        "min": 0,
+        "max": 1
+      },
+      {
+        "name": "dimOut",
+        "default": 0.45,
+        "min": 0.01,
+        "max": 2
+      },
+      {
+        "name": "scanDelay",
+        "default": 0.02,
+        "min": 0,
+        "max": 2
+      },
+      {
+        "name": "scanDuration",
+        "default": 0.48,
+        "min": 0.05,
+        "max": 3
+      },
+      {
+        "name": "scanWidth",
+        "default": 1.7,
+        "min": 0.2,
+        "max": 20
+      },
+      {
+        "name": "scanOpacity",
+        "default": 0.45,
+        "min": 0,
+        "max": 2
+      },
+      {
+        "name": "hazeOpacity",
+        "default": 0.05,
+        "min": 0,
+        "max": 1
+      },
+      {
+        "name": "hazeLength",
+        "default": 20,
+        "min": 1,
+        "max": 200
+      },
+      {
+        "name": "refraction",
+        "default": 3,
+        "min": 0,
+        "max": 10
+      },
+      {
+        "name": "wobble",
+        "default": 0.25,
+        "min": 0,
+        "max": 0.5
+      },
+      {
+        "name": "edgeTrail",
+        "default": 0,
+        "min": 0,
+        "max": 2
+      },
+      {
+        "name": "thickness",
+        "default": 3.9,
+        "min": 0,
+        "max": 25
+      },
+      {
+        "name": "softness",
+        "default": 0.25,
+        "min": 0,
+        "max": 1
+      },
+      {
+        "name": "blurRadius",
+        "default": 3,
+        "min": 0,
+        "max": 8
+      },
+      {
+        "name": "edgeWidth",
+        "default": 0.25,
+        "min": 0.01,
+        "max": 0.5
+      },
+      {
+        "name": "edgeBlurOffset",
+        "default": 0.6,
+        "min": 0,
+        "max": 1
+      },
+      {
+        "name": "falloffLead",
+        "default": 47,
+        "min": 0,
+        "max": 360
+      },
+      {
+        "name": "falloffTrail",
+        "default": 360,
+        "min": 0,
+        "max": 1080
+      },
+      {
+        "name": "radialMod",
+        "default": 1,
+        "min": 1,
+        "max": 4
+      },
+      {
+        "name": "speed",
+        "default": 0.25,
+        "min": 0,
+        "max": 3
+      },
+      {
+        "name": "firstSpeed",
+        "default": 1,
+        "min": 0.05,
+        "max": 3
+      },
+      {
+        "name": "traceOpacity",
+        "default": 0.35,
+        "min": 0,
+        "max": 1
+      },
+      {
+        "name": "loopDelay",
+        "default": 0,
+        "min": -2,
+        "max": 2
+      },
+      {
+        "name": "easeIn",
+        "default": 0.336957,
+        "min": 0,
+        "max": 1
+      },
+      {
+        "name": "easeInPower",
+        "default": 3.77174,
+        "min": 1,
+        "max": 6
+      },
+      {
+        "name": "easeOut",
+        "default": 0.4,
+        "min": 0,
+        "max": 1
+      },
+      {
+        "name": "easeOutPower",
+        "default": 4.1,
+        "min": 1,
+        "max": 6
+      },
+      {
+        "name": "baseOpacity",
+        "default": 1.5,
+        "min": 0,
+        "max": 2
+      },
+      {
+        "name": "opacity",
+        "default": 0.9,
+        "min": 0,
+        "max": 1
+      },
+      {
+        "name": "glowRadius",
+        "default": 5,
+        "min": 0,
+        "max": 60
+      },
+      {
+        "name": "glowStrength",
+        "default": 1,
+        "min": 0,
+        "max": 2
+      }
+    ]
+  }
+}

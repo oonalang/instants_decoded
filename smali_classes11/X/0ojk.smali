@@ -1,0 +1,17 @@
+.class public interface abstract LX/0ojk;
+.super Ljava/lang/Object;
+.source ""
+
+# interfaces
+.implements LX/06ik;
+
+
+# virtual methods
+.method public abstract CNv()Ljava/lang/String;
+.end method
+
+.method public abstract Cge()LX/0ocf;
+.end method
+
+.method public abstract DN1()Ljava/lang/String;
+.end method

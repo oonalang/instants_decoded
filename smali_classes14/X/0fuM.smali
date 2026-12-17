@@ -1,0 +1,369 @@
+.class public final LX/0fuM;
+.super Ljava/lang/Object;
+.source ""
+
+# interfaces
+.implements Ljava/lang/Runnable;
+
+
+# instance fields
+.field public final synthetic A00:Lcom/aiplatform/processors/stickeranything/ig/VideoStickerAnythingProcessor;
+
+.field public final synthetic A01:Ljava/util/List;
+
+.field public final synthetic A02:Z
+
+
+# direct methods
+.method public constructor <init>(Lcom/aiplatform/processors/stickeranything/ig/VideoStickerAnythingProcessor;Ljava/util/List;Z)V
+    .locals 0
+
+    iput-object p1, p0, LX/0fuM;->A00:Lcom/aiplatform/processors/stickeranything/ig/VideoStickerAnythingProcessor;
+
+    iput-object p2, p0, LX/0fuM;->A01:Ljava/util/List;
+
+    iput-boolean p3, p0, LX/0fuM;->A02:Z
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final run()V
+    .locals 19
+
+    const-string v5, "points"
+
+    const-string v3, "upload_id"
+
+    move-object/from16 v8, p0
+
+    iget-object v4, v8, LX/0fuM;->A00:Lcom/aiplatform/processors/stickeranything/ig/VideoStickerAnythingProcessor;
+
+    iget-object v0, v4, Lcom/aiplatform/processors/stickeranything/ig/VideoStickerAnythingProcessor;->A0G:LX/00WW;
+
+    if-eqz v0, :cond_5
+
+    iget-object v0, v0, LX/00WW;->A5C:Ljava/lang/String;
+
+    move-object/from16 v18, v0
+
+    new-instance v7, Landroid/net/Uri$Builder;
+
+    invoke-direct {v7}, Landroid/net/Uri$Builder;-><init>()V
+
+    const-string v0, "https"
+
+    invoke-virtual {v7, v0}, Landroid/net/Uri$Builder;->scheme(Ljava/lang/String;)Landroid/net/Uri$Builder;
+
+    move-result-object v1
+
+    iget-object v0, v4, Lcom/aiplatform/processors/stickeranything/ig/VideoStickerAnythingProcessor;->A0C:LX/0UKb;
+
+    if-eqz v0, :cond_4
+
+    iget-object v0, v0, LX/0UKb;->A0B:Ljava/lang/String;
+
+    invoke-virtual {v1, v0}, Landroid/net/Uri$Builder;->encodedAuthority(Ljava/lang/String;)Landroid/net/Uri$Builder;
+
+    move-result-object v1
+
+    const-string v0, "api/v1/media/upload_edit/"
+
+    invoke-virtual {v1, v0}, Landroid/net/Uri$Builder;->path(Ljava/lang/String;)Landroid/net/Uri$Builder;
+
+    const/4 v13, 0x0
+
+    :try_start_0
+    invoke-static {}, LX/0061;->A1J()Lorg/json/JSONObject;
+
+    move-result-object v6
+
+    iget-object v1, v8, LX/0fuM;->A01:Ljava/util/List;
+
+    invoke-interface {v1}, Ljava/util/List;->isEmpty()Z
+
+    move-result v0
+    :try_end_0
+    .catch Lorg/json/JSONException; {:try_start_0 .. :try_end_0} :catch_0
+
+    const-string v10, "input_type"
+
+    const-string v11, "y"
+
+    const-string v2, "x"
+
+    const/4 v12, 0x3
+
+    if-nez v0, :cond_2
+
+    :try_start_1
+    invoke-static {}, LX/0005;->A0t()Ljava/util/ArrayList;
+
+    move-result-object v9
+
+    invoke-interface {v1}, Ljava/util/List;->iterator()Ljava/util/Iterator;
+
+    move-result-object v17
+
+    :goto_0
+    invoke-interface/range {v17 .. v17}, Ljava/util/Iterator;->hasNext()Z
+
+    move-result v0
+
+    if-eqz v0, :cond_1
+
+    invoke-interface/range {v17 .. v17}, Ljava/util/Iterator;->next()Ljava/lang/Object;
+
+    move-result-object v1
+
+    check-cast v1, LX/0BiJ;
+
+    const/16 v16, 0x1
+
+    iget-object v0, v1, LX/0BiJ;->A01:[F
+
+    aget v12, v0, v13
+
+    const v15, 0x3f7ff972    # 0.9999f
+
+    invoke-static {v12, v15}, Ljava/lang/Math;->min(FF)F
+
+    move-result v14
+
+    const v12, 0x38d1b717    # 1.0E-4f
+
+    invoke-static {v14, v12}, Ljava/lang/Math;->max(FF)F
+
+    move-result v14
+
+    invoke-static {v2, v14}, LX/0633;->A0z(Ljava/lang/Object;F)LX/0pge;
+
+    move-result-object v14
+
+    aget v0, v0, v16
+
+    invoke-static {v0, v15}, Ljava/lang/Math;->min(FF)F
+
+    move-result v0
+
+    invoke-static {v0, v12}, Ljava/lang/Math;->max(FF)F
+
+    move-result v0
+
+    invoke-static {v11, v0}, LX/0633;->A0z(Ljava/lang/Object;F)LX/0pge;
+
+    move-result-object v12
+
+    iget-object v0, v1, LX/0BiJ;->A00:Ljava/lang/Integer;
+
+    invoke-virtual {v0}, Ljava/lang/Number;->intValue()I
+
+    move-result v1
+
+    const/4 v0, 0x2
+
+    if-eq v1, v0, :cond_0
+
+    const/4 v0, 0x3
+
+    if-eq v1, v0, :cond_0
+
+    const/4 v0, 0x0
+
+    :cond_0
+    int-to-double v0, v0
+
+    invoke-static {v0, v1}, Ljava/lang/Double;->valueOf(D)Ljava/lang/Double;
+
+    move-result-object v0
+
+    invoke-static {v10, v0, v14, v12}, LX/0029;->A1a(Ljava/lang/Object;Ljava/lang/Object;LX/0pge;LX/0pge;)[LX/0pge;
+
+    move-result-object v0
+
+    invoke-static {v0}, LX/0RuH;->A0K([LX/0pge;)Ljava/util/Map;
+
+    move-result-object v0
+
+    invoke-virtual {v9, v0}, Ljava/util/AbstractCollection;->add(Ljava/lang/Object;)Z
+
+    goto :goto_0
+
+    :cond_1
+    new-array v0, v13, [Ljava/util/Map;
+
+    invoke-virtual {v9, v0}, Ljava/util/AbstractCollection;->toArray([Ljava/lang/Object;)[Ljava/lang/Object;
+
+    move-result-object v0
+
+    new-instance v2, Lorg/json/JSONArray;
+
+    invoke-direct {v2, v0}, Lorg/json/JSONArray;-><init>(Ljava/lang/Object;)V
+
+    goto :goto_1
+
+    :cond_2
+    const/4 v14, 0x2
+
+    iget-object v1, v4, Lcom/aiplatform/processors/stickeranything/ig/VideoStickerAnythingProcessor;->A04:Landroid/graphics/RectF;
+
+    iget v0, v1, Landroid/graphics/RectF;->left:F
+
+    invoke-static {v2, v0}, LX/0633;->A0z(Ljava/lang/Object;F)LX/0pge;
+
+    move-result-object v13
+
+    iget v0, v1, Landroid/graphics/RectF;->top:F
+
+    invoke-static {v11, v0}, LX/0633;->A0z(Ljava/lang/Object;F)LX/0pge;
+
+    move-result-object v9
+
+    invoke-static {v10, v14}, LX/0029;->A0o(Ljava/lang/Object;I)LX/0pge;
+
+    move-result-object v0
+
+    filled-new-array {v13, v9, v0}, [LX/0pge;
+
+    move-result-object v0
+
+    invoke-static {v0}, LX/0RuH;->A0K([LX/0pge;)Ljava/util/Map;
+
+    move-result-object v9
+
+    iget v0, v1, Landroid/graphics/RectF;->right:F
+
+    invoke-static {v2, v0}, LX/0633;->A0z(Ljava/lang/Object;F)LX/0pge;
+
+    move-result-object v2
+
+    iget v0, v1, Landroid/graphics/RectF;->bottom:F
+
+    invoke-static {v11, v0}, LX/0633;->A0z(Ljava/lang/Object;F)LX/0pge;
+
+    move-result-object v1
+
+    invoke-static {v10, v12}, LX/0029;->A0o(Ljava/lang/Object;I)LX/0pge;
+
+    move-result-object v0
+
+    filled-new-array {v2, v1, v0}, [LX/0pge;
+
+    move-result-object v0
+
+    invoke-static {v0}, LX/0RuH;->A0K([LX/0pge;)Ljava/util/Map;
+
+    move-result-object v0
+
+    filled-new-array {v9, v0}, [Ljava/util/Map;
+
+    move-result-object v0
+
+    new-instance v2, Lorg/json/JSONArray;
+
+    invoke-direct {v2, v0}, Lorg/json/JSONArray;-><init>(Ljava/lang/Object;)V
+
+    :goto_1
+    invoke-static/range {v18 .. v18}, Ljava/lang/Long;->parseLong(Ljava/lang/String;)J
+
+    move-result-wide v0
+
+    invoke-virtual {v6, v3, v0, v1}, Lorg/json/JSONObject;->put(Ljava/lang/String;J)Lorg/json/JSONObject;
+
+    invoke-virtual {v6, v5, v2}, Lorg/json/JSONObject;->put(Ljava/lang/String;Ljava/lang/Object;)Lorg/json/JSONObject;
+
+    iget-boolean v1, v8, LX/0fuM;->A02:Z
+
+    if-eqz v1, :cond_3
+
+    const-string v0, "sticker_anything_audio_enabled"
+
+    invoke-virtual {v6, v0, v1}, Lorg/json/JSONObject;->put(Ljava/lang/String;Z)Lorg/json/JSONObject;
+
+    :cond_3
+    invoke-static {v7}, LX/0678;->A0l(Landroid/net/Uri$Builder;)Ljava/net/URI;
+
+    move-result-object v1
+
+    sget-object v0, LX/0O1E;->A08:LX/0O1E;
+
+    invoke-virtual {v4, v0}, Lcom/aiplatform/processors/stickeranything/ig/VideoStickerAnythingProcessor;->FEB(LX/0O1E;)V
+
+    invoke-virtual {v4, v1, v6}, Lcom/aiplatform/processors/stickeranything/ig/VideoStickerAnythingProcessor;->Aow(Ljava/net/URI;Lorg/json/JSONObject;)V
+
+    invoke-virtual {v2}, Ljava/lang/Object;->toString()Ljava/lang/String;
+
+    move-result-object v0
+
+    invoke-static {v5, v0}, LX/0005;->A0x(Ljava/lang/Object;Ljava/lang/Object;)LX/0pge;
+
+    move-result-object v1
+
+    move-object/from16 v0, v18
+
+    invoke-static {v3, v0, v1}, LX/00I2;->A1Z(Ljava/lang/Object;Ljava/lang/Object;LX/0pge;)[LX/0pge;
+
+    move-result-object v0
+
+    invoke-static {v0}, LX/0RuH;->A0K([LX/0pge;)Ljava/util/Map;
+
+    move-result-object v0
+
+    invoke-static {v0}, Lcom/aiplatform/processors/stickeranything/ig/VideoStickerAnythingProcessor;->A02(Ljava/util/Map;)V
+
+    return-void
+    :try_end_1
+    .catch Lorg/json/JSONException; {:try_start_1 .. :try_end_1} :catch_0
+
+    :catch_0
+    move-exception v3
+
+    const-string v1, "error"
+
+    invoke-virtual {v3}, Ljava/lang/Object;->toString()Ljava/lang/String;
+
+    move-result-object v0
+
+    invoke-static {v1, v0}, LX/0005;->A0x(Ljava/lang/Object;Ljava/lang/Object;)LX/0pge;
+
+    move-result-object v2
+
+    const-string v1, "error_message"
+
+    const-string v0, "[IGSegmentAnythingGenerateBoundingBoxPoints] Failed to convert points JSON to string."
+
+    invoke-static {v1, v0, v2}, LX/0032;->A0z(Ljava/lang/Object;Ljava/lang/Object;LX/0pge;)Ljava/util/Map;
+
+    move-result-object v0
+
+    invoke-static {v0}, Lcom/aiplatform/processors/stickeranything/ig/VideoStickerAnythingProcessor;->A02(Ljava/util/Map;)V
+
+    sget-object v1, LX/0O1E;->A08:LX/0O1E;
+
+    const-string v0, "Edit request failed "
+
+    invoke-static {v0, v3}, LX/0032;->A0v(Ljava/lang/String;Ljava/lang/Object;)Ljava/lang/String;
+
+    move-result-object v0
+
+    invoke-virtual {v4, v1, v0}, Lcom/aiplatform/processors/stickeranything/ig/VideoStickerAnythingProcessor;->FEC(LX/0O1E;Ljava/lang/String;)V
+
+    return-void
+
+    :cond_4
+    const-string v0, "igUploaderConfig"
+
+    invoke-static {v0}, LX/0996;->A0t(Ljava/lang/String;)V
+
+    invoke-static {}, LX/0002;->createAndThrow()LX/0002;
+
+    move-result-object v0
+
+    throw v0
+
+    :cond_5
+    return-void
+.end method

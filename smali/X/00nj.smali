@@ -1,0 +1,261 @@
+.class public final LX/00nj;
+.super Ljava/lang/Object;
+.source ""
+
+# interfaces
+.implements LX/000W;
+
+
+# static fields
+.field public static final A08:LX/00nj;
+
+
+# instance fields
+.field public A00:I
+
+.field public A01:I
+
+.field public A02:Landroid/os/Handler;
+
+.field public A03:Z
+
+.field public A04:Z
+
+.field public final A05:LX/00mk;
+
+.field public final A06:LX/00nh;
+
+.field public final A07:Ljava/lang/Runnable;
+
+
+# direct methods
+.method public static constructor <clinit>()V
+    .locals 1
+
+    .line 0
+    new-instance v0, LX/00nj;
+
+    .line 1
+    .line 2
+    invoke-direct {v0}, LX/00nj;-><init>()V
+
+    .line 3
+    .line 4
+    .line 5
+    sput-object v0, LX/00nj;->A08:LX/00nj;
+
+    .line 6
+    .line 7
+    return-void
+.end method
+
+.method public constructor <init>()V
+    .locals 2
+
+    .line 0
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    .line 1
+    .line 2
+    .line 3
+    const/4 v1, 0x1
+
+    .line 4
+    iput-boolean v1, p0, LX/00nj;->A03:Z
+
+    .line 5
+    .line 6
+    iput-boolean v1, p0, LX/00nj;->A04:Z
+
+    .line 7
+    .line 8
+    new-instance v0, LX/00mk;
+
+    .line 9
+    .line 10
+    invoke-direct {v0, p0, v1}, LX/00mk;-><init>(LX/000W;Z)V
+
+    .line 11
+    .line 12
+    .line 13
+    iput-object v0, p0, LX/00nj;->A05:LX/00mk;
+
+    .line 14
+    .line 15
+    new-instance v0, LX/00ne;
+
+    .line 16
+    .line 17
+    invoke-direct {v0, p0}, LX/00ne;-><init>(LX/00nj;)V
+
+    .line 18
+    .line 19
+    .line 20
+    iput-object v0, p0, LX/00nj;->A07:Ljava/lang/Runnable;
+
+    .line 21
+    .line 22
+    new-instance v0, LX/00ni;
+
+    .line 23
+    .line 24
+    invoke-direct {v0, p0}, LX/00ni;-><init>(LX/00nj;)V
+
+    .line 25
+    .line 26
+    .line 27
+    iput-object v0, p0, LX/00nj;->A06:LX/00nh;
+
+    .line 28
+    .line 29
+    return-void
+.end method
+
+
+# virtual methods
+.method public final A00()V
+    .locals 2
+    .annotation build Ldalvik/annotation/optimization/NeverInline;
+    .end annotation
+
+    .line 0
+    iget v0, p0, LX/00nj;->A00:I
+
+    .line 1
+    .line 2
+    const/4 v1, 0x1
+
+    .line 3
+    add-int/lit8 v0, v0, 0x1
+
+    .line 4
+    .line 5
+    iput v0, p0, LX/00nj;->A00:I
+
+    .line 6
+    .line 7
+    if-ne v0, v1, :cond_0
+
+    .line 8
+    .line 9
+    iget-boolean v0, p0, LX/00nj;->A03:Z
+
+    .line 10
+    .line 11
+    if-eqz v0, :cond_1
+
+    .line 12
+    .line 13
+    iget-object v1, p0, LX/00nj;->A05:LX/00mk;
+
+    .line 14
+    .line 15
+    sget-object v0, LX/00lz;->ON_RESUME:LX/00lz;
+
+    .line 16
+    .line 17
+    invoke-virtual {v1, v0}, LX/00mk;->A07(LX/00lz;)V
+
+    .line 18
+    .line 19
+    .line 20
+    const/4 v0, 0x0
+
+    .line 21
+    iput-boolean v0, p0, LX/00nj;->A03:Z
+
+    .line 22
+    .line 23
+    :cond_0
+    return-void
+
+    .line 24
+    :cond_1
+    iget-object v1, p0, LX/00nj;->A02:Landroid/os/Handler;
+
+    .line 25
+    .line 26
+    invoke-static {v1}, LX/0996;->A0l(Ljava/lang/Object;)V
+
+    .line 27
+    .line 28
+    .line 29
+    iget-object v0, p0, LX/00nj;->A07:Ljava/lang/Runnable;
+
+    .line 30
+    .line 31
+    invoke-virtual {v1, v0}, Landroid/os/Handler;->removeCallbacks(Ljava/lang/Runnable;)V
+
+    .line 32
+    .line 33
+    .line 34
+    return-void
+.end method
+
+.method public final A01()V
+    .locals 2
+    .annotation build Ldalvik/annotation/optimization/NeverInline;
+    .end annotation
+
+    .line 0
+    iget v0, p0, LX/00nj;->A01:I
+
+    .line 1
+    .line 2
+    const/4 v1, 0x1
+
+    .line 3
+    add-int/lit8 v0, v0, 0x1
+
+    .line 4
+    .line 5
+    iput v0, p0, LX/00nj;->A01:I
+
+    .line 6
+    .line 7
+    if-ne v0, v1, :cond_0
+
+    .line 8
+    .line 9
+    iget-boolean v0, p0, LX/00nj;->A04:Z
+
+    .line 10
+    .line 11
+    if-eqz v0, :cond_0
+
+    .line 12
+    .line 13
+    iget-object v1, p0, LX/00nj;->A05:LX/00mk;
+
+    .line 14
+    .line 15
+    sget-object v0, LX/00lz;->ON_START:LX/00lz;
+
+    .line 16
+    .line 17
+    invoke-virtual {v1, v0}, LX/00mk;->A07(LX/00lz;)V
+
+    .line 18
+    .line 19
+    .line 20
+    const/4 v0, 0x0
+
+    .line 21
+    iput-boolean v0, p0, LX/00nj;->A04:Z
+
+    .line 22
+    .line 23
+    :cond_0
+    return-void
+.end method
+
+.method public final CEt()LX/00ma;
+    .locals 1
+
+    .line 0
+    iget-object v0, p0, LX/00nj;->A05:LX/00mk;
+
+    .line 1
+    .line 2
+    return-object v0
+.end method

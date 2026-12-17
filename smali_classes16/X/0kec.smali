@@ -1,0 +1,224 @@
+.class public final LX/0kec;
+.super Ljava/lang/Object;
+.source ""
+
+
+# direct methods
+.method public constructor <init>()V
+    .locals 0
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    return-void
+.end method
+
+.method public static final A00(LX/0Y2j;)LX/0Y1O;
+    .locals 2
+
+    if-eqz p0, :cond_0
+
+    sget-object v1, LX/0kua;->A0T:Ljava/util/Map;
+
+    invoke-virtual {p0}, Ljava/lang/Enum;->name()Ljava/lang/String;
+
+    move-result-object v0
+
+    invoke-interface {v1, v0}, Ljava/util/Map;->get(Ljava/lang/Object;)Ljava/lang/Object;
+
+    move-result-object v0
+
+    check-cast v0, LX/0Y1O;
+
+    return-object v0
+
+    :cond_0
+    const/4 v0, 0x0
+
+    return-object v0
+.end method
+
+.method public static final A01(Lcom/instagram/common/session/UserSession;)LX/0kua;
+    .locals 2
+
+    invoke-static {p0}, LX/0996;->A0j(Ljava/lang/Object;)V
+
+    const/16 v0, 0xa
+
+    new-instance v1, LX/0ogW;
+
+    invoke-direct {v1, p0, v0}, LX/0ogW;-><init>(Ljava/lang/Object;I)V
+
+    const-class v0, LX/0kua;
+
+    invoke-virtual {p0, v0, v1}, LX/08fd;->A0A(Ljava/lang/Class;Lkotlin/jvm/functions/Function0;)Ljava/lang/Object;
+
+    move-result-object v0
+
+    check-cast v0, LX/0kua;
+
+    return-object v0
+.end method
+
+.method public static final A02()V
+    .locals 4
+
+    sget-boolean v0, LX/0kua;->A0O:Z
+
+    if-nez v0, :cond_0
+
+    const/4 v0, 0x1
+
+    sput-boolean v0, LX/0kua;->A0O:Z
+
+    sget-object v3, LX/01mw;->A01:LX/01mw;
+
+    const/16 v0, 0x47
+
+    new-instance v2, LX/0wbx;
+
+    invoke-direct {v2, v0}, LX/0wbx;-><init>(I)V
+
+    const/16 v0, 0xbb
+
+    new-instance v1, LX/0sNA;
+
+    invoke-direct {v1, v0}, LX/0sNA;-><init>(I)V
+
+    sget-object v0, LX/0kua;->A0S:Ljava/lang/Object;
+
+    invoke-virtual {v3, v0, v2, v1}, LX/01mw;->A03(Ljava/lang/Object;Lkotlin/jvm/functions/Function0;Lkotlin/jvm/functions/Function0;)V
+
+    :cond_0
+    return-void
+.end method
+
+
+# virtual methods
+.method public final A03(Lcom/instagram/common/session/UserSession;Ljava/lang/String;)LX/0N41;
+    .locals 5
+
+    if-eqz p2, :cond_0
+
+    const/16 v0, 0xa
+
+    new-instance v1, LX/0lAF;
+
+    invoke-direct {v1, p1, v0}, LX/0lAF;-><init>(Ljava/lang/Object;I)V
+
+    const-class v0, LX/0MLD;
+
+    invoke-virtual {p1, v0, v1}, LX/08fd;->A0A(Ljava/lang/Class;Lkotlin/jvm/functions/Function0;)Ljava/lang/Object;
+
+    move-result-object v1
+
+    check-cast v1, LX/0MLD;
+
+    if-eqz v1, :cond_1
+
+    iget-object v0, v1, LX/0MLD;->A01:Ljava/lang/Boolean;
+
+    if-eqz v0, :cond_1
+
+    invoke-virtual {v0}, Ljava/lang/Boolean;->booleanValue()Z
+
+    move-result v0
+
+    if-nez v0, :cond_3
+
+    :cond_0
+    sget-object v3, LX/0kua;->A0Q:LX/0N41;
+
+    return-object v3
+
+    :cond_1
+    invoke-static {p1}, LX/0VZl;->A01(Lcom/instagram/common/session/UserSession;)Z
+
+    move-result v0
+
+    if-nez v0, :cond_2
+
+    invoke-static {p1}, LX/0MuZ;->A00(Lcom/instagram/common/session/UserSession;)Z
+
+    move-result v0
+
+    if-nez v0, :cond_2
+
+    sget-object v0, LX/0Rto;->A00:LX/0Rto;
+
+    invoke-virtual {v0, p1}, LX/0Rto;->A07(Lcom/instagram/common/session/UserSession;)Z
+
+    move-result v0
+
+    if-eqz v0, :cond_0
+
+    :cond_2
+    if-eqz v1, :cond_4
+
+    :cond_3
+    iget-object v0, v1, LX/0MLD;->A02:LX/14dz;
+
+    invoke-interface {v0}, LX/14dz;->getValue()Ljava/lang/Object;
+
+    move-result-object v4
+
+    check-cast v4, LX/0kua;
+
+    if-nez v4, :cond_5
+
+    :cond_4
+    invoke-static {p1}, LX/0kec;->A01(Lcom/instagram/common/session/UserSession;)LX/0kua;
+
+    move-result-object v4
+
+    :cond_5
+    sget-boolean v0, LX/0kua;->A0Z:Z
+
+    invoke-static {p2, p2}, LX/0982;->A0q(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object v3
+
+    sget-object v0, LX/0XpG;->A02:LX/0XpG;
+
+    invoke-static {v0, v4, v3}, LX/0kua;->A00(LX/0XpG;LX/0kua;Ljava/lang/String;)LX/0Y2j;
+
+    move-result-object v2
+
+    sget-object v0, LX/0XpG;->A04:LX/0XpG;
+
+    invoke-static {v0, v4, v3}, LX/0kua;->A00(LX/0XpG;LX/0kua;Ljava/lang/String;)LX/0Y2j;
+
+    move-result-object v1
+
+    sget-object v0, LX/0XpG;->A03:LX/0XpG;
+
+    invoke-static {v0, v4, v3}, LX/0kua;->A00(LX/0XpG;LX/0kua;Ljava/lang/String;)LX/0Y2j;
+
+    move-result-object v0
+
+    if-nez v2, :cond_6
+
+    if-nez v1, :cond_6
+
+    if-nez v0, :cond_6
+
+    const/4 v3, 0x0
+
+    return-object v3
+
+    :cond_6
+    new-instance v3, LX/0N41;
+
+    invoke-direct {v3}, Ljava/lang/Object;-><init>()V
+
+    iput-object v2, v3, LX/0N41;->A00:LX/0Y2j;
+
+    iput-object v1, v3, LX/0N41;->A02:LX/0Y2j;
+
+    iput-object v0, v3, LX/0N41;->A01:LX/0Y2j;
+
+    const/4 v0, 0x0
+
+    sput v0, Lredex/$StoreFenceHelper;->DUMMY_VOLATILE:I
+
+    return-object v3
+.end method

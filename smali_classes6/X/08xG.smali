@@ -1,0 +1,72 @@
+.class public abstract LX/08xG;
+.super Ljava/lang/Object;
+.source ""
+
+
+# direct methods
+.method public static final A00(LX/0GhX;)V
+    .locals 3
+
+    invoke-virtual {p0}, LX/0GhX;->A0D()Ljava/lang/String;
+
+    move-result-object v2
+
+    invoke-virtual {v2}, Ljava/lang/String;->hashCode()I
+
+    move-result v1
+
+    const v0, -0x21c20e2
+
+    if-eq v1, v0, :cond_2
+
+    const v0, 0x17a7e5ee
+
+    if-eq v1, v0, :cond_1
+
+    const v0, 0x2779d2fc
+
+    if-eq v1, v0, :cond_0
+
+    const v0, 0x4db31092    # 3.7552595E8f
+
+    if-ne v1, v0, :cond_3
+
+    const-string v0, "leave_thread"
+
+    :goto_0
+    invoke-virtual {v2, v0}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+
+    move-result v0
+
+    if-eqz v0, :cond_3
+
+    return-void
+
+    :cond_0
+    const-string v0, "end_group_chat"
+
+    goto :goto_0
+
+    :cond_1
+    const-string v0, "end_thread"
+
+    goto :goto_0
+
+    :cond_2
+    const-string v0, "delete_thread"
+
+    goto :goto_0
+
+    :cond_3
+    invoke-virtual {p0}, LX/0GhX;->A0D()Ljava/lang/String;
+
+    move-result-object v1
+
+    const-string v0, "Invalid mutation type: "
+
+    invoke-static {v0, v1}, LX/011V;->A0T(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/IllegalStateException;
+
+    move-result-object v0
+
+    throw v0
+.end method

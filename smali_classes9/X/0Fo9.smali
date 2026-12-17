@@ -1,0 +1,17 @@
+.class public final LX/0Fo9;
+.super LX/0bb7;
+.source ""
+
+
+# instance fields
+.field public A00:Lcom/instagram/common/session/UserSession;
+
+.field public A01:LX/0UNw;
+
+.field public A02:Ljava/lang/String;
+
+.field public A03:LX/17zb;
+
+.field public A04:LX/07qf;
+
+.field public A05:LX/07qh;

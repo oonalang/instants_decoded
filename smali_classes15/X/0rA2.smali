@@ -1,0 +1,49 @@
+.class public final LX/0rA2;
+.super Ljava/lang/Object;
+.source ""
+
+# interfaces
+.implements Ljava/lang/Runnable;
+
+
+# instance fields
+.field public final synthetic A00:I
+
+.field public final synthetic A01:LX/1Bzl;
+
+
+# direct methods
+.method public constructor <init>(LX/1Bzl;I)V
+    .locals 0
+
+    iput p2, p0, LX/0rA2;->A00:I
+
+    iput-object p1, p0, LX/0rA2;->A01:LX/1Bzl;
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final run()V
+    .locals 3
+
+    iget v2, p0, LX/0rA2;->A00:I
+
+    iget-object v1, p0, LX/0rA2;->A01:LX/1Bzl;
+
+    const/4 v0, -0x1
+
+    if-ne v2, v0, :cond_0
+
+    invoke-interface {v1}, LX/1Bzl;->onFailure()V
+
+    return-void
+
+    :cond_0
+    invoke-interface {v1}, LX/1Bzl;->onSuccess()V
+
+    return-void
+.end method

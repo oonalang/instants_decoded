@@ -1,0 +1,122 @@
+.class public abstract synthetic LX/02Aj;
+.super Ljava/lang/Object;
+.source ""
+
+
+# direct methods
+.method public static A00(LX/04cq;I)Ljava/lang/Object;
+    .locals 0
+
+    sparse-switch p1, :sswitch_data_0
+
+    invoke-static {p1}, LX/0005;->A0J(I)Ljava/lang/IllegalArgumentException;
+
+    move-result-object p0
+
+    throw p0
+
+    :sswitch_0
+    invoke-interface {p0}, LX/04cq;->DDj()LX/03xE;
+
+    move-result-object p0
+
+    return-object p0
+
+    :sswitch_1
+    invoke-interface {p0}, LX/04cq;->B4W()Ljava/lang/String;
+
+    move-result-object p0
+
+    return-object p0
+
+    :sswitch_2
+    invoke-interface {p0}, LX/04cq;->getId()Ljava/lang/String;
+
+    move-result-object p0
+
+    return-object p0
+
+    :sswitch_3
+    invoke-interface {p0}, LX/04cq;->BBk()LX/00CV;
+
+    move-result-object p0
+
+    return-object p0
+
+    :sswitch_4
+    invoke-interface {p0}, LX/04cq;->BBw()Ljava/lang/String;
+
+    move-result-object p0
+
+    return-object p0
+
+    nop
+
+    :sswitch_data_0
+    .sparse-switch
+        -0x79162294 -> :sswitch_0
+        -0x541b4807 -> :sswitch_1
+        0xd1b -> :sswitch_2
+        0x180531c -> :sswitch_3
+        0x24a94e6e -> :sswitch_4
+    .end sparse-switch
+.end method
+
+.method public static A01(LX/04cq;)Ljava/util/Map;
+    .locals 3
+
+    invoke-static {}, LX/0005;->A0w()Ljava/util/LinkedHashMap;
+
+    move-result-object v2
+
+    const-string v1, "app_id"
+
+    invoke-interface {p0}, LX/04cq;->B4W()Ljava/lang/String;
+
+    move-result-object v0
+
+    invoke-static {v1, v0, v2}, LX/0Yc9;->A0B(Ljava/lang/Object;Ljava/lang/Object;Ljava/util/Map;)V
+
+    invoke-interface {p0}, LX/04cq;->BBk()LX/00CV;
+
+    move-result-object v0
+
+    if-eqz v0, :cond_0
+
+    const-string v1, "bloks_data"
+
+    invoke-static {v0}, LX/0SBt;->A00(LX/00CV;)Lcom/facebook/pando/TreeUpdaterJNI;
+
+    move-result-object v0
+
+    invoke-virtual {v2, v1, v0}, Ljava/util/AbstractMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+
+    :cond_0
+    const-string v1, "bloks_sticker_type"
+
+    invoke-interface {p0}, LX/04cq;->BBw()Ljava/lang/String;
+
+    move-result-object v0
+
+    invoke-static {v1, v0, v2}, LX/0Yc9;->A0B(Ljava/lang/Object;Ljava/lang/Object;Ljava/util/Map;)V
+
+    const-string v1, "id"
+
+    invoke-interface {p0}, LX/04cq;->getId()Ljava/lang/String;
+
+    move-result-object v0
+
+    invoke-static {v1, v0, v2}, LX/0Yc9;->A0B(Ljava/lang/Object;Ljava/lang/Object;Ljava/util/Map;)V
+
+    invoke-interface {p0}, LX/04cq;->DDj()LX/03xE;
+
+    move-result-object v1
+
+    const-string v0, "sticker_data"
+
+    invoke-static {v1, v0, v2}, LX/000V;->A0w(LX/06cr;Ljava/lang/Object;Ljava/util/Map;)Ljava/util/Map;
+
+    move-result-object v0
+
+    return-object v0
+.end method

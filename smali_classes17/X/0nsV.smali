@@ -1,0 +1,187 @@
+.class public final LX/0nsV;
+.super Ljava/lang/Object;
+.source ""
+
+# interfaces
+.implements LX/12xi;
+
+
+# instance fields
+.field public final $t:I
+
+.field public final A00:Ljava/lang/Object;
+
+
+# direct methods
+.method public constructor <init>(LX/12xi;I)V
+    .locals 0
+
+    iput p2, p0, LX/0nsV;->$t:I
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    iput-object p1, p0, LX/0nsV;->A00:Ljava/lang/Object;
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final Beb()J
+    .locals 2
+
+    iget-object v0, p0, LX/0nsV;->A00:Ljava/lang/Object;
+
+    check-cast v0, LX/12xi;
+
+    invoke-interface {v0}, LX/12xi;->Beb()J
+
+    move-result-wide v0
+
+    return-wide v0
+.end method
+
+.method public final Bec()J
+    .locals 2
+
+    iget-object v0, p0, LX/0nsV;->A00:Ljava/lang/Object;
+
+    check-cast v0, LX/12xi;
+
+    invoke-interface {v0}, LX/12xi;->Bec()J
+
+    move-result-wide v0
+
+    return-wide v0
+.end method
+
+.method public final Bxf()F
+    .locals 1
+
+    iget-object v0, p0, LX/0nsV;->A00:Ljava/lang/Object;
+
+    check-cast v0, LX/12xi;
+
+    invoke-interface {v0}, LX/12xi;->Bxf()F
+
+    move-result v0
+
+    return v0
+.end method
+
+.method public final Bxg()F
+    .locals 1
+
+    iget-object v0, p0, LX/0nsV;->A00:Ljava/lang/Object;
+
+    check-cast v0, LX/12xi;
+
+    invoke-interface {v0}, LX/12xi;->Bxg()F
+
+    move-result v0
+
+    return v0
+.end method
+
+.method public final CIA()J
+    .locals 2
+
+    iget v1, p0, LX/0nsV;->$t:I
+
+    if-eqz v1, :cond_1
+
+    const/4 v0, 0x1
+
+    if-eq v1, v0, :cond_0
+
+    const/4 v0, 0x2
+
+    if-eq v1, v0, :cond_1
+
+    const-wide/16 v0, 0x0
+
+    return-wide v0
+
+    :cond_0
+    const-wide/16 v0, 0xfa
+
+    return-wide v0
+
+    :cond_1
+    iget-object v0, p0, LX/0nsV;->A00:Ljava/lang/Object;
+
+    check-cast v0, LX/12xi;
+
+    invoke-interface {v0}, LX/12xi;->CIA()J
+
+    move-result-wide v0
+
+    return-wide v0
+.end method
+
+.method public final CKL()F
+    .locals 1
+
+    iget-object v0, p0, LX/0nsV;->A00:Ljava/lang/Object;
+
+    check-cast v0, LX/12xi;
+
+    invoke-interface {v0}, LX/12xi;->CKL()F
+
+    move-result v0
+
+    return v0
+.end method
+
+.method public final CQ3()F
+    .locals 1
+
+    iget-object v0, p0, LX/0nsV;->A00:Ljava/lang/Object;
+
+    check-cast v0, LX/12xi;
+
+    invoke-interface {v0}, LX/12xi;->CQ3()F
+
+    move-result v0
+
+    return v0
+.end method
+
+.method public final CQ7()J
+    .locals 2
+
+    iget v1, p0, LX/0nsV;->$t:I
+
+    const/4 v0, 0x1
+
+    if-eq v1, v0, :cond_0
+
+    const-wide/16 v0, 0x0
+
+    return-wide v0
+
+    :cond_0
+    iget-object v0, p0, LX/0nsV;->A00:Ljava/lang/Object;
+
+    check-cast v0, LX/12xi;
+
+    invoke-interface {v0}, LX/12xi;->CQ7()J
+
+    move-result-wide v0
+
+    return-wide v0
+.end method
+
+.method public final DRR()F
+    .locals 1
+
+    iget-object v0, p0, LX/0nsV;->A00:Ljava/lang/Object;
+
+    check-cast v0, LX/12xi;
+
+    invoke-interface {v0}, LX/12xi;->DRR()F
+
+    move-result v0
+
+    return v0
+.end method

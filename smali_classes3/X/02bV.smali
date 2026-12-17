@@ -1,0 +1,106 @@
+.class public abstract synthetic LX/02bV;
+.super Ljava/lang/Object;
+.source ""
+
+
+# direct methods
+.method public static A00(LX/04cP;I)Ljava/lang/Object;
+    .locals 1
+
+    const v0, -0x3fb23a35
+
+    if-eq p1, v0, :cond_3
+
+    const v0, 0x1c56f
+
+    if-eq p1, v0, :cond_2
+
+    const v0, 0x368f3a
+
+    if-eq p1, v0, :cond_1
+
+    const v0, 0x5a0eb252
+
+    if-eq p1, v0, :cond_0
+
+    invoke-static {p1}, LX/0005;->A0J(I)Ljava/lang/IllegalArgumentException;
+
+    move-result-object v0
+
+    throw v0
+
+    :cond_0
+    invoke-interface {p0}, LX/04cP;->BAp()LX/04dN;
+
+    move-result-object v0
+
+    return-object v0
+
+    :cond_1
+    invoke-interface {p0}, LX/04cP;->DU3()LX/0YJg;
+
+    move-result-object v0
+
+    return-object v0
+
+    :cond_2
+    invoke-interface {p0}, LX/04cP;->getUrl()Ljava/lang/String;
+
+    move-result-object v0
+
+    return-object v0
+
+    :cond_3
+    invoke-interface {p0}, LX/04cP;->DKk()Ljava/lang/String;
+
+    move-result-object v0
+
+    return-object v0
+.end method
+
+.method public static A01(LX/04cP;)Ljava/util/Map;
+    .locals 3
+
+    invoke-static {}, LX/0005;->A0w()Ljava/util/LinkedHashMap;
+
+    move-result-object v2
+
+    invoke-interface {p0}, LX/04cP;->BAp()LX/04dN;
+
+    move-result-object v1
+
+    const-string v0, "behavior"
+
+    invoke-static {v1, v0, v2}, LX/0Yc9;->A08(LX/06cr;Ljava/lang/Object;Ljava/util/Map;)V
+
+    const-string v1, "terminal_module_id"
+
+    invoke-interface {p0}, LX/04cP;->DKk()Ljava/lang/String;
+
+    move-result-object v0
+
+    invoke-static {v1, v0, v2}, LX/0Yc9;->A0B(Ljava/lang/Object;Ljava/lang/Object;Ljava/util/Map;)V
+
+    invoke-interface {p0}, LX/04cP;->DU3()LX/0YJg;
+
+    move-result-object v1
+
+    if-eqz v1, :cond_0
+
+    const-string v0, "type"
+
+    invoke-static {v1, v0, v2}, LX/000V;->A1X(Ljava/lang/Object;Ljava/lang/Object;Ljava/util/AbstractMap;)V
+
+    :cond_0
+    const-string v1, "url"
+
+    invoke-interface {p0}, LX/04cP;->getUrl()Ljava/lang/String;
+
+    move-result-object v0
+
+    invoke-static {v1, v0, v2}, LX/000V;->A11(Ljava/lang/Object;Ljava/lang/Object;Ljava/util/Map;)Ljava/util/Map;
+
+    move-result-object v0
+
+    return-object v0
+.end method

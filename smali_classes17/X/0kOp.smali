@@ -1,0 +1,882 @@
+.class public final LX/0kOp;
+.super Ljava/lang/Object;
+.source ""
+
+
+# instance fields
+.field public A00:I
+
+.field public A01:LX/0cgH;
+
+.field public A02:LX/0bpT;
+
+.field public A03:Ljava/util/HashSet;
+
+.field public A04:Ljava/util/Map;
+
+.field public A05:Ljava/util/Map;
+
+.field public A06:Ljava/util/Map;
+
+.field public A07:Ljava/util/Map;
+
+.field public A08:Ljava/util/Set;
+
+.field public A09:Ljava/util/Set;
+
+.field public A0A:Lkotlin/jvm/functions/Function1;
+
+.field public A0B:Lkotlin/jvm/functions/Function1;
+
+.field public A0C:Z
+
+.field public A0D:Z
+
+.field public A0E:Z
+
+.field public A0F:Z
+
+.field public A0G:Z
+
+
+# direct methods
+.method public static final A00(LX/0kOp;)V
+    .locals 8
+
+    iget-boolean v0, p0, LX/0kOp;->A0F:Z
+
+    if-nez v0, :cond_5
+
+    iget-boolean v0, p0, LX/0kOp;->A0G:Z
+
+    if-nez v0, :cond_5
+
+    iget-object v0, p0, LX/0kOp;->A02:LX/0bpT;
+
+    if-nez v0, :cond_5
+
+    iget-object v0, p0, LX/0kOp;->A01:LX/0cgH;
+
+    iget-object v1, v0, LX/0cgH;->A01:Ljava/util/List;
+
+    iget v0, p0, LX/0kOp;->A00:I
+
+    invoke-static {v1, v0}, LX/0S06;->A1T(Ljava/util/List;I)Ljava/lang/Object;
+
+    move-result-object v2
+
+    check-cast v2, LX/0ifa;
+
+    if-eqz v2, :cond_4
+
+    iget-object v0, p0, LX/0kOp;->A04:Ljava/util/Map;
+
+    invoke-static {}, LX/0005;->A0w()Ljava/util/LinkedHashMap;
+
+    move-result-object v5
+
+    invoke-static {v0}, LX/0029;->A0j(Ljava/util/Map;)Ljava/util/Iterator;
+
+    move-result-object v4
+
+    :goto_0
+    invoke-interface {v4}, Ljava/util/Iterator;->hasNext()Z
+
+    move-result v0
+
+    if-eqz v0, :cond_0
+
+    invoke-static {v4}, LX/0017;->A1D(Ljava/util/Iterator;)Ljava/util/Map$Entry;
+
+    move-result-object v3
+
+    invoke-interface {v3}, Ljava/util/Map$Entry;->getKey()Ljava/lang/Object;
+
+    move-result-object v1
+
+    iget-object v0, v2, LX/0ifa;->A04:Ljava/util/Set;
+
+    invoke-static {v1, v5, v3, v0}, LX/00L4;->A0z(Ljava/lang/Object;Ljava/util/AbstractMap;Ljava/util/Map$Entry;Ljava/util/Set;)V
+
+    goto :goto_0
+
+    :cond_0
+    invoke-virtual {v5}, Ljava/util/AbstractMap;->isEmpty()Z
+
+    move-result v0
+
+    if-nez v0, :cond_2
+
+    iget-object v0, p0, LX/0kOp;->A06:Ljava/util/Map;
+
+    invoke-static {v0, v5}, LX/0996;->areEqual(Ljava/lang/Object;Ljava/lang/Object;)Z
+
+    move-result v0
+
+    if-nez v0, :cond_2
+
+    iget v7, p0, LX/0kOp;->A00:I
+
+    invoke-static {v5}, LX/0RuH;->A0G(Ljava/util/Map;)Ljava/util/Map;
+
+    move-result-object v6
+
+    iget-object v0, p0, LX/0kOp;->A07:Ljava/util/Map;
+
+    invoke-static {}, LX/0005;->A0w()Ljava/util/LinkedHashMap;
+
+    move-result-object v5
+
+    invoke-static {v0}, LX/0029;->A0j(Ljava/util/Map;)Ljava/util/Iterator;
+
+    move-result-object v4
+
+    :goto_1
+    invoke-interface {v4}, Ljava/util/Iterator;->hasNext()Z
+
+    move-result v0
+
+    if-eqz v0, :cond_1
+
+    invoke-static {v4}, LX/0017;->A1D(Ljava/util/Iterator;)Ljava/util/Map$Entry;
+
+    move-result-object v3
+
+    invoke-interface {v3}, Ljava/util/Map$Entry;->getKey()Ljava/lang/Object;
+
+    move-result-object v1
+
+    iget-object v0, v2, LX/0ifa;->A04:Ljava/util/Set;
+
+    invoke-static {v1, v5, v3, v0}, LX/00L4;->A0z(Ljava/lang/Object;Ljava/util/AbstractMap;Ljava/util/Map$Entry;Ljava/util/Set;)V
+
+    goto :goto_1
+
+    :cond_1
+    invoke-static {v6}, LX/0996;->A0k(Ljava/lang/Object;)V
+
+    new-instance v2, LX/0UHS;
+
+    invoke-direct {v2}, Ljava/lang/Object;-><init>()V
+
+    iput v7, v2, LX/0bpT;->A00:I
+
+    const/4 v0, 0x0
+
+    sput v0, Lredex/$StoreFenceHelper;->DUMMY_VOLATILE:I
+
+    iput-object v6, v2, LX/0UHS;->A00:Ljava/util/Map;
+
+    iput-object v5, v2, LX/0UHS;->A01:Ljava/util/Map;
+
+    goto/16 :goto_4
+
+    :cond_2
+    iget-object v1, p0, LX/0kOp;->A08:Ljava/util/Set;
+
+    iget v0, p0, LX/0kOp;->A00:I
+
+    invoke-static {v1, v0}, LX/0136;->A1Y(Ljava/util/Set;I)Z
+
+    move-result v0
+
+    if-eqz v0, :cond_5
+
+    iget-object v3, v2, LX/0ifa;->A01:Ljava/lang/Integer;
+
+    sget-object v0, LX/0009;->A01:Ljava/lang/Integer;
+
+    if-ne v3, v0, :cond_3
+
+    iget-boolean v0, p0, LX/0kOp;->A0E:Z
+
+    if-nez v0, :cond_3
+
+    return-void
+
+    :cond_3
+    iget-boolean v0, p0, LX/0kOp;->A0D:Z
+
+    if-eqz v0, :cond_6
+
+    iget-boolean v0, p0, LX/0kOp;->A0E:Z
+
+    if-eqz v0, :cond_5
+
+    :cond_4
+    :goto_2
+    const/4 v0, 0x0
+
+    invoke-virtual {p0, v0}, LX/0kOp;->A05(Z)V
+
+    :cond_5
+    return-void
+
+    :cond_6
+    iget-object v5, v2, LX/0ifa;->A03:Ljava/util/Set;
+
+    invoke-interface {v5}, Ljava/util/Set;->isEmpty()Z
+
+    move-result v0
+
+    if-nez v0, :cond_9
+
+    iget-object v1, p0, LX/0kOp;->A05:Ljava/util/Map;
+
+    if-eqz v1, :cond_5
+
+    iget-boolean v0, p0, LX/0kOp;->A0C:Z
+
+    if-nez v0, :cond_8
+
+    iget v4, p0, LX/0kOp;->A00:I
+
+    invoke-static {}, LX/0005;->A0w()Ljava/util/LinkedHashMap;
+
+    move-result-object v3
+
+    invoke-static {v1}, LX/0029;->A0j(Ljava/util/Map;)Ljava/util/Iterator;
+
+    move-result-object v2
+
+    :goto_3
+    invoke-interface {v2}, Ljava/util/Iterator;->hasNext()Z
+
+    move-result v0
+
+    if-eqz v0, :cond_7
+
+    invoke-static {v2}, LX/0017;->A1D(Ljava/util/Iterator;)Ljava/util/Map$Entry;
+
+    move-result-object v1
+
+    invoke-interface {v1}, Ljava/util/Map$Entry;->getKey()Ljava/lang/Object;
+
+    move-result-object v0
+
+    invoke-static {v0, v3, v1, v5}, LX/00L4;->A0z(Ljava/lang/Object;Ljava/util/AbstractMap;Ljava/util/Map$Entry;Ljava/util/Set;)V
+
+    goto :goto_3
+
+    :cond_7
+    new-instance v2, LX/0UG8;
+
+    invoke-direct {v2}, Ljava/lang/Object;-><init>()V
+
+    iput v4, v2, LX/0bpT;->A00:I
+
+    const/4 v0, 0x0
+
+    sput v0, Lredex/$StoreFenceHelper;->DUMMY_VOLATILE:I
+
+    iput-object v3, v2, LX/0UG8;->A00:Ljava/util/Map;
+
+    goto :goto_4
+
+    :cond_8
+    iget-object v0, p0, LX/0kOp;->A03:Ljava/util/HashSet;
+
+    invoke-virtual {v0, v5}, Ljava/util/AbstractCollection;->containsAll(Ljava/util/Collection;)Z
+
+    move-result v0
+
+    if-nez v0, :cond_9
+
+    goto :goto_2
+
+    :cond_9
+    iget-object v1, p0, LX/0kOp;->A09:Ljava/util/Set;
+
+    iget v0, p0, LX/0kOp;->A00:I
+
+    invoke-static {v1, v0}, LX/0136;->A1Y(Ljava/util/Set;I)Z
+
+    move-result v0
+
+    if-nez v0, :cond_4
+
+    iget v0, p0, LX/0kOp;->A00:I
+
+    iget-object v1, v2, LX/0ifa;->A02:Ljava/lang/String;
+
+    new-instance v2, LX/0UG9;
+
+    invoke-direct {v2}, Ljava/lang/Object;-><init>()V
+
+    iput v0, v2, LX/0bpT;->A00:I
+
+    const/4 v0, 0x0
+
+    sput v0, Lredex/$StoreFenceHelper;->DUMMY_VOLATILE:I
+
+    iput-object v3, v2, LX/0UG9;->A00:Ljava/lang/Integer;
+
+    iput-object v1, v2, LX/0UG9;->A01:Ljava/lang/String;
+
+    :goto_4
+    sput v0, Lredex/$StoreFenceHelper;->DUMMY_VOLATILE:I
+
+    iput-object v2, p0, LX/0kOp;->A02:LX/0bpT;
+
+    iget-object v0, p0, LX/0kOp;->A0A:Lkotlin/jvm/functions/Function1;
+
+    invoke-interface {v0, v2}, Lkotlin/jvm/functions/Function1;->invoke(Ljava/lang/Object;)Ljava/lang/Object;
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final A01()LX/0dE0;
+    .locals 10
+
+    iget-object v0, p0, LX/0kOp;->A02:LX/0bpT;
+
+    instance-of v0, v0, LX/0UG9;
+
+    const/4 v8, 0x0
+
+    if-eqz v0, :cond_2
+
+    iget-object v1, p0, LX/0kOp;->A09:Ljava/util/Set;
+
+    iget v0, p0, LX/0kOp;->A00:I
+
+    invoke-static {v1, v0}, LX/0136;->A1Y(Ljava/util/Set;I)Z
+
+    move-result v0
+
+    if-eqz v0, :cond_2
+
+    iget-object v0, p0, LX/0kOp;->A01:LX/0cgH;
+
+    iget-object v1, v0, LX/0cgH;->A01:Ljava/util/List;
+
+    iget v0, p0, LX/0kOp;->A00:I
+
+    invoke-static {v1, v0}, LX/0S06;->A1T(Ljava/util/List;I)Ljava/lang/Object;
+
+    move-result-object v0
+
+    check-cast v0, LX/0ifa;
+
+    if-eqz v0, :cond_1
+
+    iget-object v1, v0, LX/0ifa;->A01:Ljava/lang/Integer;
+
+    :goto_0
+    sget-object v0, LX/0009;->A00:Ljava/lang/Integer;
+
+    if-ne v1, v0, :cond_2
+
+    iget v0, p0, LX/0kOp;->A00:I
+
+    add-int/lit8 v0, v0, 0x1
+
+    :goto_1
+    iget-object v1, p0, LX/0kOp;->A09:Ljava/util/Set;
+
+    invoke-static {v1}, LX/0S06;->A20(Ljava/lang/Iterable;)Ljava/util/Set;
+
+    move-result-object v9
+
+    iget-object v1, p0, LX/0kOp;->A08:Ljava/util/Set;
+
+    invoke-static {v1}, LX/0S06;->A20(Ljava/lang/Iterable;)Ljava/util/Set;
+
+    move-result-object v7
+
+    iget-object v1, p0, LX/0kOp;->A04:Ljava/util/Map;
+
+    invoke-static {v1}, LX/0RuH;->A0G(Ljava/util/Map;)Ljava/util/Map;
+
+    move-result-object v6
+
+    iget-object v1, p0, LX/0kOp;->A07:Ljava/util/Map;
+
+    invoke-static {v1}, LX/0RuH;->A0G(Ljava/util/Map;)Ljava/util/Map;
+
+    move-result-object v5
+
+    iget-object v1, p0, LX/0kOp;->A05:Ljava/util/Map;
+
+    if-eqz v1, :cond_0
+
+    invoke-static {v1}, LX/0RuH;->A0G(Ljava/util/Map;)Ljava/util/Map;
+
+    move-result-object v8
+
+    :cond_0
+    iget-boolean v4, p0, LX/0kOp;->A0D:Z
+
+    iget-boolean v3, p0, LX/0kOp;->A0E:Z
+
+    iget-boolean v2, p0, LX/0kOp;->A0F:Z
+
+    invoke-static {v9, v7, v6, v5}, LX/0210;->A1M(Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;)V
+
+    new-instance v1, LX/0dE0;
+
+    invoke-direct {v1}, Ljava/lang/Object;-><init>()V
+
+    iput v0, v1, LX/0dE0;->A00:I
+
+    iput-object v9, v1, LX/0dE0;->A05:Ljava/util/Set;
+
+    iput-object v7, v1, LX/0dE0;->A04:Ljava/util/Set;
+
+    iput-object v6, v1, LX/0dE0;->A01:Ljava/util/Map;
+
+    iput-object v5, v1, LX/0dE0;->A03:Ljava/util/Map;
+
+    iput-object v8, v1, LX/0dE0;->A02:Ljava/util/Map;
+
+    iput-boolean v4, v1, LX/0dE0;->A06:Z
+
+    iput-boolean v3, v1, LX/0dE0;->A07:Z
+
+    iput-boolean v2, v1, LX/0dE0;->A08:Z
+
+    const/4 v0, 0x0
+
+    sput v0, Lredex/$StoreFenceHelper;->DUMMY_VOLATILE:I
+
+    return-object v1
+
+    :cond_1
+    move-object v1, v8
+
+    goto :goto_0
+
+    :cond_2
+    iget-object v1, p0, LX/0kOp;->A02:LX/0bpT;
+
+    instance-of v0, v1, LX/0UG7;
+
+    if-eqz v0, :cond_3
+
+    if-eqz v1, :cond_3
+
+    iget v0, v1, LX/0bpT;->A00:I
+
+    goto :goto_1
+
+    :cond_3
+    iget v0, p0, LX/0kOp;->A00:I
+
+    goto :goto_1
+.end method
+
+.method public final A02(LX/0bpT;ZZ)V
+    .locals 6
+
+    const/4 v4, 0x0
+
+    iget-object v1, p0, LX/0kOp;->A02:LX/0bpT;
+
+    if-ne v1, p1, :cond_0
+
+    iget v5, p1, LX/0bpT;->A00:I
+
+    iget-boolean v0, p0, LX/0kOp;->A0F:Z
+
+    if-nez v0, :cond_0
+
+    iget v0, v1, LX/0bpT;->A00:I
+
+    if-ne v0, v5, :cond_0
+
+    const/4 v3, 0x0
+
+    iput-object v3, p0, LX/0kOp;->A02:LX/0bpT;
+
+    const/4 v2, 0x1
+
+    instance-of v0, v1, LX/0UHS;
+
+    if-nez p2, :cond_1
+
+    if-eqz v0, :cond_6
+
+    check-cast v1, LX/0UHS;
+
+    iget-object v0, v1, LX/0UHS;->A00:Ljava/util/Map;
+
+    iput-object v0, p0, LX/0kOp;->A06:Ljava/util/Map;
+
+    iput-boolean v2, p0, LX/0kOp;->A0D:Z
+
+    :goto_0
+    invoke-static {p0}, LX/0kOp;->A00(LX/0kOp;)V
+
+    :cond_0
+    return-void
+
+    :cond_1
+    if-eqz v0, :cond_2
+
+    check-cast v1, LX/0UHS;
+
+    iget-object v0, v1, LX/0UHS;->A00:Ljava/util/Map;
+
+    iput-object v0, p0, LX/0kOp;->A06:Ljava/util/Map;
+
+    iput-boolean v4, p0, LX/0kOp;->A0D:Z
+
+    goto :goto_0
+
+    :cond_2
+    instance-of v0, v1, LX/0UG8;
+
+    if-eqz v0, :cond_3
+
+    iput-boolean v2, p0, LX/0kOp;->A0C:Z
+
+    goto :goto_0
+
+    :cond_3
+    instance-of v0, v1, LX/0UG9;
+
+    if-eqz v0, :cond_5
+
+    check-cast v1, LX/0UG9;
+
+    iget-object v1, v1, LX/0UG9;->A00:Ljava/lang/Integer;
+
+    sget-object v0, LX/0009;->A01:Ljava/lang/Integer;
+
+    if-ne v1, v0, :cond_4
+
+    iput-boolean v2, p0, LX/0kOp;->A0F:Z
+
+    iget-object v0, p0, LX/0kOp;->A0B:Lkotlin/jvm/functions/Function1;
+
+    invoke-static {v2, v0}, LX/0026;->A1X(ZLkotlin/jvm/functions/Function1;)V
+
+    return-void
+
+    :cond_4
+    add-int/lit8 v5, v5, 0x1
+
+    if-nez p3, :cond_7
+
+    new-instance v1, LX/0UG7;
+
+    invoke-direct {v1}, Ljava/lang/Object;-><init>()V
+
+    iput v5, v1, LX/0bpT;->A00:I
+
+    sput v4, Lredex/$StoreFenceHelper;->DUMMY_VOLATILE:I
+
+    iput-object v1, p0, LX/0kOp;->A02:LX/0bpT;
+
+    iget-object v0, p0, LX/0kOp;->A0A:Lkotlin/jvm/functions/Function1;
+
+    invoke-interface {v0, v1}, Lkotlin/jvm/functions/Function1;->invoke(Ljava/lang/Object;)Ljava/lang/Object;
+
+    return-void
+
+    :cond_5
+    instance-of v0, v1, LX/0UG7;
+
+    if-eqz v0, :cond_8
+
+    if-nez p3, :cond_7
+
+    :cond_6
+    invoke-virtual {p0, v4}, LX/0kOp;->A05(Z)V
+
+    return-void
+
+    :cond_7
+    iput v5, p0, LX/0kOp;->A00:I
+
+    iput-object v3, p0, LX/0kOp;->A06:Ljava/util/Map;
+
+    iput-boolean v4, p0, LX/0kOp;->A0D:Z
+
+    iput-boolean v4, p0, LX/0kOp;->A0C:Z
+
+    goto :goto_0
+
+    :cond_8
+    invoke-static {}, LX/0ubI;->A00()LX/0ubI;
+
+    move-result-object v0
+
+    throw v0
+.end method
+
+.method public final A03(Ljava/lang/Integer;)V
+    .locals 6
+
+    iget-boolean v0, p0, LX/0kOp;->A0G:Z
+
+    const/4 v5, 0x0
+
+    const/4 v4, 0x0
+
+    const/4 v3, 0x1
+
+    if-eqz v0, :cond_6
+
+    iput-boolean v4, p0, LX/0kOp;->A0G:Z
+
+    iget-boolean v0, p0, LX/0kOp;->A0F:Z
+
+    if-nez v0, :cond_1
+
+    iget-object v1, p0, LX/0kOp;->A09:Ljava/util/Set;
+
+    instance-of v0, v1, Ljava/util/Collection;
+
+    if-eqz v0, :cond_2
+
+    invoke-interface {v1}, Ljava/util/Collection;->isEmpty()Z
+
+    move-result v0
+
+    if-eqz v0, :cond_2
+
+    :cond_0
+    iget v1, p0, LX/0kOp;->A00:I
+
+    if-eqz p1, :cond_4
+
+    invoke-virtual {p1}, Ljava/lang/Number;->intValue()I
+
+    move-result v0
+
+    if-ne v0, v1, :cond_4
+
+    invoke-static {p0}, LX/0kOp;->A00(LX/0kOp;)V
+
+    :cond_1
+    return-void
+
+    :cond_2
+    invoke-interface {v1}, Ljava/util/Set;->iterator()Ljava/util/Iterator;
+
+    move-result-object v2
+
+    :cond_3
+    invoke-interface {v2}, Ljava/util/Iterator;->hasNext()Z
+
+    move-result v0
+
+    if-eqz v0, :cond_0
+
+    invoke-static {v2}, LX/0032;->A09(Ljava/util/Iterator;)I
+
+    move-result v1
+
+    iget-object v0, p0, LX/0kOp;->A01:LX/0cgH;
+
+    iget-object v0, v0, LX/0cgH;->A01:Ljava/util/List;
+
+    invoke-static {v0, v1}, LX/0S06;->A1T(Ljava/util/List;I)Ljava/lang/Object;
+
+    move-result-object v0
+
+    check-cast v0, LX/0ifa;
+
+    if-eqz v0, :cond_5
+
+    iget-object v1, v0, LX/0ifa;->A01:Ljava/lang/Integer;
+
+    :goto_0
+    sget-object v0, LX/0009;->A01:Ljava/lang/Integer;
+
+    if-ne v1, v0, :cond_3
+
+    :cond_4
+    invoke-virtual {p0, v3}, LX/0kOp;->A05(Z)V
+
+    return-void
+
+    :cond_5
+    move-object v1, v5
+
+    goto :goto_0
+
+    :cond_6
+    if-eqz p1, :cond_8
+
+    iget-object v2, p0, LX/0kOp;->A02:LX/0bpT;
+
+    instance-of v0, v2, LX/0UG7;
+
+    if-eqz v0, :cond_1
+
+    if-eqz v2, :cond_1
+
+    iget v1, v2, LX/0bpT;->A00:I
+
+    invoke-virtual {p1}, Ljava/lang/Number;->intValue()I
+
+    move-result v0
+
+    if-ne v0, v1, :cond_7
+
+    const/4 v4, 0x1
+
+    :cond_7
+    invoke-virtual {p0, v2, v4, v3}, LX/0kOp;->A02(LX/0bpT;ZZ)V
+
+    return-void
+
+    :cond_8
+    iget-object v1, p0, LX/0kOp;->A02:LX/0bpT;
+
+    instance-of v0, v1, LX/0UG7;
+
+    if-nez v0, :cond_1
+
+    instance-of v0, v1, LX/0UG9;
+
+    if-eqz v0, :cond_9
+
+    iget-object v1, p0, LX/0kOp;->A09:Ljava/util/Set;
+
+    iget v0, p0, LX/0kOp;->A00:I
+
+    invoke-static {v1, v0}, LX/0136;->A1Y(Ljava/util/Set;I)Z
+
+    move-result v0
+
+    if-nez v0, :cond_1
+
+    :cond_9
+    invoke-virtual {p0, v4}, LX/0kOp;->A05(Z)V
+
+    return-void
+.end method
+
+.method public final A04(Ljava/util/Map;Ljava/util/Map;)V
+    .locals 6
+
+    const/4 v4, 0x0
+
+    iget-boolean v0, p0, LX/0kOp;->A0F:Z
+
+    if-nez v0, :cond_2
+
+    invoke-interface {p1}, Ljava/util/Map;->isEmpty()Z
+
+    move-result v0
+
+    if-nez v0, :cond_4
+
+    invoke-static {p1}, LX/0029;->A0j(Ljava/util/Map;)Ljava/util/Iterator;
+
+    move-result-object v5
+
+    :cond_0
+    invoke-interface {v5}, Ljava/util/Iterator;->hasNext()Z
+
+    move-result v0
+
+    if-eqz v0, :cond_4
+
+    invoke-static {v5}, LX/0017;->A1D(Ljava/util/Iterator;)Ljava/util/Map$Entry;
+
+    move-result-object v0
+
+    invoke-interface {v0}, Ljava/util/Map$Entry;->getKey()Ljava/lang/Object;
+
+    move-result-object v3
+
+    invoke-interface {v0}, Ljava/util/Map$Entry;->getValue()Ljava/lang/Object;
+
+    move-result-object v2
+
+    iget-object v0, p0, LX/0kOp;->A01:LX/0cgH;
+
+    iget-object v0, v0, LX/0cgH;->A03:Ljava/util/Map;
+
+    invoke-interface {v0, v3}, Ljava/util/Map;->get(Ljava/lang/Object;)Ljava/lang/Object;
+
+    move-result-object v0
+
+    check-cast v0, LX/0cmI;
+
+    if-eqz v0, :cond_3
+
+    iget v1, v0, LX/0cmI;->A01:I
+
+    :goto_0
+    iget v0, p0, LX/0kOp;->A00:I
+
+    if-lt v1, v0, :cond_1
+
+    iget-object v0, p0, LX/0kOp;->A09:Ljava/util/Set;
+
+    invoke-static {v0, v1}, LX/0136;->A1Y(Ljava/util/Set;I)Z
+
+    move-result v0
+
+    if-eqz v0, :cond_0
+
+    :cond_1
+    iget-object v0, p0, LX/0kOp;->A04:Ljava/util/Map;
+
+    invoke-interface {v0, v3}, Ljava/util/Map;->get(Ljava/lang/Object;)Ljava/lang/Object;
+
+    move-result-object v0
+
+    invoke-static {v0, v2}, LX/0996;->areEqual(Ljava/lang/Object;Ljava/lang/Object;)Z
+
+    move-result v0
+
+    if-nez v0, :cond_0
+
+    invoke-virtual {p0, v4}, LX/0kOp;->A05(Z)V
+
+    :cond_2
+    return-void
+
+    :cond_3
+    iget v1, p0, LX/0kOp;->A00:I
+
+    goto :goto_0
+
+    :cond_4
+    iget-object v0, p0, LX/0kOp;->A04:Ljava/util/Map;
+
+    invoke-interface {v0, p1}, Ljava/util/Map;->putAll(Ljava/util/Map;)V
+
+    iget-object v0, p0, LX/0kOp;->A07:Ljava/util/Map;
+
+    invoke-interface {v0, p2}, Ljava/util/Map;->putAll(Ljava/util/Map;)V
+
+    invoke-static {p0}, LX/0kOp;->A00(LX/0kOp;)V
+
+    return-void
+.end method
+
+.method public final A05(Z)V
+    .locals 1
+
+    iget-boolean v0, p0, LX/0kOp;->A0F:Z
+
+    if-eqz v0, :cond_0
+
+    if-nez p1, :cond_0
+
+    return-void
+
+    :cond_0
+    const/4 v0, 0x1
+
+    iput-boolean v0, p0, LX/0kOp;->A0F:Z
+
+    const/4 v0, 0x0
+
+    iput-object v0, p0, LX/0kOp;->A02:LX/0bpT;
+
+    iget-object v0, p0, LX/0kOp;->A0B:Lkotlin/jvm/functions/Function1;
+
+    invoke-static {v0}, LX/0032;->A1N(Lkotlin/jvm/functions/Function1;)V
+
+    return-void
+.end method

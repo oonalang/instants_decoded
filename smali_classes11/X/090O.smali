@@ -1,0 +1,30 @@
+.class public final LX/090O;
+.super LX/07ro;
+.source ""
+
+# interfaces
+.implements LX/0obs;
+
+
+# direct methods
+.method public constructor <init>(Lorg/json/JSONObject;)V
+    .locals 0
+
+    invoke-static {p1}, LX/0996;->A0j(Ljava/lang/Object;)V
+
+    invoke-direct {p0, p1}, LX/07ro;-><init>(Lorg/json/JSONObject;)V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final DN1()Ljava/lang/String;
+    .locals 1
+
+    invoke-static {p0}, LX/0255;->A0x(LX/07ro;)Ljava/lang/String;
+
+    move-result-object v0
+
+    return-object v0
+.end method

@@ -1,0 +1,35 @@
+.class public final LX/0iex;
+.super Ljava/lang/Object;
+.source ""
+
+
+# instance fields
+.field public final A00:Ljava/util/List;
+
+.field public final A01:LX/07qf;
+
+.field public final A02:LX/07qh;
+
+
+# direct methods
+.method public constructor <init>()V
+    .locals 1
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    new-instance v0, Ljava/util/ArrayList;
+
+    invoke-direct {v0}, Ljava/util/ArrayList;-><init>()V
+
+    iput-object v0, p0, LX/0iex;->A00:Ljava/util/List;
+
+    invoke-static {}, LX/0Rr3;->A01()LX/0P3O;
+
+    move-result-object v0
+
+    iput-object v0, p0, LX/0iex;->A01:LX/07qf;
+
+    iput-object v0, p0, LX/0iex;->A02:LX/07qh;
+
+    return-void
+.end method

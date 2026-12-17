@@ -1,0 +1,44 @@
+{
+  "schemaVersion": 1,
+  "sdkVersion": 1,
+  "identifier": "945084267142708",
+  "displayName": "MONO",
+  "description": "[IG Edits] Face filter name. With \"MONO\", the creator can apply a Spark-ported color look with face-tracked makeup.",
+  "iglu": {
+    "legacyId": 3390
+  },
+  "assets": [
+    {
+      "name": "mono_lut.png",
+      "assetHash": "c98abe662815201f3911051cbc134f3cc588dd76cae526aba0d03c6502ddc528",
+      "hubAssetId": "1792477085394308"
+    },
+    {
+      "name": "mono_makeup.png",
+      "assetHash": "3cb25077c20be5ada761eb466c307f4fb01daccb7d3aa13e7d578d600b9f5e92",
+      "hubAssetId": "1888894525611493"
+    },
+    {
+      "name": "mono_makeup_normal.png",
+      "assetHash": "4245d2a12488ea85fd2abb040c88c00d32f2bbc03102c5d601b2cbc8c4cc9807",
+      "hubAssetId": "1179582067975071"
+    }
+  ],
+  "ios": {
+    "previewAsset": {
+      "handle": "AQADe5PRfHcK"
+    }
+  },
+  "android": {
+    "previewAsset": {
+      "key": "4bed5e4b",
+      "handle": "AQAD87Jeet_O",
+      "md5": "c2ff42266f67f19f36a0a886ea791529"
+    }
+  },
+  "desktop": {
+    "previewAsset": {
+      "handle": "GNaJ0DRZ9BDPCPAFAAppLo_bD6R2bhQoAAAD"
+    }
+  }
+}

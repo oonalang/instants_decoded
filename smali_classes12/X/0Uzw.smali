@@ -1,0 +1,59 @@
+.class public final LX/0Uzw;
+.super Ljava/lang/Object;
+.source ""
+
+# interfaces
+.implements LX/0275;
+
+
+# instance fields
+.field public final A00:LX/0MVj;
+
+.field public final synthetic A01:Landroidx/compose/material3/internal/AnchoredDraggableState;
+
+
+# direct methods
+.method public constructor <init>(Landroidx/compose/material3/internal/AnchoredDraggableState;)V
+    .locals 1
+
+    iput-object p1, p0, LX/0Uzw;->A01:Landroidx/compose/material3/internal/AnchoredDraggableState;
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    new-instance v0, LX/0MVj;
+
+    invoke-direct {v0, p1}, LX/0MVj;-><init>(Landroidx/compose/material3/internal/AnchoredDraggableState;)V
+
+    iput-object v0, p0, LX/0Uzw;->A00:LX/0MVj;
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final AnY(LX/0R38;LX/07nn;LX/10AB;)Ljava/lang/Object;
+    .locals 4
+
+    iget-object v3, p0, LX/0Uzw;->A01:Landroidx/compose/material3/internal/AnchoredDraggableState;
+
+    const/4 v2, 0x0
+
+    const/4 v1, 0x0
+
+    new-instance v0, LX/0gaW;
+
+    invoke-direct {v0, p0, p3, v2, v1}, LX/0gaW;-><init>(Ljava/lang/Object;Ljava/lang/Object;LX/07nn;I)V
+
+    invoke-virtual {v3, p1, p2, v0}, Landroidx/compose/material3/internal/AnchoredDraggableState;->A08(LX/0R38;LX/07nn;Lkotlin/jvm/functions/Function3;)Ljava/lang/Object;
+
+    move-result-object v1
+
+    sget-object v0, LX/0aw8;->A02:LX/0aw8;
+
+    if-eq v1, v0, :cond_0
+
+    sget-object v1, Lkotlin/Unit;->INSTANCE:Lkotlin/Unit;
+
+    :cond_0
+    return-object v1
+.end method

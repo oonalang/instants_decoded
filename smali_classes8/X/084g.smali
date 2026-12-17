@@ -1,0 +1,230 @@
+.class public final LX/084g;
+.super LX/06co;
+.source ""
+
+# interfaces
+.implements LX/0Nhf;
+
+
+# instance fields
+.field public A00:LX/0Nhg;
+
+.field public A01:Ljava/lang/Boolean;
+
+.field public A02:Ljava/lang/Long;
+
+.field public A03:Ljava/lang/String;
+
+.field public A04:Ljava/lang/String;
+
+
+# virtual methods
+.method public final synthetic Bpl(I)Ljava/lang/Object;
+    .locals 1
+
+    sparse-switch p1, :sswitch_data_0
+
+    invoke-static {p1}, LX/0005;->A0J(I)Ljava/lang/IllegalArgumentException;
+
+    move-result-object v0
+
+    throw v0
+
+    :sswitch_0
+    iget-object v0, p0, LX/084g;->A01:Ljava/lang/Boolean;
+
+    return-object v0
+
+    :sswitch_1
+    iget-object v0, p0, LX/084g;->A02:Ljava/lang/Long;
+
+    return-object v0
+
+    :sswitch_2
+    iget-object v0, p0, LX/084g;->A03:Ljava/lang/String;
+
+    return-object v0
+
+    :sswitch_3
+    iget-object v0, p0, LX/084g;->A00:LX/0Nhg;
+
+    return-object v0
+
+    :sswitch_4
+    iget-object v0, p0, LX/084g;->A04:Ljava/lang/String;
+
+    return-object v0
+
+    nop
+
+    :sswitch_data_0
+    .sparse-switch
+        -0x4f06c159 -> :sswitch_0
+        -0x4a1dacc9 -> :sswitch_1
+        0x302bcfe -> :sswitch_2
+        0x4abaac25 -> :sswitch_3
+        0x5ba8abfc -> :sswitch_4
+    .end sparse-switch
+.end method
+
+.method public final synthetic Gcq()Ljava/util/Map;
+    .locals 3
+
+    invoke-static {}, LX/0005;->A0w()Ljava/util/LinkedHashMap;
+
+    move-result-object v2
+
+    const-string v1, "category"
+
+    iget-object v0, p0, LX/084g;->A03:Ljava/lang/String;
+
+    invoke-static {v1, v0, v2}, LX/0Yc9;->A0B(Ljava/lang/Object;Ljava/lang/Object;Ljava/util/Map;)V
+
+    const-string v1, "category_id"
+
+    iget-object v0, p0, LX/084g;->A04:Ljava/lang/String;
+
+    invoke-static {v1, v0, v2}, LX/0Yc9;->A0B(Ljava/lang/Object;Ljava/lang/Object;Ljava/util/Map;)V
+
+    const-string v1, "category_id_for_old_clients"
+
+    iget-object v0, p0, LX/084g;->A02:Ljava/lang/Long;
+
+    invoke-static {v1, v0, v2}, LX/0Yc9;->A0B(Ljava/lang/Object;Ljava/lang/Object;Ljava/util/Map;)V
+
+    iget-object v1, p0, LX/084g;->A00:LX/0Nhg;
+
+    const-string v0, "map_query"
+
+    invoke-static {v1, v0, v2}, LX/0Yc9;->A07(LX/06cr;Ljava/lang/Object;Ljava/util/Map;)V
+
+    const-string v1, "on_sale"
+
+    iget-object v0, p0, LX/084g;->A01:Ljava/lang/Boolean;
+
+    invoke-static {v1, v0, v2}, LX/000V;->A11(Ljava/lang/Object;Ljava/lang/Object;Ljava/util/Map;)Ljava/util/Map;
+
+    move-result-object v0
+
+    return-object v0
+.end method
+
+.method public final equals(Ljava/lang/Object;)Z
+    .locals 4
+
+    const/4 v3, 0x1
+
+    if-eq p0, p1, :cond_1
+
+    instance-of v0, p1, LX/084g;
+
+    const/4 v2, 0x0
+
+    if-eqz v0, :cond_0
+
+    check-cast p1, LX/084g;
+
+    iget-object v1, p0, LX/084g;->A03:Ljava/lang/String;
+
+    iget-object v0, p1, LX/084g;->A03:Ljava/lang/String;
+
+    invoke-static {v1, v0}, LX/0996;->areEqual(Ljava/lang/Object;Ljava/lang/Object;)Z
+
+    move-result v0
+
+    if-eqz v0, :cond_0
+
+    iget-object v1, p0, LX/084g;->A04:Ljava/lang/String;
+
+    iget-object v0, p1, LX/084g;->A04:Ljava/lang/String;
+
+    invoke-static {v1, v0}, LX/0996;->areEqual(Ljava/lang/Object;Ljava/lang/Object;)Z
+
+    move-result v0
+
+    if-eqz v0, :cond_0
+
+    iget-object v1, p0, LX/084g;->A02:Ljava/lang/Long;
+
+    iget-object v0, p1, LX/084g;->A02:Ljava/lang/Long;
+
+    invoke-static {v1, v0}, LX/0996;->areEqual(Ljava/lang/Object;Ljava/lang/Object;)Z
+
+    move-result v0
+
+    if-eqz v0, :cond_0
+
+    iget-object v1, p0, LX/084g;->A00:LX/0Nhg;
+
+    iget-object v0, p1, LX/084g;->A00:LX/0Nhg;
+
+    invoke-static {v1, v0}, LX/0996;->areEqual(Ljava/lang/Object;Ljava/lang/Object;)Z
+
+    move-result v0
+
+    if-eqz v0, :cond_0
+
+    iget-object v1, p0, LX/084g;->A01:Ljava/lang/Boolean;
+
+    iget-object v0, p1, LX/084g;->A01:Ljava/lang/Boolean;
+
+    invoke-static {v1, v0}, LX/0996;->areEqual(Ljava/lang/Object;Ljava/lang/Object;)Z
+
+    move-result v0
+
+    if-nez v0, :cond_1
+
+    :cond_0
+    return v2
+
+    :cond_1
+    return v3
+.end method
+
+.method public final hashCode()I
+    .locals 2
+
+    iget-object v0, p0, LX/084g;->A03:Ljava/lang/String;
+
+    invoke-static {v0}, LX/0005;->A09(Ljava/lang/String;)I
+
+    move-result v0
+
+    mul-int/lit8 v1, v0, 0x1f
+
+    iget-object v0, p0, LX/084g;->A04:Ljava/lang/String;
+
+    invoke-static {v0}, LX/0005;->A09(Ljava/lang/String;)I
+
+    move-result v0
+
+    add-int/2addr v1, v0
+
+    mul-int/lit8 v1, v1, 0x1f
+
+    iget-object v0, p0, LX/084g;->A02:Ljava/lang/Long;
+
+    invoke-static {v0}, LX/0005;->A03(Ljava/lang/Object;)I
+
+    move-result v0
+
+    add-int/2addr v1, v0
+
+    mul-int/lit8 v1, v1, 0x1f
+
+    iget-object v0, p0, LX/084g;->A00:LX/0Nhg;
+
+    invoke-static {v0, v1}, LX/0005;->A05(Ljava/lang/Object;I)I
+
+    move-result v1
+
+    iget-object v0, p0, LX/084g;->A01:Ljava/lang/Boolean;
+
+    invoke-static {v0}, LX/0005;->A04(Ljava/lang/Object;)I
+
+    move-result v0
+
+    add-int/2addr v1, v0
+
+    return v1
+.end method

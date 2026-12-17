@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 1,
+  "sdkVersion": 1,
+  "identifier": "375E69B7-9E39-4AEE-8B0D-6F85FBC5CA07",
+  "displayName": "Mask",
+  "description": "[IG Edits] Face filter name. With \"Mask\", the creator gets a mint-green sheet mask painted over their tracked face, with a soft bright color grade.",
+  "iglu": {
+    "legacyId": 3297
+  },
+  "assets": [
+    {
+      "name": "mask_spark_lut.png",
+      "assetHash": "237f93f2c99527e51cac4eb78fec783975237fb94f612cd31c427e5457b64980",
+      "hubAssetId": "916441798217470"
+    },
+    {
+      "name": "mask_spark_makeup.png",
+      "assetHash": "930b84f141dd95eb6d447ad18c93cb5bceb4d54efee510122fdfc0897d932c5c",
+      "hubAssetId": "2691210927947754"
+    }
+  ],
+  "desktop": {
+    "previewAsset": {
+      "handle": "GFEtczNpArdrOloDALYsfI2TC9I2bhQoAAAD"
+    }
+  }
+}

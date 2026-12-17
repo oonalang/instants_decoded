@@ -1,0 +1,368 @@
+.class public final LX/0pp1;
+.super Ljava/lang/Object;
+.source ""
+
+# interfaces
+.implements LX/12zP;
+
+
+# direct methods
+.method public constructor <init>()V
+    .locals 0
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final synthetic APj()Z
+    .locals 1
+
+    const/4 v0, 0x0
+
+    return v0
+.end method
+
+.method public final synthetic APk()Z
+    .locals 1
+
+    const/4 v0, 0x0
+
+    return v0
+.end method
+
+.method public final synthetic APo()Z
+    .locals 1
+
+    const/4 v0, 0x0
+
+    return v0
+.end method
+
+.method public final AUc()Z
+    .locals 1
+
+    const/4 v0, 0x0
+
+    return v0
+.end method
+
+.method public final AVw()Ljava/lang/String;
+    .locals 1
+
+    const-string v0, "down_arrow"
+
+    return-object v0
+.end method
+
+.method public final synthetic Akr()Z
+    .locals 1
+
+    const/4 v0, 0x0
+
+    return v0
+.end method
+
+.method public final synthetic Am8()Z
+    .locals 1
+
+    const/4 v0, 0x0
+
+    return v0
+.end method
+
+.method public final AmB()Z
+    .locals 1
+
+    const/4 v0, 0x0
+
+    return v0
+.end method
+
+.method public final synthetic ApL()Z
+    .locals 1
+
+    const/4 v0, 0x0
+
+    return v0
+.end method
+
+.method public final synthetic ApU()Z
+    .locals 1
+
+    const/4 v0, 0x0
+
+    return v0
+.end method
+
+.method public final synthetic ApY()Z
+    .locals 1
+
+    const/4 v0, 0x1
+
+    return v0
+.end method
+
+.method public final synthetic Ape()Z
+    .locals 1
+
+    const/4 v0, 0x1
+
+    return v0
+.end method
+
+.method public final BNU()Ljava/lang/Float;
+    .locals 1
+
+    const v0, 0x3e0f5c29    # 0.14f
+
+    invoke-static {v0}, Ljava/lang/Float;->valueOf(F)Ljava/lang/Float;
+
+    move-result-object v0
+
+    return-object v0
+.end method
+
+.method public final BNW()Ljava/lang/Boolean;
+    .locals 1
+
+    invoke-static {}, LX/0026;->A0i()Ljava/lang/Boolean;
+
+    move-result-object v0
+
+    return-object v0
+.end method
+
+.method public final synthetic Bf4()D
+    .locals 2
+
+    const-wide/high16 v0, 0x3fe0000000000000L    # 0.5
+
+    return-wide v0
+.end method
+
+.method public final synthetic Bqr()F
+    .locals 1
+
+    const v0, 0x3eb33333    # 0.35f
+
+    return v0
+.end method
+
+.method public final synthetic Bqs()F
+    .locals 1
+
+    const v0, 0x3ee66666    # 0.45f
+
+    return v0
+.end method
+
+.method public final CML()Ljava/lang/String;
+    .locals 1
+
+    const-string v0, "dismiss"
+
+    return-object v0
+.end method
+
+.method public final CMM()Ljava/lang/String;
+    .locals 1
+
+    const-string v0, "expand_or_chain"
+
+    return-object v0
+.end method
+
+.method public final synthetic CPX()F
+    .locals 1
+
+    const/4 v0, 0x0
+
+    return v0
+.end method
+
+.method public final synthetic DIS()D
+    .locals 2
+
+    const-wide/16 v0, 0x0
+
+    return-wide v0
+.end method
+
+.method public final synthetic DIT()F
+    .locals 1
+
+    const v0, 0x455ac000    # 3500.0f
+
+    return v0
+.end method
+
+.method public final synthetic DnP()D
+    .locals 2
+
+    const-wide/16 v0, 0x0
+
+    return-wide v0
+.end method
+
+.method public final synthetic DxG()Z
+    .locals 1
+
+    const/4 v0, 0x0
+
+    return v0
+.end method
+
+.method public final synthetic DxH()Z
+    .locals 1
+
+    const/4 v0, 0x0
+
+    return v0
+.end method
+
+.method public final synthetic EJj()D
+    .locals 2
+
+    const-wide v0, 0x3fe147ae147ae148L    # 0.54
+
+    return-wide v0
+.end method
+
+.method public final synthetic EOG()F
+    .locals 1
+
+    const v0, 0x3e4ccccd    # 0.2f
+
+    return v0
+.end method
+
+.method public final synthetic EOU()J
+    .locals 2
+
+    const-wide/16 v0, 0x4e20
+
+    return-wide v0
+.end method
+
+.method public final synthetic FsJ()Z
+    .locals 1
+
+    const/4 v0, 0x0
+
+    return v0
+.end method
+
+.method public final synthetic G10()Ljava/lang/String;
+    .locals 1
+
+    const/4 v0, 0x0
+
+    return-object v0
+.end method
+
+.method public final synthetic GTg()Z
+    .locals 1
+
+    const/4 v0, 0x0
+
+    return v0
+.end method
+
+.method public final synthetic GTm()Z
+    .locals 1
+
+    const/4 v0, 0x0
+
+    return v0
+.end method
+
+.method public final synthetic GTy()Z
+    .locals 1
+
+    const/4 v0, 0x1
+
+    return v0
+.end method
+
+.method public final synthetic GUJ()Z
+    .locals 1
+
+    const/4 v0, 0x0
+
+    return v0
+.end method
+
+.method public final synthetic GUX()Z
+    .locals 1
+
+    const/4 v0, 0x0
+
+    return v0
+.end method
+
+.method public final synthetic GVG()Z
+    .locals 1
+
+    const/4 v0, 0x1
+
+    return v0
+.end method
+
+.method public final synthetic GVV()Z
+    .locals 1
+
+    const/4 v0, 0x0
+
+    return v0
+.end method
+
+.method public final synthetic GVk()Z
+    .locals 1
+
+    const/4 v0, 0x0
+
+    return v0
+.end method
+
+.method public final synthetic GcJ()Ljava/lang/String;
+    .locals 1
+
+    const/4 v0, 0x0
+
+    return-object v0
+.end method
+
+.method public final synthetic Gk5()Z
+    .locals 1
+
+    const/4 v0, 0x0
+
+    return v0
+.end method
+
+.method public final synthetic GkH()Z
+    .locals 1
+
+    const/4 v0, 0x0
+
+    return v0
+.end method
+
+.method public final synthetic GkI()D
+    .locals 2
+
+    const-wide/high16 v0, 0x4014000000000000L    # 5.0
+
+    return-wide v0
+.end method
+
+.method public final synthetic GkJ()Z
+    .locals 1
+
+    const/4 v0, 0x0
+
+    return v0
+.end method

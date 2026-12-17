@@ -1,0 +1,36 @@
+{
+  "schemaVersion": 1,
+  "sdkVersion": 1,
+  "identifier": "418719e4-93ca-4b32-a589-145361df0127",
+  "displayName": "Layout split Y",
+  "description": "[IG Edits] Transition name. Clips slide vertically through a split layout, revealing the next clip.",
+  "iglu": {
+    "behavior": {
+      "type": "transition",
+      "durationMs": 2000,
+      "curve": "linear"
+    },
+    "customization": [
+      {
+        "name": "duration",
+        "default": 2.0,
+        "min": 0.1,
+        "max": 5.0,
+        "displayName": "Duration",
+        "displayMethod": "time"
+      }
+    ]
+  },
+  "ios": {
+    "previewAsset": {
+      "handle": "AQAFHsBrlFdR"
+    }
+  },
+  "android": {
+    "previewAsset": {
+      "key": "8301043e",
+      "handle": "AQAELs4czpah",
+      "md5": "0b5b18947f0656ff19d76d57ab066c8a"
+    }
+  }
+}

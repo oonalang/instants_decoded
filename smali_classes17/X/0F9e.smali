@@ -1,0 +1,259 @@
+.class public final synthetic LX/0F9e;
+.super Ljava/lang/Object;
+.source ""
+
+# interfaces
+.implements Lkotlin/jvm/functions/Function1;
+
+
+# instance fields
+.field public final synthetic A00:LX/0F9b;
+
+.field public final synthetic A01:Landroidx/compose/foundation/text/selection/TextFieldSelectionManager;
+
+.field public final synthetic A02:LX/0TcR;
+
+.field public final synthetic A03:LX/13yj;
+
+.field public final synthetic A04:LX/0R5X;
+
+.field public final synthetic A05:Z
+
+
+# direct methods
+.method public synthetic constructor <init>(LX/0F9b;Landroidx/compose/foundation/text/selection/TextFieldSelectionManager;LX/0TcR;LX/13yj;LX/0R5X;Z)V
+    .locals 0
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    iput-object p1, p0, LX/0F9e;->A00:LX/0F9b;
+
+    iput-boolean p6, p0, LX/0F9e;->A05:Z
+
+    iput-object p3, p0, LX/0F9e;->A02:LX/0TcR;
+
+    iput-object p2, p0, LX/0F9e;->A01:Landroidx/compose/foundation/text/selection/TextFieldSelectionManager;
+
+    iput-object p5, p0, LX/0F9e;->A04:LX/0R5X;
+
+    iput-object p4, p0, LX/0F9e;->A03:LX/13yj;
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final invoke(Ljava/lang/Object;)Ljava/lang/Object;
+    .locals 10
+
+    iget-object v3, p0, LX/0F9e;->A00:LX/0F9b;
+
+    iget-boolean v1, p0, LX/0F9e;->A05:Z
+
+    iget-object v6, p0, LX/0F9e;->A02:LX/0TcR;
+
+    iget-object v4, p0, LX/0F9e;->A01:Landroidx/compose/foundation/text/selection/TextFieldSelectionManager;
+
+    iget-object v8, p0, LX/0F9e;->A04:LX/0R5X;
+
+    iget-object v7, p0, LX/0F9e;->A03:LX/13yj;
+
+    check-cast p1, LX/0G3G;
+
+    iput-object p1, v3, LX/0F9b;->A02:LX/0G3G;
+
+    iget-object v2, v3, LX/0F9b;->A0F:Landroidx/compose/runtime/MutableState;
+
+    invoke-interface {v2}, Landroidx/compose/runtime/MutableState;->getValue()Ljava/lang/Object;
+
+    move-result-object v0
+
+    check-cast v0, LX/0RTC;
+
+    if-eqz v0, :cond_0
+
+    iput-object p1, v0, LX/0RTC;->A01:LX/0G3G;
+
+    :cond_0
+    if-eqz v1, :cond_2
+
+    iget-object v5, v3, LX/0F9b;->A0A:Landroidx/compose/runtime/MutableState;
+
+    invoke-interface {v5}, Landroidx/compose/runtime/MutableState;->getValue()Ljava/lang/Object;
+
+    move-result-object v1
+
+    sget-object v0, LX/0G1q;->A04:LX/0G1q;
+
+    if-ne v1, v0, :cond_4
+
+    iget-object v0, v3, LX/0F9b;->A0I:Landroidx/compose/runtime/MutableState;
+
+    invoke-interface {v0}, Landroidx/compose/runtime/MutableState;->getValue()Ljava/lang/Object;
+
+    move-result-object v0
+
+    check-cast v0, Ljava/lang/Boolean;
+
+    invoke-virtual {v0}, Ljava/lang/Boolean;->booleanValue()Z
+
+    move-result v0
+
+    if-eqz v0, :cond_3
+
+    check-cast v6, LX/0Mr9;
+
+    iget-object v0, v6, LX/0Mr9;->A02:Landroidx/compose/runtime/MutableState;
+
+    invoke-static {v0}, LX/0032;->A1O(Landroidx/compose/runtime/MutableState;)Z
+
+    move-result v0
+
+    if-eqz v0, :cond_3
+
+    invoke-virtual {v4}, Landroidx/compose/foundation/text/selection/TextFieldSelectionManager;->A0C()V
+
+    :goto_0
+    const/4 v0, 0x1
+
+    invoke-static {v4, v0}, LX/0kdr;->A01(Landroidx/compose/foundation/text/selection/TextFieldSelectionManager;Z)Z
+
+    move-result v0
+
+    iget-object v1, v3, LX/0F9b;->A0K:Landroidx/compose/runtime/MutableState;
+
+    invoke-static {v0}, Ljava/lang/Boolean;->valueOf(Z)Ljava/lang/Boolean;
+
+    move-result-object v0
+
+    invoke-interface {v1, v0}, Landroidx/compose/runtime/MutableState;->GRu(Ljava/lang/Object;)V
+
+    const/4 v0, 0x0
+
+    invoke-static {v4, v0}, LX/0kdr;->A01(Landroidx/compose/foundation/text/selection/TextFieldSelectionManager;Z)Z
+
+    move-result v0
+
+    iget-object v1, v3, LX/0F9b;->A0J:Landroidx/compose/runtime/MutableState;
+
+    invoke-static {v0}, Ljava/lang/Boolean;->valueOf(Z)Ljava/lang/Boolean;
+
+    move-result-object v0
+
+    invoke-interface {v1, v0}, Landroidx/compose/runtime/MutableState;->GRu(Ljava/lang/Object;)V
+
+    iget-wide v0, v8, LX/0R5X;->A00:J
+
+    invoke-static {v0, v1}, LX/0G2d;->A05(J)Z
+
+    move-result v0
+
+    :goto_1
+    iget-object v1, v3, LX/0F9b;->A0H:Landroidx/compose/runtime/MutableState;
+
+    invoke-static {v0}, Ljava/lang/Boolean;->valueOf(Z)Ljava/lang/Boolean;
+
+    move-result-object v0
+
+    invoke-interface {v1, v0}, Landroidx/compose/runtime/MutableState;->GRu(Ljava/lang/Object;)V
+
+    :cond_1
+    invoke-static {v3, v7, v8}, LX/0F9I;->A03(LX/0F9b;LX/13yj;LX/0R5X;)V
+
+    invoke-interface {v2}, Landroidx/compose/runtime/MutableState;->getValue()Ljava/lang/Object;
+
+    move-result-object v4
+
+    check-cast v4, LX/0RTC;
+
+    if-eqz v4, :cond_2
+
+    iget-object v2, v3, LX/0F9b;->A04:LX/0jFo;
+
+    if-eqz v2, :cond_2
+
+    invoke-virtual {v3}, LX/0F9b;->A02()Z
+
+    move-result v0
+
+    if-eqz v0, :cond_2
+
+    iget-object v3, v4, LX/0RTC;->A01:LX/0G3G;
+
+    if-eqz v3, :cond_2
+
+    invoke-interface {v3}, LX/0G3G;->isAttached()Z
+
+    move-result v0
+
+    if-eqz v0, :cond_2
+
+    iget-object v1, v4, LX/0RTC;->A00:LX/0G3G;
+
+    if-eqz v1, :cond_2
+
+    iget-object v6, v4, LX/0RTC;->A02:LX/0C2u;
+
+    const/16 v0, 0x35
+
+    new-instance v9, LX/0D3H;
+
+    invoke-direct {v9, v3, v0}, LX/0D3H;-><init>(Ljava/lang/Object;I)V
+
+    invoke-static {v3}, LX/0mn7;->A00(LX/0G3G;)LX/0R65;
+
+    move-result-object v4
+
+    const/4 v0, 0x0
+
+    invoke-interface {v3, v1, v0}, LX/0G3G;->ECB(LX/0G3G;Z)LX/0R65;
+
+    move-result-object v5
+
+    iget-object v0, v2, LX/0jFo;->A01:LX/0G23;
+
+    iget-object v0, v0, LX/0G23;->A01:Ljava/util/concurrent/atomic/AtomicReference;
+
+    invoke-virtual {v0}, Ljava/util/concurrent/atomic/AtomicReference;->get()Ljava/lang/Object;
+
+    move-result-object v0
+
+    invoke-static {v0, v2}, LX/0996;->areEqual(Ljava/lang/Object;Ljava/lang/Object;)Z
+
+    move-result v0
+
+    if-eqz v0, :cond_2
+
+    iget-object v3, v2, LX/0jFo;->A00:LX/12wm;
+
+    invoke-interface/range {v3 .. v9}, LX/12wm;->Giv(LX/0R65;LX/0R65;LX/0C2u;LX/13yj;LX/0R5X;Lkotlin/jvm/functions/Function1;)V
+
+    :cond_2
+    sget-object v0, Lkotlin/Unit;->INSTANCE:Lkotlin/Unit;
+
+    return-object v0
+
+    :cond_3
+    iget-object v0, v4, Landroidx/compose/foundation/text/selection/TextFieldSelectionManager;->A04:LX/0jhL;
+
+    invoke-virtual {v0}, LX/0jhL;->A00()V
+
+    goto :goto_0
+
+    :cond_4
+    invoke-interface {v5}, Landroidx/compose/runtime/MutableState;->getValue()Ljava/lang/Object;
+
+    move-result-object v1
+
+    sget-object v0, LX/0G1q;->A02:LX/0G1q;
+
+    if-ne v1, v0, :cond_1
+
+    const/4 v0, 0x1
+
+    invoke-static {v4, v0}, LX/0kdr;->A01(Landroidx/compose/foundation/text/selection/TextFieldSelectionManager;Z)Z
+
+    move-result v0
+
+    goto :goto_1
+.end method

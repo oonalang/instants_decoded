@@ -1,0 +1,1048 @@
+.class public final LX/0mKJ;
+.super Ljava/lang/Object;
+.source ""
+
+# interfaces
+.implements LX/03gv;
+.implements LX/06gs;
+
+
+# static fields
+.field public static final A0G:Ljava/util/Set;
+
+
+# instance fields
+.field public A00:J
+
+.field public A01:Ljava/lang/String;
+
+.field public A02:Ljava/util/HashMap;
+
+.field public A03:I
+
+.field public A04:I
+
+.field public A05:J
+
+.field public A06:J
+
+.field public A07:Landroid/location/Location;
+
+.field public A08:LX/03hd;
+
+.field public A09:LX/03he;
+
+.field public A0A:Z
+
+.field public A0B:Z
+
+.field public final A0C:Landroid/util/LruCache;
+
+.field public final A0D:Landroid/content/Context;
+
+.field public final A0E:Lcom/instagram/common/session/UserSession;
+
+.field public final A0F:Z
+
+
+# direct methods
+.method public static constructor <clinit>()V
+    .locals 7
+
+    const-string v0, "video_playing_update"
+
+    filled-new-array {v0}, [Ljava/lang/String;
+
+    move-result-object v6
+
+    const-string v0, "video_paused"
+
+    const-string v1, "video_started_playing"
+
+    const-string v2, "video_buffering_started"
+
+    const-string v3, "video_buffering_finished"
+
+    const-string v4, "video_exited"
+
+    const-string v5, "video_should_start"
+
+    invoke-static/range {v0 .. v6}, Lcom/google/common/collect/ImmutableSet;->A01(Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;[Ljava/lang/Object;)Lcom/google/common/collect/ImmutableSet;
+
+    move-result-object v0
+
+    invoke-static {v0}, LX/0996;->A0S(Ljava/lang/Object;)V
+
+    sput-object v0, LX/0mKJ;->A0G:Ljava/util/Set;
+
+    return-void
+.end method
+
+.method public constructor <init>(Landroid/content/Context;Lcom/instagram/common/session/UserSession;)V
+    .locals 4
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    iput-object p1, p0, LX/0mKJ;->A0D:Landroid/content/Context;
+
+    iput-object p2, p0, LX/0mKJ;->A0E:Lcom/instagram/common/session/UserSession;
+
+    sget v1, Landroid/os/Build$VERSION;->SDK_INT:I
+
+    const/16 v0, 0x1d
+
+    if-lt v1, v0, :cond_0
+
+    const/16 v0, 0x5c
+
+    invoke-static {v0}, LX/0000;->A00(I)Ljava/lang/String;
+
+    move-result-object v0
+
+    invoke-static {p1, v0}, LX/03fA;->A06(Landroid/content/Context;Ljava/lang/String;)Z
+
+    move-result v0
+
+    if-eqz v0, :cond_0
+
+    const-string v0, "android.permission.ACCESS_FINE_LOCATION"
+
+    invoke-static {p1, v0}, LX/03fA;->A06(Landroid/content/Context;Ljava/lang/String;)Z
+
+    move-result v0
+
+    const/4 v3, 0x1
+
+    if-nez v0, :cond_1
+
+    :cond_0
+    const/4 v3, 0x0
+
+    :cond_1
+    iput-boolean v3, p0, LX/0mKJ;->A0F:Z
+
+    invoke-static {}, LX/0017;->A1A()Ljava/util/HashMap;
+
+    move-result-object v0
+
+    iput-object v0, p0, LX/0mKJ;->A02:Ljava/util/HashMap;
+
+    invoke-static {p2}, LX/06du;->A01(LX/08fd;)LX/0BAI;
+
+    move-result-object v2
+
+    if-eqz v3, :cond_4
+
+    const-wide v0, 0x8201ac00010568L
+
+    :goto_0
+    invoke-static {v2, v0, v1}, LX/0026;->A05(Ljava/lang/Object;J)I
+
+    move-result v1
+
+    iput v1, p0, LX/0mKJ;->A04:I
+
+    if-gtz v1, :cond_3
+
+    const/4 v0, -0x1
+
+    :goto_1
+    iput v0, p0, LX/0mKJ;->A03:I
+
+    const/16 v1, 0x3e8
+
+    new-instance v0, Landroid/util/LruCache;
+
+    invoke-direct {v0, v1}, Landroid/util/LruCache;-><init>(I)V
+
+    iput-object v0, p0, LX/0mKJ;->A0C:Landroid/util/LruCache;
+
+    if-eqz v3, :cond_2
+
+    invoke-static {}, LX/03ei;->A00()LX/03ez;
+
+    move-result-object v0
+
+    invoke-virtual {v0, p0}, LX/03ez;->A0e(LX/03gv;)V
+
+    :cond_2
+    const v1, 0x38020
+
+    invoke-static {v1}, LX/02pn;->A01(I)Ljava/lang/Object;
+
+    move-result-object v0
+
+    check-cast v0, Lcom/instagram/location/impl/LocationPluginImpl;
+
+    invoke-virtual {v0, p1}, Lcom/instagram/location/impl/LocationPluginImpl;->isLocationEnabled(Landroid/content/Context;)Z
+
+    move-result v0
+
+    iput-boolean v0, p0, LX/0mKJ;->A0A:Z
+
+    invoke-static {v1}, LX/02pn;->A01(I)Ljava/lang/Object;
+
+    move-result-object v1
+
+    check-cast v1, Lcom/instagram/location/impl/LocationPluginImpl;
+
+    const-string v0, "VIDEO_PLAYER_LOGGER"
+
+    invoke-virtual {v1, p1, p2, v0}, Lcom/instagram/location/impl/LocationPluginImpl;->isLocationPermitted(Landroid/content/Context;Lcom/instagram/common/session/UserSession;Ljava/lang/String;)Z
+
+    move-result v0
+
+    iput-boolean v0, p0, LX/0mKJ;->A0B:Z
+
+    return-void
+
+    :cond_3
+    new-instance v0, Ljava/util/Random;
+
+    invoke-direct {v0}, Ljava/util/Random;-><init>()V
+
+    invoke-virtual {v0, v1}, Ljava/util/Random;->nextInt(I)I
+
+    move-result v0
+
+    goto :goto_1
+
+    :cond_4
+    const-wide v0, 0x8201ac00020569L
+
+    goto :goto_0
+.end method
+
+.method private final A00()V
+    .locals 9
+
+    iget-object v1, p0, LX/0mKJ;->A08:LX/03hd;
+
+    if-eqz v1, :cond_10
+
+    iget-object v0, p0, LX/0mKJ;->A09:LX/03he;
+
+    if-eqz v0, :cond_10
+
+    invoke-static {}, LX/0017;->A1A()Ljava/util/HashMap;
+
+    move-result-object v3
+
+    sget-object v0, LX/09vx;->A00:LX/09vx;
+
+    new-instance v5, LX/00DN;
+
+    invoke-direct {v5, v0}, LX/00DN;-><init>(LX/09vx;)V
+
+    const/4 v2, 0x0
+
+    iget-object v1, v1, LX/03hd;->A08:Ljava/lang/String;
+
+    const-string v0, "network_type"
+
+    invoke-virtual {v5, v0, v1}, LX/00DN;->A0F(Ljava/lang/String;Ljava/lang/String;)V
+
+    iget-object v0, p0, LX/0mKJ;->A08:LX/03hd;
+
+    if-eqz v0, :cond_b
+
+    iget-wide v0, v0, LX/03hd;->A05:J
+
+    invoke-static {v0, v1}, Ljava/lang/Long;->valueOf(J)Ljava/lang/Long;
+
+    move-result-object v0
+
+    :goto_0
+    const-string v8, "ci"
+
+    if-eqz v0, :cond_0
+
+    const-wide v6, 0x7fffffffffffffffL
+
+    invoke-virtual {v0}, Ljava/lang/Number;->longValue()J
+
+    move-result-wide v0
+
+    cmp-long v4, v0, v6
+
+    if-eqz v4, :cond_0
+
+    invoke-virtual {v5, v8, v0, v1}, LX/00DN;->A0E(Ljava/lang/String;J)V
+
+    :cond_0
+    iget-object v0, p0, LX/0mKJ;->A08:LX/03hd;
+
+    if-eqz v0, :cond_a
+
+    iget-object v4, v0, LX/03hd;->A06:Ljava/lang/String;
+
+    :goto_1
+    const-string v1, "mcc"
+
+    if-eqz v4, :cond_1
+
+    invoke-virtual {v4}, Ljava/lang/String;->length()I
+
+    move-result v0
+
+    if-eqz v0, :cond_1
+
+    invoke-virtual {v5, v1, v4}, LX/00DN;->A0F(Ljava/lang/String;Ljava/lang/String;)V
+
+    :cond_1
+    iget-object v0, p0, LX/0mKJ;->A08:LX/03hd;
+
+    if-eqz v0, :cond_9
+
+    iget-object v4, v0, LX/03hd;->A07:Ljava/lang/String;
+
+    :goto_2
+    const-string v1, "mnc"
+
+    if-eqz v4, :cond_2
+
+    invoke-virtual {v4}, Ljava/lang/String;->length()I
+
+    move-result v0
+
+    if-eqz v0, :cond_2
+
+    invoke-virtual {v5, v1, v4}, LX/00DN;->A0F(Ljava/lang/String;Ljava/lang/String;)V
+
+    :cond_2
+    iget-object v0, p0, LX/0mKJ;->A08:LX/03hd;
+
+    if-eqz v0, :cond_8
+
+    iget v0, v0, LX/03hd;->A04:I
+
+    invoke-static {v0}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
+
+    move-result-object v1
+
+    :goto_3
+    const-string v0, "tac"
+
+    invoke-static {v5, v1, v0}, LX/0a8t;->A00(LX/00DN;Ljava/lang/Integer;Ljava/lang/String;)V
+
+    iget-object v0, p0, LX/0mKJ;->A09:LX/03he;
+
+    if-eqz v0, :cond_7
+
+    iget v0, v0, LX/03he;->A04:I
+
+    invoke-static {v0}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
+
+    move-result-object v1
+
+    :goto_4
+    const-string v0, "signal_dbm"
+
+    invoke-static {v5, v1, v0}, LX/0a8t;->A00(LX/00DN;Ljava/lang/Integer;Ljava/lang/String;)V
+
+    iget-object v0, p0, LX/0mKJ;->A09:LX/03he;
+
+    if-eqz v0, :cond_6
+
+    iget v0, v0, LX/03he;->A07:I
+
+    invoke-static {v0}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
+
+    move-result-object v1
+
+    :goto_5
+    const-string v0, "lte_rsrq"
+
+    invoke-static {v5, v1, v0}, LX/0a8t;->A00(LX/00DN;Ljava/lang/Integer;Ljava/lang/String;)V
+
+    iget-object v0, p0, LX/0mKJ;->A09:LX/03he;
+
+    if-eqz v0, :cond_5
+
+    iget v0, v0, LX/03he;->A09:I
+
+    invoke-static {v0}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
+
+    move-result-object v1
+
+    :goto_6
+    const-string v0, "lte_rssnr"
+
+    invoke-static {v5, v1, v0}, LX/0a8t;->A00(LX/00DN;Ljava/lang/Integer;Ljava/lang/String;)V
+
+    iget-object v0, p0, LX/0mKJ;->A09:LX/03he;
+
+    if-eqz v0, :cond_3
+
+    iget v0, v0, LX/03he;->A08:I
+
+    invoke-static {v0}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
+
+    move-result-object v2
+
+    :cond_3
+    const-string v0, "lte_rssi"
+
+    invoke-static {v5, v2, v0}, LX/0a8t;->A00(LX/00DN;Ljava/lang/Integer;Ljava/lang/String;)V
+
+    invoke-static {}, LX/03ei;->A00()LX/03ez;
+
+    move-result-object v4
+
+    iget-boolean v0, v4, LX/03ez;->A0Q:Z
+
+    if-eqz v0, :cond_4
+
+    const-string v1, "nr_state"
+
+    const-string v0, "CONNECTED"
+
+    invoke-virtual {v5, v1, v0}, LX/00DN;->A0F(Ljava/lang/String;Ljava/lang/String;)V
+
+    :cond_4
+    const-string v2, "sim_operator_mcc_mnc"
+
+    monitor-enter v4
+
+    goto :goto_7
+
+    :cond_5
+    move-object v1, v2
+
+    goto :goto_6
+
+    :cond_6
+    move-object v1, v2
+
+    goto :goto_5
+
+    :cond_7
+    move-object v1, v2
+
+    goto :goto_4
+
+    :cond_8
+    move-object v1, v2
+
+    goto :goto_3
+
+    :cond_9
+    move-object v4, v2
+
+    goto :goto_2
+
+    :cond_a
+    move-object v4, v2
+
+    goto/16 :goto_1
+
+    :cond_b
+    move-object v0, v2
+
+    goto/16 :goto_0
+
+    :goto_7
+    :try_start_0
+    iget-object v0, v4, LX/03ez;->A03:LX/03eu;
+
+    if-eqz v0, :cond_c
+
+    iget-object v0, v0, LX/03eu;->A00:Landroid/telephony/TelephonyManager;
+
+    invoke-virtual {v0}, Landroid/telephony/TelephonyManager;->getSimOperator()Ljava/lang/String;
+
+    move-result-object v1
+
+    goto :goto_8
+
+    :cond_c
+    const/4 v1, 0x0
+    :try_end_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+
+    :goto_8
+    monitor-exit v4
+
+    if-eqz v1, :cond_d
+
+    invoke-virtual {v1}, Ljava/lang/String;->length()I
+
+    move-result v0
+
+    if-eqz v0, :cond_d
+
+    invoke-virtual {v5, v2, v1}, LX/00DN;->A0F(Ljava/lang/String;Ljava/lang/String;)V
+
+    :cond_d
+    const-string v0, "network_params"
+
+    invoke-static {v5, v0, v3}, LX/000V;->A1X(Ljava/lang/Object;Ljava/lang/Object;Ljava/util/AbstractMap;)V
+
+    iget-object v0, v4, LX/03ez;->A03:LX/03eu;
+
+    if-eqz v0, :cond_e
+
+    invoke-static {v0, v4}, LX/03ez;->A0F(LX/03eu;LX/03ez;)Ljava/lang/String;
+
+    move-result-object v1
+
+    if-eqz v1, :cond_e
+
+    const-string v0, "network_type_info"
+
+    invoke-virtual {v3, v0, v1}, Ljava/util/AbstractMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+
+    :cond_e
+    iget-object v0, v4, LX/03ez;->A03:LX/03eu;
+
+    if-eqz v0, :cond_f
+
+    iget-object v0, v0, LX/03eu;->A00:Landroid/telephony/TelephonyManager;
+
+    invoke-virtual {v0}, Landroid/telephony/TelephonyManager;->isNetworkRoaming()Z
+
+    move-result v0
+
+    :goto_9
+    invoke-static {v0}, Ljava/lang/String;->valueOf(Z)Ljava/lang/String;
+
+    move-result-object v1
+
+    const-string v0, "is_network_roaming"
+
+    invoke-virtual {v3, v0, v1}, Ljava/util/AbstractMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+
+    iput-object v3, p0, LX/0mKJ;->A02:Ljava/util/HashMap;
+
+    return-void
+
+    :cond_f
+    const/4 v0, 0x0
+
+    goto :goto_9
+
+    :catchall_0
+    move-exception v0
+
+    :try_start_1
+    monitor-exit v4
+    :try_end_1
+    .catchall {:try_start_1 .. :try_end_1} :catchall_0
+
+    throw v0
+
+    :cond_10
+    return-void
+.end method
+
+
+# virtual methods
+.method public final declared-synchronized A01(LX/0U6z;LX/0jEO;Ljava/lang/String;)V
+    .locals 9
+
+    monitor-enter p0
+
+    if-eqz p3, :cond_8
+
+    :try_start_0
+    invoke-virtual {p3}, Ljava/lang/String;->length()I
+
+    move-result v0
+
+    if-eqz v0, :cond_8
+
+    iget v4, p0, LX/0mKJ;->A04:I
+
+    if-lez v4, :cond_8
+
+    invoke-virtual {p3}, Ljava/lang/String;->hashCode()I
+
+    move-result v0
+
+    rem-int/2addr v0, v4
+
+    invoke-static {v0}, Ljava/lang/Math;->abs(I)I
+
+    move-result v1
+
+    iget v0, p0, LX/0mKJ;->A03:I
+
+    if-ne v1, v0, :cond_8
+
+    sget-object v1, LX/0mKJ;->A0G:Ljava/util/Set;
+
+    const/4 v0, 0x0
+
+    invoke-static {v1, v0}, LX/0S06;->A27(Ljava/lang/Iterable;Ljava/lang/Object;)Z
+
+    invoke-static {}, LX/06bv;->A05()Z
+
+    move-result v0
+
+    if-nez v0, :cond_8
+
+    iget-boolean v0, p0, LX/0mKJ;->A0A:Z
+
+    if-eqz v0, :cond_8
+
+    iget-boolean v0, p0, LX/0mKJ;->A0B:Z
+
+    if-eqz v0, :cond_8
+
+    invoke-static {}, Landroid/os/SystemClock;->uptimeMillis()J
+
+    move-result-wide v2
+
+    iget-wide v0, p0, LX/0mKJ;->A05:J
+
+    sub-long v5, v2, v0
+
+    const-wide/32 v7, 0x493e0
+
+    cmp-long v0, v5, v7
+
+    if-lez v0, :cond_0
+
+    invoke-static {}, LX/0117;->A0Z()Lcom/instagram/location/impl/LocationPluginImpl;
+
+    move-result-object v6
+
+    iget-object v5, p0, LX/0mKJ;->A0E:Lcom/instagram/common/session/UserSession;
+
+    const-string v1, "IGVideoPlayerLoggerNetworkInsightsHelper"
+
+    sget-object v0, LX/07gN;->A1o:LX/07gN;
+
+    invoke-virtual {v6, v5, v1, v0}, Lcom/instagram/location/impl/LocationPluginImpl;->getLastLocation(Lcom/instagram/common/session/UserSession;Ljava/lang/String;LX/07gN;)Landroid/location/Location;
+
+    move-result-object v0
+
+    iput-object v0, p0, LX/0mKJ;->A07:Landroid/location/Location;
+
+    iput-wide v2, p0, LX/0mKJ;->A05:J
+
+    :cond_0
+    iget-object v2, p0, LX/0mKJ;->A07:Landroid/location/Location;
+
+    if-eqz v2, :cond_8
+
+    if-eqz p2, :cond_1
+
+    invoke-virtual {p2}, LX/0jEO;->A07()Ljava/util/List;
+
+    move-result-object v0
+
+    invoke-static {v0}, LX/0S06;->A1O(Ljava/util/List;)Ljava/lang/Object;
+
+    move-result-object v1
+
+    check-cast v1, Ljava/lang/String;
+
+    if-eqz v1, :cond_1
+
+    invoke-virtual {v1}, Ljava/lang/String;->length()I
+
+    move-result v0
+
+    if-eqz v0, :cond_1
+
+    sget-object v0, LX/0FWk;->A00:Landroid/util/LruCache;
+
+    invoke-static {v1}, Landroid/net/Uri;->parse(Ljava/lang/String;)Landroid/net/Uri;
+
+    move-result-object v0
+
+    invoke-virtual {v0}, Landroid/net/Uri;->getHost()Ljava/lang/String;
+
+    move-result-object v1
+
+    if-eqz v1, :cond_1
+
+    invoke-virtual {v1}, Ljava/lang/String;->length()I
+
+    move-result v0
+
+    if-eqz v0, :cond_1
+
+    const-string v0, "resource_url"
+
+    invoke-virtual {p1, v0, v1}, LX/01AD;->A08(Ljava/lang/String;Ljava/lang/String;)V
+
+    :cond_1
+    iget-object v0, p0, LX/0mKJ;->A0C:Landroid/util/LruCache;
+
+    invoke-virtual {v0, p3}, Landroid/util/LruCache;->get(Ljava/lang/Object;)Ljava/lang/Object;
+
+    move-result-object v1
+
+    check-cast v1, Ljava/lang/String;
+
+    if-nez v1, :cond_2
+
+    invoke-static {}, LX/0005;->A0d()Ljava/lang/String;
+
+    move-result-object v1
+
+    invoke-virtual {v0, p3, v1}, Landroid/util/LruCache;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+
+    :cond_2
+    const-string v0, "random_session_id"
+
+    invoke-virtual {p1, v0, v1}, LX/01AD;->A08(Ljava/lang/String;Ljava/lang/String;)V
+
+    invoke-static {v4}, LX/0017;->A0x(I)Ljava/lang/Long;
+
+    move-result-object v1
+
+    const-string v0, "client_sample_weight"
+
+    invoke-virtual {p1, v0, v1}, LX/01AD;->A07(Ljava/lang/String;Ljava/lang/Long;)V
+
+    invoke-static {}, LX/06hm;->A00()Landroid/net/NetworkInfo;
+
+    move-result-object v0
+
+    invoke-static {v0}, LX/06hm;->A02(Landroid/net/NetworkInfo;)Landroid/util/Pair;
+
+    move-result-object v0
+
+    iget-object v5, v0, Landroid/util/Pair;->first:Ljava/lang/Object;
+
+    check-cast v5, Ljava/lang/String;
+
+    const-string v0, "connection_type"
+
+    invoke-virtual {p1, v0, v5}, LX/01AD;->A08(Ljava/lang/String;Ljava/lang/String;)V
+
+    iget-boolean v0, p0, LX/0mKJ;->A0F:Z
+
+    if-eqz v0, :cond_6
+
+    invoke-static {v5}, LX/0996;->A0l(Ljava/lang/Object;)V
+
+    invoke-static {}, Landroid/os/SystemClock;->uptimeMillis()J
+
+    move-result-wide v3
+
+    const-string v0, "mobile"
+
+    invoke-virtual {v0, v5}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+
+    move-result v0
+
+    if-eqz v0, :cond_4
+
+    iget-object v3, p0, LX/0mKJ;->A02:Ljava/util/HashMap;
+
+    const-string v1, "network_params"
+
+    invoke-static {v1, v3}, LX/0061;->A0l(Ljava/lang/Object;Ljava/util/AbstractMap;)Ljava/lang/String;
+
+    move-result-object v0
+
+    invoke-virtual {p1, v1, v0}, LX/01AD;->A08(Ljava/lang/String;Ljava/lang/String;)V
+
+    const-string v1, "network_type_info"
+
+    invoke-static {v1, v3}, LX/0061;->A0l(Ljava/lang/Object;Ljava/util/AbstractMap;)Ljava/lang/String;
+
+    move-result-object v0
+
+    invoke-virtual {p1, v1, v0}, LX/01AD;->A08(Ljava/lang/String;Ljava/lang/String;)V
+
+    const-string v1, "is_network_roaming"
+
+    invoke-static {v1, v3}, LX/0061;->A0l(Ljava/lang/Object;Ljava/util/AbstractMap;)Ljava/lang/String;
+
+    move-result-object v0
+
+    invoke-static {v0}, Ljava/lang/Boolean;->parseBoolean(Ljava/lang/String;)Z
+
+    move-result v0
+
+    invoke-static {v0}, Ljava/lang/Boolean;->valueOf(Z)Ljava/lang/Boolean;
+
+    move-result-object v0
+
+    invoke-virtual {p1, v1, v0}, LX/01AD;->A04(Ljava/lang/String;Ljava/lang/Boolean;)V
+
+    :cond_3
+    :goto_0
+    invoke-virtual {v2}, Landroid/location/Location;->getLatitude()D
+
+    move-result-wide v0
+
+    invoke-static {v0, v1}, Ljava/lang/Double;->valueOf(D)Ljava/lang/Double;
+
+    move-result-object v1
+
+    const-string v0, "device_lat"
+
+    invoke-virtual {p1, v0, v1}, LX/01AD;->A05(Ljava/lang/String;Ljava/lang/Double;)V
+
+    invoke-virtual {v2}, Landroid/location/Location;->getLongitude()D
+
+    move-result-wide v0
+
+    invoke-static {v0, v1}, Ljava/lang/Double;->valueOf(D)Ljava/lang/Double;
+
+    move-result-object v1
+
+    const-string v0, "device_long"
+
+    invoke-virtual {p1, v0, v1}, LX/01AD;->A05(Ljava/lang/String;Ljava/lang/Double;)V
+
+    goto/16 :goto_1
+
+    :cond_4
+    iget-wide v0, p0, LX/0mKJ;->A00:J
+
+    sub-long v5, v3, v0
+
+    cmp-long v0, v5, v7
+
+    if-lez v0, :cond_5
+
+    invoke-static {}, LX/06au;->A00()Landroid/content/Context;
+
+    move-result-object v0
+
+    invoke-static {v0}, LX/0fCL;->A00(Landroid/content/Context;)LX/0hCJ;
+
+    move-result-object v0
+
+    invoke-virtual {v0}, LX/0hCJ;->A04()Ljava/lang/String;
+
+    move-result-object v0
+
+    iput-object v0, p0, LX/0mKJ;->A01:Ljava/lang/String;
+
+    iput-wide v3, p0, LX/0mKJ;->A00:J
+
+    :cond_5
+    iget-object v1, p0, LX/0mKJ;->A01:Ljava/lang/String;
+
+    if-eqz v1, :cond_3
+
+    invoke-virtual {v1}, Ljava/lang/String;->length()I
+
+    move-result v0
+
+    if-eqz v0, :cond_3
+
+    const-string v0, "hardware_address"
+
+    invoke-virtual {p1, v0, v1}, LX/01AD;->A08(Ljava/lang/String;Ljava/lang/String;)V
+
+    goto :goto_0
+
+    :cond_6
+    invoke-virtual {v2}, Landroid/location/Location;->getLatitude()D
+
+    move-result-wide v0
+
+    invoke-static {v0, v1}, Ljava/lang/Double;->valueOf(D)Ljava/lang/Double;
+
+    move-result-object v1
+
+    const-string v0, "device_lat"
+
+    invoke-virtual {p1, v0, v1}, LX/01AD;->A05(Ljava/lang/String;Ljava/lang/Double;)V
+
+    invoke-virtual {v2}, Landroid/location/Location;->getLongitude()D
+
+    move-result-wide v0
+
+    invoke-static {v0, v1}, Ljava/lang/Double;->valueOf(D)Ljava/lang/Double;
+
+    move-result-object v1
+
+    const-string v0, "device_long"
+
+    invoke-virtual {p1, v0, v1}, LX/01AD;->A05(Ljava/lang/String;Ljava/lang/Double;)V
+
+    const-string v0, "mobile"
+
+    invoke-virtual {v0, v5}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+
+    move-result v0
+
+    if-eqz v0, :cond_7
+
+    invoke-static {}, LX/0017;->A1A()Ljava/util/HashMap;
+
+    move-result-object v2
+
+    invoke-static {}, LX/03ei;->A00()LX/03ez;
+
+    move-result-object v0
+
+    invoke-virtual {v0, v2}, LX/03ez;->A0g(Ljava/util/Map;)V
+
+    const-string v1, "network_params"
+
+    invoke-static {v1, v2}, LX/0061;->A0l(Ljava/lang/Object;Ljava/util/AbstractMap;)Ljava/lang/String;
+
+    move-result-object v0
+
+    invoke-virtual {p1, v1, v0}, LX/01AD;->A08(Ljava/lang/String;Ljava/lang/String;)V
+
+    const-string v1, "network_type_info"
+
+    invoke-static {v1, v2}, LX/0061;->A0l(Ljava/lang/Object;Ljava/util/AbstractMap;)Ljava/lang/String;
+
+    move-result-object v0
+
+    invoke-virtual {p1, v1, v0}, LX/01AD;->A08(Ljava/lang/String;Ljava/lang/String;)V
+
+    const-string v1, "is_network_roaming"
+
+    invoke-static {v1, v2}, LX/0061;->A0l(Ljava/lang/Object;Ljava/util/AbstractMap;)Ljava/lang/String;
+
+    move-result-object v0
+
+    invoke-static {v0}, Ljava/lang/Boolean;->parseBoolean(Ljava/lang/String;)Z
+
+    move-result v0
+
+    invoke-static {v0}, Ljava/lang/Boolean;->valueOf(Z)Ljava/lang/Boolean;
+
+    move-result-object v0
+
+    invoke-virtual {p1, v1, v0}, LX/01AD;->A04(Ljava/lang/String;Ljava/lang/Boolean;)V
+
+    goto :goto_1
+
+    :cond_7
+    invoke-static {}, LX/06au;->A00()Landroid/content/Context;
+
+    move-result-object v0
+
+    invoke-static {v0}, LX/0fCL;->A00(Landroid/content/Context;)LX/0hCJ;
+
+    move-result-object v0
+
+    invoke-virtual {v0}, LX/0hCJ;->A04()Ljava/lang/String;
+
+    move-result-object v1
+
+    if-eqz v1, :cond_8
+
+    invoke-virtual {v1}, Ljava/lang/String;->length()I
+
+    move-result v0
+
+    if-eqz v0, :cond_8
+
+    const-string v0, "hardware_address"
+
+    invoke-virtual {p1, v0, v1}, LX/01AD;->A08(Ljava/lang/String;Ljava/lang/String;)V
+
+    goto :goto_1
+    :try_end_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+
+    :catchall_0
+    move-exception v0
+
+    :try_start_1
+    monitor-exit p0
+    :try_end_1
+    .catchall {:try_start_1 .. :try_end_1} :catchall_0
+
+    throw v0
+
+    :cond_8
+    :goto_1
+    monitor-exit p0
+
+    return-void
+.end method
+
+.method public final onCellIdentityChanged(LX/03hd;)V
+    .locals 2
+
+    iget-object v1, p0, LX/0mKJ;->A02:Ljava/util/HashMap;
+
+    monitor-enter v1
+
+    :try_start_0
+    iput-object p1, p0, LX/0mKJ;->A08:LX/03hd;
+
+    invoke-direct {p0}, LX/0mKJ;->A00()V
+    :try_end_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+
+    monitor-exit v1
+
+    return-void
+
+    :catchall_0
+    move-exception v0
+
+    monitor-exit v1
+
+    throw v0
+.end method
+
+.method public final onCellSignalStrengthChanged(LX/03he;)V
+    .locals 8
+
+    iget-object v7, p0, LX/0mKJ;->A02:Ljava/util/HashMap;
+
+    monitor-enter v7
+
+    :try_start_0
+    iput-object p1, p0, LX/0mKJ;->A09:LX/03he;
+
+    invoke-static {}, Landroid/os/SystemClock;->uptimeMillis()J
+
+    move-result-wide v5
+
+    iget-wide v0, p0, LX/0mKJ;->A06:J
+
+    sub-long v3, v5, v0
+
+    const-wide/16 v1, 0x7d0
+
+    cmp-long v0, v3, v1
+
+    if-lez v0, :cond_0
+
+    invoke-direct {p0}, LX/0mKJ;->A00()V
+
+    iput-wide v5, p0, LX/0mKJ;->A06:J
+    :try_end_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+
+    :cond_0
+    monitor-exit v7
+
+    return-void
+
+    :catchall_0
+    move-exception v0
+
+    monitor-exit v7
+
+    throw v0
+.end method
+
+.method public final onSessionWillEnd()V
+    .locals 1
+
+    iget-boolean v0, p0, LX/0mKJ;->A0F:Z
+
+    if-eqz v0, :cond_0
+
+    invoke-static {}, LX/03ei;->A00()LX/03ez;
+
+    move-result-object v0
+
+    iget-object v0, v0, LX/03ez;->A0H:Ljava/util/concurrent/CopyOnWriteArraySet;
+
+    invoke-virtual {v0, p0}, Ljava/util/AbstractCollection;->remove(Ljava/lang/Object;)Z
+
+    :cond_0
+    return-void
+.end method

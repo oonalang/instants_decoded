@@ -1,0 +1,81 @@
+.class public final LX/0HSr;
+.super LX/06lg;
+.source ""
+
+
+# static fields
+.field public static final __redex_internal_original_name:Ljava/lang/String; = "SpotifyAccountLinkingBottomSheetFragment"
+
+
+# instance fields
+.field public final A00:LX/14dz;
+
+.field public final A01:Ljava/lang/String;
+
+
+# direct methods
+.method public constructor <init>()V
+    .locals 1
+
+    invoke-direct {p0}, LX/06lg;-><init>()V
+
+    invoke-static {p0}, LX/0To1;->A02(Landroidx/fragment/app/Fragment;)LX/14dz;
+
+    move-result-object v0
+
+    iput-object v0, p0, LX/0HSr;->A00:LX/14dz;
+
+    const-string v0, "SpotifyAccountLinkingBottomSheetFragment"
+
+    iput-object v0, p0, LX/0HSr;->A01:Ljava/lang/String;
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final A2r(Landroid/os/Bundle;Landroid/view/LayoutInflater;Landroid/view/ViewGroup;)Landroid/view/View;
+    .locals 3
+
+    const v0, -0xd9320e8
+
+    invoke-static {v0}, LX/06bl;->A02(I)I
+
+    move-result v2
+
+    const/4 v1, 0x0
+
+    invoke-static {p2, v1}, LX/0996;->A0n(Ljava/lang/Object;I)V
+
+    const v0, 0x7f0e0a57
+
+    invoke-virtual {p2, v0, p3, v1}, Landroid/view/LayoutInflater;->inflate(ILandroid/view/ViewGroup;Z)Landroid/view/View;
+
+    move-result-object v1
+
+    const v0, 0x3c6a5e2f
+
+    invoke-static {v0, v2}, LX/06bl;->A09(II)V
+
+    return-object v1
+.end method
+
+.method public final A3H()LX/06by;
+    .locals 1
+
+    iget-object v0, p0, LX/0HSr;->A00:LX/14dz;
+
+    invoke-static {v0}, LX/0017;->A0c(LX/14dz;)LX/06by;
+
+    move-result-object v0
+
+    return-object v0
+.end method
+
+.method public final getModuleName()Ljava/lang/String;
+    .locals 1
+
+    iget-object v0, p0, LX/0HSr;->A01:Ljava/lang/String;
+
+    return-object v0
+.end method

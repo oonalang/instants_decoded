@@ -1,0 +1,32 @@
+.class public final LX/0fL1;
+.super Ljava/lang/Object;
+.source ""
+
+
+# instance fields
+.field public A00:Landroid/os/Handler;
+
+.field public A01:LX/0ykM;
+
+
+# virtual methods
+.method public final A00(LX/0kCw;)V
+    .locals 2
+
+    monitor-enter p1
+
+    monitor-exit p1
+
+    iget-object v1, p0, LX/0fL1;->A00:Landroid/os/Handler;
+
+    if-eqz v1, :cond_0
+
+    new-instance v0, LX/0qBT;
+
+    invoke-direct {v0, p1, p0}, LX/0qBT;-><init>(LX/0kCw;LX/0fL1;)V
+
+    invoke-virtual {v1, v0}, Landroid/os/Handler;->post(Ljava/lang/Runnable;)Z
+
+    :cond_0
+    return-void
+.end method

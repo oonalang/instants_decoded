@@ -1,0 +1,57 @@
+.class public abstract LX/06fl;
+.super Ljava/lang/Object;
+.source ""
+
+
+# direct methods
+.method public static final A00()LX/06fk;
+    .locals 2
+
+    .line 0
+    sget-object v1, LX/06fk;->A01:Ljava/lang/Object;
+
+    .line 1
+    .line 2
+    monitor-enter v1
+
+    .line 3
+    :try_start_0
+    sget-object v0, LX/06fk;->A00:LX/06fk;
+
+    .line 4
+    .line 5
+    if-nez v0, :cond_0
+
+    .line 6
+    .line 7
+    new-instance v0, LX/02m4;
+
+    .line 8
+    .line 9
+    invoke-direct {v0}, LX/02m4;-><init>()V
+
+    .line 10
+    .line 11
+    .line 12
+    sput-object v0, LX/06fk;->A00:LX/06fk;
+    :try_end_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+
+    .line 13
+    .line 14
+    :cond_0
+    monitor-exit v1
+
+    .line 15
+    return-object v0
+
+    .line 16
+    :catchall_0
+    move-exception v0
+
+    .line 17
+    monitor-exit v1
+
+    .line 18
+    throw v0
+.end method

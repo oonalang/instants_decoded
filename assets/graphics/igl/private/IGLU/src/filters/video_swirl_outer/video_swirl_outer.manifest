@@ -1,0 +1,8 @@
+{
+  "schemaVersion": 1,
+  "sdkVersion": 1,
+  "identifier": "video_swirl_outer",
+  "displayName": "Outer Swirl",
+  "description": "Video effect name. With \"Outer Swirl\", the edges of the video spin into a spiral while the center stays clear.",
+  "iglu": {}
+}

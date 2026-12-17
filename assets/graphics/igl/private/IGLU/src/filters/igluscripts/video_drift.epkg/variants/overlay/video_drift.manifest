@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "displayName": "Drift",
+  "description": "[IG Edits] Effect name shown in the video effects picker. This is the user-facing label for a video effect.",
+  "iglu": {
+    "legacyId": 5148,
+    "behavior": {
+      "type": "fixedIntro",
+      "durationMs": 2100,
+      "curve": "linear"
+    },
+    "subject": {
+      "overlay": true
+    }
+  },
+  "ios": {
+    "previewAsset": {
+      "handle": "AQAI2J9p4fjF"
+    }
+  },
+  "android": {
+    "previewAsset": {
+      "key": "ec8d3e0d",
+      "handle": "AQAF6ItLU_U0",
+      "md5": "4882e5b1d87b9f6052e157ae8c822da7"
+    }
+  }
+}

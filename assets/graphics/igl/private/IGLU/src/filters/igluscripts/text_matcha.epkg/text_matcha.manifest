@@ -1,0 +1,8 @@
+{
+  "schemaVersion": 1,
+  "sdkVersion": 1,
+  "identifier": "text_matcha",
+  "displayName": "Matcha",
+  "description": "[IG Edits] Text effect name. With \"Matcha\", the creator can render text as soft latte-foam shapes.",
+  "iglu": {}
+}

@@ -1,0 +1,388 @@
+.class public final LX/0ZJj;
+.super Ljava/lang/Object;
+.source ""
+
+# interfaces
+.implements LX/0mjq;
+
+
+# instance fields
+.field public A00:Z
+
+.field public final synthetic A01:LX/0ZKN;
+
+
+# direct methods
+.method public constructor <init>(LX/0ZKN;)V
+    .locals 0
+
+    iput-object p1, p0, LX/0ZJj;->A01:LX/0ZKN;
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final bridge AYU(Ljava/lang/String;J)Z
+    .locals 1
+
+    const/4 v0, 0x0
+
+    return v0
+.end method
+
+.method public final bridge Ace(Ljava/lang/String;)V
+    .locals 0
+
+    return-void
+.end method
+
+.method public final AkG(Z)J
+    .locals 6
+
+    iget-object v5, p0, LX/0ZJj;->A01:LX/0ZKN;
+
+    iget-object v1, v5, LX/0ZKN;->A01:LX/0ZCx;
+
+    if-eqz v1, :cond_0
+
+    iget-object v0, v5, LX/0ZKN;->A03:Ljava/util/concurrent/LinkedBlockingQueue;
+
+    if-eqz v0, :cond_4
+
+    invoke-virtual {v0, v1}, Ljava/util/concurrent/LinkedBlockingQueue;->offer(Ljava/lang/Object;)Z
+
+    const/4 v0, 0x0
+
+    iput-object v0, v5, LX/0ZKN;->A01:LX/0ZCx;
+
+    :cond_0
+    iget-object v0, v5, LX/0ZKN;->A06:Ljava/util/concurrent/LinkedBlockingQueue;
+
+    invoke-virtual {v0}, Ljava/util/concurrent/LinkedBlockingQueue;->poll()Ljava/lang/Object;
+
+    move-result-object v4
+
+    check-cast v4, LX/0ZCx;
+
+    iput-object v4, v5, LX/0ZKN;->A01:LX/0ZCx;
+
+    const-wide/16 v1, -0x1
+
+    if-eqz v4, :cond_1
+
+    iget-object v3, v4, LX/0ZCx;->A00:Landroid/media/MediaCodec$BufferInfo;
+
+    iget v0, v3, Landroid/media/MediaCodec$BufferInfo;->flags:I
+
+    and-int/lit8 v0, v0, 0x4
+
+    if-eqz v0, :cond_3
+
+    const/4 v0, 0x1
+
+    iput-boolean v0, p0, LX/0ZJj;->A00:Z
+
+    iget-object v0, v5, LX/0ZKN;->A03:Ljava/util/concurrent/LinkedBlockingQueue;
+
+    if-eqz v0, :cond_2
+
+    invoke-virtual {v0, v4}, Ljava/util/concurrent/LinkedBlockingQueue;->offer(Ljava/lang/Object;)Z
+
+    const/4 v0, 0x0
+
+    iput-object v0, v5, LX/0ZKN;->A01:LX/0ZCx;
+
+    :cond_1
+    return-wide v1
+
+    :cond_2
+    invoke-static {}, LX/0026;->A0n()Ljava/lang/IllegalStateException;
+
+    move-result-object v0
+
+    throw v0
+
+    :cond_3
+    iget-wide v1, v3, Landroid/media/MediaCodec$BufferInfo;->presentationTimeUs:J
+
+    return-wide v1
+
+    :cond_4
+    invoke-static {}, LX/0026;->A0n()Ljava/lang/IllegalStateException;
+
+    move-result-object v0
+
+    throw v0
+.end method
+
+.method public final AlL()LX/0ZCx;
+    .locals 4
+
+    const-wide/16 v2, 0x1
+
+    iget-object v0, p0, LX/0ZJj;->A01:LX/0ZKN;
+
+    iget-object v1, v0, LX/0ZKN;->A03:Ljava/util/concurrent/LinkedBlockingQueue;
+
+    if-eqz v1, :cond_0
+
+    sget-object v0, Ljava/util/concurrent/TimeUnit;->MICROSECONDS:Ljava/util/concurrent/TimeUnit;
+
+    invoke-virtual {v1, v2, v3, v0}, Ljava/util/concurrent/LinkedBlockingQueue;->poll(JLjava/util/concurrent/TimeUnit;)Ljava/lang/Object;
+
+    move-result-object v0
+
+    check-cast v0, LX/0ZCx;
+
+    return-object v0
+
+    :cond_0
+    invoke-static {}, LX/0026;->A0n()Ljava/lang/IllegalStateException;
+
+    move-result-object v0
+
+    throw v0
+.end method
+
+.method public final AvQ()V
+    .locals 2
+
+    iget-object v1, p0, LX/0ZJj;->A01:LX/0ZKN;
+
+    iget-object v0, v1, LX/0ZKN;->A02:Ljava/util/ArrayList;
+
+    if-eqz v0, :cond_0
+
+    invoke-virtual {v0}, Ljava/util/AbstractCollection;->clear()V
+
+    :cond_0
+    iget-object v0, v1, LX/0ZKN;->A03:Ljava/util/concurrent/LinkedBlockingQueue;
+
+    if-eqz v0, :cond_1
+
+    invoke-virtual {v0}, Ljava/util/AbstractCollection;->clear()V
+
+    iget-object v0, v1, LX/0ZKN;->A06:Ljava/util/concurrent/LinkedBlockingQueue;
+
+    invoke-virtual {v0}, Ljava/util/AbstractCollection;->clear()V
+
+    const/4 v0, 0x0
+
+    iput-object v0, v1, LX/0ZKN;->A03:Ljava/util/concurrent/LinkedBlockingQueue;
+
+    return-void
+
+    :cond_1
+    invoke-static {}, LX/0026;->A0n()Ljava/lang/IllegalStateException;
+
+    move-result-object v0
+
+    throw v0
+.end method
+
+.method public final BZq()J
+    .locals 2
+
+    iget-object v0, p0, LX/0ZJj;->A01:LX/0ZKN;
+
+    iget-object v0, v0, LX/0ZKN;->A01:LX/0ZCx;
+
+    if-nez v0, :cond_0
+
+    const-wide/16 v0, -0x1
+
+    return-wide v0
+
+    :cond_0
+    iget-object v0, v0, LX/0ZCx;->A00:Landroid/media/MediaCodec$BufferInfo;
+
+    iget-wide v0, v0, Landroid/media/MediaCodec$BufferInfo;->presentationTimeUs:J
+
+    return-wide v0
+.end method
+
+.method public final BZw()Ljava/lang/String;
+    .locals 1
+
+    const/4 v0, 0x0
+
+    return-object v0
+.end method
+
+.method public final BZy()Ljava/lang/String;
+    .locals 1
+
+    const-string v0, "VideoTranscoderPassThrough"
+
+    return-object v0
+.end method
+
+.method public final bridge By6()Z
+    .locals 1
+
+    const/4 v0, 0x0
+
+    return v0
+.end method
+
+.method public final bridge Ctb()Z
+    .locals 1
+
+    const/4 v0, 0x0
+
+    return v0
+.end method
+
+.method public final bridge DID()J
+    .locals 2
+
+    const-wide/16 v0, 0x0
+
+    return-wide v0
+.end method
+
+.method public final E8P()Z
+    .locals 1
+
+    iget-boolean v0, p0, LX/0ZJj;->A00:Z
+
+    return v0
+.end method
+
+.method public final bridge EQN()Z
+    .locals 1
+
+    const/4 v0, 0x0
+
+    return v0
+.end method
+
+.method public final Fkr(Landroid/media/MediaFormat;LX/0UDf;Ljava/lang/String;Ljava/util/List;Z)V
+    .locals 7
+
+    const/4 v6, 0x0
+
+    iget-object v5, p0, LX/0ZJj;->A01:LX/0ZKN;
+
+    iput-object p1, v5, LX/0ZKN;->A00:Landroid/media/MediaFormat;
+
+    iget-object v0, v5, LX/0ZKN;->A04:Ljava/util/concurrent/CountDownLatch;
+
+    invoke-virtual {v0}, Ljava/util/concurrent/CountDownLatch;->countDown()V
+
+    const-string v0, "max-input-size"
+
+    invoke-virtual {p1, v0}, Landroid/media/MediaFormat;->getInteger(Ljava/lang/String;)I
+
+    move-result v4
+
+    const/4 v3, 0x0
+
+    :cond_0
+    invoke-static {v4}, Ljava/nio/ByteBuffer;->allocateDirect(I)Ljava/nio/ByteBuffer;
+
+    move-result-object v2
+
+    iget-object v0, v5, LX/0ZKN;->A02:Ljava/util/ArrayList;
+
+    if-nez v0, :cond_1
+
+    invoke-static {}, LX/0005;->A0t()Ljava/util/ArrayList;
+
+    move-result-object v0
+
+    iput-object v0, v5, LX/0ZKN;->A02:Ljava/util/ArrayList;
+
+    :cond_1
+    invoke-virtual {v0, v2}, Ljava/util/AbstractCollection;->add(Ljava/lang/Object;)Z
+
+    invoke-static {v2}, LX/0996;->A0l(Ljava/lang/Object;)V
+
+    invoke-static {}, LX/0534;->A0C()Landroid/media/MediaCodec$BufferInfo;
+
+    move-result-object v0
+
+    new-instance v1, LX/0ZCx;
+
+    invoke-direct {v1, v6, v2, v0}, LX/0ZCx;-><init>(ILjava/nio/ByteBuffer;Landroid/media/MediaCodec$BufferInfo;)V
+
+    iget-object v0, v5, LX/0ZKN;->A03:Ljava/util/concurrent/LinkedBlockingQueue;
+
+    if-eqz v0, :cond_2
+
+    invoke-virtual {v0, v1}, Ljava/util/concurrent/LinkedBlockingQueue;->offer(Ljava/lang/Object;)Z
+
+    add-int/lit8 v3, v3, 0x1
+
+    const/4 v0, 0x5
+
+    if-lt v3, v0, :cond_0
+
+    return-void
+
+    :cond_2
+    invoke-static {}, LX/0026;->A0n()Ljava/lang/IllegalStateException;
+
+    move-result-object v0
+
+    throw v0
+.end method
+
+.method public final Fni(LX/0ZCx;)V
+    .locals 1
+
+    iget-object v0, p0, LX/0ZJj;->A01:LX/0ZKN;
+
+    iget-object v0, v0, LX/0ZKN;->A06:Ljava/util/concurrent/LinkedBlockingQueue;
+
+    invoke-virtual {v0, p1}, Ljava/util/concurrent/LinkedBlockingQueue;->offer(Ljava/lang/Object;)Z
+
+    return-void
+.end method
+
+.method public final bridge FrH(Ljava/lang/String;)V
+    .locals 0
+
+    return-void
+.end method
+
+.method public final bridge Fui()V
+    .locals 0
+
+    return-void
+.end method
+
+.method public final bridge FwD(Lkotlin/jvm/functions/Function1;)V
+    .locals 0
+
+    return-void
+.end method
+
+.method public final Gg7(Landroid/graphics/Bitmap;LX/0qMh;Ljava/lang/String;)V
+    .locals 0
+
+    return-void
+.end method
+
+.method public final bridge Gg8(Landroid/graphics/Bitmap;LX/0qMh;Ljava/lang/String;J)V
+    .locals 0
+
+    invoke-static {p1}, LX/0996;->A0b(Ljava/lang/Object;)V
+
+    return-void
+.end method
+
+.method public final bridge Ggi(Ljava/lang/String;J)V
+    .locals 0
+
+    return-void
+.end method
+
+.method public final flush()V
+    .locals 0
+
+    return-void
+.end method

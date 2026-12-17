@@ -1,0 +1,104 @@
+.class public final Lcom/instagram/schools/urlhandlers/schools/SPPClubsUrlHandlerActivity;
+.super Lcom/instagram/modal/ModalActivity;
+.source ""
+
+
+# direct methods
+.method public constructor <init>()V
+    .locals 0
+
+    invoke-direct {p0}, Lcom/instagram/modal/ModalActivity;-><init>()V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final A1T()LX/06by;
+    .locals 1
+
+    invoke-static {p0}, LX/0061;->A0P(Landroid/app/Activity;)LX/06by;
+
+    move-result-object v0
+
+    return-object v0
+.end method
+
+.method public final A1x(Landroid/os/Bundle;)V
+    .locals 0
+
+    return-void
+.end method
+
+.method public final bridge synthetic D3C()LX/08fd;
+    .locals 1
+
+    invoke-static {p0}, LX/0061;->A0P(Landroid/app/Activity;)LX/06by;
+
+    move-result-object v0
+
+    return-object v0
+.end method
+
+.method public final onCreate(Landroid/os/Bundle;)V
+    .locals 3
+
+    const v0, 0x6b9ca7c5
+
+    invoke-static {v0}, LX/06bl;->A00(I)I
+
+    move-result v2
+
+    invoke-super {p0, p1}, Lcom/instagram/modal/ModalActivity;->onCreate(Landroid/os/Bundle;)V
+
+    invoke-static {p0}, LX/00J6;->A09(Landroid/app/Activity;)Landroid/os/Bundle;
+
+    move-result-object v1
+
+    if-eqz v1, :cond_0
+
+    const-string v0, "original_url"
+
+    invoke-virtual {v1, v0}, Landroid/os/BaseBundle;->getString(Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object v0
+
+    if-eqz v0, :cond_0
+
+    invoke-static {p0}, LX/0061;->A0P(Landroid/app/Activity;)LX/06by;
+
+    move-result-object v0
+
+    instance-of v0, v0, Lcom/instagram/common/session/UserSession;
+
+    if-eqz v0, :cond_1
+
+    const/16 v0, 0x174
+
+    invoke-static {v0}, LX/0594;->A00(I)Ljava/lang/String;
+
+    move-result-object v0
+
+    invoke-static {v0}, LX/00I2;->A03(Ljava/lang/String;)Landroid/net/Uri$Builder;
+
+    move-result-object v0
+
+    invoke-static {p0, v0}, LX/00L4;->A0W(Landroid/content/Context;Landroid/net/Uri$Builder;)V
+
+    :cond_0
+    invoke-virtual {p0}, Lcom/instagram/modal/ModalActivity;->finish()V
+
+    :goto_0
+    const v0, 0x2e3ed993
+
+    invoke-static {v0, v2}, LX/06bl;->A07(II)V
+
+    return-void
+
+    :cond_1
+    const v0, 0x4c06f
+
+    invoke-static {v0}, LX/02pn;->A01(I)Ljava/lang/Object;
+
+    goto :goto_0
+.end method

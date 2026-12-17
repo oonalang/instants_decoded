@@ -1,0 +1,68 @@
+.class public final LX/0HT7;
+.super LX/01zq;
+.source ""
+
+
+# direct methods
+.method public constructor <init>()V
+    .locals 0
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final A00()I
+    .locals 1
+
+    const/4 v0, 0x6
+
+    return v0
+.end method
+
+.method public final A01(LX/02A6;I)LX/01za;
+    .locals 3
+
+    if-nez p1, :cond_0
+
+    sget-object v2, LX/01zA;->A00:LX/01zA;
+
+    return-object v2
+
+    :cond_0
+    iget v0, p1, LX/02A6;->A02:I
+
+    new-instance v2, LX/0H9u;
+
+    invoke-direct {v2}, LX/01za;-><init>()V
+
+    iput v0, v2, LX/0H9u;->A00:I
+
+    const/4 v1, 0x0
+
+    invoke-static {v1}, Ljava/lang/Boolean;->valueOf(Z)Ljava/lang/Boolean;
+
+    move-result-object v0
+
+    invoke-static {v0, v1}, LX/0029;->A0o(Ljava/lang/Object;I)LX/0pge;
+
+    move-result-object v0
+
+    iput-object v0, v2, LX/0H9u;->A01:LX/0pge;
+
+    sput v1, Lredex/$StoreFenceHelper;->DUMMY_VOLATILE:I
+
+    return-object v2
+.end method
+
+.method public final A02(Lorg/json/JSONObject;I)LX/02A6;
+    .locals 1
+
+    invoke-static {p1}, LX/0996;->A09(Lorg/json/JSONObject;)LX/02A6;
+
+    move-result-object v0
+
+    return-object v0
+.end method

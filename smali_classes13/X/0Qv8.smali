@@ -1,0 +1,47 @@
+.class public final LX/0Qv8;
+.super Ljava/lang/Object;
+.source ""
+
+
+# instance fields
+.field public A00:I
+
+.field public A01:J
+
+.field public A02:Lcom/instagram/common/session/UserSession;
+
+.field public A03:LX/06bu;
+
+.field public A04:Ljava/util/List;
+
+.field public A05:Ljava/util/concurrent/ConcurrentMap;
+
+
+# virtual methods
+.method public final A00(Ljava/lang/String;Ljava/lang/String;)V
+    .locals 5
+
+    iget-object v4, p0, LX/0Qv8;->A04:Ljava/util/List;
+
+    invoke-static {}, Ljava/lang/System;->currentTimeMillis()J
+
+    move-result-wide v2
+
+    new-instance v1, LX/0GoF;
+
+    invoke-direct {v1}, Ljava/lang/Object;-><init>()V
+
+    iput-object p1, v1, LX/0GoF;->A02:Ljava/lang/String;
+
+    iput-object p2, v1, LX/0GoF;->A01:Ljava/lang/String;
+
+    iput-wide v2, v1, LX/0GoF;->A00:J
+
+    const/4 v0, 0x0
+
+    sput v0, Lredex/$StoreFenceHelper;->DUMMY_VOLATILE:I
+
+    invoke-interface {v4, v1}, Ljava/util/List;->add(Ljava/lang/Object;)Z
+
+    return-void
+.end method

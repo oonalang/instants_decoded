@@ -1,0 +1,36 @@
+{
+  "schemaVersion": 1,
+  "sdkVersion": 1,
+  "identifier": "f97eb5a7-2c3e-4fc5-93f0-4b2bd2270443",
+  "displayName": "Hyperwarp in and out",
+  "description": "[IG Edits] Transition name. With \"Hyperwarp in and out\", the current clip rushes in and the next clip lands through a lens stretch, blur and color fringes.",
+  "iglu": {
+    "behavior": {
+      "type": "transition",
+      "durationMs": 700,
+      "curve": "linear"
+    },
+    "customization": [
+      {
+        "name": "duration",
+        "default": 0.7,
+        "min": 0.1,
+        "max": 5.0,
+        "displayName": "Duration",
+        "displayMethod": "time"
+      }
+    ]
+  },
+  "ios": {
+    "previewAsset": {
+      "handle": "AQAEGwZntS-C"
+    }
+  },
+  "android": {
+    "previewAsset": {
+      "key": "be86010",
+      "handle": "AQAQN8MctTwu",
+      "md5": "80987213aa3aaddb87f672a613dfbef7"
+    }
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "schemaVersion": 1,
+  "sdkVersion": 1,
+  "identifier": "6E49A7EF-6966-49CD-9C9E-399C259B6B70",
+  "displayName": "SkinCare Coffee",
+  "description": "[IG Edits] Video effect name. With \"SkinCare Coffee\", the creator gets a white skincare sheet mask with a speckled texture tracked to the face.",
+  "iglu": {
+    "legacyId": 3258
+  },
+  "assets": [
+    {
+      "name": "skincare_coffee_lut.png",
+      "assetHash": "a063c2841e958cf0e2cfdd70c3e7683495fb169ed04c37b0ee15d96158311ddc",
+      "hubAssetId": "4386135828273724"
+    },
+    {
+      "name": "skincare_coffee_makeup.png",
+      "assetHash": "85eda32b27706ee0e47ae72dccf2d37696cb063c5779874979e4c043d4e61bc5",
+      "hubAssetId": "1636710394773737"
+    }
+  ],
+  "ios": {
+    "previewAsset": {
+      "handle": "AQAD1PKxS1su"
+    }
+  },
+  "android": {
+    "previewAsset": {
+      "key": "9e7899db",
+      "handle": "AQAF_QxgeOXt",
+      "md5": "f51d093419abbe74a3728aec855945dd"
+    }
+  },
+  "desktop": {
+    "previewAsset": {
+      "handle": "GCjWLzM-7YNMLPUDABrYVobvrFxcbhQoAAAD"
+    }
+  }
+}

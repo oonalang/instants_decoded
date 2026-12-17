@@ -1,0 +1,52 @@
+{
+  "schemaVersion": 1,
+  "sdkVersion": 1,
+  "identifier": "800051570617508",
+  "displayName": "𝔖𝔭𝔞𝔯𝔨𝔶",
+  "description": "[IG Edits] Face filter name. With \"𝔖𝔭𝔞𝔯𝔨𝔶\", the creator can apply a Spark-ported film grade with smoothed skin, blush, lip tint, 3D eyelashes, falling hearts and sparkles on every blink.",
+  "iglu": {
+    "legacyId": 3423
+  },
+  "assets": [
+    {
+      "name": "sparky_lut.png",
+      "assetHash": "5b9efc882f852e89de5965bc7c4abcf92a619def136c2d89d108d3ecf6182df5",
+      "hubAssetId": "1082310141526705"
+    },
+    {
+      "name": "sparky_skin_mask.png",
+      "assetHash": "d3320fae5a485cf7436009e0dc1ef8c368902a83136037a7d4bf6b73b00b8c7a",
+      "hubAssetId": "1657235945837050"
+    },
+    {
+      "name": "sparky_blush.png",
+      "assetHash": "4d150aa3d526baa00fc6971c1ca320075d154b250efb88cb2acf58d76618bec1",
+      "hubAssetId": "1776670200302937"
+    },
+    {
+      "name": "sparky_tint.png",
+      "assetHash": "8860b11b768bcf3110f4caecb9ee52b215a2e09335d453a87a485139991d56f8",
+      "hubAssetId": "2765702453848768"
+    },
+    {
+      "name": "sparky_highlight.png",
+      "assetHash": "a385245511572cd39ad725ceb5904f4a4c5cf6dac06c0b95e9d840a4db048d6f",
+      "hubAssetId": "2144947799455071"
+    },
+    {
+      "name": "sparky_lash.png",
+      "assetHash": "48a63a2c383200661c0fa27b8d0de2a2685fbbb127abbbe5b58c34324f9d5593",
+      "hubAssetId": "2732326320545354"
+    },
+    {
+      "name": "sparky_sparkle.png",
+      "assetHash": "fe9707b932926d24e42748a37b97c4d3bd1f0a0fc0507b95b26926022a797b40",
+      "hubAssetId": "2654804608325974"
+    },
+    {
+      "name": "sparky_heart.png",
+      "assetHash": "2f9461d4ddf18854d27bc03ce41ab3d3425cce5d8d7cd9bb70588b0d85b68e10",
+      "hubAssetId": "1110848948419678"
+    }
+  ]
+}

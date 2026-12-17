@@ -1,0 +1,8 @@
+{
+  "schemaVersion": 1,
+  "sdkVersion": 1,
+  "identifier": "text_extrusion_3D",
+  "displayName": "3D Offset",
+  "description": "[IG Edits] Text effect name. With \"3D Offset\", the creator can render text with a textured 3D side-extrusion that uses the glyph fill itself and darkens back layers for depth.",
+  "iglu": {}
+}

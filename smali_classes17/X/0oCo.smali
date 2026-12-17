@@ -1,0 +1,66 @@
+.class public final LX/0oCo;
+.super Ljava/lang/Object;
+.source ""
+
+# interfaces
+.implements LX/13bz;
+
+
+# static fields
+.field public static final A00:LX/0oCo;
+
+
+# direct methods
+.method public static constructor <clinit>()V
+    .locals 1
+
+    new-instance v0, LX/0oCo;
+
+    invoke-direct {v0}, Ljava/lang/Object;-><init>()V
+
+    sput-object v0, LX/0oCo;->A00:LX/0oCo;
+
+    return-void
+.end method
+
+.method public constructor <init>()V
+    .locals 0
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final DpA(LX/0SFu;)Lkotlin/jvm/functions/Function0;
+    .locals 4
+
+    const/4 v0, 0x4
+
+    new-instance v3, LX/0C5s;
+
+    invoke-direct {v3, p1, v0}, LX/0C5s;-><init>(Ljava/lang/Object;I)V
+
+    invoke-virtual {p1, v3}, Landroid/view/View;->addOnAttachStateChangeListener(Landroid/view/View$OnAttachStateChangeListener;)V
+
+    new-instance v2, LX/0nvw;
+
+    invoke-direct {v2, p1}, LX/0nvw;-><init>(LX/0SFu;)V
+
+    invoke-static {p1}, LX/05jr;->A00(Landroid/view/View;)LX/05js;
+
+    move-result-object v0
+
+    iget-object v0, v0, LX/05js;->A00:Ljava/util/ArrayList;
+
+    invoke-virtual {v0, v2}, Ljava/util/AbstractCollection;->add(Ljava/lang/Object;)Z
+
+    const/4 v1, 0x1
+
+    new-instance v0, LX/0ooo;
+
+    invoke-direct {v0, v1, v3, v2, p1}, LX/0ooo;-><init>(ILjava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;)V
+
+    return-object v0
+.end method

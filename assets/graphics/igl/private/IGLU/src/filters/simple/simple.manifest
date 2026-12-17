@@ -1,0 +1,8 @@
+{
+  "schemaVersion": 1,
+  "sdkVersion": 1,
+  "identifier": "simple",
+  "displayName": "Simple",
+  "description": "[IG Edits] Shared name for two features: the \"Simple\" text style (text with minimal effects) and the \"Simple\" color filter (a gentle low-intensity color grade applied through a 3D color lookup table).",
+  "iglu": {}
+}

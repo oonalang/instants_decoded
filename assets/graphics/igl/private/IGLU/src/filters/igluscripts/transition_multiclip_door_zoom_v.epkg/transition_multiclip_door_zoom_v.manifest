@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "sdkVersion": 1,
+  "identifier": "6cc4b696-f650-4c54-b16e-8a1d92d2d57f",
+  "displayName": "Door zoom V",
+  "description": "[IG Edits] Transition name. A vertically opening center door reveals the incoming clip while both clips zoom.",
+  "iglu": {
+    "behavior": {
+      "type": "transition",
+      "durationMs": 1000,
+      "curve": "linear"
+    },
+    "customization": [
+      {
+        "name": "duration",
+        "default": 1.0,
+        "min": 0.1,
+        "max": 5.0,
+        "displayName": "Duration",
+        "displayMethod": "time"
+      },
+      {
+        "name": "motionBlur",
+        "default": 1,
+        "min": 0,
+        "max": 1,
+        "displayName": "Motion Blur"
+      }
+    ]
+  },
+  "ios": {
+    "previewAsset": {
+      "handle": "AQAFKPdSicCN"
+    }
+  },
+  "android": {
+    "previewAsset": {
+      "key": "4a3904fc",
+      "handle": "AQAFHmAgfKWE",
+      "md5": "7d33c2961b069c61c7205ed9a3b5beed"
+    }
+  }
+}

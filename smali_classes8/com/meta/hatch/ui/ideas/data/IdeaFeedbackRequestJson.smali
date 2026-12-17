@@ -1,0 +1,54 @@
+.class public final Lcom/meta/hatch/ui/ideas/data/IdeaFeedbackRequestJson;
+.super Lcom/facebook/kotlin/compilerplugins/dataclassgenerate/superclass/DataClassSuper;
+.source ""
+
+
+# annotations
+.annotation runtime Lkotlinx/serialization/Serializable;
+.end annotation
+
+
+# static fields
+.field public static final A05:[LX/14dz;
+
+.field public static final Companion:Lcom/meta/hatch/ui/ideas/data/IdeaFeedbackRequestJson$Companion;
+
+
+# instance fields
+.field public A00:Ljava/lang/String;
+
+.field public A01:Ljava/lang/String;
+
+.field public A02:Ljava/lang/String;
+
+.field public A03:Ljava/lang/String;
+
+.field public A04:Ljava/util/Map;
+
+
+# direct methods
+.method public static constructor <clinit>()V
+    .locals 2
+
+    const/4 v1, 0x0
+
+    new-instance v0, Lcom/meta/hatch/ui/ideas/data/IdeaFeedbackRequestJson$Companion;
+
+    invoke-direct {v0}, Ljava/lang/Object;-><init>()V
+
+    sput-object v0, Lcom/meta/hatch/ui/ideas/data/IdeaFeedbackRequestJson;->Companion:Lcom/meta/hatch/ui/ideas/data/IdeaFeedbackRequestJson$Companion;
+
+    const/16 v0, 0x1a3
+
+    invoke-static {v0}, LX/02JA;->A00(I)LX/14dz;
+
+    move-result-object v0
+
+    filled-new-array {v1, v1, v1, v1, v0}, [LX/14dz;
+
+    move-result-object v0
+
+    sput-object v0, Lcom/meta/hatch/ui/ideas/data/IdeaFeedbackRequestJson;->A05:[LX/14dz;
+
+    return-void
+.end method

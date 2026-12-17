@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "sdkVersion": 1,
+  "identifier": "340913928189416",
+  "displayName": "𝐆𝐋𝐀𝐒𝐒 𝐋𝐎𝐎𝐊",
+  "description": "[IG Edits] Face filter name. With \"𝐆𝐋𝐀𝐒𝐒 𝐋𝐎𝐎𝐊\", the creator can apply a Spark-ported color look with face-tracked makeup.",
+  "iglu": {
+    "legacyId": 3388
+  },
+  "assets": [
+    {
+      "name": "glass_look_lut.png",
+      "assetHash": "588326e112954e4104aff97dff2101652ec4228bbb080f0d071e65d50832319e",
+      "hubAssetId": "2012914099399658"
+    },
+    {
+      "name": "glass_look_makeup.png",
+      "assetHash": "4eb9eb75b883d5214289e9c20c86e69e96fadeb5c564baa82adced9a1e693c04",
+      "hubAssetId": "1771420664122576"
+    },
+    {
+      "name": "glass_look_makeup_normal.png",
+      "assetHash": "db5e85790c80fa6b71b7b3ead55661261dc479f77186ca497ab2ac14b27174c1",
+      "hubAssetId": "1129400923016673"
+    },
+    {
+      "name": "glass_look_horns.png",
+      "assetHash": "77af6bf0c810b5f540f5f86e7fe3364b7b5dd1669b8ace407985010b4afeb6f3",
+      "hubAssetId": "1166056465937576"
+    }
+  ],
+  "ios": {
+    "previewAsset": {
+      "handle": "AQAEAnmuvsqc"
+    }
+  },
+  "android": {
+    "previewAsset": {
+      "key": "71a2e8f4",
+      "handle": "AQAD7c0N-skn",
+      "md5": "65b0bae1808c35129ed328cacab69dc9"
+    }
+  },
+  "desktop": {
+    "previewAsset": {
+      "handle": "GHpe2jQVcHbWJzsFAP3tL2ax_xFZbhQoAAAD"
+    }
+  }
+}

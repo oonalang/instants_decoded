@@ -1,0 +1,87 @@
+.class public final LX/0bOm;
+.super Ljava/lang/Object;
+.source ""
+
+# interfaces
+.implements LX/06hj;
+
+
+# instance fields
+.field public A00:LX/0R2x;
+
+
+# virtual methods
+.method public final As1(LX/0QyF;LX/06kl;)V
+    .locals 13
+
+    invoke-static {p1}, LX/0996;->A0j(Ljava/lang/Object;)V
+
+    invoke-static {p2}, LX/0996;->A0k(Ljava/lang/Object;)V
+
+    invoke-interface {p2, p1}, LX/06kl;->Bh4(LX/0QyF;)J
+
+    move-result-wide v0
+
+    long-to-double v9, v0
+
+    invoke-interface {p2, p1}, LX/06kl;->Dci(LX/0QyF;)F
+
+    move-result v0
+
+    float-to-double v11, v0
+
+    iget-object v0, p1, LX/0QyF;->A03:Ljava/lang/Object;
+
+    check-cast v0, LX/0HRc;
+
+    iget-object v3, v0, LX/0HRc;->A02:Ljava/lang/String;
+
+    iget-object v4, v0, LX/0HRc;->A06:Ljava/lang/String;
+
+    iget-object v5, v0, LX/0HRc;->A03:Ljava/lang/String;
+
+    iget-object v6, v0, LX/0HRc;->A01:Ljava/lang/String;
+
+    iget-object v7, v0, LX/0HRc;->A04:Ljava/lang/String;
+
+    iget-object v2, v0, LX/0HRc;->A00:LX/0bHV;
+
+    iget-object v8, v0, LX/0HRc;->A05:Ljava/lang/String;
+
+    invoke-static {p1, p2}, LX/0029;->A03(LX/0QyF;LX/06kl;)I
+
+    move-result v1
+
+    if-eqz v1, :cond_2
+
+    const/4 v0, 0x1
+
+    if-eq v1, v0, :cond_1
+
+    const/4 v0, 0x2
+
+    if-eq v1, v0, :cond_0
+
+    invoke-static {}, LX/0ubI;->A00()LX/0ubI;
+
+    move-result-object v0
+
+    throw v0
+
+    :cond_0
+    iget-object v1, p0, LX/0bOm;->A00:LX/0R2x;
+
+    invoke-virtual/range {v1 .. v12}, LX/0R2x;->A01(LX/0bHV;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;DD)V
+
+    invoke-virtual {v1}, LX/0R2x;->A00()V
+
+    return-void
+
+    :cond_1
+    iget-object v1, p0, LX/0bOm;->A00:LX/0R2x;
+
+    invoke-virtual/range {v1 .. v12}, LX/0R2x;->A01(LX/0bHV;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;DD)V
+
+    :cond_2
+    return-void
+.end method

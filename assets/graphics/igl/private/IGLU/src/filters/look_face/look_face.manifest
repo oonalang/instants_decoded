@@ -1,0 +1,57 @@
+{
+  "schemaVersion": 1,
+  "sdkVersion": 1,
+  "identifier": "772318220899219",
+  "displayName": "Look Face",
+  "description": "[IG Edits] Face filter name. With \"Look Face\", the creator can apply a Spark-ported warm beauty look: a soft color grade, slimmer cheeks, smoothed skin, concealer, eyeliner and black lashes.",
+  "iglu": {
+    "legacyId": 3424
+  },
+  "assets": [
+    {
+      "name": "look_face_lut.png",
+      "assetHash": "bf9736db9b0561259fdafcfc7c5683c78f530653576cbfd2dc34a7c9a25bb79f",
+      "hubAssetId": "1625261879077800"
+    },
+    {
+      "name": "look_face_masks_a.png",
+      "assetHash": "83d518bf7a07acf7f0a0adc8e22955eb6cd643cdeb32cbe766ba558e7157ab96",
+      "hubAssetId": "1137398698821776"
+    },
+    {
+      "name": "look_face_masks_b.png",
+      "assetHash": "7397a47385c568b92c32a77bbb1a5f4aec4af5f55fa3d245ca745bbdd7c081de",
+      "hubAssetId": "2125180988103397"
+    },
+    {
+      "name": "look_face_masks_c.png",
+      "assetHash": "33902ddd320c2441e39f6d58acd76f838317920c45970be11a4cfc28b812e7db",
+      "hubAssetId": "1441745100828913"
+    },
+    {
+      "name": "look_face_skin_mask.png",
+      "assetHash": "f9487aa82790bacd3aac04a18306c0c03d4528fdd098d08cf5a5a8ec1ec47fa8",
+      "hubAssetId": "1160855860140381"
+    },
+    {
+      "name": "look_face_makeup.png",
+      "assetHash": "4e86242b36cbff452306842c8b5bebebe3087ab9f4d6514d28f7bb50d35a842e",
+      "hubAssetId": "2047051402660802"
+    },
+    {
+      "name": "look_face_makeup_normal.png",
+      "assetHash": "256bc74a9afc5cb17b4a895fc8ea3c9b4a3461eaea15f0821de2febb9a1177ec",
+      "hubAssetId": "1105623422271489"
+    },
+    {
+      "name": "look_face_teeth_lut.png",
+      "assetHash": "9a74ecd6227b41f5f3da99280113078d5aa3d4bb7a0c5bee7c6083492f87f872",
+      "hubAssetId": "1127017033307507"
+    },
+    {
+      "name": "look_face_lash.png",
+      "assetHash": "be1510f3c96eb835f04df31c8a484c819bda4eb4e53515adecc62b3b091e079d",
+      "hubAssetId": "1812193666567439"
+    }
+  ]
+}

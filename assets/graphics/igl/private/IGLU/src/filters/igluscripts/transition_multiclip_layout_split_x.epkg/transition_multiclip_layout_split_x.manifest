@@ -1,0 +1,36 @@
+{
+  "schemaVersion": 1,
+  "sdkVersion": 1,
+  "identifier": "4e1b59aa-6071-4d5d-9134-57819dcbfd7b",
+  "displayName": "Layout split X",
+  "description": "[IG Edits] Transition name. Clips slide sideways through a split layout, revealing the next clip.",
+  "iglu": {
+    "behavior": {
+      "type": "transition",
+      "durationMs": 2000,
+      "curve": "linear"
+    },
+    "customization": [
+      {
+        "name": "duration",
+        "default": 2.0,
+        "min": 0.1,
+        "max": 5.0,
+        "displayName": "Duration",
+        "displayMethod": "time"
+      }
+    ]
+  },
+  "ios": {
+    "previewAsset": {
+      "handle": "AQAFOHAl9myO"
+    }
+  },
+  "android": {
+    "previewAsset": {
+      "key": "485dd79b",
+      "handle": "AQAEBQ8oI8OD",
+      "md5": "430c4cfa7249144e96b04160bb923636"
+    }
+  }
+}

@@ -1,0 +1,266 @@
+.class public abstract synthetic LX/0BlM;
+.super Ljava/lang/Object;
+.source ""
+
+
+# direct methods
+.method public static A00(LX/0Mgt;I)Ljava/lang/Object;
+    .locals 0
+
+    sparse-switch p1, :sswitch_data_0
+
+    invoke-static {p1}, LX/0005;->A0J(I)Ljava/lang/IllegalArgumentException;
+
+    move-result-object p0
+
+    throw p0
+
+    :sswitch_0
+    invoke-interface {p0}, LX/0Mgt;->DLJ()Ljava/lang/String;
+
+    move-result-object p0
+
+    return-object p0
+
+    :sswitch_1
+    invoke-interface {p0}, LX/0Mgt;->Dbt()Ljava/lang/Boolean;
+
+    move-result-object p0
+
+    return-object p0
+
+    :sswitch_2
+    invoke-interface {p0}, LX/0Mgt;->BcJ()Ljava/lang/String;
+
+    move-result-object p0
+
+    return-object p0
+
+    :sswitch_3
+    invoke-interface {p0}, LX/0Mgt;->Bjz()Ljava/lang/Long;
+
+    move-result-object p0
+
+    return-object p0
+
+    :sswitch_4
+    invoke-interface {p0}, LX/0Mgt;->B68()Lcom/instagram/user/model/User;
+
+    move-result-object p0
+
+    return-object p0
+
+    :sswitch_5
+    invoke-interface {p0}, LX/0Mgt;->BjM()Ljava/lang/String;
+
+    move-result-object p0
+
+    return-object p0
+
+    :sswitch_6
+    invoke-interface {p0}, LX/0Mgt;->B9X()Ljava/lang/String;
+
+    move-result-object p0
+
+    return-object p0
+
+    :sswitch_7
+    invoke-interface {p0}, LX/0Mgt;->DCD()Ljava/lang/String;
+
+    move-result-object p0
+
+    return-object p0
+
+    :sswitch_8
+    invoke-interface {p0}, LX/0Mgt;->Brr()Ljava/lang/Boolean;
+
+    move-result-object p0
+
+    return-object p0
+
+    :sswitch_9
+    invoke-interface {p0}, LX/0Mgt;->DL0()Ljava/lang/String;
+
+    move-result-object p0
+
+    return-object p0
+
+    :sswitch_a
+    invoke-interface {p0}, LX/0Mgt;->DG7()Ljava/lang/String;
+
+    move-result-object p0
+
+    return-object p0
+
+    :sswitch_b
+    invoke-interface {p0}, LX/0Mgt;->E2x()Ljava/lang/Boolean;
+
+    move-result-object p0
+
+    return-object p0
+
+    :sswitch_c
+    invoke-interface {p0}, LX/0Mgt;->BcK()Ljava/lang/String;
+
+    move-result-object p0
+
+    return-object p0
+
+    :sswitch_d
+    invoke-interface {p0}, LX/0Mgt;->BTJ()Ljava/lang/String;
+
+    move-result-object p0
+
+    return-object p0
+
+    :sswitch_data_0
+    .sparse-switch
+        -0x7e157e2f -> :sswitch_0
+        -0x7b594d37 -> :sswitch_1
+        -0x5c62303a -> :sswitch_2
+        -0x4d69879d -> :sswitch_3
+        -0x12786f81 -> :sswitch_4
+        -0xc83e80a -> :sswitch_5
+        -0xa075946 -> :sswitch_6
+        -0x7e184b1 -> :sswitch_7
+        -0x8fc6d -> :sswitch_8
+        0x36452d -> :sswitch_9
+        0x68b1db1 -> :sswitch_a
+        0x7385b5e -> :sswitch_b
+        0x3e6fb5d1 -> :sswitch_c
+        0x63f6a1e9 -> :sswitch_d
+    .end sparse-switch
+.end method
+
+.method public static A01(LX/02gd;LX/0Mgt;)Ljava/util/Map;
+    .locals 3
+
+    invoke-static {p0}, LX/0996;->A0k(Ljava/lang/Object;)V
+
+    invoke-static {}, LX/0005;->A0w()Ljava/util/LinkedHashMap;
+
+    move-result-object v2
+
+    invoke-interface {p1}, LX/0Mgt;->B68()Lcom/instagram/user/model/User;
+
+    move-result-object v0
+
+    if-eqz v0, :cond_0
+
+    const-string v1, "attribution"
+
+    invoke-virtual {v0, p0}, Lcom/instagram/user/model/User;->A6P(LX/02gd;)Ljava/lang/Object;
+
+    move-result-object v0
+
+    invoke-virtual {v2, v1, v0}, Ljava/util/AbstractMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+
+    :cond_0
+    const-string v1, "background_image_url"
+
+    invoke-interface {p1}, LX/0Mgt;->B9X()Ljava/lang/String;
+
+    move-result-object v0
+
+    invoke-static {v1, v0, v2}, LX/0Yc9;->A0B(Ljava/lang/Object;Ljava/lang/Object;Ljava/util/Map;)V
+
+    const-string v1, "countdown_id"
+
+    invoke-interface {p1}, LX/0Mgt;->BTJ()Ljava/lang/String;
+
+    move-result-object v0
+
+    invoke-static {v1, v0, v2}, LX/0Yc9;->A0B(Ljava/lang/Object;Ljava/lang/Object;Ljava/util/Map;)V
+
+    const-string v1, "digit_card_color"
+
+    invoke-interface {p1}, LX/0Mgt;->BcJ()Ljava/lang/String;
+
+    move-result-object v0
+
+    invoke-static {v1, v0, v2}, LX/0Yc9;->A0B(Ljava/lang/Object;Ljava/lang/Object;Ljava/util/Map;)V
+
+    const-string v1, "digit_color"
+
+    invoke-interface {p1}, LX/0Mgt;->BcK()Ljava/lang/String;
+
+    move-result-object v0
+
+    invoke-static {v1, v0, v2}, LX/0Yc9;->A0B(Ljava/lang/Object;Ljava/lang/Object;Ljava/util/Map;)V
+
+    const-string v1, "end_background_color"
+
+    invoke-interface {p1}, LX/0Mgt;->BjM()Ljava/lang/String;
+
+    move-result-object v0
+
+    invoke-static {v1, v0, v2}, LX/0Yc9;->A0B(Ljava/lang/Object;Ljava/lang/Object;Ljava/util/Map;)V
+
+    const-string v1, "end_ts"
+
+    invoke-interface {p1}, LX/0Mgt;->Bjz()Ljava/lang/Long;
+
+    move-result-object v0
+
+    invoke-static {v1, v0, v2}, LX/0Yc9;->A0B(Ljava/lang/Object;Ljava/lang/Object;Ljava/util/Map;)V
+
+    const-string v1, "following_enabled"
+
+    invoke-interface {p1}, LX/0Mgt;->Brr()Ljava/lang/Boolean;
+
+    move-result-object v0
+
+    invoke-static {v1, v0, v2}, LX/0Yc9;->A0B(Ljava/lang/Object;Ljava/lang/Object;Ljava/util/Map;)V
+
+    const-string v1, "is_owner"
+
+    invoke-interface {p1}, LX/0Mgt;->E2x()Ljava/lang/Boolean;
+
+    move-result-object v0
+
+    invoke-static {v1, v0, v2}, LX/0Yc9;->A0B(Ljava/lang/Object;Ljava/lang/Object;Ljava/util/Map;)V
+
+    const-string v1, "start_background_color"
+
+    invoke-interface {p1}, LX/0Mgt;->DCD()Ljava/lang/String;
+
+    move-result-object v0
+
+    invoke-static {v1, v0, v2}, LX/0Yc9;->A0B(Ljava/lang/Object;Ljava/lang/Object;Ljava/util/Map;)V
+
+    const-string v1, "style"
+
+    invoke-interface {p1}, LX/0Mgt;->DG7()Ljava/lang/String;
+
+    move-result-object v0
+
+    invoke-static {v1, v0, v2}, LX/0Yc9;->A0B(Ljava/lang/Object;Ljava/lang/Object;Ljava/util/Map;)V
+
+    const-string v1, "text"
+
+    invoke-interface {p1}, LX/0Mgt;->DL0()Ljava/lang/String;
+
+    move-result-object v0
+
+    invoke-static {v1, v0, v2}, LX/0Yc9;->A0B(Ljava/lang/Object;Ljava/lang/Object;Ljava/util/Map;)V
+
+    const-string v1, "text_color"
+
+    invoke-interface {p1}, LX/0Mgt;->DLJ()Ljava/lang/String;
+
+    move-result-object v0
+
+    invoke-static {v1, v0, v2}, LX/0Yc9;->A0B(Ljava/lang/Object;Ljava/lang/Object;Ljava/util/Map;)V
+
+    const-string v1, "viewer_is_following"
+
+    invoke-interface {p1}, LX/0Mgt;->Dbt()Ljava/lang/Boolean;
+
+    move-result-object v0
+
+    invoke-static {v1, v0, v2}, LX/000V;->A11(Ljava/lang/Object;Ljava/lang/Object;Ljava/util/Map;)Ljava/util/Map;
+
+    move-result-object v0
+
+    return-object v0
+.end method

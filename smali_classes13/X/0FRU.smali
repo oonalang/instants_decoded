@@ -1,0 +1,265 @@
+.class public LX/0FRU;
+.super LX/0ZcC;
+.source ""
+
+
+# instance fields
+.field public final A00:Ljava/util/Map;
+
+.field public final A01:Ljava/util/Map;
+
+.field public final A02:Ljava/util/Map;
+
+.field public final A03:Ljava/util/concurrent/locks/ReentrantLock;
+
+.field public final A04:LX/0WAO;
+
+.field public final A05:Landroidx/window/extensions/layout/WindowLayoutComponent;
+
+
+# direct methods
+.method public constructor <init>(LX/0WAO;Landroidx/window/extensions/layout/WindowLayoutComponent;)V
+    .locals 1
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    iput-object p2, p0, LX/0FRU;->A05:Landroidx/window/extensions/layout/WindowLayoutComponent;
+
+    iput-object p1, p0, LX/0FRU;->A04:LX/0WAO;
+
+    new-instance v0, Ljava/util/concurrent/locks/ReentrantLock;
+
+    invoke-direct {v0}, Ljava/util/concurrent/locks/ReentrantLock;-><init>()V
+
+    iput-object v0, p0, LX/0FRU;->A03:Ljava/util/concurrent/locks/ReentrantLock;
+
+    invoke-static {}, LX/0005;->A0w()Ljava/util/LinkedHashMap;
+
+    move-result-object v0
+
+    iput-object v0, p0, LX/0FRU;->A01:Ljava/util/Map;
+
+    invoke-static {}, LX/0005;->A0w()Ljava/util/LinkedHashMap;
+
+    move-result-object v0
+
+    iput-object v0, p0, LX/0FRU;->A02:Ljava/util/Map;
+
+    invoke-static {}, LX/0005;->A0w()Ljava/util/LinkedHashMap;
+
+    move-result-object v0
+
+    iput-object v0, p0, LX/0FRU;->A00:Ljava/util/Map;
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final A00()Landroidx/window/extensions/layout/WindowLayoutComponent;
+    .locals 1
+
+    iget-object v0, p0, LX/0FRU;->A05:Landroidx/window/extensions/layout/WindowLayoutComponent;
+
+    return-object v0
+.end method
+
+.method public FqA(Landroid/content/Context;LX/00Mb;Ljava/util/concurrent/Executor;)V
+    .locals 11
+
+    const/4 v4, 0x0
+
+    invoke-static {p1, v4}, LX/0996;->A0n(Ljava/lang/Object;I)V
+
+    iget-object v2, p0, LX/0FRU;->A03:Ljava/util/concurrent/locks/ReentrantLock;
+
+    invoke-virtual {v2}, Ljava/util/concurrent/locks/ReentrantLock;->lock()V
+
+    :try_start_0
+    iget-object v1, p0, LX/0FRU;->A01:Ljava/util/Map;
+
+    invoke-interface {v1, p1}, Ljava/util/Map;->get(Ljava/lang/Object;)Ljava/lang/Object;
+
+    move-result-object v0
+
+    check-cast v0, Landroidx/window/layout/adapter/extensions/MulticastConsumer;
+
+    if-eqz v0, :cond_0
+
+    invoke-virtual {v0, p2}, Landroidx/window/layout/adapter/extensions/MulticastConsumer;->A00(LX/00Mb;)V
+
+    iget-object v0, p0, LX/0FRU;->A02:Ljava/util/Map;
+
+    invoke-interface {v0, p2, p1}, Ljava/util/Map;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+
+    goto/16 :goto_0
+
+    :cond_0
+    new-instance v3, Landroidx/window/layout/adapter/extensions/MulticastConsumer;
+
+    invoke-direct {v3}, Ljava/lang/Object;-><init>()V
+
+    iput-object p1, v3, Landroidx/window/layout/adapter/extensions/MulticastConsumer;->A00:Landroid/content/Context;
+
+    new-instance v0, Ljava/util/concurrent/locks/ReentrantLock;
+
+    invoke-direct {v0}, Ljava/util/concurrent/locks/ReentrantLock;-><init>()V
+
+    iput-object v0, v3, Landroidx/window/layout/adapter/extensions/MulticastConsumer;->A02:Ljava/util/concurrent/locks/ReentrantLock;
+
+    invoke-static {}, LX/0017;->A1C()Ljava/util/LinkedHashSet;
+
+    move-result-object v0
+
+    iput-object v0, v3, Landroidx/window/layout/adapter/extensions/MulticastConsumer;->A01:Ljava/util/Set;
+    :try_end_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+
+    sput v4, Lredex/$StoreFenceHelper;->DUMMY_VOLATILE:I
+
+    :try_start_1
+    invoke-interface {v1, p1, v3}, Ljava/util/Map;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+
+    iget-object v0, p0, LX/0FRU;->A02:Ljava/util/Map;
+
+    invoke-interface {v0, p2, p1}, Ljava/util/Map;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+
+    invoke-virtual {v3, p2}, Landroidx/window/layout/adapter/extensions/MulticastConsumer;->A00(LX/00Mb;)V
+
+    instance-of v0, p1, Landroid/app/Activity;
+
+    if-eqz v0, :cond_1
+
+    iget-object v9, p0, LX/0FRU;->A04:LX/0WAO;
+
+    iget-object v5, p0, LX/0FRU;->A05:Landroidx/window/extensions/layout/WindowLayoutComponent;
+
+    const-class v0, Landroidx/window/extensions/layout/WindowLayoutInfo;
+
+    invoke-static {v0}, LX/0061;->A1B(Ljava/lang/Class;)LX/0vaM;
+
+    move-result-object v1
+
+    const-string v10, "addWindowLayoutInfoListener"
+
+    const-string v7, "removeWindowLayoutInfoListener"
+
+    check-cast p1, Landroid/app/Activity;
+
+    new-instance v0, LX/0gwm;
+
+    invoke-direct {v0, v3}, LX/0gwm;-><init>(Ljava/lang/Object;)V
+
+    invoke-static {v5, v4}, LX/0996;->A0n(Ljava/lang/Object;I)V
+
+    invoke-static {p1}, LX/0996;->A0d(Ljava/lang/Object;)V
+
+    new-instance v4, LX/0ffo;
+
+    invoke-direct {v4}, Ljava/lang/Object;-><init>()V
+
+    iput-object v1, v4, LX/0ffo;->A01:LX/03fB;
+
+    iput-object v0, v4, LX/0ffo;->A00:Lkotlin/jvm/functions/Function1;
+
+    const/4 v0, 0x0
+
+    sput v0, Lredex/$StoreFenceHelper;->DUMMY_VOLATILE:I
+
+    iget-object v1, v9, LX/0WAO;->A00:Ljava/lang/ClassLoader;
+
+    const-string v8, "java.util.function.Consumer"
+
+    invoke-virtual {v1, v8}, Ljava/lang/ClassLoader;->loadClass(Ljava/lang/String;)Ljava/lang/Class;
+
+    move-result-object v0
+
+    invoke-static {v0}, LX/0996;->A0S(Ljava/lang/Object;)V
+
+    filled-new-array {v0}, [Ljava/lang/Class;
+
+    move-result-object v0
+
+    invoke-static {v1, v0, v4}, Ljava/lang/reflect/Proxy;->newProxyInstance(Ljava/lang/ClassLoader;[Ljava/lang/Class;Ljava/lang/reflect/InvocationHandler;)Ljava/lang/Object;
+
+    move-result-object v4
+
+    invoke-static {v4}, LX/0996;->A0S(Ljava/lang/Object;)V
+
+    invoke-virtual {v5}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    move-result-object v6
+
+    const-class v1, Landroid/app/Activity;
+
+    iget-object v0, v9, LX/0WAO;->A00:Ljava/lang/ClassLoader;
+
+    invoke-virtual {v0, v8}, Ljava/lang/ClassLoader;->loadClass(Ljava/lang/String;)Ljava/lang/Class;
+
+    move-result-object v0
+
+    invoke-static {v0}, LX/0996;->A0S(Ljava/lang/Object;)V
+
+    filled-new-array {v1, v0}, [Ljava/lang/Class;
+
+    move-result-object v0
+
+    invoke-virtual {v6, v10, v0}, Ljava/lang/Class;->getMethod(Ljava/lang/String;[Ljava/lang/Class;)Ljava/lang/reflect/Method;
+
+    move-result-object v1
+
+    filled-new-array {p1, v4}, [Ljava/lang/Object;
+
+    move-result-object v0
+
+    invoke-virtual {v1, v5, v0}, Ljava/lang/reflect/Method;->invoke(Ljava/lang/Object;[Ljava/lang/Object;)Ljava/lang/Object;
+
+    iget-object v0, v9, LX/0WAO;->A00:Ljava/lang/ClassLoader;
+
+    invoke-virtual {v0, v8}, Ljava/lang/ClassLoader;->loadClass(Ljava/lang/String;)Ljava/lang/Class;
+
+    move-result-object v0
+
+    invoke-static {v0}, LX/0996;->A0S(Ljava/lang/Object;)V
+
+    filled-new-array {v0}, [Ljava/lang/Class;
+
+    move-result-object v0
+
+    invoke-virtual {v6, v7, v0}, Ljava/lang/Class;->getMethod(Ljava/lang/String;[Ljava/lang/Class;)Ljava/lang/reflect/Method;
+
+    move-result-object v0
+
+    new-instance v1, LX/0Zc8;
+
+    invoke-direct {v1, v5, v4, v0}, LX/0Zc8;-><init>(Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/reflect/Method;)V
+
+    iget-object v0, p0, LX/0FRU;->A00:Ljava/util/Map;
+
+    invoke-interface {v0, v3, v1}, Ljava/util/Map;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+
+    goto :goto_0
+
+    :cond_1
+    sget-object v1, LX/0BUD;->A00:LX/0BUD;
+
+    new-instance v0, Landroidx/window/extensions/layout/WindowLayoutInfo;
+
+    invoke-direct {v0, v1}, Landroidx/window/extensions/layout/WindowLayoutInfo;-><init>(Ljava/util/List;)V
+
+    invoke-virtual {v3, v0}, Landroidx/window/layout/adapter/extensions/MulticastConsumer;->accept(Landroidx/window/extensions/layout/WindowLayoutInfo;)V
+    :try_end_1
+    .catchall {:try_start_1 .. :try_end_1} :catchall_0
+
+    :goto_0
+    invoke-virtual {v2}, Ljava/util/concurrent/locks/ReentrantLock;->unlock()V
+
+    return-void
+
+    :catchall_0
+    move-exception v0
+
+    invoke-virtual {v2}, Ljava/util/concurrent/locks/ReentrantLock;->unlock()V
+
+    throw v0
+.end method

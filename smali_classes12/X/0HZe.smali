@@ -1,0 +1,133 @@
+.class public final LX/0HZe;
+.super LX/02e9;
+.source ""
+
+
+# static fields
+.field public static final __redex_internal_original_name:Ljava/lang/String; = "ShareToStoryNuxFragment"
+
+
+# instance fields
+.field public A00:I
+
+.field public A01:LX/0oab;
+
+.field public final A02:LX/14dz;
+
+.field public final A03:LX/14dz;
+
+.field public final A04:Ljava/lang/String;
+
+
+# direct methods
+.method public constructor <init>()V
+    .locals 5
+
+    invoke-direct {p0}, LX/02e9;-><init>()V
+
+    const/16 v1, 0x3e
+
+    new-instance v0, LX/0kbM;
+
+    invoke-direct {v0, p0, v1}, LX/0kbM;-><init>(Ljava/lang/Object;I)V
+
+    invoke-static {v0}, LX/02JA;->A02(Lkotlin/jvm/functions/Function0;)LX/14dz;
+
+    move-result-object v0
+
+    iput-object v0, p0, LX/0HZe;->A02:LX/14dz;
+
+    const/16 v0, 0x15
+
+    new-instance v4, LX/0jeo;
+
+    invoke-direct {v4, p0, v0}, LX/0jeo;-><init>(Ljava/lang/Object;I)V
+
+    const/16 v0, 0x13b
+
+    invoke-static {p0, v0}, LX/0061;->A15(Ljava/lang/Object;I)LX/0Suf;
+
+    move-result-object v1
+
+    const/16 v0, 0x3c3
+
+    invoke-static {v1, v0}, LX/0029;->A0n(Lkotlin/jvm/functions/Function0;I)LX/14dz;
+
+    move-result-object v3
+
+    const-class v0, LX/0185;
+
+    invoke-static {v0}, LX/0061;->A1B(Ljava/lang/Class;)LX/0vaM;
+
+    move-result-object v2
+
+    const/16 v0, 0x21c
+
+    invoke-static {v3, v0}, LX/0101;->A0v(Ljava/lang/Object;I)LX/0Sqj;
+
+    move-result-object v1
+
+    const/16 v0, 0x21d
+
+    invoke-static {v3, v1, v4, v2, v0}, LX/0032;->A0Q(Ljava/lang/Object;Lkotlin/jvm/functions/Function0;Lkotlin/jvm/functions/Function0;LX/03fB;I)LX/00on;
+
+    move-result-object v0
+
+    iput-object v0, p0, LX/0HZe;->A03:LX/14dz;
+
+    const/16 v0, 0x59e
+
+    invoke-static {v0}, LX/00sN;->A00(I)Ljava/lang/String;
+
+    move-result-object v0
+
+    iput-object v0, p0, LX/0HZe;->A04:Ljava/lang/String;
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final A2r(Landroid/os/Bundle;Landroid/view/LayoutInflater;Landroid/view/ViewGroup;)Landroid/view/View;
+    .locals 3
+
+    const v0, -0x5cbe1d1f
+
+    invoke-static {v0}, LX/06bl;->A02(I)I
+
+    move-result v2
+
+    const/16 v0, 0x42
+
+    new-instance v1, LX/0QhE;
+
+    invoke-direct {v1, p0, v0}, LX/0QhE;-><init>(Ljava/lang/Object;I)V
+
+    const v0, -0x785d3c44
+
+    invoke-static {v1, v0}, LX/06ky;->A01(Ljava/lang/Object;I)LX/06kz;
+
+    move-result-object v1
+
+    invoke-static {p0}, LX/00K4;->A1Y(LX/06lg;)Z
+
+    move-result v0
+
+    invoke-static {p0, v1, v0}, LX/0UFL;->A04(LX/06lg;LX/10AB;Z)Landroidx/compose/ui/platform/ComposeView;
+
+    move-result-object v1
+
+    const v0, -0x364885b7
+
+    invoke-static {v0, v2}, LX/06bl;->A09(II)V
+
+    return-object v1
+.end method
+
+.method public final getModuleName()Ljava/lang/String;
+    .locals 1
+
+    iget-object v0, p0, LX/0HZe;->A04:Ljava/lang/String;
+
+    return-object v0
+.end method

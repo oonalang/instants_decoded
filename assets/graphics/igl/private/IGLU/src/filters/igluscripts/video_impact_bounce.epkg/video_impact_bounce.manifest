@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "sdkVersion": 1,
+  "identifier": "0f93cb26-c192-464f-ba11-2744838381b4",
+  "displayName": "Impact bounce",
+  "description": "[Facebook Instant Video] Video effect name for a beat-synchronized shrink and recoil on a photo.",
+  "iglu": {
+    "behavior": {
+      "type": "fixedIntro",
+      "durationMs": 550,
+      "curve": "linear"
+    },
+    "customization": [
+      {
+        "name": "effect_strength",
+        "displayName": "Effect strength",
+        "default": 0.75,
+        "min": 0.0,
+        "max": 1.0
+      }
+    ]
+  },
+  "dependencies": [
+    "video_scale_opacity"
+  ]
+}

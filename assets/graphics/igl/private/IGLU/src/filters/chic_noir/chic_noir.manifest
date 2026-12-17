@@ -1,0 +1,44 @@
+{
+  "schemaVersion": 1,
+  "sdkVersion": 1,
+  "identifier": "5149057131780048",
+  "displayName": "Chic • Noir",
+  "description": "[IG Edits] Face filter name. With \"Chic • Noir\", the creator can apply a Spark-ported color look with face-tracked makeup.",
+  "iglu": {
+    "legacyId": 3389
+  },
+  "assets": [
+    {
+      "name": "chic_noir_lut.png",
+      "assetHash": "7078a872c45261c31d160d4b26b2471eaff6a7638a80f4a54f8c1c55d1c0428f",
+      "hubAssetId": "2280805806032254"
+    },
+    {
+      "name": "chic_noir_makeup.png",
+      "assetHash": "f5b2174301d9927568935ada03cb8d5c2cca9b04a6968077768044886a5b8f74",
+      "hubAssetId": "1080717468115198"
+    },
+    {
+      "name": "chic_noir_makeup_normal.png",
+      "assetHash": "70f266e30db1164f422dabd983864d413ba1d3b361edc1b86a0de13638f840ed",
+      "hubAssetId": "1514675723900025"
+    }
+  ],
+  "ios": {
+    "previewAsset": {
+      "handle": "AQAF9soZAdIK"
+    }
+  },
+  "android": {
+    "previewAsset": {
+      "key": "b3865d99",
+      "handle": "AQAH18b2vsx6",
+      "md5": "65612c1555f24fd2beaffe9b4fb6c6a7"
+    }
+  },
+  "desktop": {
+    "previewAsset": {
+      "handle": "GNctpjM3F3xCxLcEAHcj41hCT3pebhQoAAAD"
+    }
+  }
+}

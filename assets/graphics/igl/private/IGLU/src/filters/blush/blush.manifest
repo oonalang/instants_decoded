@@ -1,0 +1,39 @@
+{
+  "schemaVersion": 1,
+  "sdkVersion": 1,
+  "identifier": "4BE47EAC-79C3-4A4E-A1EC-5BA23FA4051E",
+  "displayName": "Blush",
+  "description": "[IG Edits] Video effect name. With \"Blush\", the creator gets a light LUT color grade with a soft pink blush tracked to the face.",
+  "iglu": {
+    "legacyId": 3257
+  },
+  "assets": [
+    {
+      "name": "blush_lut.png",
+      "assetHash": "6d807a093972ed3e494d349ff44f9e8300fde367a7b6e05f97d2dd0b1a01830e",
+      "hubAssetId": "1341759247904080"
+    },
+    {
+      "name": "blush_makeup.png",
+      "assetHash": "2726eb6d493de0ccd13ba998bb840dd4f5f656560712260901fbc2f6c094ca5f",
+      "hubAssetId": "1604128908421567"
+    }
+  ],
+  "ios": {
+    "previewAsset": {
+      "handle": "AQAHQQzV1CL0"
+    }
+  },
+  "android": {
+    "previewAsset": {
+      "key": "41c2eaf1",
+      "handle": "AQAP9UVI2mvo",
+      "md5": "780bc7815fdf17204874ae5440698f50"
+    }
+  },
+  "desktop": {
+    "previewAsset": {
+      "handle": "GNjMKzMzMSIDdUEJAEWGLFWGuCoqbhQoAAAD"
+    }
+  }
+}

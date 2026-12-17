@@ -1,0 +1,58 @@
+.class public final LX/0SNj;
+.super Ljava/lang/Object;
+.source ""
+
+# interfaces
+.implements Landroid/view/View$OnClickListener;
+
+
+# static fields
+.field public static final A00:LX/0SNj;
+
+
+# direct methods
+.method public static constructor <clinit>()V
+    .locals 1
+
+    new-instance v0, LX/0SNj;
+
+    invoke-direct {v0}, LX/0SNj;-><init>()V
+
+    sput-object v0, LX/0SNj;->A00:LX/0SNj;
+
+    return-void
+.end method
+
+.method public constructor <init>()V
+    .locals 0
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final onClick(Landroid/view/View;)V
+    .locals 4
+
+    const v0, -0x4d298511
+
+    invoke-static {v0}, LX/06bl;->A05(I)I
+
+    move-result v3
+
+    const/16 v2, 0x124
+
+    const/16 v1, 0x74
+
+    const/4 v0, 0x0
+
+    invoke-static {v2, v1, v0}, LX/04tp;->A0O(IIZ)Z
+
+    const v0, 0x77f403d6
+
+    invoke-static {v0, v3}, LX/06bl;->A0C(II)V
+
+    return-void
+.end method

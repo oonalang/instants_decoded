@@ -1,0 +1,89 @@
+.class public final LX/0MVN;
+.super Ljava/lang/Object;
+.source ""
+
+# interfaces
+.implements LX/14gz;
+
+
+# static fields
+.field public static final A00:LX/0MVN;
+
+
+# direct methods
+.method public static constructor <clinit>()V
+    .locals 1
+
+    new-instance v0, LX/0MVN;
+
+    invoke-direct {v0}, Ljava/lang/Object;-><init>()V
+
+    sput-object v0, LX/0MVN;->A00:LX/0MVN;
+
+    return-void
+.end method
+
+.method public constructor <init>()V
+    .locals 0
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final Afj(LX/0450;)LX/0yfA;
+    .locals 2
+
+    const/4 v1, 0x1
+
+    new-instance v0, LX/0483;
+
+    invoke-direct {v0, v1}, LX/0483;-><init>(I)V
+
+    return-object v0
+.end method
+
+.method public final synthetic Frf(LX/0450;LX/14az;I)LX/0zdM;
+    .locals 1
+
+    invoke-static {p2}, LX/0EFx;->A00(LX/14az;)LX/0MVE;
+
+    move-result-object v0
+
+    return-object v0
+.end method
+
+.method public final equals(Ljava/lang/Object;)Z
+    .locals 2
+
+    const/4 v1, 0x1
+
+    if-eq p0, p1, :cond_0
+
+    instance-of v0, p1, LX/0MVN;
+
+    if-nez v0, :cond_0
+
+    const/4 v1, 0x0
+
+    :cond_0
+    return v1
+.end method
+
+.method public final hashCode()I
+    .locals 1
+
+    const v0, 0x2baa7b69
+
+    return v0
+.end method
+
+.method public final toString()Ljava/lang/String;
+    .locals 1
+
+    const-string v0, "NoOpIndication"
+
+    return-object v0
+.end method

@@ -1,0 +1,37 @@
+.class public final LX/0xa1;
+.super Ljava/lang/UnsupportedOperationException;
+.source ""
+
+
+# instance fields
+.field public A00:Lcom/google/android/gms/common/Feature;
+
+
+# virtual methods
+.method public final getMessage()Ljava/lang/String;
+    .locals 2
+
+    iget-object v0, p0, LX/0xa1;->A00:Lcom/google/android/gms/common/Feature;
+
+    invoke-static {v0}, Ljava/lang/String;->valueOf(Ljava/lang/Object;)Ljava/lang/String;
+
+    move-result-object v0
+
+    invoke-static {v0}, Ljava/lang/String;->valueOf(Ljava/lang/Object;)Ljava/lang/String;
+
+    invoke-static {v0}, Ljava/lang/String;->valueOf(Ljava/lang/Object;)Ljava/lang/String;
+
+    move-result-object v1
+
+    const/16 v0, 0x3b
+
+    invoke-static {v0}, LX/0130;->A00(I)Ljava/lang/String;
+
+    move-result-object v0
+
+    invoke-virtual {v0, v1}, Ljava/lang/String;->concat(Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object v0
+
+    return-object v0
+.end method

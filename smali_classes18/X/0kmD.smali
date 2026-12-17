@@ -1,0 +1,117 @@
+.class public abstract LX/0kmD;
+.super Ljava/lang/Object;
+.source ""
+
+
+# direct methods
+.method public static final A00(I)LX/0czx;
+    .locals 3
+
+    sget-object v0, LX/0czx;->A01:Lkotlin/enums/EnumEntries;
+
+    invoke-interface {v0}, Ljava/util/List;->iterator()Ljava/util/Iterator;
+
+    move-result-object v2
+
+    :cond_0
+    invoke-interface {v2}, Ljava/util/Iterator;->hasNext()Z
+
+    move-result v0
+
+    if-eqz v0, :cond_1
+
+    invoke-interface {v2}, Ljava/util/Iterator;->next()Ljava/lang/Object;
+
+    move-result-object v1
+
+    move-object v0, v1
+
+    check-cast v0, LX/0czx;
+
+    iget v0, v0, LX/0czx;->A00:I
+
+    if-ne v0, p0, :cond_0
+
+    :goto_0
+    check-cast v1, LX/0czx;
+
+    if-eqz v1, :cond_2
+
+    return-object v1
+
+    :cond_1
+    const/4 v1, 0x0
+
+    goto :goto_0
+
+    :cond_2
+    const-string v0, "CompressionType "
+
+    invoke-static {p0, v0}, LX/0026;->A14(ILjava/lang/String;)Ljava/lang/StringBuilder;
+
+    move-result-object v1
+
+    const-string v0, " has no Kotlin case"
+
+    invoke-static {v0, v1}, LX/00K4;->A0T(Ljava/lang/String;Ljava/lang/StringBuilder;)Ljava/lang/IllegalStateException;
+
+    move-result-object v0
+
+    throw v0
+.end method
+
+.method public static final A01(I)LX/0cvQ;
+    .locals 3
+
+    sget-object v0, LX/0cvQ;->A01:Lkotlin/enums/EnumEntries;
+
+    invoke-interface {v0}, Ljava/util/List;->iterator()Ljava/util/Iterator;
+
+    move-result-object v2
+
+    :cond_0
+    invoke-interface {v2}, Ljava/util/Iterator;->hasNext()Z
+
+    move-result v0
+
+    if-eqz v0, :cond_1
+
+    invoke-interface {v2}, Ljava/util/Iterator;->next()Ljava/lang/Object;
+
+    move-result-object v1
+
+    move-object v0, v1
+
+    check-cast v0, LX/0cvQ;
+
+    iget v0, v0, LX/0cvQ;->A00:I
+
+    if-ne v0, p0, :cond_0
+
+    :goto_0
+    check-cast v1, LX/0cvQ;
+
+    if-eqz v1, :cond_2
+
+    return-object v1
+
+    :cond_1
+    const/4 v1, 0x0
+
+    goto :goto_0
+
+    :cond_2
+    const-string v0, "HashAlgorithm "
+
+    invoke-static {p0, v0}, LX/0026;->A14(ILjava/lang/String;)Ljava/lang/StringBuilder;
+
+    move-result-object v1
+
+    const-string v0, " has no Kotlin case"
+
+    invoke-static {v0, v1}, LX/00K4;->A0T(Ljava/lang/String;Ljava/lang/StringBuilder;)Ljava/lang/IllegalStateException;
+
+    move-result-object v0
+
+    throw v0
+.end method

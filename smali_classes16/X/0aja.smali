@@ -1,0 +1,21 @@
+.class public abstract LX/0aja;
+.super Ljava/lang/Object;
+.source ""
+
+
+# direct methods
+.method public static final A00(Landroid/content/Context;)V
+    .locals 3
+
+    const/4 v2, 0x0
+
+    invoke-static {p0, v2}, LX/0996;->A0n(Ljava/lang/Object;I)V
+
+    const v1, 0x7f132fa4
+
+    const-string v0, "gallery_meta_gallery_failed_to_download"
+
+    invoke-static {p0, v0, v1, v2}, LX/0ANE;->A01(Landroid/content/Context;Ljava/lang/String;II)Landroid/widget/Toast;
+
+    return-void
+.end method

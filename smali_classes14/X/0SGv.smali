@@ -1,0 +1,13 @@
+.class public abstract synthetic LX/0SGv;
+.super Ljava/lang/Object;
+.source ""
+
+
+# direct methods
+.method public static synthetic A00(LX/0mLy;Ljava/lang/String;)V
+    .locals 0
+
+    invoke-interface {p0, p1}, LX/0mLy;->Esr(Ljava/lang/String;)V
+
+    return-void
+.end method

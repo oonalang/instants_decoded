@@ -1,0 +1,140 @@
+.class public final LX/0HBI;
+.super Ljava/lang/Object;
+.source ""
+
+# interfaces
+.implements LX/0NaY;
+
+
+# static fields
+.field public static final A02:LX/02ic;
+
+
+# instance fields
+.field public A00:Lcom/instagram/common/session/UserSession;
+
+.field public A01:LX/0oaV;
+
+
+# direct methods
+.method public static constructor <clinit>()V
+    .locals 1
+
+    sget-object v0, LX/0IdQ;->A00:LX/0IdQ;
+
+    sput-object v0, LX/0HBI;->A02:LX/02ic;
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final bridge synthetic E9J(LX/0GhX;LX/0IAH;)Z
+    .locals 2
+
+    invoke-static {p1, p2}, LX/01E6;->A09(Ljava/lang/Object;Ljava/lang/Object;)LX/09Jp;
+
+    move-result-object v1
+
+    iget-object v0, p0, LX/0HBI;->A01:LX/0oaV;
+
+    invoke-static {p2, v1, v0}, LX/0Doy;->A01(LX/0IAH;LX/09Jp;LX/0oaV;)Z
+
+    move-result v0
+
+    return v0
+.end method
+
+.method public final bridge synthetic G2Q(LX/06fi;LX/0Ndl;LX/0GhX;)V
+    .locals 12
+
+    check-cast p3, LX/09IN;
+
+    invoke-static {p3, p2}, LX/0029;->A1V(Ljava/lang/Object;Ljava/lang/Object;)Z
+
+    move-result v5
+
+    invoke-virtual {p3}, LX/09Jp;->DNF()Ljava/util/List;
+
+    move-result-object v1
+
+    invoke-interface {v1}, Ljava/util/List;->size()I
+
+    move-result v0
+
+    const/4 v4, 0x1
+
+    if-ne v0, v4, :cond_1
+
+    invoke-static {v1, v5}, LX/0141;->A0D(Ljava/util/List;I)Lcom/instagram/model/direct/DirectThreadKey;
+
+    move-result-object v7
+
+    iget-object v0, p3, LX/0GhX;->A02:LX/0Cwy;
+
+    iget-object v3, p3, LX/09IN;->A01:Ljava/lang/String;
+
+    iget-object v2, p3, LX/09IN;->A02:Ljava/lang/String;
+
+    if-eqz v3, :cond_0
+
+    if-eqz v2, :cond_0
+
+    iget-object v1, p0, LX/0HBI;->A00:Lcom/instagram/common/session/UserSession;
+
+    invoke-static {p3}, LX/09Jp;->A06(LX/09Jp;)Ljava/lang/String;
+
+    move-result-object v8
+
+    iget-object v9, p3, LX/0GhX;->A05:Ljava/lang/String;
+
+    iget-object v10, v0, LX/0Cwy;->A05:Ljava/lang/String;
+
+    iget-object v6, v0, LX/0Cwy;->A00:LX/0Co7;
+
+    iget-boolean v11, v0, LX/0Cwy;->A0A:Z
+
+    invoke-static {v1, v5}, LX/0996;->A0n(Ljava/lang/Object;I)V
+
+    invoke-static {v4, v7, v8, v9}, LX/01E6;->A0y(ILjava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;)V
+
+    sget-object v4, LX/04Ig;->A00:LX/0UEo;
+
+    sget-object v0, LX/08ME;->A00:LX/08ME;
+
+    invoke-static {v4, v0, v1}, LX/0029;->A0N(LX/0UEo;LX/0Auo;Lcom/instagram/common/session/UserSession;)LX/06ma;
+
+    move-result-object v5
+
+    sget-object v0, LX/0L9j;->A0e:LX/0L9j;
+
+    invoke-static {v5, v0}, LX/01K2;->A0P(LX/06mc;LX/0L9j;)V
+
+    invoke-static/range {v5 .. v11}, LX/0FbD;->A0B(LX/06ma;LX/0Co7;Lcom/instagram/model/direct/DirectThreadKey;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Z)V
+
+    const-string v0, "destination_id"
+
+    invoke-virtual {v5, v0, v3}, LX/06mc;->AO4(Ljava/lang/String;Ljava/lang/String;)V
+
+    const-string v0, "tag_id"
+
+    invoke-virtual {v5, v0, v2}, LX/06mc;->AO4(Ljava/lang/String;Ljava/lang/String;)V
+
+    invoke-static {v5, v1, p2}, LX/0119;->A19(LX/06mb;Lcom/instagram/common/session/UserSession;LX/0Ndl;)V
+
+    return-void
+
+    :cond_0
+    iget-object v0, p0, LX/0HBI;->A00:Lcom/instagram/common/session/UserSession;
+
+    invoke-static {v0, p2}, LX/0CDz;->A00(Lcom/instagram/common/session/UserSession;LX/0Ndl;)V
+
+    return-void
+
+    :cond_1
+    invoke-static {}, LX/010p;->A0X()Ljava/lang/IllegalArgumentException;
+
+    move-result-object v0
+
+    throw v0
+.end method

@@ -1,0 +1,39 @@
+{
+  "schemaVersion": 1,
+  "sdkVersion": 1,
+  "identifier": "7EAEDD0F-F984-4F89-8106-C3B8A5A2D4A1",
+  "displayName": "kiss me",
+  "description": "[IG Edits] Video effect name. With \"kiss me\", the creator gets lipstick kiss marks on the face with soft pink blush, freckles, contour, eyeshadow and lip tint tracked to the face.",
+  "iglu": {
+    "legacyId": 3276
+  },
+  "assets": [
+    {
+      "name": "kiss_me_lut.png",
+      "assetHash": "e8971de183b3e0389394b467da489a315178959c142375197b2df324261d9b97",
+      "hubAssetId": "2161071357811013"
+    },
+    {
+      "name": "kiss_me_makeup.png",
+      "assetHash": "33a089e539defad83189de5c94065c4ae11ee88dd8a3bf4d22e42a913d337774",
+      "hubAssetId": "1109179061696942"
+    }
+  ],
+  "ios": {
+    "previewAsset": {
+      "handle": "AQBnwsKknVz6"
+    }
+  },
+  "android": {
+    "previewAsset": {
+      "key": "ec30aaf6",
+      "handle": "AQADyTuBT0G8",
+      "md5": "d058f7c56539b305157d9a5b3d8ac781"
+    }
+  },
+  "desktop": {
+    "previewAsset": {
+      "handle": "GPVePDRTpCFTTQ8EAOBZ_I9CsKpqbhQoAAAD"
+    }
+  }
+}

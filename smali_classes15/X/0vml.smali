@@ -1,0 +1,47 @@
+.class public final LX/0vml;
+.super Ljava/lang/Object;
+.source ""
+
+# interfaces
+.implements LX/1Dzn;
+
+
+# direct methods
+.method public constructor <init>()V
+    .locals 0
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final AgG(Ljavax/net/ssl/SSLSocket;)LX/1Gbm;
+    .locals 1
+
+    new-instance v0, LX/0vnn;
+
+    invoke-direct {v0}, Ljava/lang/Object;-><init>()V
+
+    return-object v0
+.end method
+
+.method public final ELH(Ljavax/net/ssl/SSLSocket;)Z
+    .locals 2
+
+    const/4 v1, 0x0
+
+    sget-boolean v0, LX/10jz;->A02:Z
+
+    if-eqz v0, :cond_0
+
+    instance-of v0, p1, Lorg/bouncycastle/jsse/BCSSLSocket;
+
+    if-eqz v0, :cond_0
+
+    const/4 v1, 0x1
+
+    :cond_0
+    return v1
+.end method

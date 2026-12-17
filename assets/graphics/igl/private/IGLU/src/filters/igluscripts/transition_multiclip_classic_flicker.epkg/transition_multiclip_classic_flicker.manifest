@@ -1,0 +1,36 @@
+{
+  "schemaVersion": 1,
+  "sdkVersion": 1,
+  "identifier": "a6719e1f-d617-48fe-b4b7-5c55e0ca1a2a",
+  "displayName": "Classic flicker",
+  "description": "[IG Edits] Transition name. With \"Classic flicker\", the current clip cuts to the next one inside a black strobe.",
+  "iglu": {
+    "behavior": {
+      "type": "transition",
+      "durationMs": 700,
+      "curve": "linear"
+    },
+    "customization": [
+      {
+        "name": "duration",
+        "default": 0.7,
+        "min": 0.1,
+        "max": 5.0,
+        "displayName": "Duration",
+        "displayMethod": "time"
+      }
+    ]
+  },
+  "ios": {
+    "previewAsset": {
+      "handle": "AQADeLpd6h3m"
+    }
+  },
+  "android": {
+    "previewAsset": {
+      "key": "4491d6fb",
+      "handle": "AQAF8GprT1I1",
+      "md5": "47840a1f013fe13ae61376a50e231621"
+    }
+  }
+}

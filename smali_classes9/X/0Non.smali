@@ -1,0 +1,78 @@
+.class public final LX/0Non;
+.super Ljava/lang/Object;
+.source ""
+
+# interfaces
+.implements LX/0UA5;
+
+
+# instance fields
+.field public final synthetic A00:LX/0nNs;
+
+.field public final synthetic A01:LX/0MmI;
+
+.field public final synthetic A02:Lkotlin/jvm/functions/Function0;
+
+.field public final synthetic A03:LX/10AB;
+
+.field public final synthetic A04:Lkotlin/jvm/functions/Function3;
+
+
+# direct methods
+.method public constructor <init>(LX/0nNs;LX/0MmI;Lkotlin/jvm/functions/Function0;LX/10AB;Lkotlin/jvm/functions/Function3;)V
+    .locals 0
+
+    iput-object p1, p0, LX/0Non;->A00:LX/0nNs;
+
+    iput-object p3, p0, LX/0Non;->A02:Lkotlin/jvm/functions/Function0;
+
+    iput-object p2, p0, LX/0Non;->A01:LX/0MmI;
+
+    iput-object p4, p0, LX/0Non;->A03:LX/10AB;
+
+    iput-object p5, p0, LX/0Non;->A04:Lkotlin/jvm/functions/Function3;
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final DHy()Z
+    .locals 1
+
+    const/4 v0, 0x1
+
+    return v0
+.end method
+
+.method public final FIk(LX/0HOM;)V
+    .locals 9
+
+    move-object v4, p1
+
+    invoke-static {p1}, LX/0996;->A0j(Ljava/lang/Object;)V
+
+    iget-object v6, p0, LX/0Non;->A00:LX/0nNs;
+
+    iget-object v0, v6, LX/0nNs;->A09:Lkotlin/jvm/functions/Function1;
+
+    iget-object v3, p0, LX/0Non;->A02:Lkotlin/jvm/functions/Function0;
+
+    iget-object v8, p0, LX/0Non;->A01:LX/0MmI;
+
+    iget-object v5, p0, LX/0Non;->A03:LX/10AB;
+
+    iget-object v7, p0, LX/0Non;->A04:Lkotlin/jvm/functions/Function3;
+
+    const/4 v2, 0x0
+
+    new-instance v1, LX/0on0;
+
+    invoke-direct/range {v1 .. v8}, LX/0on0;-><init>(ILjava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;)V
+
+    invoke-interface {v0, v1}, Lkotlin/jvm/functions/Function1;->invoke(Ljava/lang/Object;)Ljava/lang/Object;
+
+    return-void
+.end method

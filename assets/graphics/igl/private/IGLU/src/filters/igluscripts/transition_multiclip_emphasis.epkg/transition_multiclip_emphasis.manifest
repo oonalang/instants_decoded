@@ -1,0 +1,36 @@
+{
+  "schemaVersion": 1,
+  "sdkVersion": 1,
+  "identifier": "774479f0-cfd4-4881-8207-0371741665a6",
+  "displayName": "Emphasis",
+  "description": "[IG Edits] Transition name. With \"Emphasis\", the next clip pops in with a bounce and a shake over the current one.",
+  "iglu": {
+    "behavior": {
+      "type": "transition",
+      "durationMs": 700,
+      "curve": "linear"
+    },
+    "customization": [
+      {
+        "name": "duration",
+        "default": 0.7,
+        "min": 0.1,
+        "max": 5.0,
+        "displayName": "Duration",
+        "displayMethod": "time"
+      }
+    ]
+  },
+  "ios": {
+    "previewAsset": {
+      "handle": "AQAIGcbFlye1"
+    }
+  },
+  "android": {
+    "previewAsset": {
+      "key": "d465fc09",
+      "handle": "AQAGl5_OoO2o",
+      "md5": "f398e6c5dd9989f16f833e68ba325bc8"
+    }
+  }
+}

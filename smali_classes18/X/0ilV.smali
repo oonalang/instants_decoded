@@ -1,0 +1,33 @@
+.class public final LX/0ilV;
+.super Ljava/lang/Object;
+.source ""
+
+
+# instance fields
+.field public final A00:Ljava/util/concurrent/CountDownLatch;
+
+.field public volatile A01:LX/0oxQ;
+
+.field public volatile A02:LX/0ilV;
+
+.field public volatile A03:Z
+
+.field public final synthetic A04:LX/0oyQ;
+
+
+# direct methods
+.method public constructor <init>(LX/0oyQ;)V
+    .locals 1
+
+    iput-object p1, p0, LX/0ilV;->A04:LX/0oyQ;
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    invoke-static {}, LX/058S;->A0n()Ljava/util/concurrent/CountDownLatch;
+
+    move-result-object v0
+
+    iput-object v0, p0, LX/0ilV;->A00:Ljava/util/concurrent/CountDownLatch;
+
+    return-void
+.end method

@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "displayName": "Rock In Vertical",
+  "description": "[IG Edits] Effect name shown in the video effects picker. This is the user-facing label for a video effect.",
+  "iglu": {
+    "legacyId": 5154,
+    "behavior": {
+      "type": "fixedIntro",
+      "durationMs": 1280,
+      "curve": "linear"
+    },
+    "customization": [
+      {
+        "name": "intensity",
+        "default": 0.5,
+        "min": 0.0,
+        "max": 1.0,
+        "displayName": "Intensity"
+      },
+      {
+        "name": "direction",
+        "defaultSelection": "up",
+        "available": [
+          "up",
+          "down"
+        ],
+        "displayName": "Direction"
+      },
+      {
+        "name": "duration",
+        "default": 1.28,
+        "min": 0.1,
+        "max": 5.0,
+        "displayName": "Duration",
+        "displayMethod": "time"
+      }
+    ],
+    "subject": {
+      "overlay": true
+    }
+  },
+  "ios": {
+    "previewAsset": {
+      "handle": "AQAHqfPJN_8B"
+    }
+  },
+  "android": {
+    "previewAsset": {
+      "key": "816606a5",
+      "handle": "AQAHV5IN9lFD",
+      "md5": "9107f00962afd43f16ae3fec1220dc12"
+    }
+  }
+}

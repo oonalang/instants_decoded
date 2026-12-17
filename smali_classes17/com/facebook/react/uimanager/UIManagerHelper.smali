@@ -1,0 +1,25 @@
+.class public final Lcom/facebook/react/uimanager/UIManagerHelper;
+.super Ljava/lang/Object;
+.source ""
+
+
+# direct methods
+.method public constructor <init>()V
+    .locals 0
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    return-void
+.end method
+
+.method public static final getUIManager(LX/0S3T;I)Lcom/facebook/react/bridge/UIManager;
+    .locals 0
+
+    const-string p0, "hasActiveReactInstance"
+
+    invoke-static {p0}, LX/0061;->A0c(Ljava/lang/String;)Ljava/lang/NullPointerException;
+
+    move-result-object p0
+
+    throw p0
+.end method

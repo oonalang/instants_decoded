@@ -1,0 +1,8 @@
+{
+  "schemaVersion": 1,
+  "sdkVersion": 1,
+  "identifier": "text_gradient_trio",
+  "displayName": "Triple Gradient",
+  "description": "[IG Edits] Text effect name. With \"Triple Gradient\", the creator can fill text with a three-tone vertical gradient driven by a 0.5-st.y per-paragraph ramp and a large 0.3 hue spread.",
+  "iglu": {}
+}

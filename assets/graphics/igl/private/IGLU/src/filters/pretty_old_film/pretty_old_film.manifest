@@ -1,0 +1,44 @@
+{
+  "schemaVersion": 1,
+  "sdkVersion": 1,
+  "identifier": "AC124A59-7116-4157-AED2-C76E8EA0CF66",
+  "displayName": "pretty old film revisi",
+  "description": "[IG Edits] Video effect name. With \"pretty old film revisi\", the creator gets a faded vintage film look with a warm light leak, film grain and dust, plus rosy cheeks and red lips tracked to the face.",
+  "iglu": {
+    "legacyId": 3277
+  },
+  "assets": [
+    {
+      "name": "pretty_old_film_lut.png",
+      "assetHash": "cdb316c9a05e95c06c3924441d584fae930a597597d361d68424230cbc6ed569",
+      "hubAssetId": "1008124878974272"
+    },
+    {
+      "name": "pretty_old_film_makeup.png",
+      "assetHash": "bb39904bb67aa679d21c5acaf3ca9a725d50c9c45f881a3882212bae9b82c858",
+      "hubAssetId": "1795017331620011"
+    },
+    {
+      "name": "pretty_old_film_leak.png",
+      "assetHash": "0f2d826fa01b0293077215bcd82e137a72ea726ee6672e0b4b1bbf3c6cf93aee",
+      "hubAssetId": "920662711127944"
+    }
+  ],
+  "ios": {
+    "previewAsset": {
+      "handle": "AQAF1RWbKHCX"
+    }
+  },
+  "android": {
+    "previewAsset": {
+      "key": "3f544949",
+      "handle": "AQAIbpqvk7Sd",
+      "md5": "1d57e4c3131c6e517f568f84f6691c97"
+    }
+  },
+  "desktop": {
+    "previewAsset": {
+      "handle": "GO9dETRm0ub-J3QGAPD7z5AkVnwFbhQoAABZ"
+    }
+  }
+}

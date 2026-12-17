@@ -1,0 +1,42 @@
+{
+  "schemaVersion": 1,
+  "sdkVersion": 1,
+  "identifier": "5243549139010175",
+  "displayName": "Persian green V.1",
+  "description": "[IG Edits] Face filter name. With \"Persian green V.1\", the creator can apply a Spark-ported face-tracked beauty look: a slimmer face shape, freckles or beauty marks, smoothed skin and cyan irises.",
+  "iglu": {
+    "legacyId": 3425
+  },
+  "assets": [
+    {
+      "name": "persian_green_v_1_makeup.png",
+      "assetHash": "f7825f18c9ae7f59b4f75c4f6cdf89f97f2a10d788a66d8fff83bdd875f2acf0",
+      "hubAssetId": "2207983090128283"
+    },
+    {
+      "name": "persian_green_v_1_makeup_alt.png",
+      "assetHash": "1ddcf15e632f44696d911033fdc9857cffc5afbedf0d5ec0988f569aa5097281",
+      "hubAssetId": "1185500500478322"
+    },
+    {
+      "name": "persian_green_v_1_makeup_normal.png",
+      "assetHash": "20bc6dc17a68db4cb3676c18d3e7a37ee12f19ca52054de591cc3c3e67685c36",
+      "hubAssetId": "1141917925288032"
+    },
+    {
+      "name": "persian_green_v_1_masks.png",
+      "assetHash": "2ac3c19cb230f7b3721ab76f7db6de5c9d806520809944b790f92c578be13a41",
+      "hubAssetId": "2188035105079079"
+    },
+    {
+      "name": "persian_green_v_1_skin_mask.png",
+      "assetHash": "66a6d12309d7ae34b7d85c331939dcea16316b4d03969e5036b3864ab6513398",
+      "hubAssetId": "1779346409845141"
+    },
+    {
+      "name": "persian_green_v_1_warp_map.png",
+      "assetHash": "7b8f6a6ccd89b551ba3347fdf5ac98e16c00eb4629d7827e901be11e2508243a",
+      "hubAssetId": "1031145029998874"
+    }
+  ]
+}

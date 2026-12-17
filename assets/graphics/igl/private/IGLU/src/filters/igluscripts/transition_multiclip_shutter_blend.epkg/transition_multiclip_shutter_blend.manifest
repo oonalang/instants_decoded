@@ -1,0 +1,36 @@
+{
+  "schemaVersion": 1,
+  "sdkVersion": 1,
+  "identifier": "dbc23098-524d-485a-aaa5-4a279874815a",
+  "displayName": "Shutter blend",
+  "description": "[IG Edits] Transition name. With \"Shutter blend\", the next clip dissolves in over the current one, its darkest areas first, with both clips leaving motion trails.",
+  "iglu": {
+    "behavior": {
+      "type": "transition",
+      "durationMs": 1000,
+      "curve": "linear"
+    },
+    "customization": [
+      {
+        "name": "duration",
+        "default": 1.0,
+        "min": 0.1,
+        "max": 5.0,
+        "displayName": "Duration",
+        "displayMethod": "time"
+      }
+    ]
+  },
+  "ios": {
+    "previewAsset": {
+      "handle": "AQAF08-cezki"
+    }
+  },
+  "android": {
+    "previewAsset": {
+      "key": "ae0cb695",
+      "handle": "AQAFKhkr6cl3",
+      "md5": "6f422e13eef5eaaa69ec9d407b82b762"
+    }
+  }
+}

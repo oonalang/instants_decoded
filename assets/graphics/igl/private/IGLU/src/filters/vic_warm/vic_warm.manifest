@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "sdkVersion": 1,
+  "identifier": "b22b7af9-9e72-4635-9733-248be2a9b862",
+  "displayName": "Borogodó",
+  "description": "[IG Edits] Color filter name. With \"Borogodó\", the creator can apply a warm, faded LUT grade with lifted shadows and soft golden tones.",
+  "iglu": {
+    "legacyId": 2311
+  },
+  "attribution": "@vicgaibar",
+  "assets": [
+    {
+      "name": "lut_vic_warm.png",
+      "assetHash": "9666c87e5e4f3dcb6bfae1880c7d4fbebcbfc3e619b927dc2cf48fa8761700b5",
+      "hubAssetId": "959070123611276"
+    }
+  ]
+}

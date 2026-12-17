@@ -1,0 +1,363 @@
+.class public final LX/0fF3;
+.super Ljava/lang/Object;
+.source ""
+
+# interfaces
+.implements LX/0Ued;
+
+
+# static fields
+.field public static final A00:LX/0fF3;
+
+
+# direct methods
+.method public static constructor <clinit>()V
+    .locals 1
+
+    new-instance v0, LX/0fF3;
+
+    invoke-direct {v0}, Ljava/lang/Object;-><init>()V
+
+    sput-object v0, LX/0fF3;->A00:LX/0fF3;
+
+    return-void
+.end method
+
+.method public constructor <init>()V
+    .locals 0
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final AQA(Ljava/lang/Integer;)LX/0HfI;
+    .locals 1
+
+    invoke-static {p1}, LX/0996;->A0j(Ljava/lang/Object;)V
+
+    sget-object v0, LX/0fKg;->A00:LX/0fKg;
+
+    invoke-virtual {v0, p1}, LX/0fKg;->AQA(Ljava/lang/Integer;)LX/0HfI;
+
+    move-result-object v0
+
+    return-object v0
+.end method
+
+.method public final AVq(Ljava/lang/Integer;)LX/0FyF;
+    .locals 1
+
+    invoke-static {p1}, LX/0996;->A0j(Ljava/lang/Object;)V
+
+    sget-object v0, LX/0fKg;->A00:LX/0fKg;
+
+    invoke-virtual {v0, p1}, LX/0fKg;->AVq(Ljava/lang/Integer;)LX/0FyF;
+
+    move-result-object v0
+
+    return-object v0
+.end method
+
+.method public final Abk(LX/0XOV;)Lcom/facebook/dsp/core/ColorData;
+    .locals 1
+
+    invoke-static {p1}, LX/0996;->A0j(Ljava/lang/Object;)V
+
+    sget-object v0, LX/0fNJ;->A00:LX/0fNJ;
+
+    invoke-virtual {v0, p1}, LX/0fNJ;->Abk(LX/0XOV;)Lcom/facebook/dsp/core/ColorData;
+
+    move-result-object v0
+
+    return-object v0
+.end method
+
+.method public final Afc(Ljava/lang/Integer;)I
+    .locals 2
+
+    invoke-static {p1}, LX/0996;->A0j(Ljava/lang/Object;)V
+
+    invoke-virtual {p1}, Ljava/lang/Number;->intValue()I
+
+    move-result v1
+
+    const/16 v0, 0x1b
+
+    if-ne v1, v0, :cond_0
+
+    const/16 v0, 0x8
+
+    return v0
+
+    :cond_0
+    sget-object v0, LX/0fKg;->A00:LX/0fKg;
+
+    invoke-virtual {v0, p1}, LX/0fKg;->Afc(Ljava/lang/Integer;)I
+
+    move-result v0
+
+    return v0
+.end method
+
+.method public final Avt(Ljava/lang/Integer;)Z
+    .locals 1
+
+    invoke-static {p1}, LX/0996;->A0j(Ljava/lang/Object;)V
+
+    sget-object v0, LX/0fKg;->A00:LX/0fKg;
+
+    invoke-virtual {v0, p1}, LX/0fKg;->Avt(Ljava/lang/Integer;)Z
+
+    move-result v0
+
+    return v0
+.end method
+
+.method public final FgF(LX/0Gig;)Lcom/facebook/dsp/core/OpacityData;
+    .locals 1
+
+    invoke-static {p1}, LX/0996;->A0j(Ljava/lang/Object;)V
+
+    sget-object v0, LX/0fKg;->A00:LX/0fKg;
+
+    invoke-virtual {v0, p1}, LX/0fKg;->FgF(LX/0Gig;)Lcom/facebook/dsp/core/OpacityData;
+
+    move-result-object v0
+
+    return-object v0
+.end method
+
+.method public final GXp(Ljava/lang/Integer;)F
+    .locals 2
+
+    invoke-static {p1}, LX/0996;->A0j(Ljava/lang/Object;)V
+
+    invoke-virtual {p1}, Ljava/lang/Number;->intValue()I
+
+    move-result v1
+
+    const/16 v0, 0xd
+
+    if-ne v1, v0, :cond_0
+
+    const/high16 v0, 0x43800000    # 256.0f
+
+    return v0
+
+    :cond_0
+    sget-object v0, LX/0fKg;->A00:LX/0fKg;
+
+    invoke-virtual {v0, p1}, LX/0fKg;->GXp(Ljava/lang/Integer;)F
+
+    move-result v0
+
+    return v0
+.end method
+
+.method public final GYT(LX/0Gwh;)F
+    .locals 2
+
+    invoke-static {p1}, LX/0996;->A0j(Ljava/lang/Object;)V
+
+    invoke-virtual {p1}, Ljava/lang/Enum;->ordinal()I
+
+    move-result v1
+
+    const/16 v0, 0x35
+
+    if-ne v1, v0, :cond_0
+
+    const/high16 v0, 0x42200000    # 40.0f
+
+    return v0
+
+    :cond_0
+    sget-object v0, LX/0fKg;->A00:LX/0fKg;
+
+    invoke-virtual {v0, p1}, LX/0fKg;->GYT(LX/0Gwh;)F
+
+    move-result v0
+
+    return v0
+.end method
+
+.method public final Gea(Ljava/lang/Integer;)LX/0ifs;
+    .locals 7
+
+    invoke-static {p1}, LX/0996;->A0j(Ljava/lang/Object;)V
+
+    invoke-virtual {p1}, Ljava/lang/Number;->intValue()I
+
+    move-result v2
+
+    const v1, 0x3f9851ec    # 1.19f
+
+    const v0, 0x3f800347    # 1.0001f
+
+    packed-switch v2, :pswitch_data_0
+
+    :pswitch_0
+    sget-object v0, LX/0fKg;->A00:LX/0fKg;
+
+    invoke-virtual {v0, p1}, LX/0fKg;->Gea(Ljava/lang/Integer;)LX/0ifs;
+
+    move-result-object v1
+
+    return-object v1
+
+    :pswitch_1
+    sget-object v4, LX/0dNW;->A09:LX/0dNW;
+
+    sget-object v3, LX/0009;->A01:Ljava/lang/Integer;
+
+    goto :goto_1
+
+    :pswitch_2
+    sget-object v4, LX/0dNW;->A09:LX/0dNW;
+
+    sget-object v3, LX/0009;->A01:Ljava/lang/Integer;
+
+    new-instance v2, LX/0oDI;
+
+    invoke-direct {v2, v0}, LX/0oDI;-><init>(F)V
+
+    const/high16 v5, 0x41200000    # 10.0f
+
+    const v6, 0x3ee147ae    # 0.44f
+
+    goto :goto_3
+
+    :pswitch_3
+    sget-object v4, LX/0dNW;->A09:LX/0dNW;
+
+    sget-object v3, LX/0009;->A01:Ljava/lang/Integer;
+
+    goto :goto_0
+
+    :pswitch_4
+    sget-object v4, LX/0dNW;->A09:LX/0dNW;
+
+    sget-object v3, LX/0009;->A0N:Ljava/lang/Integer;
+
+    goto :goto_2
+
+    :pswitch_5
+    sget-object v4, LX/0dNW;->A09:LX/0dNW;
+
+    sget-object v3, LX/0009;->A00:Ljava/lang/Integer;
+
+    goto :goto_1
+
+    :pswitch_6
+    sget-object v4, LX/0dNW;->A09:LX/0dNW;
+
+    sget-object v3, LX/0009;->A0N:Ljava/lang/Integer;
+
+    :goto_0
+    new-instance v2, LX/0oDI;
+
+    invoke-direct {v2, v0}, LX/0oDI;-><init>(F)V
+
+    const/high16 v5, 0x41600000    # 14.0f
+
+    const v6, 0x3e99999a    # 0.3f
+
+    goto :goto_3
+
+    :pswitch_7
+    sget-object v4, LX/0dNW;->A09:LX/0dNW;
+
+    sget-object v3, LX/0009;->A0C:Ljava/lang/Integer;
+
+    new-instance v2, LX/0oDI;
+
+    invoke-direct {v2, v0}, LX/0oDI;-><init>(F)V
+
+    const/high16 v5, 0x41800000    # 16.0f
+
+    const v6, 0x3edc28f6    # 0.43f
+
+    goto :goto_3
+
+    :pswitch_8
+    sget-object v4, LX/0dNW;->A09:LX/0dNW;
+
+    sget-object v3, LX/0009;->A0N:Ljava/lang/Integer;
+
+    :goto_1
+    new-instance v2, LX/0oDI;
+
+    invoke-direct {v2, v0}, LX/0oDI;-><init>(F)V
+
+    const/high16 v5, 0x41400000    # 12.0f
+
+    const/4 v6, 0x0
+
+    goto :goto_3
+
+    :pswitch_9
+    sget-object v4, LX/0dNW;->A09:LX/0dNW;
+
+    sget-object v3, LX/0009;->A00:Ljava/lang/Integer;
+
+    :goto_2
+    new-instance v2, LX/0oDI;
+
+    invoke-direct {v2, v1}, LX/0oDI;-><init>(F)V
+
+    const/high16 v5, 0x41600000    # 14.0f
+
+    const v6, 0x3db851ec    # 0.09f
+
+    :goto_3
+    new-instance v1, LX/0ifs;
+
+    invoke-direct/range {v1 .. v6}, LX/0ifs;-><init>(LX/0hDe;Ljava/lang/Integer;Ljava/lang/Object;FF)V
+
+    return-object v1
+
+    nop
+
+    :pswitch_data_0
+    .packed-switch 0x0
+        :pswitch_9
+        :pswitch_4
+        :pswitch_3
+        :pswitch_6
+        :pswitch_9
+        :pswitch_4
+        :pswitch_5
+        :pswitch_8
+        :pswitch_0
+        :pswitch_0
+        :pswitch_0
+        :pswitch_0
+        :pswitch_0
+        :pswitch_0
+        :pswitch_0
+        :pswitch_7
+        :pswitch_7
+        :pswitch_0
+        :pswitch_7
+        :pswitch_7
+        :pswitch_2
+        :pswitch_2
+        :pswitch_3
+        :pswitch_6
+        :pswitch_3
+        :pswitch_6
+        :pswitch_1
+        :pswitch_8
+        :pswitch_5
+        :pswitch_8
+        :pswitch_0
+        :pswitch_3
+        :pswitch_6
+        :pswitch_1
+        :pswitch_8
+        :pswitch_2
+    .end packed-switch
+.end method

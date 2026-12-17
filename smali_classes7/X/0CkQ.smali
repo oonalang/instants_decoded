@@ -1,0 +1,97 @@
+.class public final LX/0CkQ;
+.super Ljava/lang/Object;
+.source ""
+
+
+# static fields
+.field public static final A00:LX/0CkQ;
+
+
+# direct methods
+.method public static constructor <clinit>()V
+    .locals 1
+
+    new-instance v0, LX/0CkQ;
+
+    invoke-direct {v0}, Ljava/lang/Object;-><init>()V
+
+    sput-object v0, LX/0CkQ;->A00:LX/0CkQ;
+
+    return-void
+.end method
+
+.method public constructor <init>()V
+    .locals 0
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final A00(LX/03vh;Lcom/instagram/common/session/UserSession;)Z
+    .locals 5
+
+    const/4 v3, 0x0
+
+    invoke-static {v3, p1, p2}, LX/0029;->A1Q(ILjava/lang/Object;Ljava/lang/Object;)Z
+
+    move-result v4
+
+    sget-object v0, LX/03vh;->A1e:LX/03vh;
+
+    if-ne p1, v0, :cond_0
+
+    invoke-static {p2, v3}, LX/06du;->A02(LX/08fd;Z)LX/0BAI;
+
+    move-result-object v2
+
+    const-wide v0, 0x81050400071746L
+
+    invoke-static {v2, v0, v1}, LX/0017;->A1b(Ljava/lang/Object;J)Z
+
+    move-result v0
+
+    if-nez v0, :cond_2
+
+    :cond_0
+    sget-object v0, LX/03vh;->A1i:LX/03vh;
+
+    if-eq p1, v0, :cond_1
+
+    sget-object v0, LX/03vh;->A31:LX/03vh;
+
+    if-eq p1, v0, :cond_1
+
+    sget-object v0, LX/03vh;->A1f:LX/03vh;
+
+    if-eq p1, v0, :cond_1
+
+    sget-object v0, LX/03vh;->A1h:LX/03vh;
+
+    if-eq p1, v0, :cond_1
+
+    sget-object v0, LX/03vh;->A1o:LX/03vh;
+
+    if-ne p1, v0, :cond_3
+
+    :cond_1
+    invoke-static {p2, v3}, LX/06du;->A02(LX/08fd;Z)LX/0BAI;
+
+    move-result-object v2
+
+    const-wide v0, 0x810504000a1748L
+
+    invoke-static {v2, v0, v1}, LX/0017;->A1b(Ljava/lang/Object;J)Z
+
+    move-result v0
+
+    if-eqz v0, :cond_3
+
+    :cond_2
+    return v4
+
+    :cond_3
+    return v3
+.end method

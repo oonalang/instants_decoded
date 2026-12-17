@@ -1,0 +1,46 @@
+{
+  "android": {
+    "previewAsset": {
+      "handle": "AQADj3WQLIc0",
+      "key": "695520ef",
+      "md5": "415fd900f65b34d413fc2e81b132ac1e"
+    }
+  },
+  "assets": [
+    {
+      "assetHash": "3e52f21aa96d1cf649c00466685d048d79f1ccb8f565f1b0efd56ee127cca2df",
+      "hubAssetId": "1668176594910566",
+      "name": "spriteTex.png"
+    }
+  ],
+  "description": "[IG Edits] Video effect name. With \"Unfold Out\", the creator can wipe the subject away as unfolding paper folds out of view.",
+  "displayName": "Unfold Out",
+  "iglu": {
+    "behavior": {
+      "curve": "linear",
+      "durationMs": 1600,
+      "type": "fixedOutro"
+    },
+    "customization": [
+      {
+        "default": 3.0,
+        "displayMethod": "time",
+        "displayName": "Duration",
+        "displayNameDescription": "[IG Edits] Slider label controlling how long a video effect's animation lasts; exact units and range vary per effect (seconds or normalized).",
+        "max": 5.0,
+        "min": 0.5,
+        "name": "duration"
+      }
+    ],
+    "legacyId": 5170,
+    "subject": {
+      "overlay": true
+    }
+  },
+  "ios": {
+    "previewAsset": {
+      "handle": "AQAFwLq7wMrf"
+    }
+  },
+  "schemaVersion": 1
+}

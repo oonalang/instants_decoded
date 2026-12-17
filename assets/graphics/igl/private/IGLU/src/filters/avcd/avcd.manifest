@@ -1,0 +1,39 @@
+{
+  "schemaVersion": 1,
+  "sdkVersion": 1,
+  "identifier": "021C6F4E-45FC-45FB-8B21-8FBD3B20E33F",
+  "displayName": "AVCD",
+  "description": "[IG Edits] Video effect name. With \"AVCD\", the creator gets a soft LUT color grade with natural rosy lips, blush and eyeshadow tracked to the face.",
+  "iglu": {
+    "legacyId": 3256
+  },
+  "assets": [
+    {
+      "name": "avcd_lut.png",
+      "assetHash": "390a46f6122612dfd357b36b22d0dcf717427c0e7fc6e7577af933ed67b7f40a",
+      "hubAssetId": "1596876595454481"
+    },
+    {
+      "name": "avcd_makeup.png",
+      "assetHash": "31e30e03b2540cb5cd5602872053448e9cffd54d6ae56c1ef4338606e6700add",
+      "hubAssetId": "1100252012903930"
+    }
+  ],
+  "ios": {
+    "previewAsset": {
+      "handle": "AQAE25WOwqyb"
+    }
+  },
+  "android": {
+    "previewAsset": {
+      "key": "c53d165c",
+      "handle": "AQAF8Kye5sWA",
+      "md5": "2589d604ef9c056710d45931ac7a05f7"
+    }
+  },
+  "desktop": {
+    "previewAsset": {
+      "handle": "GJhPLjPNBB_otv8DAK_mPf2dIXVNbhQoAAAD"
+    }
+  }
+}

@@ -1,0 +1,92 @@
+.class public final LX/0edn;
+.super Ljava/lang/Object;
+.source ""
+
+# interfaces
+.implements Ljava/lang/Runnable;
+
+
+# instance fields
+.field public final synthetic A00:LX/0UcW;
+
+.field public final synthetic A01:LX/0RBx;
+
+.field public final synthetic A02:LX/0MMT;
+
+.field public final synthetic A03:LX/0Xaw;
+
+.field public final synthetic A04:LX/0SAs;
+
+
+# direct methods
+.method public constructor <init>(LX/0UcW;LX/0RBx;LX/0MMT;LX/0Xaw;LX/0SAs;)V
+    .locals 0
+
+    iput-object p4, p0, LX/0edn;->A03:LX/0Xaw;
+
+    iput-object p5, p0, LX/0edn;->A04:LX/0SAs;
+
+    iput-object p1, p0, LX/0edn;->A00:LX/0UcW;
+
+    iput-object p2, p0, LX/0edn;->A01:LX/0RBx;
+
+    iput-object p3, p0, LX/0edn;->A02:LX/0MMT;
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final run()V
+    .locals 5
+
+    iget-object v1, p0, LX/0edn;->A03:LX/0Xaw;
+
+    iget-object v0, v1, LX/0Xaw;->A01:LX/0UcW;
+
+    iget-object v0, v0, LX/0UcW;->A1N:LX/0nmm;
+
+    if-ne v0, v1, :cond_1
+
+    iget-object v4, p0, LX/0edn;->A04:LX/0SAs;
+
+    iget-object v0, p0, LX/0edn;->A00:LX/0UcW;
+
+    invoke-static {v1, v0, v4}, LX/0SAs;->A0K(LX/0nmm;LX/0UcW;LX/0SAs;)Z
+
+    move-result v0
+
+    if-eqz v0, :cond_1
+
+    iget-object v0, p0, LX/0edn;->A01:LX/0RBx;
+
+    iget-object v0, v0, LX/0RBx;->A03:LX/0QHl;
+
+    iget-object v0, v0, LX/0QHl;->A0B:Ljava/lang/Integer;
+
+    if-eqz v0, :cond_0
+
+    invoke-virtual {v0}, Ljava/lang/Number;->intValue()I
+
+    move-result v3
+
+    invoke-static {}, LX/02ya;->A00()LX/02su;
+
+    move-result-object v2
+
+    const v1, 0x3f3a1736
+
+    const-string v0, "quicksync_delta_processing_end"
+
+    invoke-interface {v2, v1, v3, v0}, Lcom/facebook/quicklog/QuickPerformanceLogger;->markerPoint(IILjava/lang/String;)V
+
+    :cond_0
+    iget-object v0, p0, LX/0edn;->A02:LX/0MMT;
+
+    invoke-static {v0, v4}, LX/0SAs;->A0E(LX/0MMT;LX/0SAs;)V
+
+    :cond_1
+    return-void
+.end method

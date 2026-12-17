@@ -1,0 +1,643 @@
+.class public final Lcom/meta/wearable/warp/core/utils/logging/WarpLog$Companion;
+.super Ljava/lang/Object;
+.source ""
+
+
+# direct methods
+.method public constructor <init>()V
+    .locals 0
+
+    .line 268435456
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    .line 268435457
+    .line 268435458
+    .line 268435459
+    return-void
+.end method
+
+.method public synthetic constructor <init>(Lkotlin/jvm/internal/DefaultConstructorMarker;)V
+    .locals 0
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    return-void
+.end method
+
+.method public static synthetic e$default(Lcom/meta/wearable/warp/core/utils/logging/WarpLog$Companion;Ljava/lang/String;Ljava/lang/String;Ljava/lang/Throwable;ILjava/lang/Object;)V
+    .locals 0
+
+    and-int/lit8 p0, p4, 0x4
+
+    if-eqz p0, :cond_0
+
+    const/4 p3, 0x0
+
+    :cond_0
+    invoke-static {p1}, LX/0996;->A0j(Ljava/lang/Object;)V
+
+    invoke-static {p1, p3, p2}, LX/00ro;->A0L(Ljava/lang/String;Ljava/lang/Throwable;Ljava/lang/String;)V
+
+    return-void
+.end method
+
+.method public static synthetic e$default(Lcom/meta/wearable/warp/core/utils/logging/WarpLog$Companion;Ljava/lang/String;Ljava/lang/Throwable;Ljava/lang/String;ILjava/lang/Object;)V
+    .locals 0
+
+    .line 268435456
+    and-int/lit8 p0, p4, 0x2
+
+    .line 268435457
+    .line 268435458
+    if-eqz p0, :cond_0
+
+    .line 268435459
+    .line 268435460
+    const/4 p2, 0x0
+
+    .line 268435461
+    :cond_0
+    invoke-static {p1}, LX/0996;->A0j(Ljava/lang/Object;)V
+
+    .line 268435462
+    .line 268435463
+    .line 268435464
+    invoke-static {p1, p2, p3}, LX/00ro;->A0L(Ljava/lang/String;Ljava/lang/Throwable;Ljava/lang/String;)V
+
+    .line 268435465
+    .line 268435466
+    .line 268435467
+    return-void
+.end method
+
+.method private final formatSanitized(Ljava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
+    .locals 5
+
+    if-nez p1, :cond_0
+
+    const/4 v0, 0x0
+
+    return-object v0
+
+    :cond_0
+    array-length v4, p2
+
+    new-array v3, v4, [Ljava/lang/String;
+
+    const/4 v2, 0x0
+
+    :goto_0
+    if-ge v2, v4, :cond_1
+
+    sget-object v1, Lcom/meta/wearable/warp/core/utils/logging/WarpLog;->Companion:Lcom/meta/wearable/warp/core/utils/logging/WarpLog$Companion;
+
+    aget-object v0, p2, v2
+
+    invoke-direct {v1, v0}, Lcom/meta/wearable/warp/core/utils/logging/WarpLog$Companion;->processArg(Ljava/lang/Object;)Ljava/lang/String;
+
+    move-result-object v0
+
+    aput-object v0, v3, v2
+
+    add-int/lit8 v2, v2, 0x1
+
+    goto :goto_0
+
+    :cond_1
+    :try_start_0
+    invoke-static {v3, v4}, Ljava/util/Arrays;->copyOf([Ljava/lang/Object;I)[Ljava/lang/Object;
+
+    move-result-object v0
+
+    invoke-static {p1, v0}, Lcom/facebook/common/stringformat/StringFormatUtil;->formatStrLocaleSafe(Ljava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
+
+    move-result-object v0
+
+    return-object v0
+    :try_end_0
+    .catch Ljava/lang/RuntimeException; {:try_start_0 .. :try_end_0} :catch_0
+
+    :catch_0
+    move-exception v1
+
+    const-string v0, "WarpLog sanitizing overloads accept only %s placeholders with a matching number of args. See NotUserData."
+
+    invoke-static {v0, v1}, LX/0898;->A0Z(Ljava/lang/String;Ljava/lang/Throwable;)Ljava/lang/IllegalArgumentException;
+
+    move-result-object v0
+
+    throw v0
+.end method
+
+.method private final nativeEnableNativeLogExport()V
+    .locals 0
+
+    invoke-static {}, Lcom/meta/wearable/warp/core/utils/logging/WarpLog;->nativeEnableNativeLogExport()V
+
+    return-void
+.end method
+
+.method private final processArg(Ljava/lang/Object;)Ljava/lang/String;
+    .locals 5
+
+    if-nez p1, :cond_0
+
+    const-string v0, "null"
+
+    return-object v0
+
+    :cond_0
+    instance-of v0, p1, Ljava/lang/CharSequence;
+
+    const-string v3, "]"
+
+    if-eqz v0, :cond_1
+
+    move-object v0, p1
+
+    check-cast v0, Ljava/lang/CharSequence;
+
+    invoke-interface {v0}, Ljava/lang/CharSequence;->length()I
+
+    move-result v0
+
+    if-nez v0, :cond_5
+
+    const-string v0, "[Empty String]"
+
+    return-object v0
+
+    :cond_1
+    instance-of v0, p1, Ljava/lang/Number;
+
+    if-eqz v0, :cond_3
+
+    invoke-static {p1}, LX/0061;->A02(Ljava/lang/Object;)D
+
+    move-result-wide v3
+
+    const-wide/16 v1, 0x0
+
+    cmpg-double v0, v3, v1
+
+    if-nez v0, :cond_2
+
+    const-string v0, "0"
+
+    return-object v0
+
+    :cond_2
+    const-string v0, "[Redacted Number]"
+
+    return-object v0
+
+    :cond_3
+    instance-of v0, p1, Ljava/lang/Boolean;
+
+    if-eqz v0, :cond_4
+
+    const-string v0, "[Redacted Boolean]"
+
+    return-object v0
+
+    :cond_4
+    invoke-static {p1}, LX/0026;->A13(Ljava/lang/Object;)Ljava/lang/String;
+
+    move-result-object v1
+
+    invoke-static {p1}, Ljava/lang/System;->identityHashCode(Ljava/lang/Object;)I
+
+    move-result v2
+
+    const-string v0, "[Redacted "
+
+    invoke-static {v0, v1}, LX/0005;->A0s(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    move-result-object v1
+
+    const-string v0, "@"
+
+    invoke-virtual {v1, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    goto :goto_0
+
+    :cond_5
+    invoke-static {p1}, Ljava/lang/System;->identityHashCode(Ljava/lang/Object;)I
+
+    move-result v2
+
+    const-string v0, "[Redacted String@"
+
+    invoke-static {v0}, LX/0061;->A0p(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    move-result-object v1
+
+    :goto_0
+    invoke-virtual {v1, v2}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+
+    invoke-static {v3, v1}, LX/0005;->A0n(Ljava/lang/String;Ljava/lang/StringBuilder;)Ljava/lang/String;
+
+    move-result-object v0
+
+    return-object v0
+.end method
+
+.method public static synthetic w$default(Lcom/meta/wearable/warp/core/utils/logging/WarpLog$Companion;Ljava/lang/String;Ljava/lang/String;Ljava/lang/Throwable;ILjava/lang/Object;)V
+    .locals 0
+
+    and-int/lit8 p0, p4, 0x4
+
+    if-eqz p0, :cond_0
+
+    const/4 p3, 0x0
+
+    :cond_0
+    invoke-static {p1}, LX/0996;->A0j(Ljava/lang/Object;)V
+
+    invoke-static {p1, p2, p3}, LX/00ro;->A0G(Ljava/lang/String;Ljava/lang/String;Ljava/lang/Throwable;)V
+
+    return-void
+.end method
+
+.method public static synthetic w$default(Lcom/meta/wearable/warp/core/utils/logging/WarpLog$Companion;Ljava/lang/String;Ljava/lang/Throwable;Ljava/lang/String;ILjava/lang/Object;)V
+    .locals 0
+
+    .line 268435456
+    and-int/lit8 p0, p4, 0x2
+
+    .line 268435457
+    .line 268435458
+    if-eqz p0, :cond_0
+
+    .line 268435459
+    .line 268435460
+    const/4 p2, 0x0
+
+    .line 268435461
+    :cond_0
+    invoke-static {p1}, LX/0996;->A0j(Ljava/lang/Object;)V
+
+    .line 268435462
+    .line 268435463
+    .line 268435464
+    invoke-static {p1, p2, p3}, LX/00ro;->A0M(Ljava/lang/String;Ljava/lang/Throwable;Ljava/lang/String;)V
+
+    .line 268435465
+    .line 268435466
+    .line 268435467
+    return-void
+.end method
+
+
+# virtual methods
+.method public final d(Ljava/lang/String;Ljava/lang/String;)V
+    .locals 2
+
+    .line 268435456
+    invoke-static {p1}, LX/0996;->A0j(Ljava/lang/Object;)V
+
+    .line 268435457
+    .line 268435458
+    .line 268435459
+    const/4 v1, 0x3
+
+    .line 268435460
+    sget-object v0, LX/00ro;->A01:LX/00lu;
+
+    .line 268435461
+    .line 268435462
+    invoke-interface {v0, v1}, LX/00lu;->E0l(I)Z
+
+    .line 268435463
+    .line 268435464
+    .line 268435465
+    move-result v0
+
+    .line 268435466
+    if-nez v0, :cond_0
+
+    .line 268435467
+    .line 268435468
+    sget-boolean v0, Lcom/meta/wearable/warp/core/utils/logging/WarpLog;->elevateLogs:Z
+
+    .line 268435469
+    .line 268435470
+    if-eqz v0, :cond_0
+
+    .line 268435471
+    .line 268435472
+    invoke-static {p1, p2}, LX/00ro;->A0D(Ljava/lang/String;Ljava/lang/String;)V
+
+    .line 268435473
+    .line 268435474
+    .line 268435475
+    :cond_0
+    return-void
+.end method
+
+.method public final varargs d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
+    .locals 1
+
+    invoke-static {p1}, LX/0996;->A0j(Ljava/lang/Object;)V
+
+    invoke-static {p3}, LX/0996;->A0b(Ljava/lang/Object;)V
+
+    invoke-direct {p0, p2, p3}, Lcom/meta/wearable/warp/core/utils/logging/WarpLog$Companion;->formatSanitized(Ljava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
+
+    move-result-object v0
+
+    invoke-virtual {p0, p1, v0}, Lcom/meta/wearable/warp/core/utils/logging/WarpLog$Companion;->d(Ljava/lang/String;Ljava/lang/String;)V
+
+    return-void
+.end method
+
+.method public final e(Ljava/lang/String;Ljava/lang/String;)V
+    .locals 1
+
+    .line 268435456
+    invoke-static {p1}, LX/0996;->A0j(Ljava/lang/Object;)V
+
+    .line 268435457
+    .line 268435458
+    .line 268435459
+    const/4 v0, 0x0
+
+    .line 268435460
+    invoke-static {p1, v0, p2}, LX/00ro;->A0L(Ljava/lang/String;Ljava/lang/Throwable;Ljava/lang/String;)V
+
+    .line 268435461
+    .line 268435462
+    .line 268435463
+    return-void
+.end method
+
+.method public final e(Ljava/lang/String;Ljava/lang/String;Ljava/lang/Throwable;)V
+    .locals 0
+
+    .line 805306368
+    invoke-static {p1}, LX/0996;->A0j(Ljava/lang/Object;)V
+
+    .line 805306369
+    .line 805306370
+    .line 805306371
+    invoke-static {p1, p3, p2}, LX/00ro;->A0L(Ljava/lang/String;Ljava/lang/Throwable;Ljava/lang/String;)V
+
+    .line 805306372
+    .line 805306373
+    .line 805306374
+    return-void
+.end method
+
+.method public final varargs e(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
+    .locals 2
+
+    invoke-static {p1}, LX/0996;->A0j(Ljava/lang/Object;)V
+
+    invoke-static {p3}, LX/0996;->A0b(Ljava/lang/Object;)V
+
+    invoke-direct {p0, p2, p3}, Lcom/meta/wearable/warp/core/utils/logging/WarpLog$Companion;->formatSanitized(Ljava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
+
+    move-result-object v1
+
+    const/4 v0, 0x0
+
+    invoke-static {p1, v0, v1}, LX/00ro;->A0L(Ljava/lang/String;Ljava/lang/Throwable;Ljava/lang/String;)V
+
+    return-void
+.end method
+
+.method public final e(Ljava/lang/String;Ljava/lang/Throwable;Ljava/lang/String;)V
+    .locals 0
+
+    .line 536870912
+    invoke-static {p1}, LX/0996;->A0j(Ljava/lang/Object;)V
+
+    .line 536870913
+    .line 536870914
+    .line 536870915
+    invoke-static {p1, p2, p3}, LX/00ro;->A0L(Ljava/lang/String;Ljava/lang/Throwable;Ljava/lang/String;)V
+
+    .line 536870916
+    .line 536870917
+    .line 536870918
+    return-void
+.end method
+
+.method public final varargs e(Ljava/lang/String;Ljava/lang/Throwable;Ljava/lang/String;[Ljava/lang/Object;)V
+    .locals 1
+
+    .line 1073741824
+    invoke-static {p1}, LX/0996;->A0j(Ljava/lang/Object;)V
+
+    .line 1073741825
+    .line 1073741826
+    .line 1073741827
+    invoke-static {p4}, LX/0996;->A0c(Ljava/lang/Object;)V
+
+    .line 1073741828
+    .line 1073741829
+    .line 1073741830
+    invoke-direct {p0, p3, p4}, Lcom/meta/wearable/warp/core/utils/logging/WarpLog$Companion;->formatSanitized(Ljava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
+
+    .line 1073741831
+    .line 1073741832
+    .line 1073741833
+    move-result-object v0
+
+    .line 1073741834
+    invoke-static {p1, p2, v0}, LX/00ro;->A0L(Ljava/lang/String;Ljava/lang/Throwable;Ljava/lang/String;)V
+
+    .line 1073741835
+    .line 1073741836
+    .line 1073741837
+    return-void
+.end method
+
+.method public final enableNativeLogExport()V
+    .locals 0
+
+    invoke-static {}, Lcom/facebook/wearable/common/comms/hera/shared/soloader/HeraNativeLoader;->load()V
+
+    invoke-static {}, Lcom/meta/wearable/warp/core/utils/logging/WarpLog;->nativeEnableNativeLogExport()V
+
+    return-void
+.end method
+
+.method public final i(Ljava/lang/String;Ljava/lang/String;)V
+    .locals 2
+
+    .line 268435456
+    invoke-static {p1}, LX/0996;->A0j(Ljava/lang/Object;)V
+
+    .line 268435457
+    .line 268435458
+    .line 268435459
+    const/4 v1, 0x4
+
+    .line 268435460
+    sget-object v0, LX/00ro;->A01:LX/00lu;
+
+    .line 268435461
+    .line 268435462
+    invoke-interface {v0, v1}, LX/00lu;->E0l(I)Z
+
+    .line 268435463
+    .line 268435464
+    .line 268435465
+    move-result v0
+
+    .line 268435466
+    if-nez v0, :cond_0
+
+    .line 268435467
+    .line 268435468
+    sget-boolean v0, Lcom/meta/wearable/warp/core/utils/logging/WarpLog;->elevateLogs:Z
+
+    .line 268435469
+    .line 268435470
+    if-eqz v0, :cond_0
+
+    .line 268435471
+    .line 268435472
+    invoke-static {p1, p2}, LX/00ro;->A0D(Ljava/lang/String;Ljava/lang/String;)V
+
+    .line 268435473
+    .line 268435474
+    .line 268435475
+    :cond_0
+    return-void
+.end method
+
+.method public final varargs i(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
+    .locals 1
+
+    invoke-static {p1}, LX/0996;->A0j(Ljava/lang/Object;)V
+
+    invoke-static {p3}, LX/0996;->A0b(Ljava/lang/Object;)V
+
+    invoke-direct {p0, p2, p3}, Lcom/meta/wearable/warp/core/utils/logging/WarpLog$Companion;->formatSanitized(Ljava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
+
+    move-result-object v0
+
+    invoke-virtual {p0, p1, v0}, Lcom/meta/wearable/warp/core/utils/logging/WarpLog$Companion;->i(Ljava/lang/String;Ljava/lang/String;)V
+
+    return-void
+.end method
+
+.method public final setExternalLogger(LX/14zA;)V
+    .locals 0
+
+    invoke-static {p1}, LX/0996;->A0j(Ljava/lang/Object;)V
+
+    sput-object p1, Lcom/meta/wearable/warp/core/utils/logging/WarpLog;->_logger:LX/14zA;
+
+    return-void
+.end method
+
+.method public final v(Ljava/lang/String;Ljava/lang/String;)V
+    .locals 0
+
+    return-void
+.end method
+
+.method public final w(Ljava/lang/String;Ljava/lang/String;)V
+    .locals 1
+
+    .line 268435456
+    invoke-static {p1}, LX/0996;->A0j(Ljava/lang/Object;)V
+
+    .line 268435457
+    .line 268435458
+    .line 268435459
+    const/4 v0, 0x0
+
+    .line 268435460
+    invoke-static {p1, p2, v0}, LX/00ro;->A0G(Ljava/lang/String;Ljava/lang/String;Ljava/lang/Throwable;)V
+
+    .line 268435461
+    .line 268435462
+    .line 268435463
+    return-void
+.end method
+
+.method public final w(Ljava/lang/String;Ljava/lang/String;Ljava/lang/Throwable;)V
+    .locals 0
+
+    .line 805306368
+    invoke-static {p1}, LX/0996;->A0j(Ljava/lang/Object;)V
+
+    .line 805306369
+    .line 805306370
+    .line 805306371
+    invoke-static {p1, p2, p3}, LX/00ro;->A0G(Ljava/lang/String;Ljava/lang/String;Ljava/lang/Throwable;)V
+
+    .line 805306372
+    .line 805306373
+    .line 805306374
+    return-void
+.end method
+
+.method public final varargs w(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
+    .locals 2
+
+    invoke-static {p1}, LX/0996;->A0j(Ljava/lang/Object;)V
+
+    invoke-static {p3}, LX/0996;->A0b(Ljava/lang/Object;)V
+
+    invoke-direct {p0, p2, p3}, Lcom/meta/wearable/warp/core/utils/logging/WarpLog$Companion;->formatSanitized(Ljava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
+
+    move-result-object v1
+
+    const/4 v0, 0x0
+
+    invoke-static {p1, v1, v0}, LX/00ro;->A0G(Ljava/lang/String;Ljava/lang/String;Ljava/lang/Throwable;)V
+
+    return-void
+.end method
+
+.method public final w(Ljava/lang/String;Ljava/lang/Throwable;Ljava/lang/String;)V
+    .locals 0
+
+    .line 536870912
+    invoke-static {p1}, LX/0996;->A0j(Ljava/lang/Object;)V
+
+    .line 536870913
+    .line 536870914
+    .line 536870915
+    invoke-static {p1, p2, p3}, LX/00ro;->A0M(Ljava/lang/String;Ljava/lang/Throwable;Ljava/lang/String;)V
+
+    .line 536870916
+    .line 536870917
+    .line 536870918
+    return-void
+.end method
+
+.method public final varargs w(Ljava/lang/String;Ljava/lang/Throwable;Ljava/lang/String;[Ljava/lang/Object;)V
+    .locals 1
+
+    .line 1073741824
+    invoke-static {p1}, LX/0996;->A0j(Ljava/lang/Object;)V
+
+    .line 1073741825
+    .line 1073741826
+    .line 1073741827
+    invoke-static {p4}, LX/0996;->A0c(Ljava/lang/Object;)V
+
+    .line 1073741828
+    .line 1073741829
+    .line 1073741830
+    invoke-direct {p0, p3, p4}, Lcom/meta/wearable/warp/core/utils/logging/WarpLog$Companion;->formatSanitized(Ljava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
+
+    .line 1073741831
+    .line 1073741832
+    .line 1073741833
+    move-result-object v0
+
+    .line 1073741834
+    invoke-static {p1, v0, p2}, LX/00ro;->A0G(Ljava/lang/String;Ljava/lang/String;Ljava/lang/Throwable;)V
+
+    .line 1073741835
+    .line 1073741836
+    .line 1073741837
+    return-void
+.end method

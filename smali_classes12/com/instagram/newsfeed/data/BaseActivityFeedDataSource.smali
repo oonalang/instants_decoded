@@ -1,0 +1,817 @@
+.class public final Lcom/instagram/newsfeed/data/BaseActivityFeedDataSource;
+.super Ljava/lang/Object;
+.source ""
+
+
+# instance fields
+.field public A00:J
+
+.field public A01:LX/0mnA;
+
+.field public A02:Lcom/instagram/newsfeed/data/BadgeDrivenNfPrefetchCoordinator;
+
+.field public A03:LX/0RQD;
+
+.field public A04:Lcom/instagram/repository/common/MemoryCache;
+
+.field public A05:Lkotlin/jvm/functions/Function0;
+
+
+# direct methods
+.method public static final A00(LX/0FSJ;Lcom/instagram/newsfeed/data/BaseActivityFeedDataSource;LX/0RmY;LX/07nn;)Ljava/lang/Object;
+    .locals 15
+
+    move-object/from16 v1, p2
+
+    const/16 v2, 0x1f
+
+    move-object/from16 v4, p3
+
+    instance-of v0, v4, LX/0fdM;
+
+    if-eqz v0, :cond_0
+
+    move-object v14, v4
+
+    check-cast v14, LX/0fdM;
+
+    iget v0, v14, LX/0fdM;->$t:I
+
+    if-ne v0, v2, :cond_0
+
+    iget v3, v14, LX/0fdM;->A00:I
+
+    const/high16 v2, -0x80000000
+
+    and-int v0, v3, v2
+
+    if-eqz v0, :cond_0
+
+    sub-int/2addr v3, v2
+
+    iput v3, v14, LX/0fdM;->A00:I
+
+    :goto_0
+    iget-object v5, v14, LX/0fdM;->A02:Ljava/lang/Object;
+
+    sget-object v3, LX/0aw8;->A02:LX/0aw8;
+
+    iget v2, v14, LX/0fdM;->A00:I
+
+    const/4 v7, 0x2
+
+    const/4 v4, 0x1
+
+    if-eqz v2, :cond_1
+
+    if-eq v2, v4, :cond_5
+
+    if-eq v2, v7, :cond_5
+
+    invoke-static {}, LX/0017;->A0u()Ljava/lang/IllegalStateException;
+
+    move-result-object v0
+
+    throw v0
+
+    :cond_0
+    new-instance v14, LX/0fdM;
+
+    invoke-direct {v14, v4}, LX/0fdM;-><init>(LX/07nn;)V
+
+    goto :goto_0
+
+    :cond_1
+    invoke-static {v5}, LX/0kob;->A00(Ljava/lang/Object;)V
+
+    if-eqz p2, :cond_2
+
+    invoke-static {v1}, LX/0254;->A1a(LX/0RmY;)Z
+
+    move-result v0
+
+    if-nez v0, :cond_2
+
+    iget-object v0, v1, LX/0RmY;->A04:Ljava/util/concurrent/atomic/AtomicBoolean;
+
+    invoke-virtual {v0}, Ljava/util/concurrent/atomic/AtomicBoolean;->get()Z
+
+    move-result v0
+
+    if-nez v0, :cond_2
+
+    iget-object v6, v1, LX/0RmY;->A01:Lcom/facebook/quicklog/QuickPerformanceLogger;
+
+    const v5, 0x20a83c40
+
+    iget v2, v1, LX/0RmY;->A00:I
+
+    const/16 v0, 0x6a
+
+    invoke-static {v0}, LX/0000;->A00(I)Ljava/lang/String;
+
+    move-result-object v0
+
+    invoke-interface {v6, v5, v2, v0}, Lcom/facebook/quicklog/QuickPerformanceLogger;->markerPoint(IILjava/lang/String;)V
+
+    :cond_2
+    move-object v2, p0
+
+    iget-object v6, p0, LX/0FSJ;->A00:LX/0NPS;
+
+    instance-of v0, v6, LX/0KF8;
+
+    move-object/from16 v5, p1
+
+    if-eqz v0, :cond_4
+
+    iget-object v7, v5, Lcom/instagram/newsfeed/data/BaseActivityFeedDataSource;->A03:LX/0RQD;
+
+    iget-object v9, p0, LX/0FSJ;->A05:Ljava/lang/String;
+
+    check-cast v6, LX/0KF8;
+
+    iget-object v10, v6, LX/0KF8;->A00:Ljava/lang/String;
+
+    iget-object v11, p0, LX/0FSJ;->A03:Ljava/lang/String;
+
+    iget-object v12, p0, LX/0FSJ;->A02:Ljava/lang/String;
+
+    iget-wide p0, v5, Lcom/instagram/newsfeed/data/BaseActivityFeedDataSource;->A00:J
+
+    iget-object v0, v5, Lcom/instagram/newsfeed/data/BaseActivityFeedDataSource;->A01:LX/0mnA;
+
+    if-eqz v0, :cond_3
+
+    invoke-interface {v0}, LX/0mnA;->BFQ()Ljava/util/List;
+
+    move-result-object v13
+
+    :goto_1
+    iget-object v8, v2, LX/0FSJ;->A01:Ljava/lang/Integer;
+
+    iput-object v1, v14, LX/0fdM;->A01:Ljava/lang/Object;
+
+    iput v4, v14, LX/0fdM;->A00:I
+
+    const/16 p2, 0x0
+
+    invoke-virtual/range {v7 .. v17}, LX/0RQD;->A00(Ljava/lang/Integer;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/util/List;LX/07nn;JZ)Ljava/lang/Object;
+
+    move-result-object v5
+
+    :goto_2
+    if-ne v5, v3, :cond_6
+
+    return-object v3
+
+    :cond_3
+    const/4 v13, 0x0
+
+    goto :goto_1
+
+    :cond_4
+    instance-of v0, v6, LX/0KF6;
+
+    if-eqz v0, :cond_8
+
+    iget-object v0, v5, Lcom/instagram/newsfeed/data/BaseActivityFeedDataSource;->A03:LX/0RQD;
+
+    check-cast v6, LX/0KF6;
+
+    iget-object v6, v6, LX/0KF6;->A00:Ljava/lang/String;
+
+    iput-object v1, v14, LX/0fdM;->A01:Ljava/lang/Object;
+
+    iput v7, v14, LX/0fdM;->A00:I
+
+    sget-object v5, LX/04Ig;->A00:LX/0UEo;
+
+    iget-object v4, v0, LX/0RQD;->A00:Lcom/instagram/common/session/UserSession;
+
+    sget-object v2, LX/0JBs;->A00:LX/0JBs;
+
+    const v0, 0x6a1d648b
+
+    invoke-virtual {v5, v2, v4, v0}, LX/0UEo;->A07(LX/0Auo;Lcom/instagram/common/session/UserSession;I)LX/06ma;
+
+    move-result-object v2
+
+    invoke-static {v2}, LX/0254;->A1K(LX/06mc;)V
+
+    const-string/jumbo v0, "notifications/get_comments_by_comment_summary_id/"
+
+    iput-object v0, v2, LX/06mc;->A0H:Ljava/lang/String;
+
+    const-string/jumbo v0, "summary_id"
+
+    invoke-static {v2, v0, v6}, LX/0026;->A0a(LX/06mb;Ljava/lang/String;Ljava/lang/String;)LX/04of;
+
+    move-result-object v0
+
+    invoke-virtual {v0, v14}, LX/06mj;->A04(LX/07nn;)Ljava/lang/Object;
+
+    move-result-object v5
+
+    goto :goto_2
+
+    :cond_5
+    iget-object v1, v14, LX/0fdM;->A01:Ljava/lang/Object;
+
+    check-cast v1, LX/0RmY;
+
+    invoke-static {v5}, LX/0kob;->A00(Ljava/lang/Object;)V
+
+    :cond_6
+    if-eqz v1, :cond_7
+
+    invoke-static {v1}, LX/0254;->A1a(LX/0RmY;)Z
+
+    move-result v0
+
+    if-nez v0, :cond_7
+
+    iget-object v0, v1, LX/0RmY;->A04:Ljava/util/concurrent/atomic/AtomicBoolean;
+
+    invoke-virtual {v0}, Ljava/util/concurrent/atomic/AtomicBoolean;->get()Z
+
+    move-result v0
+
+    if-nez v0, :cond_7
+
+    iget-object v3, v1, LX/0RmY;->A01:Lcom/facebook/quicklog/QuickPerformanceLogger;
+
+    const v2, 0x20a83c40
+
+    iget v1, v1, LX/0RmY;->A00:I
+
+    const-string/jumbo v0, "network_request_end"
+
+    invoke-interface {v3, v2, v1, v0}, Lcom/facebook/quicklog/QuickPerformanceLogger;->markerPoint(IILjava/lang/String;)V
+
+    :cond_7
+    return-object v5
+
+    :cond_8
+    invoke-static {}, LX/0ubI;->A00()LX/0ubI;
+
+    move-result-object v0
+
+    throw v0
+.end method
+
+.method public static final A01(LX/0FSJ;Lcom/instagram/newsfeed/data/BaseActivityFeedDataSource;LX/0RmY;LX/07nn;Z)Ljava/lang/Object;
+    .locals 12
+
+    const/4 v6, 0x1
+
+    instance-of v0, p3, LX/0fap;
+
+    if-eqz v0, :cond_0
+
+    move-object v5, p3
+
+    check-cast v5, LX/0fap;
+
+    iget v0, v5, LX/0fap;->$t:I
+
+    if-ne v0, v6, :cond_0
+
+    iget v2, v5, LX/0fap;->A02:I
+
+    const/high16 v1, -0x80000000
+
+    and-int v0, v2, v1
+
+    if-eqz v0, :cond_0
+
+    sub-int/2addr v2, v1
+
+    iput v2, v5, LX/0fap;->A02:I
+
+    :goto_0
+    iget-object v2, v5, LX/0fap;->A04:Ljava/lang/Object;
+
+    sget-object v7, LX/0aw8;->A02:LX/0aw8;
+
+    iget v1, v5, LX/0fap;->A02:I
+
+    const/4 v4, 0x0
+
+    if-eqz v1, :cond_1
+
+    if-eq v1, v6, :cond_f
+
+    invoke-static {}, LX/0017;->A0u()Ljava/lang/IllegalStateException;
+
+    move-result-object v0
+
+    throw v0
+
+    :cond_0
+    new-instance v5, LX/0fap;
+
+    invoke-direct {v5, p1, p3, v6}, LX/0fap;-><init>(Ljava/lang/Object;LX/07nn;I)V
+
+    goto :goto_0
+
+    :cond_1
+    invoke-static {v2}, LX/0kob;->A00(Ljava/lang/Object;)V
+
+    if-eqz p2, :cond_2
+
+    invoke-static {p2}, LX/0254;->A1a(LX/0RmY;)Z
+
+    move-result v0
+
+    if-nez v0, :cond_2
+
+    iget-object v0, p2, LX/0RmY;->A04:Ljava/util/concurrent/atomic/AtomicBoolean;
+
+    invoke-virtual {v0}, Ljava/util/concurrent/atomic/AtomicBoolean;->get()Z
+
+    move-result v0
+
+    if-nez v0, :cond_2
+
+    iget-object v3, p2, LX/0RmY;->A01:Lcom/facebook/quicklog/QuickPerformanceLogger;
+
+    const v2, 0x20a83c40
+
+    iget v1, p2, LX/0RmY;->A00:I
+
+    const-string v0, "cache_lookup_start"
+
+    invoke-interface {v3, v2, v1, v0}, Lcom/facebook/quicklog/QuickPerformanceLogger;->markerPoint(IILjava/lang/String;)V
+
+    :cond_2
+    const/4 v1, 0x0
+
+    if-eqz p4, :cond_11
+
+    iget-object v0, p1, Lcom/instagram/newsfeed/data/BaseActivityFeedDataSource;->A04:Lcom/instagram/repository/common/MemoryCache;
+
+    check-cast v0, LX/0KU2;
+
+    iget-object v0, v0, LX/0KU2;->A00:Landroid/util/LruCache;
+
+    invoke-virtual {v0}, Landroid/util/LruCache;->evictAll()V
+
+    :cond_3
+    :goto_1
+    const/4 v8, 0x0
+
+    if-eqz v1, :cond_5
+
+    :cond_4
+    iget-object v0, v1, LX/0G1o;->A00:LX/0HOB;
+
+    if-eqz v0, :cond_5
+
+    iget-boolean v0, v1, LX/0G1o;->A01:Z
+
+    const/4 v9, 0x1
+
+    if-eqz v0, :cond_6
+
+    :cond_5
+    const/4 v9, 0x0
+
+    if-eqz v1, :cond_7
+
+    :cond_6
+    iget-boolean v0, v1, LX/0G1o;->A01:Z
+
+    if-ne v0, v6, :cond_7
+
+    iget-object v0, v1, LX/0G1o;->A00:LX/0HOB;
+
+    const/4 v3, 0x1
+
+    if-nez v0, :cond_8
+
+    :cond_7
+    const/4 v3, 0x0
+
+    :cond_8
+    if-eqz p2, :cond_b
+
+    if-nez v8, :cond_9
+
+    const/4 v10, 0x0
+
+    if-eqz v3, :cond_a
+
+    :cond_9
+    const/4 v10, 0x1
+
+    :cond_a
+    invoke-static {p2}, LX/0254;->A1a(LX/0RmY;)Z
+
+    move-result v0
+
+    if-nez v0, :cond_b
+
+    iget-object v0, p2, LX/0RmY;->A04:Ljava/util/concurrent/atomic/AtomicBoolean;
+
+    invoke-virtual {v0}, Ljava/util/concurrent/atomic/AtomicBoolean;->get()Z
+
+    move-result v0
+
+    if-nez v0, :cond_b
+
+    iget-object v11, p2, LX/0RmY;->A01:Lcom/facebook/quicklog/QuickPerformanceLogger;
+
+    const v2, 0x20a83c40
+
+    iget v0, p2, LX/0RmY;->A00:I
+
+    invoke-interface {v11, v2, v0}, Lcom/facebook/quicklog/QuickPerformanceLogger;->withMarker(II)Lcom/facebook/quicklog/MarkerEditor;
+
+    move-result-object v2
+
+    const-string v0, "cache_lookup_end"
+
+    invoke-virtual {v2, v0}, Lcom/facebook/quicklog/MarkerEditor;->point(Ljava/lang/String;)Lcom/facebook/quicklog/MarkerEditor;
+
+    const-string v0, "cache_hit"
+
+    invoke-virtual {v2, v0, v10}, Lcom/facebook/quicklog/MarkerEditor;->annotate(Ljava/lang/String;Z)Lcom/facebook/quicklog/MarkerEditor;
+
+    const/16 v0, 0x33f
+
+    invoke-static {v0}, LX/0130;->A00(I)Ljava/lang/String;
+
+    move-result-object v0
+
+    invoke-virtual {v2, v0, v3}, Lcom/facebook/quicklog/MarkerEditor;->annotate(Ljava/lang/String;Z)Lcom/facebook/quicklog/MarkerEditor;
+
+    invoke-virtual {v2}, Lcom/facebook/quicklog/MarkerEditor;->markerEditingCompleted()V
+
+    :cond_b
+    if-eqz v1, :cond_e
+
+    iget-boolean v0, v1, LX/0G1o;->A01:Z
+
+    if-ne v0, v6, :cond_c
+
+    iget-object v0, p1, Lcom/instagram/newsfeed/data/BaseActivityFeedDataSource;->A04:Lcom/instagram/repository/common/MemoryCache;
+
+    check-cast v0, LX/0KU2;
+
+    iget-object v0, v0, LX/0KU2;->A00:Landroid/util/LruCache;
+
+    invoke-virtual {v0, p0}, Landroid/util/LruCache;->remove(Ljava/lang/Object;)Ljava/lang/Object;
+
+    :cond_c
+    iget-object v0, v1, LX/0G1o;->A00:LX/0HOB;
+
+    if-eqz v0, :cond_e
+
+    invoke-static {v0}, LX/0017;->A0p(Ljava/lang/Object;)LX/06ld;
+
+    move-result-object v2
+
+    :goto_2
+    invoke-static {v8}, LX/0029;->A1N(I)Z
+
+    move-result v0
+
+    if-eqz v9, :cond_d
+
+    const/4 v4, 0x1
+
+    :cond_d
+    invoke-static {v2}, LX/0996;->A0j(Ljava/lang/Object;)V
+
+    new-instance v1, LX/0FKB;
+
+    invoke-direct {v1}, Ljava/lang/Object;-><init>()V
+
+    iput-object v2, v1, LX/0FKB;->A00:LX/06le;
+
+    iput-boolean v0, v1, LX/0FKB;->A02:Z
+
+    iput-boolean v4, v1, LX/0FKB;->A01:Z
+
+    const/4 v0, 0x0
+
+    sput v0, Lredex/$StoreFenceHelper;->DUMMY_VOLATILE:I
+
+    return-object v1
+
+    :cond_e
+    iput v8, v5, LX/0fap;->A00:I
+
+    iput v9, v5, LX/0fap;->A01:I
+
+    iput v6, v5, LX/0fap;->A02:I
+
+    invoke-static {p0, p1, p2, v5}, Lcom/instagram/newsfeed/data/BaseActivityFeedDataSource;->A00(LX/0FSJ;Lcom/instagram/newsfeed/data/BaseActivityFeedDataSource;LX/0RmY;LX/07nn;)Ljava/lang/Object;
+
+    move-result-object v2
+
+    if-ne v2, v7, :cond_10
+
+    return-object v7
+
+    :cond_f
+    iget v9, v5, LX/0fap;->A01:I
+
+    iget v8, v5, LX/0fap;->A00:I
+
+    invoke-static {v2}, LX/0kob;->A00(Ljava/lang/Object;)V
+
+    :cond_10
+    check-cast v2, LX/06le;
+
+    goto :goto_2
+
+    :cond_11
+    iget-object v0, p0, LX/0FSJ;->A00:LX/0NPS;
+
+    instance-of v0, v0, LX/0KF8;
+
+    if-eqz v0, :cond_3
+
+    iget-object v0, p1, Lcom/instagram/newsfeed/data/BaseActivityFeedDataSource;->A04:Lcom/instagram/repository/common/MemoryCache;
+
+    invoke-virtual {v0, p0}, Lcom/instagram/repository/common/MemoryCache;->A00(Ljava/lang/Object;)Ljava/lang/Object;
+
+    move-result-object v1
+
+    check-cast v1, LX/0G1o;
+
+    if-eqz v1, :cond_3
+
+    iget-object v0, v1, LX/0G1o;->A00:LX/0HOB;
+
+    const/4 v8, 0x1
+
+    if-nez v0, :cond_4
+
+    goto/16 :goto_1
+.end method
+
+
+# virtual methods
+.method public final A02(LX/0FSJ;LX/0RmY;LX/07nn;Z)Ljava/lang/Object;
+    .locals 10
+
+    const/16 v3, 0x14
+
+    instance-of v0, p3, LX/0fcp;
+
+    if-eqz v0, :cond_0
+
+    move-object v0, p3
+
+    check-cast v0, LX/0fcp;
+
+    iget v1, v0, LX/0fcp;->$t:I
+
+    const/4 v0, 0x1
+
+    if-eq v1, v3, :cond_1
+
+    :cond_0
+    const/4 v0, 0x0
+
+    :cond_1
+    if-eqz v0, :cond_d
+
+    move-object v6, p3
+
+    check-cast v6, LX/0fcp;
+
+    iget v2, v6, LX/0fcp;->A00:I
+
+    const/high16 v1, -0x80000000
+
+    and-int v0, v2, v1
+
+    if-eqz v0, :cond_d
+
+    sub-int/2addr v2, v1
+
+    iput v2, v6, LX/0fcp;->A00:I
+
+    :goto_0
+    iget-object v7, v6, LX/0fcp;->A02:Ljava/lang/Object;
+
+    sget-object v8, LX/0aw8;->A02:LX/0aw8;
+
+    iget v1, v6, LX/0fcp;->A00:I
+
+    const/4 v5, 0x1
+
+    if-eqz v1, :cond_4
+
+    if-eq v1, v5, :cond_3
+
+    invoke-static {}, LX/0017;->A0u()Ljava/lang/IllegalStateException;
+
+    move-result-object v5
+
+    :cond_2
+    throw v5
+
+    :cond_3
+    iget-object v1, v6, LX/0fcp;->A04:Ljava/lang/Object;
+
+    check-cast v1, LX/05su;
+
+    iget-object v4, v6, LX/0fcp;->A03:Ljava/lang/Object;
+
+    goto :goto_4
+
+    :cond_4
+    invoke-static {v7}, LX/0kob;->A00(Ljava/lang/Object;)V
+
+    iget-object v0, p1, LX/0FSJ;->A05:Ljava/lang/String;
+
+    const/4 v4, 0x0
+
+    if-nez v0, :cond_5
+
+    iget-object v0, p1, LX/0FSJ;->A00:LX/0NPS;
+
+    instance-of v1, v0, LX/0KF8;
+
+    if-eqz v1, :cond_8
+
+    check-cast v0, LX/0KF8;
+
+    :goto_1
+    if-eqz v0, :cond_7
+
+    iget-object v0, v0, LX/0KF8;->A00:Ljava/lang/String;
+
+    :goto_2
+    if-nez v0, :cond_5
+
+    const/4 v0, 0x1
+
+    if-nez v1, :cond_6
+
+    :cond_5
+    const/4 v0, 0x0
+
+    :cond_6
+    if-eqz v0, :cond_a
+
+    iget-object v9, p0, Lcom/instagram/newsfeed/data/BaseActivityFeedDataSource;->A02:Lcom/instagram/newsfeed/data/BadgeDrivenNfPrefetchCoordinator;
+
+    if-eqz v9, :cond_a
+
+    iget-object v7, v9, Lcom/instagram/newsfeed/data/BadgeDrivenNfPrefetchCoordinator;->A04:Ljava/lang/Object;
+
+    monitor-enter v7
+
+    goto :goto_3
+
+    :cond_7
+    move-object v0, v4
+
+    goto :goto_2
+
+    :cond_8
+    move-object v0, v4
+
+    goto :goto_1
+
+    :goto_3
+    :try_start_0
+    new-instance v4, LX/0ZMg;
+
+    invoke-direct {v4}, Ljava/lang/Object;-><init>()V
+
+    iput-object v7, v4, LX/0ZMg;->A00:Ljava/lang/Object;
+    :try_end_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_1
+
+    const/4 v0, 0x0
+
+    sput v0, Lredex/$StoreFenceHelper;->DUMMY_VOLATILE:I
+
+    :try_start_1
+    iget-boolean v0, v9, Lcom/instagram/newsfeed/data/BadgeDrivenNfPrefetchCoordinator;->A07:Z
+
+    if-nez v0, :cond_9
+
+    iget-wide v0, v9, Lcom/instagram/newsfeed/data/BadgeDrivenNfPrefetchCoordinator;->A01:J
+
+    const-wide/16 v2, 0x1
+
+    add-long/2addr v0, v2
+
+    iput-wide v0, v9, Lcom/instagram/newsfeed/data/BadgeDrivenNfPrefetchCoordinator;->A01:J
+    :try_end_1
+    .catchall {:try_start_1 .. :try_end_1} :catchall_1
+
+    :cond_9
+    monitor-exit v7
+
+    :cond_a
+    invoke-static {}, LX/0101;->A0w()LX/05su;
+
+    move-result-object v1
+
+    if-eqz v4, :cond_b
+
+    :try_start_2
+    iget-object v0, p0, Lcom/instagram/newsfeed/data/BaseActivityFeedDataSource;->A05:Lkotlin/jvm/functions/Function0;
+
+    if-eqz v0, :cond_b
+
+    invoke-interface {v0}, Lkotlin/jvm/functions/Function0;->invoke()Ljava/lang/Object;
+
+    :cond_b
+    iput-object v4, v6, LX/0fcp;->A03:Ljava/lang/Object;
+
+    iput-object v1, v6, LX/0fcp;->A04:Ljava/lang/Object;
+
+    iput v5, v6, LX/0fcp;->A00:I
+
+    invoke-static {p1, p0, p2, v6, p4}, Lcom/instagram/newsfeed/data/BaseActivityFeedDataSource;->A01(LX/0FSJ;Lcom/instagram/newsfeed/data/BaseActivityFeedDataSource;LX/0RmY;LX/07nn;Z)Ljava/lang/Object;
+
+    move-result-object v7
+
+    if-ne v7, v8, :cond_c
+
+    goto :goto_5
+
+    :goto_4
+    invoke-static {v7}, LX/0kob;->A00(Ljava/lang/Object;)V
+
+    :cond_c
+    move-object v0, v7
+
+    check-cast v0, LX/0FKB;
+
+    iget-object v0, v0, LX/0FKB;->A00:LX/06le;
+
+    instance-of v3, v0, LX/06ld;
+
+    iput-boolean v3, v1, LX/05su;->A00:Z
+
+    goto :goto_6
+    :try_end_2
+    .catchall {:try_start_2 .. :try_end_2} :catchall_0
+
+    :catchall_0
+    move-exception v5
+
+    if-eqz v4, :cond_2
+
+    iget-object v3, p0, Lcom/instagram/newsfeed/data/BaseActivityFeedDataSource;->A02:Lcom/instagram/newsfeed/data/BadgeDrivenNfPrefetchCoordinator;
+
+    if-eqz v3, :cond_2
+
+    iget-boolean v2, v1, LX/05su;->A00:Z
+
+    const/16 v1, 0xf
+
+    new-instance v0, LX/0ool;
+
+    invoke-direct {v0, v4, v3, v1, v2}, LX/0ool;-><init>(Ljava/lang/Object;Ljava/lang/Object;IZ)V
+
+    invoke-static {v3, v0}, Lcom/instagram/newsfeed/data/BadgeDrivenNfPrefetchCoordinator;->A00(Lcom/instagram/newsfeed/data/BadgeDrivenNfPrefetchCoordinator;Lkotlin/jvm/functions/Function0;)V
+
+    throw v5
+
+    :cond_d
+    invoke-static {p0, p3, v3}, LX/0fcp;->A00(Ljava/lang/Object;LX/07nn;I)LX/0fcp;
+
+    move-result-object v6
+
+    goto/16 :goto_0
+
+    :catchall_1
+    move-exception v0
+
+    monitor-exit v7
+
+    throw v0
+
+    :goto_5
+    return-object v8
+
+    :goto_6
+    if-eqz v4, :cond_e
+
+    iget-object v2, p0, Lcom/instagram/newsfeed/data/BaseActivityFeedDataSource;->A02:Lcom/instagram/newsfeed/data/BadgeDrivenNfPrefetchCoordinator;
+
+    if-eqz v2, :cond_e
+
+    const/16 v1, 0xf
+
+    new-instance v0, LX/0ool;
+
+    invoke-direct {v0, v4, v2, v1, v3}, LX/0ool;-><init>(Ljava/lang/Object;Ljava/lang/Object;IZ)V
+
+    invoke-static {v2, v0}, Lcom/instagram/newsfeed/data/BadgeDrivenNfPrefetchCoordinator;->A00(Lcom/instagram/newsfeed/data/BadgeDrivenNfPrefetchCoordinator;Lkotlin/jvm/functions/Function0;)V
+
+    :cond_e
+    return-object v7
+.end method

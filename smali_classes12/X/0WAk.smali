@@ -1,0 +1,79 @@
+.class public final LX/0WAk;
+.super Ljava/lang/Object;
+.source ""
+
+# interfaces
+.implements LX/07la;
+
+
+# instance fields
+.field public final synthetic A00:Lcom/instagram/feed/media/Media;
+
+.field public final synthetic A01:LX/0RVx;
+
+.field public final synthetic A02:Ljava/lang/String;
+
+
+# direct methods
+.method public constructor <init>(Lcom/instagram/feed/media/Media;LX/0RVx;Ljava/lang/String;)V
+    .locals 0
+
+    iput-object p2, p0, LX/0WAk;->A01:LX/0RVx;
+
+    iput-object p3, p0, LX/0WAk;->A02:Ljava/lang/String;
+
+    iput-object p1, p0, LX/0WAk;->A00:Lcom/instagram/feed/media/Media;
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final FNd(Z)V
+    .locals 11
+
+    const v0, 0xc0d6
+
+    invoke-static {v0}, LX/02pn;->A01(I)Ljava/lang/Object;
+
+    move-result-object v2
+
+    check-cast v2, LX/04uH;
+
+    iget-object v1, p0, LX/0WAk;->A01:LX/0RVx;
+
+    iget-object v0, v1, LX/0RVx;->A00:Landroidx/fragment/app/Fragment;
+
+    invoke-virtual {v0}, Landroidx/fragment/app/Fragment;->A23()Landroidx/fragment/app/FragmentActivity;
+
+    move-result-object v3
+
+    if-eqz v3, :cond_0
+
+    iget-object v4, v1, LX/0RVx;->A04:Lcom/instagram/common/session/UserSession;
+
+    iget-object v6, v1, LX/0RVx;->A05:LX/0Uiu;
+
+    iget-object v8, p0, LX/0WAk;->A02:Ljava/lang/String;
+
+    iget-object v5, p0, LX/0WAk;->A00:Lcom/instagram/feed/media/Media;
+
+    iget-object v7, v1, LX/0RVx;->A06:LX/021P;
+
+    const/4 v9, 0x0
+
+    move v10, p1
+
+    invoke-virtual/range {v2 .. v10}, LX/04uH;->A06(Landroidx/fragment/app/FragmentActivity;Lcom/instagram/common/session/UserSession;Lcom/instagram/feed/media/Media;LX/0Uiu;LX/021P;Ljava/lang/String;Ljava/lang/String;Z)V
+
+    return-void
+
+    :cond_0
+    invoke-static {}, LX/0026;->A0n()Ljava/lang/IllegalStateException;
+
+    move-result-object v0
+
+    throw v0
+.end method

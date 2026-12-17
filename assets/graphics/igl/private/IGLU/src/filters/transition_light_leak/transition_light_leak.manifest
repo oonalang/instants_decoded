@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "sdkVersion": 1,
+  "identifier": "transition_light_leak",
+  "displayName": "Light Leak",
+  "description": "[IG Edits] Transition name. With \"Light Leak\", the creator can transition between clips through a rotating simplex-noise color light leak with an exposure flash at the midpoint.",
+  "iglu": {
+    "behavior": {
+      "type": "transition",
+      "durationMs": 500,
+      "curve": "linear"
+    },
+    "customization": [
+      {
+        "name": "duration",
+        "default": 0.5,
+        "min": 0.1,
+        "max": 5.0,
+        "displayName": "Duration",
+        "displayMethod": "time"
+      }
+    ]
+  }
+}

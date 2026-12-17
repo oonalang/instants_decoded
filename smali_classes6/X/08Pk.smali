@@ -1,0 +1,88 @@
+.class public final LX/08Pk;
+.super Ljava/lang/Object;
+.source ""
+
+
+# instance fields
+.field public A00:Landroidx/fragment/app/Fragment;
+
+.field public A01:LX/06ey;
+
+.field public A02:Lcom/instagram/common/session/UserSession;
+
+
+# virtual methods
+.method public final A00(Ljava/lang/String;)V
+    .locals 4
+
+    invoke-static {p1}, LX/0996;->A0j(Ljava/lang/Object;)V
+
+    const-string v0, "android_purge_26_q3_FriendlyViewerNavigator_navigateToThread"
+
+    invoke-static {v0}, LX/07zt;->A01(Ljava/lang/String;)V
+
+    :try_start_0
+    iget-object v0, p0, LX/08Pk;->A00:Landroidx/fragment/app/Fragment;
+
+    invoke-virtual {v0}, Landroidx/fragment/app/Fragment;->FxJ()Landroidx/fragment/app/FragmentActivity;
+
+    move-result-object v3
+
+    iget-object v2, p0, LX/08Pk;->A02:Lcom/instagram/common/session/UserSession;
+
+    const-string v1, "igd_friendly_viewer"
+
+    iget-object v0, p0, LX/08Pk;->A01:LX/06ey;
+
+    invoke-static {v3, v0, v2, v1}, LX/0NZy;->A00(Landroid/app/Activity;LX/06ey;Lcom/instagram/common/session/UserSession;Ljava/lang/String;)LX/0HwS;
+
+    move-result-object v1
+
+    if-nez p1, :cond_0
+
+    const/4 v0, 0x0
+
+    goto :goto_0
+
+    :cond_0
+    invoke-static {p1}, LX/0101;->A0a(Ljava/lang/String;)LX/0R0n;
+
+    move-result-object v0
+
+    :goto_0
+    iput-object v0, v1, LX/0HwS;->A0G:LX/0pQz;
+
+    const/4 v0, 0x1
+
+    iput-boolean v0, v1, LX/0HwS;->A15:Z
+
+    invoke-virtual {v1}, LX/0HwS;->A08()V
+
+    return-void
+    :try_end_0
+    .catch Ljava/lang/Exception; {:try_start_0 .. :try_end_0} :catch_0
+
+    :catch_0
+    const-string v0, "android_purge_26_q3_FriendlyViewerNavigator_dismissBottomSheet"
+
+    invoke-static {v0}, LX/07zt;->A01(Ljava/lang/String;)V
+
+    iget-object v0, p0, LX/08Pk;->A00:Landroidx/fragment/app/Fragment;
+
+    invoke-virtual {v0}, Landroidx/fragment/app/Fragment;->A23()Landroidx/fragment/app/FragmentActivity;
+
+    move-result-object v0
+
+    if-eqz v0, :cond_1
+
+    invoke-static {v0}, LX/0061;->A0X(Landroid/app/Activity;)LX/0Rn9;
+
+    move-result-object v0
+
+    if-eqz v0, :cond_1
+
+    invoke-virtual {v0}, LX/0Rn9;->A0I()V
+
+    :cond_1
+    return-void
+.end method

@@ -1,0 +1,125 @@
+.class public final LX/0NHM;
+.super Ljava/lang/Object;
+.source ""
+
+# interfaces
+.implements LX/0TbS;
+
+
+# instance fields
+.field public final synthetic A00:Landroidx/compose/foundation/lazy/LazyListState;
+
+
+# direct methods
+.method public constructor <init>(Landroidx/compose/foundation/lazy/LazyListState;)V
+    .locals 0
+
+    iput-object p1, p0, LX/0NHM;->A00:Landroidx/compose/foundation/lazy/LazyListState;
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final Bqi()I
+    .locals 1
+
+    iget-object v0, p0, LX/0NHM;->A00:Landroidx/compose/foundation/lazy/LazyListState;
+
+    invoke-virtual {v0}, Landroidx/compose/foundation/lazy/LazyListState;->A01()I
+
+    move-result v0
+
+    return v0
+.end method
+
+.method public final Bqk()J
+    .locals 2
+
+    iget-object v0, p0, LX/0NHM;->A00:Landroidx/compose/foundation/lazy/LazyListState;
+
+    invoke-virtual {v0}, Landroidx/compose/foundation/lazy/LazyListState;->A02()I
+
+    move-result v1
+
+    invoke-virtual {v0}, Landroidx/compose/foundation/lazy/LazyListState;->A01()I
+
+    move-result v0
+
+    invoke-static {v1, v0}, LX/0249;->A0E(II)J
+
+    move-result-wide v0
+
+    return-wide v0
+.end method
+
+.method public final CDQ()I
+    .locals 1
+
+    iget-object v0, p0, LX/0NHM;->A00:Landroidx/compose/foundation/lazy/LazyListState;
+
+    invoke-static {v0}, LX/0237;->A0g(Landroidx/compose/foundation/lazy/LazyListState;)Ljava/util/List;
+
+    move-result-object v0
+
+    invoke-static {v0}, LX/0S06;->A1Q(Ljava/util/List;)Ljava/lang/Object;
+
+    move-result-object v0
+
+    check-cast v0, LX/0ybU;
+
+    if-eqz v0, :cond_0
+
+    check-cast v0, LX/0JW4;
+
+    iget v0, v0, LX/0JW4;->A09:I
+
+    return v0
+
+    :cond_0
+    const/4 v0, -0x1
+
+    return v0
+.end method
+
+.method public final CZK()LX/0RyE;
+    .locals 1
+
+    iget-object v0, p0, LX/0NHM;->A00:Landroidx/compose/foundation/lazy/LazyListState;
+
+    invoke-static {v0}, LX/0222;->A0P(Landroidx/compose/foundation/lazy/LazyListState;)LX/0JPD;
+
+    move-result-object v0
+
+    iget-object v0, v0, LX/0JPD;->A0A:LX/0RyE;
+
+    return-object v0
+.end method
+
+.method public final E61()Z
+    .locals 1
+
+    iget-object v0, p0, LX/0NHM;->A00:Landroidx/compose/foundation/lazy/LazyListState;
+
+    invoke-virtual {v0}, Landroidx/compose/foundation/lazy/LazyListState;->E61()Z
+
+    move-result v0
+
+    return v0
+.end method
+
+.method public final getItemCount()I
+    .locals 1
+
+    iget-object v0, p0, LX/0NHM;->A00:Landroidx/compose/foundation/lazy/LazyListState;
+
+    invoke-static {v0}, LX/0222;->A0P(Landroidx/compose/foundation/lazy/LazyListState;)LX/0JPD;
+
+    move-result-object v0
+
+    iget v0, v0, LX/0JPD;->A06:I
+
+    return v0
+.end method

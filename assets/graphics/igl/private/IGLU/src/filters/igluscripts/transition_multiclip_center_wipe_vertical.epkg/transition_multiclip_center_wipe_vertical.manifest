@@ -1,0 +1,36 @@
+{
+  "schemaVersion": 1,
+  "sdkVersion": 1,
+  "identifier": "8938fa44-b3a9-4d61-a89a-c8f63673ca95",
+  "displayName": "Center wipe vertical",
+  "description": "[IG Edits] Transition name. With \"Center wipe vertical\", the next clip wipes in outward from a vertical line in the center.",
+  "iglu": {
+    "behavior": {
+      "type": "transition",
+      "durationMs": 700,
+      "curve": "linear"
+    },
+    "customization": [
+      {
+        "name": "duration",
+        "default": 0.7,
+        "min": 0.1,
+        "max": 5.0,
+        "displayName": "Duration",
+        "displayMethod": "time"
+      }
+    ]
+  },
+  "ios": {
+    "previewAsset": {
+      "handle": "AQADULKSij7m"
+    }
+  },
+  "android": {
+    "previewAsset": {
+      "key": "8bbbda7d",
+      "handle": "AQAFGMmGw1F6",
+      "md5": "1cd3945a1025292b2cc4b750b4748340"
+    }
+  }
+}

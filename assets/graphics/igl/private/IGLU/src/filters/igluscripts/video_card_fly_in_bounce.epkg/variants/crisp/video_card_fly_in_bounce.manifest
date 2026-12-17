@@ -1,0 +1,8 @@
+{
+  "schemaVersion": 1,
+  "iglu": {
+    "behavior": {
+      "durationMs": 700
+    }
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "sdkVersion": 1,
+  "identifier": "3b2353ed-37ec-4451-bb5a-590bcc46f8e2",
+  "displayName": "Hyperwarp zoom",
+  "description": "[IG Edits] Transition name. With \"Hyperwarp zoom\", the current clip rushes in and the next clip streaks out of the center as a tunnel of tiles before it settles.",
+  "iglu": {
+    "behavior": {
+      "type": "transition",
+      "durationMs": 1000,
+      "curve": "linear"
+    },
+    "customization": [
+      {
+        "name": "duration",
+        "default": 1.0,
+        "min": 0.1,
+        "max": 5.0,
+        "displayName": "Duration",
+        "displayMethod": "time"
+      },
+      {
+        "name": "blurAmount",
+        "default": 1.0,
+        "min": 0.0,
+        "max": 2.0,
+        "displayName": "Blur"
+      },
+      {
+        "name": "aberrationAmount",
+        "default": 1.0,
+        "min": 0.0,
+        "max": 2.0,
+        "displayName": "Chromatic aberration",
+        "displayNameDescription": "[IG Edits] Transition control label. Adjusts the strength of the colored fringes in the Hyperwarp zoom transition."
+      }
+    ]
+  },
+  "ios": {
+    "previewAsset": {
+      "handle": "AQAD-dwQCA1l"
+    }
+  },
+  "android": {
+    "previewAsset": {
+      "key": "80292b39",
+      "handle": "AQBoVg9ZCFgv",
+      "md5": "e1e37985a4f7b23bf97fa7b9569b926f"
+    }
+  }
+}

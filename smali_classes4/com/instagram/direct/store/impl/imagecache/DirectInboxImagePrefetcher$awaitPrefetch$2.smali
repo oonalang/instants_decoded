@@ -1,0 +1,167 @@
+.class public final Lcom/instagram/direct/store/impl/imagecache/DirectInboxImagePrefetcher$awaitPrefetch$2;
+.super LX/0zA4;
+.source ""
+
+# interfaces
+.implements LX/10AB;
+
+
+# annotations
+.annotation runtime Lkotlin/coroutines/jvm/internal/DebugMetadata;
+    c = "com.instagram.direct.store.impl.imagecache.DirectInboxImagePrefetcher$awaitPrefetch$2"
+    f = "DirectInboxImagePrefetcher.kt"
+    l = {
+        0x1b1
+    }
+    m = "invokeSuspend"
+    v = 0x2
+.end annotation
+
+
+# instance fields
+.field public A00:I
+
+.field public A01:Ljava/lang/Object;
+
+.field public A02:Ljava/lang/Object;
+
+.field public final synthetic A03:Lcom/instagram/common/typedurl/ImageUrl;
+
+.field public final synthetic A04:Lcom/instagram/direct/store/impl/imagecache/DirectInboxImagePrefetcher;
+
+.field public final synthetic A05:Z
+
+
+# direct methods
+.method public constructor <init>(Lcom/instagram/common/typedurl/ImageUrl;Lcom/instagram/direct/store/impl/imagecache/DirectInboxImagePrefetcher;LX/07nn;Z)V
+    .locals 1
+
+    iput-object p2, p0, Lcom/instagram/direct/store/impl/imagecache/DirectInboxImagePrefetcher$awaitPrefetch$2;->A04:Lcom/instagram/direct/store/impl/imagecache/DirectInboxImagePrefetcher;
+
+    iput-object p1, p0, Lcom/instagram/direct/store/impl/imagecache/DirectInboxImagePrefetcher$awaitPrefetch$2;->A03:Lcom/instagram/common/typedurl/ImageUrl;
+
+    iput-boolean p4, p0, Lcom/instagram/direct/store/impl/imagecache/DirectInboxImagePrefetcher$awaitPrefetch$2;->A05:Z
+
+    const/4 v0, 0x2
+
+    invoke-direct {p0, v0, p3}, LX/0zA4;-><init>(ILX/07nn;)V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final create(Ljava/lang/Object;LX/07nn;)LX/07nn;
+    .locals 4
+
+    iget-object v3, p0, Lcom/instagram/direct/store/impl/imagecache/DirectInboxImagePrefetcher$awaitPrefetch$2;->A04:Lcom/instagram/direct/store/impl/imagecache/DirectInboxImagePrefetcher;
+
+    iget-object v2, p0, Lcom/instagram/direct/store/impl/imagecache/DirectInboxImagePrefetcher$awaitPrefetch$2;->A03:Lcom/instagram/common/typedurl/ImageUrl;
+
+    iget-boolean v1, p0, Lcom/instagram/direct/store/impl/imagecache/DirectInboxImagePrefetcher$awaitPrefetch$2;->A05:Z
+
+    new-instance v0, Lcom/instagram/direct/store/impl/imagecache/DirectInboxImagePrefetcher$awaitPrefetch$2;
+
+    invoke-direct {v0, v2, v3, p2, v1}, Lcom/instagram/direct/store/impl/imagecache/DirectInboxImagePrefetcher$awaitPrefetch$2;-><init>(Lcom/instagram/common/typedurl/ImageUrl;Lcom/instagram/direct/store/impl/imagecache/DirectInboxImagePrefetcher;LX/07nn;Z)V
+
+    return-object v0
+.end method
+
+.method public final bridge synthetic invoke(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+    .locals 2
+
+    invoke-static {p2, p1, p0}, LX/0017;->A1H(Ljava/lang/Object;Ljava/lang/Object;LX/0va7;)LX/07nn;
+
+    move-result-object v1
+
+    check-cast v1, Lcom/instagram/direct/store/impl/imagecache/DirectInboxImagePrefetcher$awaitPrefetch$2;
+
+    sget-object v0, Lkotlin/Unit;->INSTANCE:Lkotlin/Unit;
+
+    invoke-virtual {v1, v0}, Lcom/instagram/direct/store/impl/imagecache/DirectInboxImagePrefetcher$awaitPrefetch$2;->invokeSuspend(Ljava/lang/Object;)Ljava/lang/Object;
+
+    move-result-object v0
+
+    return-object v0
+.end method
+
+.method public final invokeSuspend(Ljava/lang/Object;)Ljava/lang/Object;
+    .locals 8
+
+    sget-object v7, LX/0aw8;->A02:LX/0aw8;
+
+    iget v1, p0, Lcom/instagram/direct/store/impl/imagecache/DirectInboxImagePrefetcher$awaitPrefetch$2;->A00:I
+
+    const/4 v0, 0x1
+
+    if-eqz v1, :cond_1
+
+    invoke-static {p1}, LX/0kob;->A00(Ljava/lang/Object;)V
+
+    :cond_0
+    sget-object v7, Lkotlin/Unit;->INSTANCE:Lkotlin/Unit;
+
+    return-object v7
+
+    :cond_1
+    invoke-static {p1}, LX/0kob;->A00(Ljava/lang/Object;)V
+
+    iget-object v6, p0, Lcom/instagram/direct/store/impl/imagecache/DirectInboxImagePrefetcher$awaitPrefetch$2;->A04:Lcom/instagram/direct/store/impl/imagecache/DirectInboxImagePrefetcher;
+
+    iget-object v5, p0, Lcom/instagram/direct/store/impl/imagecache/DirectInboxImagePrefetcher$awaitPrefetch$2;->A03:Lcom/instagram/common/typedurl/ImageUrl;
+
+    iget-boolean v4, p0, Lcom/instagram/direct/store/impl/imagecache/DirectInboxImagePrefetcher$awaitPrefetch$2;->A05:Z
+
+    iput-object v6, p0, Lcom/instagram/direct/store/impl/imagecache/DirectInboxImagePrefetcher$awaitPrefetch$2;->A01:Ljava/lang/Object;
+
+    iput-object v5, p0, Lcom/instagram/direct/store/impl/imagecache/DirectInboxImagePrefetcher$awaitPrefetch$2;->A02:Ljava/lang/Object;
+
+    iput v0, p0, Lcom/instagram/direct/store/impl/imagecache/DirectInboxImagePrefetcher$awaitPrefetch$2;->A00:I
+
+    invoke-static {p0}, LX/0032;->A11(LX/07nn;)LX/00TU;
+
+    move-result-object v3
+
+    new-instance v2, LX/05Dg;
+
+    invoke-direct {v2, v6, v3}, LX/05Dg;-><init>(Lcom/instagram/direct/store/impl/imagecache/DirectInboxImagePrefetcher;LX/00TV;)V
+
+    iget-object v0, v6, Lcom/instagram/direct/store/impl/imagecache/DirectInboxImagePrefetcher;->A01:Ljava/util/Set;
+
+    invoke-interface {v0, v2}, Ljava/util/Set;->add(Ljava/lang/Object;)Z
+
+    const/16 v1, 0xa
+
+    new-instance v0, LX/0Tbz;
+
+    invoke-direct {v0, v1, v2, v6}, LX/0Tbz;-><init>(ILjava/lang/Object;Ljava/lang/Object;)V
+
+    invoke-virtual {v3, v0}, LX/00TU;->Dps(Lkotlin/jvm/functions/Function1;)V
+
+    iget-object v1, v6, Lcom/instagram/direct/store/impl/imagecache/DirectInboxImagePrefetcher;->A04:Lkotlin/jvm/functions/Function3;
+
+    invoke-static {v4}, Ljava/lang/Boolean;->valueOf(Z)Ljava/lang/Boolean;
+
+    move-result-object v0
+
+    invoke-interface {v1, v5, v0, v2}, Lkotlin/jvm/functions/Function3;->invoke(Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+
+    move-result-object v0
+
+    invoke-static {v0}, LX/0017;->A1a(Ljava/lang/Object;)Z
+
+    move-result v0
+
+    if-nez v0, :cond_2
+
+    invoke-virtual {v2}, LX/05Dg;->A00()V
+
+    :cond_2
+    invoke-virtual {v3}, LX/00TU;->A0D()Ljava/lang/Object;
+
+    move-result-object v0
+
+    if-ne v0, v7, :cond_0
+
+    return-object v7
+.end method

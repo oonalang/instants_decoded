@@ -1,0 +1,109 @@
+.class public final LX/0Dwh;
+.super LX/0IZA;
+.source ""
+
+
+# instance fields
+.field public A00:LX/0UaN;
+
+.field public A01:LX/0CLj;
+
+
+# virtual methods
+.method public final A0m(LX/0ZvP;)LX/0aEs;
+    .locals 13
+
+    const/4 v12, 0x0
+
+    invoke-static {p1, v12}, LX/01I3;->A0V(Ljava/lang/Object;I)LX/0FeY;
+
+    move-result-object v2
+
+    invoke-static {}, LX/0133;->A0w()Ljava/lang/Float;
+
+    move-result-object v0
+
+    const/4 v5, 0x0
+
+    invoke-static {v2, v5, v5, v0, v5}, LX/0NbL;->A0N(LX/0MmE;LX/0NbX;Ljava/lang/Float;Ljava/lang/Float;Ljava/lang/Float;)LX/0MmE;
+
+    move-result-object v1
+
+    iget-object v0, p1, LX/0ZvP;->A0F:LX/0YCx;
+
+    iget-object v3, v0, LX/0YCx;->A0B:Landroid/content/Context;
+
+    const v0, 0x7f0804a0
+
+    invoke-virtual {v3, v0}, Landroid/content/Context;->getDrawable(I)Landroid/graphics/drawable/Drawable;
+
+    move-result-object v0
+
+    invoke-static {v0, v1}, LX/0NbR;->A01(Landroid/graphics/drawable/Drawable;LX/0MmE;)LX/0MmE;
+
+    move-result-object v1
+
+    const/16 v0, 0x16
+
+    invoke-static {p0, v0}, LX/01I3;->A1B(Ljava/lang/Object;I)LX/0ovJ;
+
+    move-result-object v0
+
+    invoke-static {v1, v0}, LX/0NbR;->A0W(LX/0MmE;Lkotlin/jvm/functions/Function1;)LX/0MmE;
+
+    move-result-object v1
+
+    const v0, 0x7f0b087d
+
+    invoke-static {v1, v0}, LX/0NbR;->A0H(LX/0MmE;I)LX/0MmE;
+
+    move-result-object v1
+
+    invoke-static {v2}, LX/0NbX;->A03(LX/0MmE;)LX/0MmE;
+
+    move-result-object v0
+
+    invoke-virtual {v1, v0}, LX/0MmE;->A00(LX/0MmE;)LX/0MmE;
+
+    move-result-object v4
+
+    sget-object v8, LX/0PC3;->A05:LX/0PC3;
+
+    invoke-static {}, LX/0005;->A0t()Ljava/util/ArrayList;
+
+    move-result-object v11
+
+    const v0, 0x7f081169
+
+    invoke-static {v3, v2, p1, v11, v0}, LX/0NKi;->A02(Landroid/content/Context;LX/0MmE;LX/0Ugh;Ljava/util/AbstractCollection;I)V
+
+    invoke-static {v2, p1}, LX/0NbV;->A0l(LX/0MmE;LX/0Ugh;)LX/0MmE;
+
+    move-result-object v2
+
+    invoke-static {p1}, LX/0NbV;->A0Q(LX/0Ugh;)J
+
+    move-result-wide v0
+
+    invoke-static {v2, v0, v1}, LX/0NbX;->A0Q(LX/0MmE;J)LX/0MmE;
+
+    move-result-object v1
+
+    const v0, 0x7f080c15
+
+    invoke-static {v3, v1, p1, v11, v0}, LX/0NKi;->A02(Landroid/content/Context;LX/0MmE;LX/0Ugh;Ljava/util/AbstractCollection;I)V
+
+    new-instance v3, LX/0JDQ;
+
+    move-object v6, v5
+
+    move-object v7, v5
+
+    move-object v9, v5
+
+    move-object v10, v5
+
+    invoke-direct/range {v3 .. v12}, LX/0JDQ;-><init>(LX/0MmE;LX/0NbX;LX/0NbX;LX/0PC3;LX/0PC3;LX/0PBv;LX/0P9b;Ljava/util/List;Z)V
+
+    return-object v3
+.end method

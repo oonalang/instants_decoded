@@ -1,0 +1,36 @@
+{
+  "schemaVersion": 1,
+  "sdkVersion": 1,
+  "identifier": "4402f5b9-7933-4ecf-98a3-98dbb1c8b3e9",
+  "displayName": "Rock vertical",
+  "description": "[IG Edits] Transition name. With \"Rock vertical\", the next clip rocks in up and down over the current one.",
+  "iglu": {
+    "behavior": {
+      "type": "transition",
+      "durationMs": 700,
+      "curve": "linear"
+    },
+    "customization": [
+      {
+        "name": "duration",
+        "default": 0.7,
+        "min": 0.1,
+        "max": 5.0,
+        "displayName": "Duration",
+        "displayMethod": "time"
+      }
+    ]
+  },
+  "ios": {
+    "previewAsset": {
+      "handle": "AQAFUqibzc63"
+    }
+  },
+  "android": {
+    "previewAsset": {
+      "key": "a2c1f409",
+      "handle": "AQAF6mqugBrh",
+      "md5": "a37108571ef75ef2e6fbe8b2e5a90b9f"
+    }
+  }
+}

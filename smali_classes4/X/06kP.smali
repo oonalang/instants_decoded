@@ -1,0 +1,26 @@
+.class public final LX/06kP;
+.super Ljava/lang/Object;
+.source ""
+
+# interfaces
+.implements LX/07nl;
+
+
+# instance fields
+.field public A00:LX/0Uiu;
+
+.field public A01:LX/0mg2;
+
+
+# virtual methods
+.method public final AQZ(LX/0QCa;LX/0QCa;)V
+    .locals 0
+
+    return-void
+.end method
+
+.method public final AQb(Landroid/view/View;LX/0QCa;LX/0QCa;Lcom/instagram/model/reels/ReelItem;)V
+    .locals 0
+
+    return-void
+.end method
